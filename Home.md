@@ -4,7 +4,7 @@ Welcome to the wiki of the R2D2 2019 project.
 
 The most important links are:
 
-Employee information (coming soon)
+[Employee information](http://bit.do/R2D2-2019-EmployeeInfo)
 
 [Trello Team Invitation](https://trello.com/invite/r2r22019/e738709124f724ef5a4df8e08bf4506d)
 
