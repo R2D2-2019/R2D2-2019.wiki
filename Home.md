@@ -12,4 +12,4 @@ Employee information (coming soon)
 
 [Trello People Board](https://trello.com/b/jS54OMmk/people)
 
-Kick-off Presentation (coming soon)
+[Kick-off Presentation](http://prezi.com/c88arwgemedl/?utm_campaign=share&utm_medium=copy&rc=ex0share)
