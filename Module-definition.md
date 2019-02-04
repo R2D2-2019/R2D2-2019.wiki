@@ -42,7 +42,7 @@ The output description contains all data or actions that the module outputs. Thi
 ### Links to relevant projects
 Optionally, a module can include a list to potentially relevant modules as reference. Paste links to relevant Trello-cards to link the project to the module, and vice versa: update the project to include a link to the module when adding projects to modules.
 
-## Trello module description template
+# Trello module description template
 ```
 ## Description
 {Brief description}
