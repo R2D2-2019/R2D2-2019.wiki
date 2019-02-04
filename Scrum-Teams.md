@@ -1,0 +1,1 @@
+The scrum teams will be announced after all management positions have been filled.
