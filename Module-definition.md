@@ -5,20 +5,18 @@ Modules have to be well defined before they may be implemented. A definition of 
 # Module requirements
 <sup>Modules that do not abide to these requirements may not be placed under the *Modules* and *Modules to be refined* lists</sup>
 
-## Modules must be:
-### Self contained
+## Self contained
 Modules may not rely on the existence of another module or external hardware.<br>Id est, a module must not have composite relations with other modules.
 
-### Indivisible
+## Indivisible
 Modules must not be able to be split into two or more modules and still be able to conform to all module requirements.
 
-### Results wielding
+## Results wielding
 All operations on a module's interface must alter the state of the module, the state of the real world or mutate information.
 
 # Trello module description requirements
 <sup>Modules that do not abide to these requirements may not be placed under the *Modules* list</sup>
 
-# Modules on Trello
 ## Trello descriptions must have a:
 The module description and interface descriptions both need to be placed in the module card description on Trello.
 A bullet list has to be used to list the input and output.
