@@ -96,3 +96,29 @@ Marc,
 Koen,
 Jasper W,
 Tim
+
+# Product owners per sprint
+
+|Module            | Sprint #1   | 2 |
+|------------------|:-----------:|:-:|
+|Camera/Vision     | 5           | … |
+|Communication     | 7           | … |
+|Display           | 9           | … |
+|End Effectors     | 8           | … |
+|Fire Extinguisher | 2           | … |
+|Hazard Detection  | 1           | … |
+|Health monitor    | 4           | … |
+|Load Sensor       | 5           | … |
+|Location Detector | 6           | … |
+|Mapping           | 3           | … |
+|Microphone        | 2           | … |
+|Moving platform   | 4           | … |
+|Navigation        | 9           | … |
+|Power             | 1           | … |
+|Remote Control    | 6           | … |
+|Robot-Arm         | 9           | … |
+|Sound             | 3           | … |
+|Sonar             | 7           | … |
+|Swarm Controller  | 2           | … |
+|Swarm Simulation  | 6           | … |
+|Voice Interaction | 8           | … |
