@@ -7,4 +7,27 @@
 6. [Scrum Teams, Modules and Product Owners](https://github.com/R2D2-2019/R2D2-2019/wiki/Scrum-Teams)
 
 ## Modules
-1. TBD
+1. [[Camera/Vision]]
+2. [[Communication]]
+3. [[Display]]
+4. [[End Effectors]]
+5. [[Fire Extinguisher]]
+6. [[Hazard Detection]]
+7. [[Health Monitor]]
+8. [[Load Sensor]]
+9. [[Location Detector]]
+10. [[Mapping]]
+11. [[Microphone]]
+12. [[Moving Platform]]
+13. [[Navigation]]
+14. [[Power]]
+15. [[Remote Control]]
+16. [[Robot-Arm]]
+17. [[Sound]]
+18. [[Sonar]]
+19. [[Swarm Controller]]
+20. [[Swarm Simulation]]
+21. [[Voice Interaction]]
+
+
+
