@@ -5,6 +5,7 @@
 4. [Definition of Ready](https://github.com/R2D2-2019/R2D2-2019/wiki/Definition-of-Ready)
 5. [Definition of Done](https://github.com/R2D2-2019/R2D2-2019/wiki/Definition-of-Done)
 6. [Scrum Teams, Modules and Product Owners](https://github.com/R2D2-2019/R2D2-2019/wiki/Scrum-Teams)
+7. [[Style Guide]]
 
 ## Modules
 1. [[Camera/Vision]]
