@@ -1,6 +1,6 @@
 # Leads
 - Gerrit
-- Lex Reusink
+- Lex
 - Nicky
 - Patrick D
 
