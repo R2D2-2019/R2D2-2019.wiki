@@ -190,7 +190,6 @@ if (condition) {
 }
 
 // Don't
-
 if (condition)
     // ...
 ```
@@ -210,10 +209,14 @@ if (condition) {
 **Rule:** There is a single space between the if and the brackets. There are no spaces in the condition block adjacent to the brackets. For example:
 ```cpp
 // Do
-if (true)
+if (true) {
+    // ...
+}
 
 // Don't
-if( true )
+if( true ) {
+    // ...
+}
 ```
  
 
