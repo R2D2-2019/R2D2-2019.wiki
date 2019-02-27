@@ -6,10 +6,11 @@
 5. [Definition of Done](https://github.com/R2D2-2019/R2D2-2019/wiki/Definition-of-Done)
 6. [Scrum Teams, Modules and Product Owners](https://github.com/R2D2-2019/R2D2-2019/wiki/Scrum-Teams)
 7. [[Style Guide]]
-8. [[Build-environment]]
-9. [[GIT-workflow]]
-10. [[VS-Code]]
-11. [[Languages]]
+8. [[Build environment|Build-environment]]
+9. [[Git workflow|GIT-workflow]]
+10. [[Visual Studio Code|VS-Code]]
+11. [[CLion]]
+12. [[Languages]]
 
 ## Modules
 1. [[Camera/Vision]]
