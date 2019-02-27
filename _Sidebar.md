@@ -8,6 +8,7 @@
 7. [[Style Guide]]
 8. [[Build-environment]]
 9. [[GIT-workflow]]
+10. [[VS-Code]]
 
 ## Modules
 1. [[Camera/Vision]]
