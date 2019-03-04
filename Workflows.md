@@ -34,7 +34,7 @@ To add new files `git add path/to/file.cpp`.
 
 To create a commit: `git commit` and type a message (quit with `:wq` ) or `git commit -m "Commit Message"`.
 
-### Force push
+## Force push
 
 The usage of the force push command is banned. Under certain circumstances this command can be used only if consulted with a lead.
 
@@ -42,7 +42,7 @@ Resolving merge conflicts
 
 Pulling the release branch into your feature branch: git merge --no-ff release . This will list all the conflicts, so resolving conflicts will be easier. It is also recommended to use clion to resolve conflicts.
 
-### Before submitting a pull-request
+## Before submitting a pull-request
 
 before you submit a pull-request check these conditions:
 
@@ -53,7 +53,7 @@ before you submit a pull-request check these conditions:
 
 After this create a pull-request on the GitHub website, the website defaults to the master branch so please make sure the pull-request is from a feature branch to the release branch. Also communicate to your team and everyone else working on this module you issued a pull-request so they don&#39;t create a conflicting pull-request.
 
-### Step-by-step guide
+## Step-by-step guide
 
 All people working on features for their modules must adhere to the git workflow to ensure the steady development of r2d2. So we created a step-by-step guide to help.
 
@@ -63,24 +63,24 @@ Start working on a new module:
 2.  `git checkout release`
 3.  `git pull`
 
-### Create a new feature branch:
+## Create a new feature branch:
 
 1. ` git checkout release`
 2.  `git pull`
 3.  `git branch {feature-name}`
 4.  `git checkout {feature-name}`
 
-### Committing
+## Committing
 
 1. `git add path/to/file.cpp`
 2. `git commit -m "Commit message"` or `git commit`
 3. `git push`
 
-### Merging
+## Merging
 
 1. `git merge --no-ff release`
 
-### Pull-request
+## Pull-request
 
 If all steps above are carried out with precision and correctly and the feature is complete and holds the set code quality standards it is time to create a pull request. Another engineer should then review the pull request before merging the feature into release.
 
