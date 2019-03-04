@@ -18,12 +18,16 @@ The build workflow for R2D2-2019 is based on the BMPTK (bare metal programming t
 ### Linux:
 The installation on linux is quite simple below a list of packages you need to install, this can be achieved by using your own package manager. Replace apt-get with your own package manager. Most packages are probably already installed.
 
--   `sudo apt-get install git`
--   `sudo apt-get install arm-none-eabi`
--  `sudo apt-get install libnewlib-arm-none-eabi`
--   `sudo apt-get install bossa-cli`
--   `sudo apt-get install doxygen`
--   `sudo apt-get install build-essential`
+-   `sudo apt install git`
+-   `sudo apt install bossa-cli`
+-   `sudo apt install doxygen`
+-   `sudo apt install build-essential`
+
+Then, you need to download the g++ cross compiler for ARM:
+
+[https://developer.arm.com/-/media/Files/downloads/gnu-rm/8-2018q4/gcc-arm-none-eabi-8-2018-q4-major-linux.tar.bz2?revision=d830f9dd-cd4f-406d-8672-cca9210dd220?product=GNU%20Arm%20Embedded%20Toolchain,64-bit,,Linux,8-2018-q4-major](here)
+
+Extract the tar.bz2 somewhere on your system. You need to add `**parent dir**/gcc-arm-none-eabi-8-2018-q4-major/bin` to your path. This will enable the build system to build using `arm-none-eabi-g++`.
 
 After installing all the packages clone the [R2D2-Build](https://github.com/R2D2-2019/R2D2-build) repo by typing the following command `git clone add link here`
 At this point everything should be working fine.
