@@ -32,7 +32,7 @@ This allows robot programs to be prepared in advance or in parallel. It increase
 
 # Existing software
 The first piece of software that was found was Argos3. This is software that can simulate robotics in 2D and 3D simulated environments. The input is through an XML configuration file. The output is an visual representation of the environment with al devices in it. The software is open-source and free to download. There is also a lot of documentation and examples to read about Argos3.
-Another simulator that was found on the internet was Kilombo. This piece of software to was written in C to simulate swarm robotics. One of the advertences is that the C language could be compatible with the C++ language in which most of the code for Revolving Robotics and Distributed Devices will be written. The software is written by an organization called “Swarm organ”. This organization is occupied with the technology and algorithms behind swarm robotics. They publish a lot op papers, which could also proof useful.
+Another simulator that was found on the internet was Kilombo. This piece of software to was written in C to simulate swarm robotics. As an input it takes an JSON file. One of the advertences is that the C language could be compatible with the C++ language in which most of the code for Revolving Robotics and Distributed Devices will be written. The software is written by an organization called “Swarm organ”. This organization is occupied with the technology and algorithms behind swarm robotics. They publish a lot op papers, which could also proof useful.
 
 ***
 
