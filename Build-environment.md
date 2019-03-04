@@ -25,7 +25,7 @@ The installation on linux is quite simple below a list of packages you need to i
 -   `sudo apt-get install doxygen`
 -   `sudo apt-get install build-essential`
 
-After installing all the packages clone the R2D2-Build(add link to this) repo by typing the following command `git clone add link here`
+After installing all the packages clone the [R2D2-Build](https://github.com/R2D2-2019/R2D2-build) repo by typing the following command `git clone add link here`
 At this point everything should be working fine.
 
 ## Working with it:
