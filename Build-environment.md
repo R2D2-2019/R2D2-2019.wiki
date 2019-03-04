@@ -41,6 +41,8 @@ At this point everything should be working fine.
 2. Start work on a module by using `git clone https://github.com/R2D2-2019/<name-of-module>` If there are already files in the repo you can skip step 3 if it is the first time go to step 3.
 3. If it is the first time you start work on the module the repo will be empty. Copy the contents of the template-arduino or template-native directory to the folder of your module. **note:** native projects are for running on your pc and arduino for flashing to the due.
 
+**Note:** Be careful adding files to your repo only the contents of your `module` folder should be pushed to this repo !!NEVER!! push to the R2D2-Build repo, and be careful not to push the whole build repo to your module repo
+
 ### Writing code:
 
  1. In the folder of your module that you just created there is a folder named "code" go to this directory.
