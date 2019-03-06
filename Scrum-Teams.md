@@ -1,3 +1,13 @@
+# RACI matrix
+||Legenda|
+|--|--|
+|R|Responsible|
+|A|Accountable|
+|C|Consulted|
+|I|Informed|
+
+![](https://i.postimg.cc/fLPjcVPK/Screenshot-from-2019-03-06-20-13-17.png)
+
 # Leads
 - Gerrit
 - Lex
