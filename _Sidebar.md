@@ -11,6 +11,7 @@
 10. [[Visual Studio Code|VS-Code]]
 11. [[CLion]]
 12. [[Languages]]
+13. [[FAQ]]
 
 ## Modules
 1. [[Camera/Vision]]
