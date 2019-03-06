@@ -1,4 +1,4 @@
-#DOD: Definition of done
+# DOD: Definition of done
 This page contains the bases for a definition of done:
 
 - All the decided functionality is implemented.
