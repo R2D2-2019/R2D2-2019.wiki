@@ -1,7 +1,7 @@
 # Description module
 A module that retrieves the current position of the it is attached to from a GNSS. It then proceeds to modify this signal to the agreed format. And finally sends this to the central module. 
 
-====
+---
 
 ## User stories
 As a drone pilot I want to be able to find my drone if it crashes.
@@ -28,7 +28,7 @@ The output will be most likely at least a longitude and latitude position. This 
 - Latitude position
 - altitude position 
 
-===
+---
 
 ## Why is this module relevant?
 Location is used for a lot of applications within this project. Such as but not limited to mapping and navigation. Without a knowing the current location the robot would not know how to move to the next location. And a map is useless if you don't know where you are. Because this module has multiple use cases it is essential it is developed as flexible as possible so it is possible to add new features with the least amount of effort. 
