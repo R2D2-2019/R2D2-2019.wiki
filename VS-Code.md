@@ -19,8 +19,10 @@ Install the following Extensions:
 
 ## Working/opening a project:
 
- 1. Open cmd  use `cd` to go to the following directory  "< path-to-your-repo >/R2D2-build/modules"
+ 1. Open cmd  use `cd` to go to the following directory  "< path-to-your-repo >/R2D2-build/modules/< module-name >"
  2. type in `code .`, VS code will open with the directory in the work space on the left all the modules you cloned will be visible.
+ 3. While working on a module you can use the following shortcut:
+    - **CTRL+SHIFT+B**: building your project
 
 ## Formatting your code:
 
