@@ -14,10 +14,10 @@ As a rescuer I want a location to be sent with distress signals.
 
 # Input
 The input can be interpreted in two ways. First the input from the system would simply be a request for the current location. The second is data from outside the system like a satellite or environmental information. 
-## external Input
+### external Input
 - GNSS signal 
 
-## internal Input
+### internal Input
 - Request 
 
 ----
@@ -51,3 +51,9 @@ The length of the delay is equal to the signal’s travel time. The receiver mul
 
 In order to make this measurement, both the receiver and satellite need a clock that can be synchronized down to the nanosecond. Since Atomic clocks are between 50.000 and 100.000 dollars there had to be another solution for the receiver side.
 Each satellite has one of this atomic clocks in it, while the receiver has not. The receiver has an ordinary quartz clock in it. This clock resets constantly. The receiver looks at incoming signals from 4 or more satellites and gauges its own inaccuracy. In other easier words, the time signals of all of the satellites are ‘combined’ and the receiver sets its own time to this time. So you receive the atomic clock accuracy for “free”.
+- How Does GPS Work? (2015, May 6). Retrieved February 25, 2019, from https://spaceplace.nasa.gov/gps/en/
+- Brian, M., & Harris, T. (2006, September 25). How GPS Receivers Work. Retrieved February 25, 2019, from https://electronics.howstuffworks.com/gadgets/travel/gps.htm
+- How does GPS work? (n.d.). Retrieved March 7, 2019, from http://www.physics.org/article-questions.asp?id=55
+- McClelland, C. (2018, August 6). How Does GPS Work? – 6 Things You Didn’t Know. Retrieved February 25, 2019, from https://www.iotforall.com/how-does-gps-work-6-things-you-didnt-know/
+- Woodford, C. (2018, December 27). How does GPS satellite navigation work? Retrieved February 25, 2019, from https://www.explainthatstuff.com/howgpsworks.html 
+- Bertagna, P. (2010, 26 oktober). How does a GPS tracking system work? Retrieved 7 maart 2019, from https://www.eetimes.com/document.asp?doc_id=1278363#  
