@@ -1,9 +1,9 @@
 # Description module
 A module that retrieves the current position of the it is attached to from a GNSS. It then proceeds to modify this signal to the agreed format. And finally sends this to the central module. 
 
-----
+====
 
-# User stories
+## User stories
 As a drone pilot I want to be able to find my drone if it crashes.
 
 As a rescuer, when mapping I want to know which part of the world my map corresponds to. 
@@ -12,7 +12,7 @@ As a rescuer I want a location to be sent with distress signals.
 
 ----
 
-# Input
+## Input
 The input can be interpreted in two ways. First the input from the system would simply be a request for the current location. The second is data from outside the system like a satellite or environmental information. 
 ### external Input
 - GNSS signal 
@@ -22,21 +22,21 @@ The input can be interpreted in two ways. First the input from the system would 
 
 ----
 
-# Output
+## Output
 The output will be most likely at least a longitude and latitude position. This is enough for ground based vehicles but areal require also a altitude position. 
 - Longitude position
 - Latitude position
 - altitude position 
 
-----
+===
 
-# Why is this module relevant?
+## Why is this module relevant?
 Location is used for a lot of applications within this project. Such as but not limited to mapping and navigation. Without a knowing the current location the robot would not know how to move to the next location. And a map is useless if you don't know where you are. Because this module has multiple use cases it is essential it is developed as flexible as possible so it is possible to add new features with the least amount of effort. 
 
 ---
 
-# Research
-## How does GPS work? 
+## Research
+### How does GPS work? 
 GPS is a network of 27 satellites orbiting earth at an altitude of around 20.000 km and their ground stations. 
 
 All of the satellites circle the earth 2 times every 24 hours. 24 of these satellites are in use, while 3 are backups. At least 4 GPS satellites are ‘visible’ at any time, at least they need to be for GPS to work correctly. Each satellite transmits information about it’s position and the current time at intervals. These signals travel at the speed of light and are intercepted by your GPS receiver of choice. The receiver calculates how far each satellite is based on how long it took for the signal to arrive. 
