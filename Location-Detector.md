@@ -1,5 +1,5 @@
 # Description module
-A module that calculates the position of the robot it is attached to and returns this.
+A module that retrieves the current position of the it is attached to from a GNSS. It then proceeds to modify this signal to the agreed format. And finally sends this to the central module. 
 
 ----
 
