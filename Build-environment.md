@@ -77,7 +77,9 @@ At this point everything should be working fine.
 If you started a project for the arduino or for native and you realize you want to change you can do so by opening the "Makefile" located in < your-module-name>/code. The last line of this file contains the following `include $(RELATIVE)Makefile.native` change the .native to .due respectively.
 
 ### Writing tests:
-In the module folder there is a folder named "test" this folder only contains a "main.cpp" and a "Makefile". This main wil contain Catch2 test cases. More explanation and requirements will be posted on this page later on. For now only work in the "code" directory.
+In the module folder there is a folder named "test" this folder only contains a "main.cpp" and a "Makefile". This main wil contain Catch2 test cases. For more explanation on tests visit the [test page](TESTS).
+**Building a test:**
+This is the same as for the code folder only you need to be in the test folder tor run the bmptk-make commands.
 
 ### IDE/Editor:
 Basically every editor is allowed as long as your code is compliant with the [code style guide](https://github.com/R2D2-2019/R2D2-2019/wiki/Style-Guide). Although we recommend using  [VS code](https://github.com/R2D2-2019/R2D2-2019/wiki/VS-Code) or [CLion](https://github.com/R2D2-2019/R2D2-2019/wiki/CLion) see the dedicated pages for both of these editors on a guide how to install those. So you are free to chose your own editor but if you experience problems we are not obligated to help you with it.
