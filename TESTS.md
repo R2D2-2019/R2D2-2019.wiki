@@ -10,7 +10,7 @@ This results in tests that will mostly contain conversion/calculation functions 
 
 **Note:** If you have a function that requires sensor data for example you can simulate this in catch by giving your own value.
 
-For examples and a more detailed explanation on the technical aspect of writing a test visit this [page]().
+For examples and a more detailed explanation on the technical aspect of writing a test visit this [page](https://github.com/R2D2-2019/R2D2-2019/wiki/Writing-a-catch-test).
 
 ## Hardware tests:
 The part of your module that needs to be tested with hardware, for example reading sensor input or check if a motor is turning after a certain command can't be simulated(at this point). In the case of necessary hardware tests it is important there is good documentation, on the basis of this documentation it should be possible to recreate the test.
