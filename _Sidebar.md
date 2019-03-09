@@ -12,6 +12,7 @@
 11. [[CLion]]
 12. [[Languages]]
 13. [[FAQ]]
+14. [[Tests]]
 
 ## Modules
 1. [[Camera/Vision]]
