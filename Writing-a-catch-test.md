@@ -3,7 +3,8 @@
 
 Every module contains a `test` folder alongside the `code` folder. 
 This folder contains only a main.cpp and a Makefile. This Makefile knows where to find the code you have written in the `code/scr` and `code/headers` folders. Also this will run native since catch cant run on a arduino. 
-As specified earlier only hardware independent functions etc. can be tested via this method. 
+As specified earlier only hardware independent functions etc. can be tested via this method.  
+**Note:** Before building or running the tests a `bmptk-make clean` needs to be performed.
 
 # Example:
  Below an example of testcases for a vector class that can store a x and y coordinate and perform calculations with it. 
