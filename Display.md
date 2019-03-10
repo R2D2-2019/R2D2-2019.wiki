@@ -7,7 +7,10 @@ The display module is responsible for handling the input of the other modules an
 * Input from other modules
 * Display drivers
 
+## Hardware
+
 ## What screen's are available?
+<details>
 Currently we have these screens available in the TI-lab:
 
 name | price | link
@@ -42,10 +45,11 @@ DFRobot 7" 1024 x 600 IPS (FPS cable) | 26.27€ | [link](https://www.aliexpress
 1.3" 240 x 240 OLED IPS RGB | 2.62€ | [link](https://www.aliexpress.com/item/1-3-inch-240x240-Digital-LCD-Display-Module-240-240-65K-SPI-Serial-Full-Color-RGB/32953842376.html?ws_ab_test=searchweb0_0,searchweb201602_4_10065_10068_319_317_10696_10084_453_10083_454_10618_10304_10307_10820_10821_10301_537_536_10902_10843_10059_10884_10887_321_322_10103,searchweb201603_58,ppcSwitch_0&algo_expid=064500ef-d388-4ba4-910b-99e174580aa5-0&algo_pvid=064500ef-d388-4ba4-910b-99e174580aa5&transAbTest=ae803_3)
 1.46" RGB OLED 128 x 128 | 15.51€ | [link](https://www.aliexpress.com/item/1-5-inch-7PIN-Full-Color-OLED-module-Display-Screen-SSD1351-Drive-IC-128-RGB-128/32850261706.html?ws_ab_test=searchweb0_0,searchweb201602_4_10065_10068_319_317_10696_10084_453_10083_454_10618_10304_10307_10820_10821_10301_537_536_10902_10843_10059_10884_10887_321_322_10103,searchweb201603_58,ppcSwitch_0&algo_expid=accc4cc9-2ae7-44ff-913a-dee169b9ed3c-2&algo_pvid=accc4cc9-2ae7-44ff-913a-dee169b9ed3c&transAbTest=ae803_3)
 3.5" TFT RGB LCD 320 x 240 | 16.32€ | [link](https://www.aliexpress.com/item/3-5-TFT-LCD-Display-RGB-LCD-Display-Module-Kit-Monitor-320x240-Screen-for-car-AV/32891740014.html?ws_ab_test=searchweb0_0,searchweb201602_4_10065_10068_319_317_10696_10084_453_10083_454_10618_10304_10307_10820_10821_10301_537_536_10902_10843_10059_10884_10887_321_322_10103,searchweb201603_58,ppcSwitch_0&algo_expid=4decd680-bdd4-47bd-909f-416070e20ce3-1&algo_pvid=4decd680-bdd4-47bd-909f-416070e20ce3&transAbTest=ae803_3)
+</details>
 
 ___
 ## What kind of interface are we using?
-
+<details>
 This depends on what screen we are using. Of all the screens we have available most screens use one of the next two interfaces:
 - I2C
 - SPI
@@ -58,17 +62,21 @@ Trade-off between the two:
 | SPI| 3 + 1 per slave| 10 Mbps+|you can only have as much devices as chip select pins
 | I2C | 2 |1Mbps (Fast Mode+) OR 3.4 Mbps (High Speed Mode)| a maximum of 126 devices if on 7 bit mode
 
+</details>
 
 ___
 
 ## Are we using one display for each application or one size fits all?
 
 At this moment it looks like "one size fits all" is the most convenient solution. A relative small color display should be enough for all the applications that have to be made on the robot.
+
+
 ___
 
 ## Are there displays that have an advantage over the other displays?
 
 Except the size of some displays, resolution and the hardware interface, makes it little sense to buy new screens at the moment.
+
 ___
 
 ## Price comparison of the displays
