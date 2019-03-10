@@ -60,7 +60,6 @@ Example class:
 // stack.hpp
 
 template<typename T, size_t MaxSize>
-
 class stack_c {
 private:
     T buffer[MaxSize] = {};  
