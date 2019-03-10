@@ -62,44 +62,29 @@ Example class:
 template<typename T, size_t MaxSize>
 
 class stack_c {
-
 private:
-
-    T buffer[MaxSize] = {};
-    
+    T buffer[MaxSize] = {};  
     size_t top = 0;
-    
 
 public:
-
-    void push(const T &val) {
-    
+    void push(const T &val) {  
         buffer[++top] = val;
-    
     }
   
     void pop() {
-    
         top -= 1;
-    
     }
  
     T &peek() {
-    
         return buffer[top - 1];
-    
     }
    
     size_t size() const {
-    
         return top;
-    
     }
   
     constexpr size_t max_size() const {
-    
         return MaxSize;
-    
     }
 }
 ```
