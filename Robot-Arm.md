@@ -1,5 +1,5 @@
 # Robot Arm
-This Wiki is contains all details about the Robot Arm we are going to use and why.
+This Wiki consists all details about the Robot Arm we are going to use and why.
 This wiki contains of:
 
 1. Preface
