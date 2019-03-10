@@ -209,7 +209,7 @@ Considering we haven’t been able to spend a significant amount of time on this
 
 * Given we’re talking about traffic management, user interfaces and data management we’d be fools to not take a deeper dive in the area of web development.
 
-### Recommendation:
+### Recommendation
 
 We recommend to separate this into it’s own module. In the module research should be done to further explore the possibilities by looking at existing software that meets the requirements. We’re unfamiliar with dedicated hosting of this degree so a hosting environment should be something that’s looked into. Both parts combined would form the core of the server environment. 
 
