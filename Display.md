@@ -49,7 +49,7 @@ DFRobot 7" 1024 x 600 IPS (FPS cable) | 26.27€ | [link](https://www.aliexpress
 
 ___
 ## What kind of interface are we using?
-<details>
+
 This depends on what screen we are using. Of all the screens we have available most screens use one of the next two interfaces:
 - I2C
 - SPI
@@ -61,8 +61,6 @@ Trade-off between the two:
 | :---: | :---: | :---: | :---:
 | SPI| 3 + 1 per slave| 10 Mbps+|you can only have as much devices as chip select pins
 | I2C | 2 |1Mbps (Fast Mode+) OR 3.4 Mbps (High Speed Mode)| a maximum of 126 devices if on 7 bit mode
-
-</details>
 
 ___
 
