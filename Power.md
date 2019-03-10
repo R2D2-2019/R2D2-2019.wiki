@@ -1,22 +1,117 @@
 ## Description module
 
+This module is about providing the rescue robots with power.
+
 -----
 ## User story
+
+As a rescue robot, i need to have a certain amount of energy to complete my mission.
+
+As a rescue worker, i need the rescue robot that has a safe power supply in a disaster site so the robot does not give more risks in the disaster site. 
+
+As an rescue worker I want to see how much battery is remaining in a percentage and a predicted time how long the system will last with the remaining battery percentage to make a planning what I can do as rescue worker with the swarm.
 
 -----
 ## Input
 
+Data from the battery
+
 ## Output
+how much battery there is remaining in percentage and a predication how long the system will last
 
 -----
 
 ## Why is this module relevant?
+Its important to have a reliable power supply in a disaster site. The rescue robots needs to work as efficient as possible, considering this we need:
+- a power supply that has enough energy for his mission.
+- the power supply of the robot is safe in the environment we sent it in.
 
 -----
 
+## Possibilities
+
+### Wireless charging
+Wireless charging can be used to charge the robot, this is very useful because there are no cables that have to be plugged in.
+
+**Positives:**
+- No cable
+- Easy to implement
+
+**Negatives:**
+- Slow(er) charging
+
+### Solar panels
+Solar can be used to charge the robots, this can be useful because it can be used while supporting rescue workers.
+
+**Positives:**
+- No cable
+- Can be used while in use
+
+**Negatives:**
+- Slow(er) charging
+- Needs sun
+
+### A robot that is able to charge other robots when they are deployed
+A robot made to charge other robots when in need, this could be automated so the robot can move to robots that need it the most.
+
+**Positives:**
+- Fast charging
+- A lot of electricity available very fast
+- Can have multiple in a swarm
+
+**Negatives:**
+- Needs some sort of 'docking' mechanism with other robots
+- Also needs to be transported to a disaster area (may be heavy)
+- Hard(er) to implement
+
+### Single battery
+Robots need batteries to work wirelessly, a single battery is a good solution.
+
+**Positives:**
+- Easy to implement
+- Lightweight
+- Cost effective
+
+**Negatives:**
+- Higher chance at battery failure (compared to redundant)
+- Not able to hot-swap batteries 
+
+### Redundant batteries
+Redundant batteries are 2 batteries of which 1 serves just as a backup incase of damage to the other battery, and when the first battery is empty will be used as the primary battery.
+
+**Positives:**
+- Higher uptime (due to less battery failures)
+- Option to add hot-swapping (next item)
+
+**Negatives:**
+- Battery failures are not very common
+- More time to implement
+
+### Hot-swappable batteries 
+Hot-swappable batteries can be very useful to charge the robots almost instantly without powering off the robot, this is done by replacing one of the redundant batteries (the robot will switch to the other battery), then place back a charged battery, now the same can be done to the other battery.
+
+**Positives:**
+- Very easy way to (instantly) charge the robots
+
+**Negatives:**
+- Battery failures are not very common
+- Hard(er) to implement
+
+-----
 ## Research
 
+
 ### Sources
+
+Jingliang Zhang, Jay Lee,
+A review on prognostics and health monitoring of Li-ion battery,
+Journal of Power Sources,
+Volume 196, Issue 15,
+2011,
+Pages 6007-6014,
+ISSN 0378-7753,
+https://doi.org/10.1016/j.jpowsour.2011.03.101.
+(http://www.sciencedirect.com/science/article/pii/S0378775311007865)
 
 -----
 
@@ -25,9 +120,12 @@
 -----
 
 ## Definition of Done
-
+This module will be seen as done when a robot can take electricity from a battery reliably.
 
 -----
 
 ## Attachments
+
+[Trello](https://trello.com/b/7Vd8yzH4/power)
+
 -----
