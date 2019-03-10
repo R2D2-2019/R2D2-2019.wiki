@@ -24,7 +24,7 @@ This is a small cheat-sheet containing simple example commands to ensure workabi
 
 ## Starting a new feature
 
-This should be quite simple, `git branch feature-{feature-name}` creates a branch. Then with the  command `git checkout {branch-name}`  moves you to this branch. Or `git checkout -b {branch-name}`
+This should be quite simple, `git branch feature-{feature-name}` creates a branch our feature name contains only numbers lower-case letters and underscores. Then with the  command `git checkout {branch-name}`  moves you to this branch. Or `git checkout -b {branch-name}`
 
 ## Committing
 
