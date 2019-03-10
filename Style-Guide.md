@@ -314,6 +314,11 @@ dynamic_cast<base_c*>(&derived)
 ### Math library
 **Rule:**  always use the `<cmath>` library. E.g. use `M_PI` for pi.
   
+### Watch out for
+**Rule:** the following types should be used sparingly. Because of missing hardware support, performance degradations are likely to happen:
+ - 64 bits integer types (e.g. `uint64_t`) should be used at little as possible
+ - Avoid using `double` or `float` unless absolutely necessary
+
 
 ### Not allowed
 
