@@ -11,7 +11,8 @@ The display module is responsible for handling the input of the other modules an
 
 ## What screens are available?
 <details>
-Currently we have these screens available in the TI-lab:
+
+### Currently available displays:
 
 name | price | link
 --- | --- | ---
@@ -33,7 +34,7 @@ touch 176x220 LCD | 3.50€ | [link](http://technische-informatica.nl/ti-lab-sho
 64 x 128 oled screen | 3.00€ | [link](http://technische-informatica.nl/ti-lab-shop/oled%201.html)
 64 x 48 oled for nodemcu | 3.00€ | [link](http://technische-informatica.nl/ti-lab-shop/OLED%2064x48%20for%20nodemcu.html)
 
-Not currently available screens but these are an option as well.
+### Not currently available screens but these are an option as well.
 
 name | price | link
 --- | --- | ---
