@@ -74,7 +74,7 @@ Considering the module is named the swarm controller one might expect an interfa
 
 Manasan (2018) was tasked by creating a swarm interface for a non-technical audience which would still be useful to a research team. The image below is what the team started with.
 
-
+[![figure1.png](https://i.postimg.cc/PxvZGHj6/figure1.png)](https://postimg.cc/2bm3vP3v)
 Figure 1: The swarm’s current CLI and GUI [1]
 
 Manasan had the following to say about how the command line interface was used: “During the research and development phase of the swarm, the team uses a ‘Command-Line Interface’ (CLI) to interact with the swarm. A CLI is a text-based interface, where the user can issue instructions by typing commands and read the output text from a screen.”
@@ -93,21 +93,21 @@ Manasan then took a look at what the primary features were of the swarm controll
 
 Using this information Manasan created Orion.ui:
 
-
+[![figure2.png](https://i.postimg.cc/g24384sK/figure2.png)](https://postimg.cc/hXzJqLHJ)
 Figure 2: View while mapping the area [1]
 
 
 
 ### Interface 2: MAJIC
 
-
+[![majic.png](https://i.postimg.cc/LsXLTf0F/majic.png)](https://postimg.cc/pmwmV9Hs)
 This is MAJIC [2], a Multi-Agent Java Interface Controller. It supports command, control, and coordination of heterogeneous robot teams.
 
 
 
 
 ### Interface 3
-
+[![3.png](https://i.postimg.cc/SRtG6dk5/3.png)](https://postimg.cc/JHZJmbyc)
 This interface was used to test two different types of swarm control: selection and beacon control [4].
 
 
@@ -194,7 +194,7 @@ The agent(s) will have to use its’ modules like mapping and navigation to find
 
 During a conversation with one of the leads (Gerrit) on 6th of March we’ve had a discussion on the how we’d use the controller on hardware itself. The conversation went as following (I cannot stress this enough : this is **not** a transcript.) :
 
-Gerrit: We intend to run the entire system on Arduino Due’s with the possibility of adding a raspberry Pi for the vision module. You’d need a pretty good reason to need something more.
+Gerrit: We intend to run the entire system on Arduino Due’s with the possibility of adding a Raspberry Pi for the vision module. You’d need a pretty good reason to need something more.
 
 Brandon: For the swarm controller we’ll most likely combine the output of ~40 robots to create a UI
 
