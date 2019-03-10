@@ -43,8 +43,10 @@ USB-controllers at web shops for a low prize.
 
 ---
 ## Sources
-Lu, W. (2003). Evolution of Video Game Controllers. Consulted on 8 March 2019, from https://web.stanford.edu/group/htgg/cgi-bin/drupal/sites/default/files2/wlu_2003_1.pdf
+Lu, W. (2003). Evolution of Video Game Controllers. Retrieved March 8, 2019, from https://web.stanford.edu/group/htgg/cgi-bin/drupal/sites/default/files2/wlu_2003_1.pdf
 
-Tyson, J. (2018, 28 June). How PlayStation 2 Works. Consulted on 4 March 2019, from https://electronics.howstuffworks.com/ps2.htm
+Tyson, J. (2018, 28 June). How PlayStation 2 Works. Retrieved March 4, 2019, from https://electronics.howstuffworks.com/ps2.htm
 
-Anarion. (2010, 7 January). Introduction To Using LibUSB-1.0 - C++ Tutorials | Dream.In.Code. Consulted on 9 March 2019, van https://www.dreamincode.net/forums/topic/148707-introduction-to-using-libusb-10/
+Anarion. (2010, 7 January). Introduction To Using LibUSB-1.0 - C++ Tutorials | Dream.In.Code. Retrieved March 9, 2019, from https://www.dreamincode.net/forums/topic/148707-introduction-to-using-libusb-10/
+
+Ada L0ve Lace & Djack. (2014, 9 februari). DS4-USB - PS4 Developer wiki. Retrieved March 10, 2019, from https://www.psdevwiki.com/ps4/DS4-USB
