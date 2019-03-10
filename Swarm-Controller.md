@@ -29,19 +29,20 @@ We (as of now group #2) recommend the following decisions to be made regarding t
 - [Introduction](#introduction)
 - [High Level](#high-level)
   * [Interfacing](#interfacing)
-  * [Interface 1: Orion.ui](#interface-1--orionui)
-  * [Interface 2: MAJIC](#interface-2--majic)
+    + [Interface 1: Orion.ui](#interface-1--orionui)
+    + [Interface 2: MAJIC](#interface-2--majic)
+    + [Interface 3](#interface-3)
+    + [Recommendation](#recommendation)
   * [Controlling](#controlling)
     + [One by one control](#one-by-one-control)
     + [Leader control](#leader-control)
     + [Cluster control](#cluster-control)
-    + [Recommendation](#recommendation)
+    + [Recommendation](#recommendation-1)
 - [Low level](#low-level)
   * [Control](#control)
     + [Agents](#agents)
   * [Interface](#interface)
     + [Recommendation:](#recommendation-)
-
 
 # Background
 Given the fact that you, the reader, should be reading this on the official R2D2 wiki we assume you have a level familiarity with the program and know the ins-and-outs. We’ll be kind and give a little recap, but we don’t recommend using this as your ‘intro to R2D2 101’. R2D2 is:
@@ -112,7 +113,7 @@ This interface was used to test two different types of swarm control: selection 
 
 
 
-Recommendation
+### Recommendation
 
 As you might have noticed we’ve merely brushed past a series of user interfaces and haven’t gone in depth regarding or the application of the existing interfaces. As of writing we’re still unsure of the actual input and communication protocols so we’re very hesitant in making an assumption. The actual decisions regarding the input and communication protocols will be made in the week of the 11th of March 2019. However based on what we’ve heard we can make the following statements:
 
