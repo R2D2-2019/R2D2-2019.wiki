@@ -334,7 +334,7 @@ int main() {
 
   
 
-*Note: singletons, statics or constexpr definities are not considered here.*
+*Note: singletons, statics or constexpr definitions are not considered here.*
 
 **Rule:**  `using namespace xyz` is not allowed in headers.
 
