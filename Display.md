@@ -64,10 +64,7 @@ ___
 
 ## Are there displays that have an advantage over the other displays?
 
-Except the size of some displays, resolution and the hardware interface
-## Zijn er displays die voordelen hebben tegenover de beschikbare displays?
-
-Behalve de grootte van sommige displays of de iets hogere resolutie heeft het op dit moment weinig zin om een nieuwe display aan te schaffen.
+Except the size of some displays, resolution and the hardware interface, makes it little sense to buy new screens at the moment.
 ___
 
 ## Price comparison of the displays
