@@ -10,23 +10,23 @@ The display module is responsible for handling the input of the other modules an
 ## What screen's are available?
 Currently we have these screens available in the TI-lab:
 
-- 8 x 8 pixel ws2812 | price unknown
+- 8 x 8 pixel ws2812 | price unknown | 
 - 7 segment displays | price unknown
-- 8 x 8 led segment hc595 x2 | 3.50€
-- 8 x 7 segment display | 1,50€
-- 16 x 8 led | 4.00€
-- 16 x 2 lcd | 2.00€
-- 8 x 8 segment die achter elkaar kunnen | 1.50€
-- Lcd 84 x 48 | 2.00€
-- e-ink 2.13 inch | 18.00€
-- 1.77 inch 160 x 128 RGB LCD | 4.00€ 
-- 1.8 tft 128 x 160 met sd kaart | 3.50€
-- 1.44 inch 128 x 128 | 4.00€
-- touch 176x220 LCD | 3.50€
-- 32 x 128 oled screen | 2.00€
-- 80 x 160 oled screen | 3.50€
-- 64 x 128 oled screen | 3.00€
-- 64 x 48 oled for nodemcu | 3.00€
+- 8 x 8 led hc595 x2 | 3.50€ | [link](http://technische-informatica.nl/ti-lab-shop/led%20matrix%208x8.html)
+- 8 x 7 segment display | 1,50€ | [link](http://technische-informatica.nl/ti-lab-shop/8%20digit%207%20segment%20display.html)
+- 16 x 8 led | 4.00€ | [link](http://technische-informatica.nl/ti-lab-shop/led%20matrix%208x16.html)
+- 16 x 2 lcd | 2.00€ | [link](http://technische-informatica.nl/ti-lab-shop/lcd%2016x2.html)
+- 20 x 4 lcd | 4.50€ | [link](http://technische-informatica.nl/ti-lab-shop/lcd%2020x4.html)
+- Lcd 84 x 48 | 2.00€ | [link](http://technische-informatica.nl/ti-lab-shop/lcd-84x48.html)
+- e-ink 2.13 inch | 18.00€ | [link](http://technische-informatica.nl/ti-lab-shop/e-ink%202.html)
+- 1.77 inch 160 x 128 RGB LCD | 4.00€ | [link](http://technische-informatica.nl/ti-lab-shop/lcd%207.html)
+- 1.8 tft 128 x 160 met sd kaart | 3.50€ | [link](http://technische-informatica.nl/ti-lab-shop/lcd%202.html)
+- 1.44 inch 128 x 128 | 4.00€ | [link](http://technische-informatica.nl/ti-lab-shop/lcd%206.html)
+- touch 176x220 LCD | 3.50€ | [link](http://technische-informatica.nl/ti-lab-shop/lcd%205.html)
+- 32 x 128 oled screen | 2.00€ | [link](http://technische-informatica.nl/ti-lab-shop/oled%203.html)
+- 80 x 160 oled screen color | 3.50€ | [link](http://technische-informatica.nl/ti-lab-shop/oled%202.html)
+- 64 x 128 oled screen | 3.00€ | [link](http://technische-informatica.nl/ti-lab-shop/oled%201.html)
+- 64 x 48 oled for nodemcu | 3.00€ | [link](http://technische-informatica.nl/ti-lab-shop/OLED%2064x48%20for%20nodemcu.html)
 
 Not currently available screens but these are an option as well.
 - Diymore 1.3" IPS HD TFT 240 x 240 display | 2.73€
