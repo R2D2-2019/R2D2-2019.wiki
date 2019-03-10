@@ -11,7 +11,7 @@ This wiki contains of:
 ## 1. Preface
 First of all, thank you for taking time to read this document, secondly let us introduce you to the definition of what a robot arm is:
 
-> A robotic arm is a type of mechanical arm, usually programmable, with similar functions to a human arm; the arm may be the sum total of the mechanism or may be part of a more complex robot. (Wikipedia, 2019a)
+> Robot arms are programmable multifunctional mechanical devices designed to move material, parts, tools, or specialized devices through variable programmed motions to perform a variety of tasks. (OSHA, 2019a)
 
 
 That being said, let's talk robot arm! There are not many prefab robot arms available on the market, so we don't have a great choice. Also, robot arms are often expensive because they're made for specific jobs, made by extern companies who specializes in robot arms. However, we did manage to do some comparisons between the found robot arms.
@@ -30,4 +30,4 @@ We won't go into too much detail in this section, however, note that the Do It Y
 ## References
 <details>
 
-Wikipedia-contributors. (2019a, 10 March). _Robotic Arm - Wikipedia_. Acquired at 10-03-2019 from https://en.wikipedia.org/wiki/Robotic_arm
+(OSHA, 2019a) OSHA. (z.d.). OSHA Technical Manual (OTM) | Section IV: Chapter 4 - Industrial Robots and Robot System Safety | Occupational Safety and Health Administration. Acquired at 10 March 2019, from https://www.osha.gov/dts/osta/otm/otm_iv/otm_iv_4.html
