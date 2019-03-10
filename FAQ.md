@@ -7,5 +7,15 @@ Most of them will be contained in category's
 After .o files are generated compiling voor arduino or for native they don't work with the other one, it is good practice to run a `bmptk-make clean` before building for a other target.
 
 ## HWLIB
-**Error compiling using pin_out.set(), pin_in.get()**<br>
-In this version of HWLIB pin_out.set() is changed to pin_out.write() and pin_in.get() is changed to pin_in.read().
+**Error compiling using `pin_out.set()`, `pin_in.get()`**
+
+In this version of HWLIB `pin_out.set()` is changed to `pin_out.write()` and `pin_in.get()` is changed to `pin_in.read()`.
+
+
+**hwlib::spi_bus doesn't have a function `write_and_read`**
+
+In this version of HWLIB, you must first create a transaction:
+```cpp
+auto transaction = bus.transaction(cs); // cs is the clock select pin
+transaction.write_and_read(...)
+```
