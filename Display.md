@@ -75,8 +75,11 @@ ___
 ## Display we recommend
 
 At this moment we recommend the "oled SPI display 80x160 full color" from the TI lab. 
+
 If a module needs touch then we recommend the "176x220 color LCD LGPD4524 + touch" display. 
+
 If the module doesnt need touch support but needs a higher resolution we recommend the "160 x 128 RGB LCD" or the "LCD ST7735 128x160".
+
 If the module doesn't need any color but needs a high refresh rate then we recommend the ssd1306.
 
 Since this is a module we can always start with a single display and add other displays later on down the road.
