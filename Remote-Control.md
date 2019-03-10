@@ -15,13 +15,14 @@ As an operator I want an easy to use controls for the robot.
 ---
 
 ## Input
-
+The input of a remote controller are the buttons and 2-axis joysticks.
+The button reacts with a metal disc on the bottom of the button that touches a strip.
+The 2-axis joystick works with a potentiometer where the resistance is measured to know which direction it is pushed.
 
 ---
 ## Output
-The controller sends which button is pressed. If the 2-axis controller is pressed it sends how far and in which direction the joystick is pushed through a potentiometer.
-- Value of potentiometer in voltage
-- Which button is pressed
+The output of a remote controller used with the library "libusb" are sending 6 to 8 bytes of data. 
+The first 4 bytes are reserved for which button is pressed
 
 ---
 # Why is this module relevant?
@@ -45,3 +46,5 @@ USB-controllers at web shops for a low prize.
 Lu, W. (2003). Evolution of Video Game Controllers. Consulted on 8 March 2019, from https://web.stanford.edu/group/htgg/cgi-bin/drupal/sites/default/files2/wlu_2003_1.pdf
 
 Tyson, J. (2018, 28 June). How PlayStation 2 Works. Consulted on 4 March 2019, from https://electronics.howstuffworks.com/ps2.htm
+
+Anarion. (2010, 7 January). Introduction To Using LibUSB-1.0 - C++ Tutorials | Dream.In.Code. Consulted on 9 March 2019, van https://www.dreamincode.net/forums/topic/148707-introduction-to-using-libusb-10/
