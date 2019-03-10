@@ -52,14 +52,13 @@ This depends on what screen we are using. Of all the screens we have available m
 
 Trade-off between the two:
 
-```
-| Type          | Wires            | Speed                       | Other limitations
-| ------------- |:---------------- | --------------------------- | ------------------------:
-| SPI           | 3 + 1 per slave  |                     10 Mbps+| you can only have as much devices 
-|               |                  |                             | as chip select pins
-| I2C           | 2                |       1Mbps (Fast Mode+) OR | a maximum of 126 devices if on
-|               |                  |  3.4 Mbps (High Speed Mode) | 7 bit mode
-```
+
+| Type | Wires| Speed | Other limitations
+| :---: | :---: | :---: | :---:
+| SPI| 3 + 1 per slave| 10 Mbps+|you can only have as much devices as chip select pins
+| I2C | 2 |1Mbps (Fast Mode+) OR 3.4 Mbps (High Speed Mode)| a maximum of 126 devices if on 7 bit mode
+
+
 ___
 
 ## Are we using one display for each application or one size fits all?
