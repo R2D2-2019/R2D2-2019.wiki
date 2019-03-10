@@ -9,7 +9,7 @@ The display module is responsible for handling the input of the other modules an
 
 ## Hardware
 
-## What screen's are available?
+## What screens are available?
 <details>
 Currently we have these screens available in the TI-lab:
 
