@@ -257,7 +257,7 @@ const string& str;
 
 **Rule:**  if output parameters are used, they should appear after the input parameters in the parameter list declaration:
 ```cpp
-void method(int in1, const std::string &in2, *int out1)
+void method(int in1, const std::string &in2, int *out1)
 ```
 
 ### 0, nullptr and NULL
