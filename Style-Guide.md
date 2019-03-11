@@ -85,7 +85,7 @@ public:
     constexpr size_t max_size() const {
         return MaxSize;
     }
-}
+};
 ```
 
   
@@ -156,7 +156,7 @@ protected:
 public:
     test_c(int x, int y, int z) 
             : x(x), y(y), z(z) {}
-}
+};
 ```
 
 **Rule:** with long initializer lists, each arguments gets its own line:
@@ -169,7 +169,7 @@ public:
     test_c(std::array<int, 24> all_data_in_test, uint8_t address)
         : all_data_in_test(all_data_in_test),
           address(address) {}
-}
+};
 ```
 
 ### Brackets and conditions
@@ -187,7 +187,7 @@ public:
     bool external_method() const {
         return  true;
     }
-}
+};
 ```
   
 
