@@ -59,7 +59,7 @@ First of all, let us explain to you what robot arms are.
 
 > ‘‘Robot arms are programmable multi-functional mechanical devices designed to move material, parts, tools, or specialized devices through variable programmed motions to perform a variety of tasks.’’ (OSHA, 2019a)
 
-Robot arms are expensive. Not per say the production of it, but the development of it. We're talking the development of the software here. But why? Well, robot arms may not look complex at all, (they look like arms after all) but it requires very complex algorithms to determine what the fastest way is, to get from point A to B, in 3D space. There are some solutions for this, such as using feedback by using camera's (2013a, 1 November). Look at this undermentioned picture for example. There are a lot of axis you have to take into account.
+Robot arms are expensive. Not per say the production of it, but the development of it. We're talking the development of the software here. But why? Well, robot arms may not look complex at all, (they look like arms after all) but it requires very complex algorithms to determine what the fastest way from point A to B is, in 3D space. There are some solutions for this, such as using feedback by using camera's (2013a, 1 November). Look at this undermentioned picture for example. There are a lot of axis you have to take into account.
 
 <p align="center">
   <img src="https://global.yamaha-motor.com/business/robot/lineup/ya/ya-7/img/index/img_001.jpg" width="70%" height="70%">
@@ -68,7 +68,7 @@ Robot arms are expensive. Not per say the production of it, but the development 
 
 
 ### 2.i Available in our context
-By the title we mean, what lies within our spectrum or, within our reach if you will. It is good to know that customized, professional and accurate robot arms are not just for sale on some webpage. There are companies who specializes in robotic arms. Because we are a University of Applied Science, we probably won't spend €90.000 (RobotWorx, n.d.) on a robotic arm. However, for this research, we will completely ignore this, and still compare it with other robotic arms.
+By the title we mean, what lies within our spectrum or, within our reach if you will. It is good to know that customized, professional and accurate robot arms are not just for sale on some webpage. There are companies who specializes in robotic arms. Because we are a University of Applied Science, we probably won't spend €90.000 (RobotWorx, n.d.) on a robotic arm. However, for this research, we will ignore the available budget, and still compare it with other robotic arms.
 
 ### 2.ii ...
 
