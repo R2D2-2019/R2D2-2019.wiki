@@ -106,6 +106,8 @@ We chose to start prototyping using a mp3 module which we had in stock because t
 ### Prototype mp3 player
 By Olivier
 
+
+
 #### The mp3 player in stock
 The product owner demanded direct results. Because of this we used a mp3 player we had in stock. 
 
