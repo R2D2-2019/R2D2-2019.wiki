@@ -1,23 +1,56 @@
-# Robot Arm
-This Wiki consists all details about the Robot Arm we are going to use and why.
-This wiki contains of:
+<p align="center">Hogeschool Utrecht</p>
+<p align="center">
+  <img src="http://www.hu.nl/static/images/share.png" width="30%" height="30%">
+</p>
+<p align="center">R2D2</p>
+<p align="center">2018_TCTI-R2D2-17_3_V</p>
 
-1. Preface
-2. Available
-3. Comparisons
-4. Recommendations
 
+***
+<p align="center">Robot Arm Research Document</p>
+
+***
+<br><br><br><br><br><br>
+
+
+## Abstract
+This research paper is about which robot arm has the most favorable strength/lightness ratio, so that it can be applied to Swarm Robotics, with as research question: “Which robot arm has the most favorable strength/lightness ratio, so that it can take part in as much as possible rescue operations and still be affordable?”.<br>
+
+The applied research method is “Triangulation Framework”, which is commonly used in the Information and Communication Technology sector.
+
+Discussion … etc results… etc
+
+TODO:
+In dit stukje tekst zal er nog zo kort mogelijk beschreven moeten worden wat de resultaten zijn van het onderzoek en de discussie. Zie: https://explorable.com/writing-an-abstract
+
+## Management summary
+...
+
+## Table of contents
+1. [Preface](#Preface)
+2. [Introduction to robot arms](#Introduction)
+    1. [Available in our context](#Available)
+    2. []()
+3. Potential solutions
+4.
+5.
 
 ## 1. Preface
-First of all, thank you for taking time to read this document, secondly let us introduce you to the definition of what a robot arm is:
+As the abstract has clarified us, this research paper is about robot arms for Swarm Robotics. The main problem of finding a proper robot arm is that robot arms can be expensive depending on their precision and lifting power. It will also come in handy if we know how precise this robot arm has to be for these so called, “rescue operations”. Of course, rescue operations is a very broad term, so first, let us explain what the robot should be able to do in these rescue operations.
 
-> Robot arms are programmable multifunctional mechanical devices designed to move material, parts, tools, or specialized devices through variable programmed motions to perform a variety of tasks. (OSHA, 2019a)
+TODO:
+Hier zal het een en ander gevraagd moeten worden over wat onze robot arm in deze rescue operations moet gaan doen
 
 
-That being said, let's talk robot arm! There are not many prefab robot arms available on the market, so we don't have a great choice. Also, robot arms are often expensive because they're made for specific jobs, made by extern companies who specializes in robot arms. However, we did manage to do some comparisons between the found robot arms.
+## 2. Introduction to robot arms
+Before going into too much detail, we'll explain to you what robot arms are.
 
-## 2. Available
-As the preface clarified us, there aren't many robot arms available, but let us navigate between the robot arms we found:
+> "Robot arms are programmable multifunctional mechanical devices designed to move material, parts, tools, or specialized devices through variable programmed motions to perform a variety of tasks." (OSHA, 2019a)
+
+### i. Available in our context
+
+### ii. ...
+
 * [DIY 4DOF Acryl Robot Arm](https://elektronicavoorjou.nl/product/diy-4dof-acryl-robot-arm/)
 * DIY robot arm, see [example](https://howtomechatronics.com/tutorials/arduino/diy-arduino-robot-arm-with-smartphone-control/)
 * [uArm Swift Pro Main Body](https://store.ufactory.cc/products/uarm-swift-pro-main-body-accessories-excluded)
@@ -106,4 +139,5 @@ Cons:
 ## References
 <details>
 
+# References
 (OSHA, 2019a) OSHA. (z.d.). OSHA Technical Manual (OTM) | Section IV: Chapter 4 - Industrial Robots and Robot System Safety | Occupational Safety and Health Administration. Acquired at 10 March 2019, from https://www.osha.gov/dts/osta/otm/otm_iv/otm_iv_4.html
