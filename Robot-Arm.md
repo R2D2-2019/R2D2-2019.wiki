@@ -5,16 +5,22 @@
 <p align="center">R2D2</p>
 <p align="center">2018_TCTI-R2D2-17_3_V</p>
 
-
 ***
+
 <p align="center">Robot Arm Research Document</p>
 
 ***
-<br><br><br><br><br><br>
 
+<br>
+
+
+> ‘‘Which robot arm has the most favorable strength/lightness ratio, so that it can take part in as much as possible rescue operations and still be affordable?’’
+
+<br><br><br><br>
 
 ## Abstract
-This research paper is about which robot arm has the most favorable strength/lightness ratio, so that it can be applied to Swarm Robotics, with as research question: “Which robot arm has the most favorable strength/lightness ratio, so that it can take part in as much as possible rescue operations and still be affordable?”.<br>
+This research paper is about which robot arm has the most favorable strength/lightness ratio, so that it can be applied to Swarm Robotics, with as main question: 
+> ‘‘Which robot arm has the most favorable strength/lightness ratio, so that it can take part in as much as possible rescue operations and still be affordable?’’.
 
 The applied research method is “Triangulation Framework”, which is commonly used in the Information and Communication Technology sector.
 
@@ -24,16 +30,22 @@ TODO:
 In dit stukje tekst zal er nog zo kort mogelijk beschreven moeten worden wat de resultaten zijn van het onderzoek en de discussie. Zie: https://explorable.com/writing-an-abstract
 
 ## Management summary
-...
+TODO: 
+
+    Het probleem: wat is de aanleiding en waarom wordt het advies uitgebracht?
+    Het advies: welke maatregelen worden voorgesteld om het probleem op te lossen?
+    De argumentatie: waarom worden deze maatregelen voorgesteld?
+    De consequenties: wat zijn de kosten en welke werkzaamheden moeten er verricht worden om de maatregelen door te voeren?
+
 
 ## Table of contents
-1. [Preface](#Preface)
-2. [Introduction to robot arms](#Introduction)
-    1. [Available in our context](#Available)
-    2. []()
-3. Potential solutions
-4.
-5.
+1. [Preface](#1-preface)
+1. [Introduction to robot arms](#2-introduction-to-robot-arms)
+    1. [Available in our context](#2i-available-in-our-context)
+    1. [](#2ii-)
+1. 
+1.
+1.
 
 ## 1. Preface
 As the abstract has clarified us, this research paper is about robot arms for Swarm Robotics. The main problem of finding a proper robot arm is that robot arms can be expensive depending on their precision and lifting power. It will also come in handy if we know how precise this robot arm has to be for these so called, “rescue operations”. Of course, rescue operations is a very broad term, so first, let us explain what the robot should be able to do in these rescue operations.
@@ -43,13 +55,22 @@ Hier zal het een en ander gevraagd moeten worden over wat onze robot arm in deze
 
 
 ## 2. Introduction to robot arms
-Before going into too much detail, we'll explain to you what robot arms are.
+First of all, let us explain to you what robot arms are.
 
-> "Robot arms are programmable multifunctional mechanical devices designed to move material, parts, tools, or specialized devices through variable programmed motions to perform a variety of tasks." (OSHA, 2019a)
+> ‘‘Robot arms are programmable multi-functional mechanical devices designed to move material, parts, tools, or specialized devices through variable programmed motions to perform a variety of tasks.’’ (OSHA, 2019a)
 
-### i. Available in our context
+Robot arms are expensive. Not per say the production of it, but the development of it. We're talking the development of the software here. But why? Well, robot arms may not look complex at all, (they look like arms after all) but it requires very complex algorithms to determine what the fastest way is, to get from point A to B, in 3D space. There are some solutions for this, such as using feedback by using camera's (2013a, 1 November). Look at this undermentioned picture for example. There are a lot of axis you have to take into account.
 
-### ii. ...
+<p align="center">
+  <img src="https://global.yamaha-motor.com/business/robot/lineup/ya/ya-7/img/index/img_001.jpg" width="70%" height="70%">
+</p>
+
+
+
+### 2.i Available in our context
+By the title we mean, what lies within our spectrum or, within our reach if you will. It is good to know that customized, professional and accurate robot arms are not just for sale on some webpage. There are companies who specializes in robotic arms. Because we are a University of Applied Science, we probably won't spend €90.000 (RobotWorx, n.d.) on a robotic arm. However, for this research, we will completely ignore this, and still compare it with other robotic arms.
+
+### 2.ii ...
 
 * [DIY 4DOF Acryl Robot Arm](https://elektronicavoorjou.nl/product/diy-4dof-acryl-robot-arm/)
 * DIY robot arm, see [example](https://howtomechatronics.com/tutorials/arduino/diy-arduino-robot-arm-with-smartphone-control/)
@@ -141,3 +162,7 @@ Cons:
 
 # References
 (OSHA, 2019a) OSHA. (z.d.). OSHA Technical Manual (OTM) | Section IV: Chapter 4 - Industrial Robots and Robot System Safety | Occupational Safety and Health Administration. Acquired at 10 March 2019, from https://www.osha.gov/dts/osta/otm/otm_iv/otm_iv_4.html
+<br>
+(IEEE Xplore, 2013a) IEEE Xplore. Controlling a robotic arm in the 3D space with stereo vision - IEEE Conference Publication. Acquired at 11 March 2019, from https://ieeexplore.ieee.org/document/6716380
+<br>
+(RobotWorx. (n.d.)). RobotWorx. How Much Do Industrial Robots Cost? Acquired at 11 March 2019, from https://www.robots.com/faq/how-much-do-industrial-robots-cost
