@@ -144,6 +144,7 @@ namespace r2d2::lora {
 
 **Rule:** every header file starts with #pragma once on the first line. This replaces include guards.
 
+*Non-standard compilers (e.g. Jetson) that don't support `#pragma once` are exempt from this rule and will use include guards.*
 *More information on pragma once: [https://en.wikipedia.org/wiki/Pragma_once](https://en.wikipedia.org/wiki/Pragma_once)*
 
 ### Constructors and initializer list
