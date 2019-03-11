@@ -15,7 +15,7 @@ Find out how to create anchor links
 | 4 |UML Diagrams  |
 
 ## 1. Description
-Modules must be briefly described. The description must tell something about it's applications and what it must and must not do.
+Modules must be briefly described. The description must tell something about its applications and what it can and can't do.
 
 ## 2. Interface description
 Interfaces must be described via the black box principle. Only the operations on a module and the results of these may be described. The implementation may not be described in this section. The interface is divided in two parts:
