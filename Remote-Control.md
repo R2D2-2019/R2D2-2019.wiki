@@ -32,7 +32,7 @@ All robots need a type of controller to be given instructions. But we don't want
 ## Research
 ### How does a controller work?
 For a handheld game controller all buttons have a tiny curved disk that is very conductive. It pushes against a strip which than raises the level of conductivity of the strip. With this technology it has a small sense of pressure-sensitivity. The input of a 2-axis joystick is how much the potentiometer resistance is measured with a 5k ohm as center. 
-###Why do we need to make a own controller?
+### Why do we need to make a own controller?
 The project owner told us to not make a controller, but to use an existing controller to connect with a
 pc. More research and time are required for designing, creating and testing a custom-made
 controller. With an existing controller you only need to research what the format of the output is and
