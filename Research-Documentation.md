@@ -9,7 +9,7 @@ In this index, one of the chapters should be research. (#)
 
 Every main question should be listed in this index, header (##) being a link to the child page containing this research. Below the header is the same management summary as on the research page.
 
-Sub questions do not get their own page, they are located in the main reasearch page, as the subject is the same. (when it’s not, think about whether it is actualy a sub question, or rather a research topic on it’self.)
+Sub questions do not get their own page, they are located in the main reasearch page, as the subject is the same. (when it’s not, think about whether it is actually a sub question, or rather a research topic on itself.)
 
 # Page Format
 
