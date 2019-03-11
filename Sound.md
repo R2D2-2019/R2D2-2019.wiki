@@ -73,17 +73,18 @@ https://www.tomsguide.com/us/what-are-audio-codecs,review-4469.html
 http://fmedia.firmdev.com/audio-formats/
 
 Classic Vivaldi
-| Filetype      | Settings 		| Bytes  	| Decoding sec 	| Encoding sec 	|
-| ------------- |:-------------:| ---------:|:-------------:| -------------:| 
-| WAVE      	| Audio CD 		| 56024684 	| 0				| 0				|
-| FLAC      	| q6      		| 29916278 	| 0.41			| 1.2			|
-| WavPack 		| "normal"      | 29808098 	| 1.2			| -				|
-| APE 			| "normal"      | 29094944 	| 2.89			| -				|
-| OptimFROG 	| preset=2      | 27222439 	| 5				| 8.56			|
-| Vorbis 		| q7.0      	| 8018413 	| 1.04			| 5.53			|
-| Opus 			| br=192      	| 7672907 	| 1.61			| 6.16			|
-| MPEG-1 		| V2      		| 7394749 	| 0.57			| 5.75			|
-| AAC LC 		| br=224      	| 8952339 	| 1.62			| 7.85			|
+
+| Filetype      | Settings 	| Bytes  	| Decoding sec 	| Encoding sec 	|
+| :---:         |:---:          | :---:         | :---:         | :---:         | 
+| WAVE      	| Audio CD 	| 56024684 	| 0	        | 0		|
+| FLAC      	| q6      	| 29916278 	| 0.41		| 1.2		|
+| WavPack 	| "normal"      | 29808098 	| 1.2		| -		|
+| APE 		| "normal"      | 29094944 	| 2.89		| -		|
+| OptimFROG 	| preset=2      | 27222439 	| 5		| 8.56		|
+| Vorbis 	| q7.0      	| 8018413 	| 1.04		| 5.53		|
+| Opus 		| br=192      	| 7672907 	| 1.61		| 6.16		|
+| MPEG-1 	| V2      	| 7394749 	| 0.57		| 5.75		|
+| AAC LC 	| br=224      	| 8952339 	| 1.62		| 7.85		|
 
 
 --- 
