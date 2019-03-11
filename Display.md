@@ -9,6 +9,10 @@ The display module is responsible for handling the input of the other modules an
 
 ## Hardware
 
+## Product owner decision
+
+After a conversation with the product owner, he has decided we will proceed using the "oled SPI display 80x160 full color" display as well as the "128x64 OLED". The latter will be tested/implemented with both I2C and SPI.
+
 ## What screens are available?
 <details>
 
