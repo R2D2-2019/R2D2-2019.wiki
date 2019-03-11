@@ -2,14 +2,25 @@
 <p align="center">
   <img src="http://www.hu.nl/static/images/share.png" width="30%" height="30%">
 </p>
+<br>
 <p align="center">R2D2</p>
 <p align="center">2018_TCTI-R2D2-17_3_V</p>
 
-***
-
-<p align="center">Robot Arm Research Document</p>
 
 ***
+
+<p align="center"><b>Robot Arm Research Document</b></p>
+
+***
+
+<p align="center">
+  <b><i>Authors:</i></b><br>
+  - Rik <i>Honcoop</i> <br>
+  - Tim van <i>Dijk</i><br>
+  - Jasper de <i>Winther</i><br>
+  - Renske <i>Kuip</i><br>
+  - Marc <i>Dirven</i><br>
+</p>
 
 <br>
 
@@ -41,7 +52,7 @@ TODO:
 ## Table of contents
 1. [Preface](#1-preface)
 1. [Introduction to robot arms](#2-introduction-to-robot-arms)
-    1. [Available in our context](#2i-available-in-our-context)
+    1. [Available arms](#2i-available-arms)
     1. [](#2ii-)
 1. 
 1.
@@ -67,8 +78,8 @@ Robot arms are expensive. Not per say the production of it, but the development 
 
 
 
-### 2.i Available in our context
-By the title we mean, what lies within our spectrum or, within our reach if you will. It is good to know that customized, professional and accurate robot arms are not just for sale on some webpage. There are companies who specializes in robotic arms. Because we are a University of Applied Science, we probably won't spend €90.000 (RobotWorx, n.d.) on a robotic arm. However, for this research, we will ignore the available budget, and still compare it with other robotic arms.
+### 2.i Available arms
+By this section we mean, what lies within our spectrum or, within our reach if you will. It is good to know that customized, professional and accurate robot arms are not just for sale on some webpage. There are companies who specializes in robotic arms. We are a University of Applied Science, so we probably won't spend €90.000 (RobotWorx, n.d.) on a robotic arm. However, for this research, we will ignore this available budget, and still compare it with other robotic arms.
 
 ### 2.ii ...
 
