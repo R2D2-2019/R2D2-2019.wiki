@@ -18,6 +18,8 @@ target_include_directories(R2D2-Test PUBLIC ../../libraries/Catch2/single_includ
 ```
 Reload the cmake definitions (Right mouse click on CMakeLists.txt and press "Reload CMake Project").
 
+**Please make sure `CMakeLists.txt` is added to the module `.gitignore` file.**
+
 ## Using clang format
 - First you need to install the File Watchers plugin.
 
