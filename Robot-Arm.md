@@ -81,7 +81,7 @@ Please note the S-axis. This axis will be used in the table of the available rob
 
 
 ### 2.i Available arms
-By this section we mean, what lies within our spectrum or, within our reach if you will. It is good to know that customized, professional and accurate robot arms are not just for sale on some webpage. There are companies who specializes in robotic arms. We are a University of Applied Science, so we probably won't spend €90.000 (RobotWorx, n.d.) on a robotic arm. However, for this research, we will ignore this available budget, and still compare it with other robotic arms. See the enumeration below. Furthermore, we won't go into too much detail in this enumeration. Note that the Do It Yourself robot arm is just an example. You can make it as big, or as small as you'd like.. 
+By this section we mean, what lies within our spectrum or, within our reach if you will. It is good to know that customized, professional and accurate robot arms are not just for sale on some webpage. There are companies who specializes in robotic arms. We are a University of Applied Science, so we probably won't spend €90.000 (RobotWorx, n.d.) on a robotic arm. However, for this research, we will ignore this available budget, and still compare it with other robotic arms. See the enumeration below. Furthermore, we won't go into too much detail in this enumeration. Note that the Do It Yourself robot arm is just an example. You can make it as big, or as small as you'd like. 
 
 * [DIY 4DOF Acryl Robot Arm](https://elektronicavoorjou.nl/product/diy-4dof-acryl-robot-arm/)
 * DIY robot arm, see [example](https://howtomechatronics.com/tutorials/arduino/diy-arduino-robot-arm-with-smartphone-control/)
@@ -91,13 +91,13 @@ By this section we mean, what lies within our spectrum or, within our reach if y
 
 
 ### 2.ii Properties
+Before we are going to show you a table of all the robot arms that might be a potential candidate for this project, we would like you to show the next graph. Keep in mind that this graph is not 100% accurate, it is just an indication. This information is based on the following source (Yaskawa America, Inc.- Motoman Robotics Div, n.d.).
 
-|**Type**|**Weight**|**Max payload (depends on extension)**|**Range**|**Rotation (S-Axis)**|**Supported language**|
-|-------|-------|-------|-------|--------|-------|
-|DIY 4DOF Acrylic Robot Arm|450g|Servo (9g plastic Servo): 1.8 kg/cm(4.8V)/2.2 kg/cm(6V)|Not known yet|180°|C++|
-|DIY robot arm| Depends|Customizable|Customizable|Customizable|Any|
-|uArm Swift Pro|2.2kg|500g|~50mm-~320mm|180°|C++|
-|UR3 from Gibas|11kg|3kg|500mm|360°|  |
+<p align="center">
+  <img src="https://i.imgur.com/214BfSQ.jpg" width="60%" height="60%">
+</p>
+
+This graph shows almost an exponential growth in the weight/payload ratio. The more the payload gets, the more the weight gets, exponentially.
 
 https://www.robotshop.com/en/dr-robot-jaguar-robotic-arm.html <br>
 https://www.robotshop.com/en/advanced-robotic-manipulator-arm-3.html
@@ -182,10 +182,10 @@ Cons:
 ## 4. Recommendations
 ## References
 <details>
-
-# References
 (OSHA, 2019a) OSHA. (z.d.). OSHA Technical Manual (OTM) | Section IV: Chapter 4 - Industrial Robots and Robot System Safety | Occupational Safety and Health Administration. Acquired at 10 March 2019, from https://www.osha.gov/dts/osta/otm/otm_iv/otm_iv_4.html
-<br>
+<br><br>
 (IEEE Xplore, 2013a) IEEE Xplore. Controlling a robotic arm in the 3D space with stereo vision - IEEE Conference Publication. Acquired at 11 March 2019, from https://ieeexplore.ieee.org/document/6716380
-<br>
+<br><br>
 (RobotWorx. (n.d.)). RobotWorx. How Much Do Industrial Robots Cost? Acquired at 11 March 2019, from https://www.robots.com/faq/how-much-do-industrial-robots-cost
+<br><br>
+(Yaskawa America, Inc.- Motoman Robotics Div, n.d.) Yaskawa America, Inc.- Motoman Robotics Div. (n.d.). Motoman Industrial Robots.Acquired at 12 March 2019, from https://www.motoman.com/industrial-robots
