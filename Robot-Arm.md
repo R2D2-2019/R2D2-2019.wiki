@@ -53,7 +53,7 @@ TODO:
 1. [Preface](#1-preface)
 1. [Introduction to robot arms](#2-introduction-to-robot-arms)
     1. [Available arms](#2i-available-arms)
-    1. [](#2ii-)
+    1. [Properties](#2ii-properties)
 1. 
 1.
 1.
@@ -76,19 +76,30 @@ Robot arms are expensive. Not per say the production of it, but the development 
   <img src="https://global.yamaha-motor.com/business/robot/lineup/ya/ya-7/img/index/img_001.jpg" width="70%" height="70%">
 </p>
 
+Please note the S-axis. This axis will be used in the table of the available robot arms.
+
 
 
 ### 2.i Available arms
-By this section we mean, what lies within our spectrum or, within our reach if you will. It is good to know that customized, professional and accurate robot arms are not just for sale on some webpage. There are companies who specializes in robotic arms. We are a University of Applied Science, so we probably won't spend €90.000 (RobotWorx, n.d.) on a robotic arm. However, for this research, we will ignore this available budget, and still compare it with other robotic arms.
-
-### 2.ii ...
+By this section we mean, what lies within our spectrum or, within our reach if you will. It is good to know that customized, professional and accurate robot arms are not just for sale on some webpage. There are companies who specializes in robotic arms. We are a University of Applied Science, so we probably won't spend €90.000 (RobotWorx, n.d.) on a robotic arm. However, for this research, we will ignore this available budget, and still compare it with other robotic arms. See the enumeration below. Furthermore, we won't go into too much detail in this enumeration. Note that the Do It Yourself robot arm is just an example. You can make it as big, or as small as you'd like.. 
 
 * [DIY 4DOF Acryl Robot Arm](https://elektronicavoorjou.nl/product/diy-4dof-acryl-robot-arm/)
 * DIY robot arm, see [example](https://howtomechatronics.com/tutorials/arduino/diy-arduino-robot-arm-with-smartphone-control/)
 * [uArm Swift Pro Main Body](https://store.ufactory.cc/products/uarm-swift-pro-main-body-accessories-excluded)
 * [UR3 from Gibas](https://www.universal-robots.com/media/240787/ur3_us.pdf)
 
-We won't go into too much detail in this section, however, note that the Do It Yourself robot arm is just an example. You can make it as big, or as small as you'd like.
+
+
+### 2.ii Properties
+
+|**Type**|**Weight**|**Max payload (depends on extension)**|**Range**|**Rotation (S-Axis)**|**Supported language**|
+|-------|-------|-------|-------|--------|-------|
+|DIY 4DOF Acrylic Robot Arm| 450g | Servo (9g plastic Servo): 1.8 kg/cm(4.8V)/2.2 kg/cm(6V) |  | 180° |  |
+|DIY robot arm| Depends | Customizable | Customizable | Customizable | Any |
+|uArm Swift Pro| 2.2kg  | 500g | ~50mm-~320mm | 180° |                    |
+|UR3 from Gibas| 11kg | 3kg   | 500mm | 360°  |  |
+
+
 
 ## 3. Comparisons
 ### [DIY 4DOF Acrylic Robot Arm](https://elektronicavoorjou.nl/product/diy-4dof-acryl-robot-arm/)
