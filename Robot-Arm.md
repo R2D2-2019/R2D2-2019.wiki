@@ -94,10 +94,10 @@ By this section we mean, what lies within our spectrum or, within our reach if y
 
 |**Type**|**Weight**|**Max payload (depends on extension)**|**Range**|**Rotation (S-Axis)**|**Supported language**|
 |-------|-------|-------|-------|--------|-------|
-|DIY 4DOF Acrylic Robot Arm| 450g | Servo (9g plastic Servo): 1.8 kg/cm(4.8V)/2.2 kg/cm(6V) |  | 180° |  |
-|DIY robot arm| Depends | Customizable | Customizable | Customizable | Any |
-|uArm Swift Pro| 2.2kg  | 500g | ~50mm-~320mm | 180° |                    |
-|UR3 from Gibas| 11kg | 3kg   | 500mm | 360°  |  |
+|DIY 4DOF Acrylic Robot Arm|450g|Servo (9g plastic Servo): 1.8 kg/cm(4.8V)/2.2 kg/cm(6V)|Not known yet|180°|C++|
+|DIY robot arm| Depends|Customizable|Customizable|Customizable|Any|
+|uArm Swift Pro|2.2kg|500g|~50mm-~320mm|180°|C++|
+|UR3 from Gibas|11kg|3kg|500mm|360°|  |
 
 
 
