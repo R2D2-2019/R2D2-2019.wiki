@@ -97,7 +97,7 @@ By this section we mean, what lies within our spectrum or, within our reach if y
 Before we are going to show you a table of all the robot arms that might be a potential candidate for this project, we would like you to show the next graph. Keep in mind that this graph is not 100% accurate, it is just an indication. This information is based on the following source (Yaskawa America, Inc.- Motoman Robotics Div, n.d.).
 
 <p align="center">
-  <img src="https://i.imgur.com/214BfSQ.jpg" width="60%" height="60%">
+  <img src="https://i.imgur.com/214BfSQ.jpg" width="70%" height="70%">
 </p>
 
 This graph shows almost an exponential growth in the weight/payload ratio. The more the payload gets, the more the weight gets, exponentially.
