@@ -6,6 +6,8 @@ The most important links are:
 
 [Employee information](https://docs.google.com/spreadsheets/d/1HRPGkRLMaEFYzozijp4tq6nenjmhivvWy9d8GswlJg0/edit?usp=sharing)
 
+[Persoonlijke kaart inleveren](https://canvas.hu.nl/courses/1026/assignments)
+
 [Trello Team Invitation](https://trello.com/invite/r2r22019/e738709124f724ef5a4df8e08bf4506d)
 
 [Trello Project Board](https://trello.com/b/QhUscu0L/project)
@@ -13,3 +15,4 @@ The most important links are:
 [Trello People Board](https://trello.com/b/jS54OMmk/people)
 
 [Kick-off Presentation](http://prezi.com/c88arwgemedl/?utm_campaign=share&utm_medium=copy&rc=ex0share)
+
