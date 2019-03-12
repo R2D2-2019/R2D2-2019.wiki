@@ -99,7 +99,8 @@ By this section we mean, what lies within our spectrum or, within our reach if y
 |uArm Swift Pro|2.2kg|500g|~50mm-~320mm|180°|C++|
 |UR3 from Gibas|11kg|3kg|500mm|360°|  |
 
-https://www.robotshop.com/en/dr-robot-jaguar-robotic-arm.html
+https://www.robotshop.com/en/dr-robot-jaguar-robotic-arm.html <br>
+https://www.robotshop.com/en/advanced-robotic-manipulator-arm-3.html
 
 ## 3. Comparisons
 ### [DIY 4DOF Acrylic Robot Arm](https://elektronicavoorjou.nl/product/diy-4dof-acryl-robot-arm/)
