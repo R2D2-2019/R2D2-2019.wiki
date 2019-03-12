@@ -49,23 +49,22 @@ TODO:
     De consequenties: wat zijn de kosten en welke werkzaamheden moeten er verricht worden om de maatregelen door te voeren?
 
 
-## Table of contents
+# Table of contents
 1. [Preface](#1-preface)
 1. [Introduction to robot arms](#2-introduction-to-robot-arms)
-    1. [Available arms](#2i-available-arms)
-    1. [Properties](#2ii-properties)
+    1. [Rescue Operations](#i-rescue-operations)
+        1. [Fire]()
+    1. [Available arms](#2ii-available-arms)
+    1. [Properties](#2iii-properties)
 1. 
 1.
 1.
 
-## 1. Preface
-As the abstract has clarified us, this research paper is about robot arms for Swarm Robotics. The main problem of finding a proper robot arm is that robot arms can be expensive depending on their precision and lifting power. It will also come in handy if we know how precise this robot arm has to be for these so called, “rescue operations”. Of course, rescue operations is a very broad term, so first, let us explain what the robot should be able to do in these rescue operations.
-
-TODO:
-Hier zal het een en ander gevraagd moeten worden over wat onze robot arm in deze rescue operations moet gaan doen
+# 1. Preface
+As the abstract has clarified us, this research paper is about robot arms for Swarm Robotics. The main problem of finding a proper robot arm is that robot arms can be expensive depending on their precision and lifting power. It will also come in handy if we know how precise this robot arm has to be for these so called, “rescue operations”. Of course, rescue operations is a very broad term, so we will explain that in a section later.
 
 
-## 2. Introduction to robot arms
+# 2. Introduction to robot arms
 First of all, let us explain to you what robot arms are.
 
 > ‘‘Robot arms are programmable multi-functional mechanical devices designed to move material, parts, tools, or specialized devices through variable programmed motions to perform a variety of tasks.’’ (OSHA, 2019a)
@@ -78,9 +77,13 @@ Robot arms are expensive. Not per say the production of it, but the development 
 
 Please note the S-axis. This axis will be used in the table of the available robot arms.
 
+## 2.i Rescue Operations
+Our robot arm has to perform in some pretty nasty environments and in the following few headings, the requirements of the robot will be recorded.
+
+### 2.i.a Fire
 
 
-### 2.i Available arms
+## 2.ii Available arms
 By this section we mean, what lies within our spectrum or, within our reach if you will. It is good to know that customized, professional and accurate robot arms are not just for sale on some webpage. There are companies who specializes in robotic arms. We are a University of Applied Science, so we probably won't spend €90.000 (RobotWorx, n.d.) on a robotic arm. However, for this research, we will ignore this available budget, and still compare it with other robotic arms. See the enumeration below. Furthermore, we won't go into too much detail in this enumeration. Note that the Do It Yourself robot arm is just an example. You can make it as big, or as small as you'd like. 
 
 * [DIY 4DOF Acryl Robot Arm](https://elektronicavoorjou.nl/product/diy-4dof-acryl-robot-arm/)
@@ -90,7 +93,7 @@ By this section we mean, what lies within our spectrum or, within our reach if y
 
 
 
-### 2.ii Properties
+## 2.iii Properties
 Before we are going to show you a table of all the robot arms that might be a potential candidate for this project, we would like you to show the next graph. Keep in mind that this graph is not 100% accurate, it is just an indication. This information is based on the following source (Yaskawa America, Inc.- Motoman Robotics Div, n.d.).
 
 <p align="center">
@@ -102,7 +105,7 @@ This graph shows almost an exponential growth in the weight/payload ratio. The m
 https://www.robotshop.com/en/dr-robot-jaguar-robotic-arm.html <br>
 https://www.robotshop.com/en/advanced-robotic-manipulator-arm-3.html
 
-## 3. Comparisons
+# 3. Comparisons
 ### [DIY 4DOF Acrylic Robot Arm](https://elektronicavoorjou.nl/product/diy-4dof-acryl-robot-arm/)
 * Weight: 450g
 * Max payload:
