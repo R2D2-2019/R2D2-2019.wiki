@@ -77,7 +77,6 @@ Robot arms are expensive. Not per say the production of it, but the development 
   <img src="https://global.yamaha-motor.com/business/robot/lineup/ya/ya-7/img/index/img_001.jpg" width="70%" height="70%">
 </p>
 
-Please note the S-axis. This axis will be used in the table of the available robot arms.
 
 ## 2.i Rescue Operations
 Our robot arm has to perform in some pretty nasty environments and in the following few headings, the requirements of the robot will be recorded.
