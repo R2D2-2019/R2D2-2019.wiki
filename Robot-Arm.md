@@ -53,7 +53,9 @@ TODO:
 1. [Preface](#1-preface)
 1. [Introduction to robot arms](#2-introduction-to-robot-arms)
     1. [Rescue Operations](#i-rescue-operations)
-        1. [Fire]()
+        1. [Fire](#2ia-fire)
+        1. [Gasleak](#2ib-gasleak)
+        1. [Earthquake](#2ic-earthquake)
     1. [Available arms](#2ii-available-arms)
     1. [Properties](#2iii-properties)
 1. 
@@ -81,6 +83,16 @@ Please note the S-axis. This axis will be used in the table of the available rob
 Our robot arm has to perform in some pretty nasty environments and in the following few headings, the requirements of the robot will be recorded.
 
 ### 2.i.a Fire
+The following sub-question applies to this heading:
+> In event of a fire, what can (and should) the robot arm (be able to) do, without harming the victims nor itself?
+
+### 2.i.a Gasleak
+The following sub-question applies to this heading:
+> In event of a gasleak, what can (and should) the robot arm (be able to) do, without harming the victims nor itself?
+
+### 2.i.a Earthquake
+The following sub-question applies to this heading:
+> In event of an earthquake, what can (and should) the robot arm (be able to) do, without harming the victims nor itself?
 
 
 ## 2.ii Available arms
