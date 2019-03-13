@@ -14,6 +14,7 @@
 13. [[Languages]]
 14. [[FAQ]]
 15. [[Tests]]
+16. [[(peer) code reviews]]
 
 ## Modules
 1. [[Camera/Vision]]
