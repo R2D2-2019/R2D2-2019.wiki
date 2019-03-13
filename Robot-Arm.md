@@ -94,7 +94,7 @@ By this section we mean, what lies within our spectrum or, within our reach if y
 
 
 ## 2.iii Properties
-Before we are going to show you a table of all the robot arms that might be a potential candidate for this project, we would like you to show the next graph. Keep in mind that this graph is not 100% accurate, it is just an indication. This information is based on the following source (Yaskawa America, Inc.- Motoman Robotics Div, n.d.).
+Before we are going to show you a table of all the robot arms that might be a potential candidate for this project, we would like you to show the next graph. Keep in mind that this graph is not 100% accurate, it is just an indication. This information is based on the following source (Yaskawa America, Inc.- Motoman Robotics Div, n.d.) plus the robot arms we found, further in the document.
 
 <p align="center">
   <img src="https://i.imgur.com/214BfSQ.jpg" width="70%" height="70%">
