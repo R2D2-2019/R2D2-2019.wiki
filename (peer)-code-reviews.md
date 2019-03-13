@@ -36,7 +36,7 @@ below we will specify a few points that might be useful checking each others cod
     
 -   Code duplication
     
--   Code style(in line with the [style guide](add link))
+-   Code style(in line with the [[style guide]])
     
 -   Do you understand what is coded
     
