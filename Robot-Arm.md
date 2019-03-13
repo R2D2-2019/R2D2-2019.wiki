@@ -90,6 +90,8 @@ By this section we mean, what lies within our spectrum or, within our reach if y
 * DIY robot arm, see [example](https://howtomechatronics.com/tutorials/arduino/diy-arduino-robot-arm-with-smartphone-control/)
 * [uArm Swift Pro Main Body](https://store.ufactory.cc/products/uarm-swift-pro-main-body-accessories-excluded)
 * [UR3 from Gibas](https://www.universal-robots.com/media/240787/ur3_us.pdf)
+* [Advanced Rootic Manipulator (ARM 3.0) Closed Loop](https://www.robotshop.com/ca/en/advanced-robotic-manipulator-arm-3.html)
+* [FANUC R-1000iA/120F-7B](https://www.fanuc.eu/be/en/robots/robot-filter-page/r-1000-series/r-1000ia-120f7b)
 
 
 
