@@ -25,7 +25,7 @@
 <br>
 
 
-> ‘‘Which robot arm has the most favorable strength/lightness ratio, so that it can take part in as much as possible rescue operations and still be affordable?’’
+> ‘‘Which robotic arm has the most favorable strength / lightness ratio, so that it can participate in as many emergency areas as possible in comparison with other robotic arms, while remaining affordable?’’
 
 <br><br><br><br>
 
