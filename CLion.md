@@ -6,6 +6,7 @@ Under your module folder, create a `CMakeLists.txt`. Open it and CLion will ask 
 cmake_minimum_required(VERSION 3.2)
 project(R2D2)
 
+set(CMAKE_CXX_STANDARD 17)
 add_executable(R2D2 ./code/main.cpp)
 add_executable(R2D2-Test ./test/main.cpp)
 add_definitions(-D__SAM3X8E__)
