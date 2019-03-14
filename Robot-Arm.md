@@ -54,7 +54,7 @@ TODO:
 1. [Introduction to robot arms](#2-introduction-to-robot-arms)
     1. [Rescue Operations](#i-rescue-operations)
         1. [Fire](#2ia-fire)
-        1. [Gasleak](#2ib-gasleak)
+        1. [Gasleak](#2ia-gasleak)
         1. [Earthquake](#2ic-earthquake)
     1. [Available arms](#2ii-available-arms)
     1. [Properties](#2iii-properties)
