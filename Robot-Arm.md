@@ -103,13 +103,10 @@ Humans are not capable of keeping alive long in these environments as you unders
   <img src="https://2.bp.blogspot.com/-ly5oKKHYRPs/WRRfSzwrBnI/AAAAAAAAFYQ/dhQRDiIOdRYY7d_oL_m93RLrRSPRQDH-QCLcB/s1600/7.png" width="40%" height="40%">
 </p>
 
-<br>
 So, COGs and gas masks. That is how a robot arm can assist in gas leaks. The robot will enter the toxic area and bring the gas mask/COG with him. Then, either a fire brigade assistant can put this gas mask on the victim, or the victim can do this by himself, if he is still physically/mentally able to do this. Of course the fire brigade assistant can bring a gas mask to the victim himself, but that requires at least one of his hands (maybe more if there are multiple victims) which may interfere with his activities in the toxic area.
 <br><br>
-Another way a robotic arm can help in such areas, is by searching the victims. Once a victim has been localized, the robot will send a GPS signal or some kind to notify the rescue workers. In order to recognize a victim, a camera will be placed in the robot end-effector. In this way, the robot arm can give a clear (and possible 360°) view of the victim, in order to check the status of the victim.
+Another way a robotic arm can help in such areas, is by searching the victims. Once a victim has been localized, the robot will send a GPS signal or some kind to notify the rescue workers. In order to recognize a victim, a camera will be placed in the robot end effector. This way, the robot arm can give a clear (and possible 360°) view of the victim, in order to check the status of the victim.
  
-
-
 ### 2.i.a Earthquake
 The following sub-question applies to this heading:
 > In event of an earthquake, how can a robot arm assist (a person/victim) without harming the victims nor itself?
