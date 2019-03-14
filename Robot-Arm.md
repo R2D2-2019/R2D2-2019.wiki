@@ -31,7 +31,7 @@
 
 ## Abstract
 This research paper is about which robot arm has the most favorable strength/lightness ratio, so that it can be applied to Swarm Robotics, with as main question: 
-> ‘‘Which robot arm has the most favorable strength/lightness ratio, so that it can take part in as much as possible rescue operations and still be affordable?’’.
+> ‘‘Which robotic arm has the most favorable strength / lightness ratio, so that it can participate in as many emergency areas as possible in comparison with other robotic arms, while remaining affordable?’’.
 
 The applied research method is “Triangulation Framework”, which is commonly used in the Information and Communication Technology sector.
 
