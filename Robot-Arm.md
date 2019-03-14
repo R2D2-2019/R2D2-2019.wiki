@@ -79,7 +79,9 @@ Robot arms are expensive. Not per say the production of it, but the development 
 
 
 ## 2.i Rescue Operations
-Our robot arm has to perform in some pretty nasty environments and in the following few headings, the requirements of the robot will be recorded.
+Rescue Operations. What are they? Rescue operations are operations /../
+<br><br>
+In the following few headings, the sub-questions of the main question will be answered.
 
 ### 2.i.a Fire
 The following sub-question applies to this heading:
