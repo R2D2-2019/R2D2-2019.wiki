@@ -63,7 +63,7 @@ TODO:
 1.
 
 # 1. Preface
-As the abstract has clarified us, this research paper is about robot arms for Swarm Robotics. The main problem of finding a proper robot arm is that robot arms can be expensive depending on their precision and lifting power. It will also come in handy if we know how precise this robot arm has to be for these so called, “rescue operations”. Of course, rescue operations is a very broad term, so we will explain that in a section later.
+As the abstract has clarified us, this research paper is about robot arms for Swarm Robotics. The main problem of finding a proper robot arm is that robot arms can be expensive depending on their precision and lifting power. It will also come in handy if we know how precise this robot arm has to be for these so called, “rescue operations”. Of course, rescue operations is a very broad term, so we will explain that in section [2.i](#2i-rescue-operations).
 
 
 # 2. Introduction to robot arms
@@ -83,15 +83,31 @@ Our robot arm has to perform in some pretty nasty environments and in the follow
 
 ### 2.i.a Fire
 The following sub-question applies to this heading:
-> In event of a fire, what can (and should) the robot arm (be able to) do, without harming the victims nor itself?
+> In event of a fire, how can a robot arm assist (a person/victim) without harming the victims nor itself?
 
 ### 2.i.a Gasleak
 The following sub-question applies to this heading:
-> In event of a gasleak, what can (and should) the robot arm (be able to) do, without harming the victims nor itself?
+> In event of a gasleak, how can a robot arm assist (a person/victim) without harming the victims nor itself?
+
+First of all, let us take a look at the following table (Gas Alarm Systems, 23 March). The table describes the top 3 most toxic gasses currently known. Also, it'll give you an indication of the side effects and how it is recognized (signs).
+
+| Number | Gas | Side effects | Signs |
+|--------|-----|--------------|-------|
+| 1 | Hydrogen Sulphide |  - Reduces body’s oxygen supply <br> - Damages the cells nervous system <br>  - Paralyzes the respiratory system <br> | - Immediate coma |
+| 2 | Arsine | - Destroys red blood cells | - Severe headaches <br> - Haemolytic anaemia <br> - nephropathy <br> |
+| 3 | Chlorine |  - Irritates the respiratory system <br> - Lung damage |  - Coughing <br> - Vomiting <br> |
+
+Humans are not capable of keeping alive long in these environments as you understand. Either a gas mask will be required or external oxygen. So, that's why our robot arm will transport a gas mask or external oxygen. A gas mask is not very heavy and external oxygen doesn't have to be either. In planes for example, they use a Chemical Oxygen Generators (COG) because a plane has to be light as possible so you can't just bring a huge metal oxygen tank. The COG will generate oxygen based on chemical reactions (Skybrary, 2016a). 
+<br><br>
+So, COGs and gas masks. That is how a robot arm can assist in gas leaks. The robot will enter the toxic area and bring the gas mask/COG with him. Then, either a fire brigade assistant can put this gas mask on the victim, or the victim can do this by himself, if he is still physically/mentally able to do this. Of course the fire brigade assistant can bring a gas mask to the victim himself, but that requires at least one of his hands (maybe more if there are multiple victims) which may interfere with his activities in the toxic area.
+<br><br>
+Another way a robotic arm can help in such areas, is by searching the victims. Once a victim has been localized, the robot will send a GPS signal or some kind to notify the rescue workers. In order to recognize a victim, a camera will be placed in the robot end-effector. In this way, the robot arm can give a clear (and possible 360°) view of the victim, in order to check the status of the victim.
+ 
+
 
 ### 2.i.a Earthquake
 The following sub-question applies to this heading:
-> In event of an earthquake, what can (and should) the robot arm (be able to) do, without harming the victims nor itself?
+> In event of an earthquake, how can a robot arm assist (a person/victim) without harming the victims nor itself?
 
 
 ## 2.ii Available arms
@@ -205,3 +221,7 @@ Cons:
 (RobotWorx. (n.d.)). RobotWorx. How Much Do Industrial Robots Cost? Acquired at 11 March 2019, from https://www.robots.com/faq/how-much-do-industrial-robots-cost
 <br><br>
 (Yaskawa America, Inc.- Motoman Robotics Div, n.d.) Yaskawa America, Inc.- Motoman Robotics Div. (n.d.). Motoman Industrial Robots.Acquired at 12 March 2019, from https://www.motoman.com/industrial-robots
+<br><br>
+(Gas Alarm Systems, 2012a) Gas Alarm Systems. (2012, 23 March). 3 of the World's Most Dangerous Gases. Acquired at 14 March 2019, from https://www.ranker.com/list/3-of-the-world_s-most-dangerous-gases/gas-detection
+<br><br>
+(Skybrary, 2016a) SKYbrary. (2016a, 17 juli). Chemical Oxygen Generators - SKYbrary Aviation Safety. Acquired at 14 March 2019, from https://www.skybrary.aero/index.php/Chemical_Oxygen_Generators
