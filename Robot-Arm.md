@@ -99,7 +99,7 @@ First of all, let us take a look at the following table (Gas Alarm Systems, 23 M
 | 2 | Arsine | - Destroys red blood cells | - Severe headaches <br> - Haemolytic anaemia <br> - nephropathy <br> |
 | 3 | Chlorine |  - Irritates the respiratory system <br> - Lung damage |  - Coughing <br> - Vomiting <br> |
 
-Humans are not capable of keeping alive long in these environments as you understand. Either a gas mask will be required or external oxygen. So, that's why our robot arm will transport a gas mask or external oxygen. A gas mask is not very heavy and external oxygen doesn't have to be either. In planes for example, they use a Chemical Oxygen Generator (COG) because a plane has to be light as possible so you can't just bring a huge metal oxygen tank. The COG will generate oxygen based on chemical reactions (Skybrary, 2016a). Please see the image below for an example of a COG.
+Humans are not capable of keeping alive long in these environments as you understand. Either a gas mask will be required or external oxygen. So, that's why our robot arm will transport a gas mask or external oxygen. A gas mask is not very heavy and external oxygen doesn't have to be either. In planes for example, they use a Chemical Oxygen Generator (COG) because a plane has to be light as possible so you can't just bring a huge metal oxygen tank. The COG will generate oxygen based on chemical reactions (Skybrary, 2016a). Example of a COG:
 
 <p align="center">
   <img src="https://2.bp.blogspot.com/-ly5oKKHYRPs/WRRfSzwrBnI/AAAAAAAAFYQ/dhQRDiIOdRYY7d_oL_m93RLrRSPRQDH-QCLcB/s1600/7.png" width="40%" height="40%">
@@ -107,7 +107,7 @@ Humans are not capable of keeping alive long in these environments as you unders
 
 So, COGs and gas masks. That is how a robot arm can assist in gas leaks. The robot will enter the toxic area and bring the gas mask/COG with him. Then, either a fire brigade assistant can put this gas mask on the victim, or the victim can do this by himself, if he is still physically/mentally able to do this. Of course the fire brigade assistant can bring a gas mask to the victim himself, but that requires at least one of his hands (maybe more if there are multiple victims) which may interfere with his activities in the toxic area.
 <br><br>
-Another way a robotic arm can help in such areas, is by searching the victims. Once a victim has been localized, the robot will send a GPS signal or some kind to notify the rescue workers. In order to recognize a victim, a camera will be placed in the robot end effector. This way, the robot arm can give a clear (and possible 360°) view of the victim, in order to check the status of the victim.
+Another way a robotic arm can help in such areas, is by searching the victims. Once a victim has been localized, the robot will send a GPS signal or some kind to notify the rescue workers. In order to recognize a victim, a camera can be placed in the robot end effector. This way, the robot arm can give a clear (and possible 360°) view of the victim, in order to check the status of the victim.
  
 ### 2.i.a Earthquake
 The following sub-question applies to this heading:
