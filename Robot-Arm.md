@@ -85,11 +85,11 @@ In the following few headings, the sub-questions of the main question will be an
 
 ### 2.i.a Fire
 The following sub-question applies to this heading:
-> In event of a fire, how can a robot arm assist (a person/victim) without harming the victims nor itself?
+> In event of a fire, how can a robot arm assist (a person/victim) without harming the victims and itself?
 
 ### 2.i.b Gasleak
 The following sub-question applies to this heading:
-> In event of a gasleak, how can a robot arm assist (a person/victim) without harming the victims nor itself?
+> In event of a gasleak, how can a robot arm assist (a person/victim) without harming the victims and itself?
 
 First of all, let us take a look at the following table (Gas Alarm Systems, 23 March). The table describes the top 3 most toxic gasses currently known. Also, it'll give you an indication of the side effects and how it is recognized (signs).
 
@@ -111,7 +111,7 @@ Another way a robotic arm can help in such areas, is by searching the victims. O
  
 ### 2.i.a Earthquake
 The following sub-question applies to this heading:
-> In event of an earthquake, how can a robot arm assist (a person/victim) without harming the victims nor itself?
+> In event of an earthquake, how can a robot arm assist (a person/victim) without harming the victims and itself?
 
 
 ## 2.ii Available arms
