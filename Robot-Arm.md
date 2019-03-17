@@ -87,6 +87,36 @@ In the following few headings, the sub-questions of the main question will be an
 The following sub-question applies to this heading:
 > In event of a fire, how can a robot arm assist (a person/victim) without harming the victims and itself?
 
+Let's kick off this section by looking at the types of fires there are and when the material most robot arms are made off, will melt. (Wildfire Today, 2012b), (Cityfire, 2018a).
+
+|Type                 |Temperature  |
+|---------------------|:-----------:|
+|Forest fire          |      ~800 °C|
+|Log fire flames      |      ~600 °C|
+|Bonfire flames       |    ~1.100 °C|
+|Bunsen burner flames |    ~1.100 °C|
+
+Note that the temperatures listed above, are the temperatures of the core of the fire. Our robot arm will not work in the core of the fire, but just next to it or near it. The temperature will thus vary considerably. Think about keeping your hands over a fire. The temperature on your hands will not be 600 °C obviously.
+
+And, as discussed, the table of certain materials.
+
+|Material         |Melting temperature |
+|-----------------|:------------------:|
+|Stainless Steel  |             1,510°C|
+|Aluminum         |               660°C|
+|Cast iron        |     1,127 – 1,204°C|
+
+
+
+In order to extinguish a fire, one of the three elements needs to be removed.
+
+<p align="center">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Fire_tetrahedron.svg/1024px-Fire_tetrahedron.svg.png" width="50%" height="50%">
+</p>
+
+For example, if you apply a fire blanket on a fire, the reason the fire extinguishes is because the element oxygen is removed.
+
+
 ### 2.i.b Gasleak
 The following sub-question applies to this heading:
 > In event of a gasleak, how can a robot arm assist (a person/victim) without harming the victims and itself?
@@ -229,3 +259,7 @@ Cons:
 (Gas Alarm Systems, 2012a) Gas Alarm Systems. (2012, 23 March). 3 of the World's Most Dangerous Gases. Acquired at 14 March 2019, from https://www.ranker.com/list/3-of-the-world_s-most-dangerous-gases/gas-detection
 <br><br>
 (Skybrary, 2016a) SKYbrary. (2016a, 17 juli). Chemical Oxygen Generators - SKYbrary Aviation Safety. Acquired at 14 March 2019, from https://www.skybrary.aero/index.php/Chemical_Oxygen_Generators
+<br><br>
+(Wildfire Today, 2012b) Wildfire Today. (2012, 13 September). At what temperature does a forest fire burn? Acquired at 17 March 2019, from https://wildfiretoday.com/2011/02/26/at-what-temperature-does-a-forest-fire-burn/
+<br><br>
+(Cityfire, 2018a) Cityfire. (2018, 6 December). The Temperature Of Fire - City Fire Protection. Acquired at 17 March 2019, from https://www.cityfire.co.uk/news/the-temperature-of-fire/
