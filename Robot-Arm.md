@@ -108,13 +108,28 @@ And, as discussed, the table of certain materials.
 
 
 
-In order to extinguish a fire, one of the three elements needs to be removed.
+Now, let's take a look at extinguishing a fire. A fire needs three elements: oxygen, fuel and sufficient temperature. In order to extinguish a fire, one of these three elements needs to be removed.
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Fire_tetrahedron.svg/1024px-Fire_tetrahedron.svg.png" width="50%" height="50%">
 </p>
 
-For example, if you apply a fire blanket on a fire, the reason the fire extinguishes is because the element oxygen is removed.
+The following enumeration will show what to think about, when removing one of the three elements . Please note that removing fuel from the fire does not prevent the fire from continuing burning. It just prevents the fire from spreading. The fire continues to burn until the fuel that is still available is consumed. This method is commonly used in wildfires (Auburn University, n.d.).
+
+* Oxygen
+    * Fire blankets;
+    * Water;
+    * Fire retardants
+    * Dirt;
+    * Foam;
+* Heat (comparable with reducuing the oxygen level)
+    * Water;
+    * Dirt;
+    * Foam;
+    * Spreading the fuel to reduce reduce radiant heat
+* Fuel
+    * Chamical retardants (removes fuel by 'coating' a barrier that protects the fuel from preheating as well as cutting off the supply of oxygen)
+    
 
 
 ### 2.i.b Gasleak
@@ -263,3 +278,5 @@ Cons:
 (Wildfire Today, 2012b) Wildfire Today. (2012, 13 September). At what temperature does a forest fire burn? Acquired at 17 March 2019, from https://wildfiretoday.com/2011/02/26/at-what-temperature-does-a-forest-fire-burn/
 <br><br>
 (Cityfire, 2018a) Cityfire. (2018, 6 December). The Temperature Of Fire - City Fire Protection. Acquired at 17 March 2019, from https://www.cityfire.co.uk/news/the-temperature-of-fire/
+<br><br>
+(Auburn University, n.d.) Auburn University. (n.d.). Breaking the Fire Triangle. Acquired at 17 March 2019, from https://www.auburn.edu/academic/forestry_wildlife/fire/breaking.htm
