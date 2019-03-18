@@ -34,8 +34,8 @@ This research paper is about which robot arm has the most favorable strength/lig
 > ‘‘Which robotic arm has the most favorable strength / lightness ratio, so that it can participate in as many emergency areas as possible in comparison with other robotic arms, while remaining affordable?’’.
 
 The applied research method is “Triangulation Framework”, which is commonly used in the Information and Communication Technology sector.
-
-Discussion … etc results… etc
+<br>
+According to how much money we have to spend, different robotic arms can be advised. The robotic arm with the most common grounds is ... and costs ...
 
 TODO:
 In dit stukje tekst zal er nog zo kort mogelijk beschreven moeten worden wat de resultaten zijn van het onderzoek en de discussie. Zie: https://explorable.com/writing-an-abstract
@@ -114,7 +114,7 @@ Now, let's take a look at extinguishing a fire. A fire needs three elements: oxy
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Fire_tetrahedron.svg/1024px-Fire_tetrahedron.svg.png" width="50%" height="50%">
 </p>
 
-The following enumeration will show what to think about, when removing one of the three elements . Please note that removing fuel from the fire does not prevent the fire from continuing burning. It just prevents the fire from spreading. The fire continues to burn until the fuel that is still available is consumed. This method is commonly used in wildfires (Auburn University, n.d.).
+The following enumeration will show what to think about, when removing one of the three elements. Please note that removing fuel from the fire does not prevent the fire from continuing burning. It just prevents the fire from spreading. The fire continues to burn until the fuel that is still available is consumed. This method is commonly used in wildfires (Auburn University, n.d.).
 
 * Oxygen
     * Fire blankets;
@@ -128,9 +128,11 @@ The following enumeration will show what to think about, when removing one of th
     * Foam;
     * Spreading the fuel to reduce reduce radiant heat
 * Fuel
-    * Chamical retardants (removes fuel by 'coating' a barrier that protects the fuel from preheating as well as cutting off the supply of oxygen)
-    
+    * Chemical retardants (removes fuel by 'coating' a barrier that protects the fuel from preheating as well as cutting off the supply of oxygen)
 
+Now allow us to return to the sub-question of this section. Depending on what kind of fire the robot arm will assist in, it can surely grab a fire blanket/fire retardant and put/spray this over the fire for example. Fire blankets/fire retardants are not heavy per say, so it does not require a robot arm with a high payload. A robot arm can also hold a fire hose to assist fire-fighters. The robot must be heavy enough to withstand the water pressure that comes out of the hose. <br><br>
+
+Furthermore, fire can release toxic gasses, and proper gas masks needs to be worn to prevent inhaling these toxic gasses. A robot arm attached to a vehicle can bring a gas mask to the victim. The disadvantage is however, that the victim needs to be in a state that he/she is still able to apply this gas mask to him-/herself. The weight of the gas mask will be discussed in section [2.i.b Gasleak](#2ib-gasleak).
 
 ### 2.i.b Gasleak
 The following sub-question applies to this heading:
@@ -150,7 +152,7 @@ Humans are not capable of keeping alive long in these environments as you unders
   <img src="https://2.bp.blogspot.com/-ly5oKKHYRPs/WRRfSzwrBnI/AAAAAAAAFYQ/dhQRDiIOdRYY7d_oL_m93RLrRSPRQDH-QCLcB/s1600/7.png" width="40%" height="40%">
 </p>
 
-So, COGs and gas masks. That is how a robot arm can assist in gas leaks. The robot will enter the toxic area and bring the gas mask/COG with him. Then, either a fire brigade assistant can put this gas mask on the victim, or the victim can do this by himself, if he is still physically/mentally able to do this. Of course the fire brigade assistant can bring a gas mask to the victim himself, but that requires at least one of his hands (maybe more if there are multiple victims) which may interfere with his activities in the toxic area.
+So, COGs and gas masks. That is how a robot arm can assist in gas leaks. The robot arm attached to a vehicle will enter the toxic area and bring the gas mask/COG with him. Then, either a fire brigade assistant can put this gas mask on the victim, or the victim can do this by himself, if he is still physically/mentally able to do this. Of course the fire brigade assistant can bring a gas mask to the victim himself, but that requires at least one of his hands (maybe more if there are multiple victims) which may interfere with his activities in the toxic area.
 <br><br>
 Another way a robotic arm can help in such areas, is by searching the victims. Once a victim has been localized, the robot will send a GPS signal or some kind to notify the rescue workers. In order to recognize a victim, a camera can be placed in the robot end effector. This way, a robot arm with >= 4 DOF (Degrees Of Freedom) can inspect the victim very specifically, a lot of body parts of the victim can be checked. Also, imagine there are (small) holes in the wall. The robot arm with the camera attached to it, can use its arm to move through the hole to check for victims.
  
