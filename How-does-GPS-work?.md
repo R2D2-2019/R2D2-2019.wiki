@@ -1,6 +1,22 @@
+## Responsible persons
+> Twan (Initial research)
+> Patrick D (Adding research to the wiki in the correct format )
+
+## Management summary
+GPS is a network of 27 satellites orbiting earth. By the use of trilateration a GPS-receiver can determine what it's location is on the earth. 
+
+## Context 
+As a developer I want to a short summary of the technology I'm working with so I can better understand it's workings. 
+
+## Hypothesis
+Gps is a system to detect location.
 
 ## Research
-### How does GPS work? 
+[link to file] ( https://docs.google.com/document/d/1W9s4B678PHo3NiWmAu9BbL52W16JpuAuHeHCn0eWNu/edit#heading=h.672k9amdupfh ) 
+The reason this research was done is because we wanted a quick overview of what this technology we were going to use is.
+
+Literature study because all the information we wanted to document was already largely documented online
+
 GPS is a network of 27 satellites orbiting earth at an altitude of around 20.000 km and their ground stations. 
 
 All of the satellites circle the earth 2 times every 24 hours. 24 of these satellites are in use, while 3 are backups. At least 4 GPS satellites are ‘visible’ at any time, at least they need to be for GPS to work correctly. Each satellite transmits information about it’s position and the current time at intervals. These signals travel at the speed of light and are intercepted by your GPS receiver of choice. The receiver calculates how far each satellite is based on how long it took for the signal to arrive. 
@@ -15,6 +31,9 @@ The length of the delay is equal to the signal’s travel time. The receiver mul
 
 In order to make this measurement, both the receiver and satellite need a clock that can be synchronized down to the nanosecond. Since Atomic clocks are between 50.000 and 100.000 dollars there had to be another solution for the receiver side.
 Each satellite has one of this atomic clocks in it, while the receiver has not. The receiver has an ordinary quartz clock in it. This clock resets constantly. The receiver looks at incoming signals from 4 or more satellites and gauges its own inaccuracy. In other easier words, the time signals of all of the satellites are ‘combined’ and the receiver sets its own time to this time. So you receive the atomic clock accuracy for “free”.
+
+## Sources 
+
 - How Does GPS Work? (2015, May 6). Retrieved February 25, 2019, from https://spaceplace.nasa.gov/gps/en/
 - Brian, M., & Harris, T. (2006, September 25). How GPS Receivers Work. Retrieved February 25, 2019, from https://electronics.howstuffworks.com/gadgets/travel/gps.htm
 - How does GPS work? (n.d.). Retrieved March 7, 2019, from http://www.physics.org/article-questions.asp?id=55
