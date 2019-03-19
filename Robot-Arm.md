@@ -130,9 +130,9 @@ The following enumeration will show what to think about, when removing one of th
 * Fuel
     * Chemical retardants (removes fuel by 'coating' a barrier that protects the fuel from preheating as well as cutting off the supply of oxygen)
 
-Now allow us to return to the sub-question of this section. Depending on what kind of fire the robot arm will assist in, it can surely grab a fire blanket/fire retardant and put/spray this over the fire for example. Fire blankets/fire retardants are not heavy per say, so it does not require a robot arm with a high payload. A robot arm can also hold a fire hose to assist fire-fighters. The robot must be heavy enough to withstand the water pressure that comes out of the hose. <br><br>
+Now allow us to return to the sub-question of this section. Depending on what kind of fire the robot arm will assist in, it can surely grab a fire blanket/fire retardant and put/spray this over the fire for example. Fire blankets/fire retardants are not heavy per say, so it does not require a robot arm with a high payload. A robot arm can also hold a fire hose to assist fire-fighters. The robot must be heavy enough to withstand the water pressure that comes out of the hose. <br>
 
-Furthermore, fire can release toxic gasses, and proper gas masks needs to be worn to prevent inhaling these toxic gasses. A robot arm attached to a vehicle can bring a gas mask to the victim. The disadvantage is however, that the victim needs to be in a state that he/she is still able to apply this gas mask to him-/herself. The weight of the gas mask will be discussed in section [2.i.b Gasleak](#2ib-gasleak).
+Furthermore, fire can release toxic gasses, and proper gas masks needs to be worn to prevent inhaling these toxic gasses. A robot arm attached to a vehicle can pick up and bring a gas mask to the victim. The disadvantage is however, that the victim needs to be in a state that he/she is still able to apply this gas mask to him-/herself. The weight of the gas mask will be discussed in section [2.i.b Gasleak](#2ib-gasleak).
 
 ### 2.i.b Gasleak
 The following sub-question applies to this heading:
