@@ -13,6 +13,7 @@ Gps is a system to detect location.
 
 ## Research
 [link to file] ( https://docs.google.com/document/d/1W9s4B678PHo3NiWmAu9BbL52W16JpuAuHeHCn0eWNu/edit#heading=h.672k9amdupfh ) 
+
 The reason this research was done is because we wanted a quick overview of what this technology we were going to use is.
 
 Literature study because all the information we wanted to document was already largely documented online
