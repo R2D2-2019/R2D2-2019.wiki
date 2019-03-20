@@ -106,8 +106,6 @@ And, as discussed, the table of certain materials.
 |Aluminum         |               660°C|
 |Cast iron        |     1,127 – 1,204°C|
 
-
-
 Now, let's take a look at extinguishing a fire. A fire needs three elements: oxygen, fuel and sufficient temperature. In order to extinguish a fire, one of these three elements needs to be removed.
 
 <p align="center">
@@ -138,7 +136,7 @@ Furthermore, fire can release toxic gasses, and proper gas masks needs to be wor
 The following sub-question applies to this heading:
 > In event of a gasleak, how can a robot arm assist (a person/victim) without harming the victims and itself?
 
-First of all, let us take a look at the following table (Gas Alarm Systems, 23 March). The table describes the top 3 most toxic gasses currently known. Also, it'll give you an indication of the side effects and how it is recognized (signs).
+First of all, let us take a look at the following table (Gas Alarm Systems, 2012a). The table describes the top 3 most toxic gasses currently known. Also, it'll give you an indication of the side effects and how it is recognized (signs).
 
 | Number | Gas | Side effects | Signs |
 |--------|-----|--------------|-------|
@@ -160,7 +158,15 @@ Another way a robotic arm can help in such areas, is by searching the victims. O
 The following sub-question applies to this heading:
 > In event of an earthquake, how can a robot arm assist (a person/victim) without harming the victims and itself?
 
+Let's first talk about the hazards of the earthquakes. First of all, earthquakes themselves aren't really dangerous themselves. People can't be shaken to death by an earthquake. Some movies however may show sudden pieces of ground opening up and people falling into it. But that never happens in real life.
+<br>
+The first main hazard of earthquakes is that it can cause damage to other objects (buildings in particular) by the shaking of the earthquake or by the ground beneath the objects settling to a different level than it was before (subsidence).
 
+<p align="center">
+  <img src="https://static.boredpanda.com/blog/wp-content/uploads/2016/08/italy-earthquake-before-after-fb__700-png.jpg" width="80%" height="80%">
+</p>
+
+Another very dangerous occurence during earthquakes is 'liquefaction'. Liquefaction is when pieces of sand or soil get mixed with water during moderate or strong earthquakes. This will result in the ground becoming very soft, thus causing a quicksand effect. If this happens underneath a building it may start to lean, tip over, or sink several feet. After the shaking, the ground firms up again and the water settles back to its original position. This hazard obviously will only happen when the area has groundwater in it (UPSeis, n.d.).
 
 ## 2.ii Available arms
 In this section we will show you the robot arms we found in an enumeration, based on the requirements talked about earlier. It is good to know that customized, professional and accurate robot arms are not just for sale on some webpage. There are companies who specializes in robotic arms. We are a University of Applied Science, so we probably won't spend €90.000 (RobotWorx, n.d.) on a robotic arm. However, for this research, we will ignore this available budget, and still compare it with other robotic arms. See the enumeration below. Furthermore, we won't go into too much detail in this enumeration. Note that the Do It Yourself robot arm is just an example. You can make it as big, or as small as you'd like. 
@@ -266,20 +272,22 @@ Cons:
 ## 4. Recommendations
 ## References
 <details>
-(OSHA, 2019a) OSHA. (z.d.). OSHA Technical Manual (OTM) | Section IV: Chapter 4 - Industrial Robots and Robot System Safety | Occupational Safety and Health Administration. Acquired at 10 March 2019, from https://www.osha.gov/dts/osta/otm/otm_iv/otm_iv_4.html
+(OSHA, 2019a) OSHA. (z.d.). OSHA Technical Manual (OTM) | Section IV: Chapter 4 - Industrial Robots and Robot System Safety | Occupational Safety and Health Administration. Retrieved 10 March 2019, from https://www.osha.gov/dts/osta/otm/otm_iv/otm_iv_4.html
 <br><br>
-(IEEE Xplore, 2013a) IEEE Xplore. Controlling a robotic arm in the 3D space with stereo vision - IEEE Conference Publication. Acquired at 11 March 2019, from https://ieeexplore.ieee.org/document/6716380
+(IEEE Xplore, 2013a) IEEE Xplore. Controlling a robotic arm in the 3D space with stereo vision - IEEE Conference Publication. Retrieved at 11 March 2019, from https://ieeexplore.ieee.org/document/6716380
 <br><br>
-(RobotWorx. (n.d.)). RobotWorx. How Much Do Industrial Robots Cost? Acquired at 11 March 2019, from https://www.robots.com/faq/how-much-do-industrial-robots-cost
+(RobotWorx. (n.d.)). RobotWorx. How Much Do Industrial Robots Cost? Retrieved 11 March 2019, from https://www.robots.com/faq/how-much-do-industrial-robots-cost
 <br><br>
-(Yaskawa America, Inc.- Motoman Robotics Div, n.d.) Yaskawa America, Inc.- Motoman Robotics Div. (n.d.). Motoman Industrial Robots.Acquired at 12 March 2019, from https://www.motoman.com/industrial-robots
+(Yaskawa America, Inc.- Motoman Robotics Div, n.d.) Yaskawa America, Inc.- Motoman Robotics Div. (n.d.). Motoman Industrial Robots. Retrieved 12 March 2019, from https://www.motoman.com/industrial-robots
 <br><br>
-(Gas Alarm Systems, 2012a) Gas Alarm Systems. (2012, 23 March). 3 of the World's Most Dangerous Gases. Acquired at 14 March 2019, from https://www.ranker.com/list/3-of-the-world_s-most-dangerous-gases/gas-detection
+(Gas Alarm Systems, 2012a) Gas Alarm Systems. (2012, 23 March). 3 of the World's Most Dangerous Gases. Retrieved 14 March 2019, from https://www.ranker.com/list/3-of-the-world_s-most-dangerous-gases/gas-detection
 <br><br>
-(Skybrary, 2016a) SKYbrary. (2016a, 17 juli). Chemical Oxygen Generators - SKYbrary Aviation Safety. Acquired at 14 March 2019, from https://www.skybrary.aero/index.php/Chemical_Oxygen_Generators
+(Skybrary, 2016a) SKYbrary. (2016a, 17 juli). Chemical Oxygen Generators - SKYbrary Aviation Safety. Retrieved 14 March 2019, from https://www.skybrary.aero/index.php/Chemical_Oxygen_Generators
 <br><br>
-(Wildfire Today, 2012b) Wildfire Today. (2012, 13 September). At what temperature does a forest fire burn? Acquired at 17 March 2019, from https://wildfiretoday.com/2011/02/26/at-what-temperature-does-a-forest-fire-burn/
+(Wildfire Today, 2012b) Wildfire Today. (2012, 13 September). At what temperature does a forest fire burn? Retrieved 17 March 2019, from https://wildfiretoday.com/2011/02/26/at-what-temperature-does-a-forest-fire-burn/
 <br><br>
-(Cityfire, 2018a) Cityfire. (2018, 6 December). The Temperature Of Fire - City Fire Protection. Acquired at 17 March 2019, from https://www.cityfire.co.uk/news/the-temperature-of-fire/
+(Cityfire, 2018a) Cityfire. (2018, 6 December). The Temperature Of Fire - City Fire Protection. Retrieved 17 March 2019, from https://www.cityfire.co.uk/news/the-temperature-of-fire/
 <br><br>
-(Auburn University, n.d.) Auburn University. (n.d.). Breaking the Fire Triangle. Acquired at 17 March 2019, from https://www.auburn.edu/academic/forestry_wildlife/fire/breaking.htm
+(Auburn University, n.d.) Auburn University. (n.d.). Breaking the Fire Triangle. Retrieved 17 March 2019, from https://www.auburn.edu/academic/forestry_wildlife/fire/breaking.htm
+<br><br>
+(UPSeis, n.d.) UPSeis. (n.d.). What Are Earthquake Hazards? Retrieved March 20, 2019, from http://www.geo.mtu.edu/UPSeis/hazards.html
