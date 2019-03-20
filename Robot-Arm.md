@@ -158,7 +158,7 @@ Another way a robotic arm can help in such areas, is by searching the victims. O
 The following sub-question applies to this heading:
 > In event of an earthquake, how can a robot arm assist (a person/victim) without harming the victims and itself?
 
-Let's first talk about the hazards of the earthquakes. First of all, earthquakes themselves aren't really dangerous themselves. People can't be shaken to death by an earthquake. Some movies however may show sudden pieces of ground opening up and people falling into it. But that never happens in real life.
+First of all, earthquakes themselves aren't really dangerous themselves. People can't be shaken to death by an earthquake. Some movies however may show sudden pieces of ground opening up and people falling into it. But that never happens in real life.
 <br>
 The first main hazard of earthquakes is that it can cause damage to other objects (buildings in particular) by the shaking of the earthquake or by the ground beneath the objects settling to a different level than it was before (subsidence).
 
@@ -166,7 +166,15 @@ The first main hazard of earthquakes is that it can cause damage to other object
   <img src="https://static.boredpanda.com/blog/wp-content/uploads/2016/08/italy-earthquake-before-after-fb__700-png.jpg" width="80%" height="80%">
 </p>
 
-Another very dangerous occurence during earthquakes is 'liquefaction'. Liquefaction is when pieces of sand or soil get mixed with water during moderate or strong earthquakes. This will result in the ground becoming very soft, thus causing a quicksand effect. If this happens underneath a building it may start to lean, tip over, or sink several feet. After the shaking, the ground firms up again and the water settles back to its original position. This hazard obviously will only happen when the area has groundwater in it (UPSeis, n.d.).
+Another very dangerous occurence during earthquakes is 'liquefaction'. Liquefaction is when pieces of sand or soil get mixed with water during moderate or strong earthquakes. This will result in the ground becoming very soft, thus causing a quicksand effect. If this happens underneath a building it may start to lean, tip over, or sink several feet. After the shaking, the ground firms up again and the water settles back to its original position. This hazard obviously will only happen when the area has groundwater in it. <br>
+
+Earthquakes can also cause ground displacements. Ground displacements are movements of multiple surfaces relative to each other. This can cause grooves in a surface if the movement relative of each other, are opposite. But it really depends on what the movements are of the surfaces (UPSeis, n.d.). One example is shown below.
+
+<p align="center">
+  <img src="https://patbrittenden.files.wordpress.com/2012/01/ch-quake.jpg" width="50%" height="50%">
+</p>
+
+A robot arm can assist in a variety of tasks in earthquake environments. If a victim gets covered under large pieces of debris, a robot arm attached to a vehicle can lift these pieces of (heavy) debris and free the victim potentially.
 
 ## 2.ii Available arms
 In this section we will show you the robot arms we found in an enumeration, based on the requirements talked about earlier. It is good to know that customized, professional and accurate robot arms are not just for sale on some webpage. There are companies who specializes in robotic arms. We are a University of Applied Science, so we probably won't spend €90.000 (RobotWorx, n.d.) on a robotic arm. However, for this research, we will ignore this available budget, and still compare it with other robotic arms. See the enumeration below. Furthermore, we won't go into too much detail in this enumeration. Note that the Do It Yourself robot arm is just an example. You can make it as big, or as small as you'd like. 
