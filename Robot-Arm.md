@@ -161,6 +161,7 @@ The following sub-question applies to this heading:
 > In event of an earthquake, how can a robot arm assist (a person/victim) without harming the victims and itself?
 
 
+
 ## 2.ii Available arms
 In this section we will show you the robot arms we found in an enumeration, based on the requirements talked about earlier. It is good to know that customized, professional and accurate robot arms are not just for sale on some webpage. There are companies who specializes in robotic arms. We are a University of Applied Science, so we probably won't spend €90.000 (RobotWorx, n.d.) on a robotic arm. However, for this research, we will ignore this available budget, and still compare it with other robotic arms. See the enumeration below. Furthermore, we won't go into too much detail in this enumeration. Note that the Do It Yourself robot arm is just an example. You can make it as big, or as small as you'd like. 
 
