@@ -6,7 +6,7 @@ Most of them will be contained in category's
 **Compiler error after changing form native to arduino or backwards**<br>
 After .o files are generated compiling voor arduino or for native they don't work with the other one, it is good practice to run a `bmptk-make clean` before building for a other target.
 
-**UPDATING build repo**
+**UPDATING build repo**<br>
 It is recommended to update your build repo everyday:
 Do this by running `git pull` and `git submodule update --recursive`
 
