@@ -8,7 +8,7 @@ After .o files are generated compiling voor arduino or for native they don't wor
 
 **UPDATING build repo**
 It is recommended to update your build repo everyday:
-Do this by running `git pull` and `git submodule update --update --recursive`
+Do this by running `git pull` and `git submodule update --recursive`
 
 
 ## HWLIB
