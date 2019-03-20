@@ -1,0 +1,6 @@
+A simulator in general for robotics is making an application for physicial robot without depending on the actual machine, so it saves alot of cost and time, this way you can built the robot without modifications
+The simulator allows for robotics programs to be conveniently written and debugged off-line with the final version of the program tested on an actual robot. This primarily holds for industrial robotic applications only, since the success of off-line programming depends on how similar the real environment of the robot is to the simulated environment.
+
+Simulators play an important role in robotics research as tools for testing the efficiency, safety, and robustness of new algorithms. This is of particular importance in scenarios that require robots to closely interact with humans, e.g., in medical robotics, and in assistive environments.
+
+This allows robot programs to be prepared in advance or in parallel. It increases profitability by letting you accomplish training, programming, optimization, and troubleshooting without disturbing production.
