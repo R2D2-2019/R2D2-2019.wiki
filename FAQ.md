@@ -10,6 +10,9 @@ After .o files are generated compiling voor arduino or for native they don't wor
 It is recommended to update your build repo everyday:
 Do this by running `git pull` and `git submodule update --recursive` if it is the first time you update and don't have the submodules yet you might need to rung `git submodule update --init --recursive`
 
+**changing serial port for flashing**<br>
+the default serial port on windows is *COM2* on linux this is */dev/ttyACM0* some arduino's have other serial ports or for some reason you used these ports for something else, you can change the serial port in the Makefile.due on the line that says `SERIAL_PORT ?= COM2` change the COM2 to your desired comport.
+
 **Terminal error on linux after flashing**<br>
 ![](https://media.discordapp.net/attachments/547757276086403074/558253205667184671/unknown.png?width=720&height=246)
 On some Linux platforms you might see this error this is easily solved by going to the following directory: <br>
