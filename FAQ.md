@@ -10,6 +10,12 @@ After .o files are generated compiling voor arduino or for native they don't wor
 It is recommended to update your build repo everyday:
 Do this by running `git pull` and `git submodule update --recursive` if it is the first time you update and don't have the submodules yet you might need to rung `git submodule update --init --recursive`
 
+**Terminal error on linux after flashing**<br>
+![](https://media.discordapp.net/attachments/547757276086403074/558253205667184671/unknown.png?width=720&height=246)
+On some Linux platforms you might see this error this is easily solved by going to the following directory: <br>
+R2D2-build/programs/bmptk/tools/ipc21isp_197 and running `nmake /f Makefile clean all` 
+sometimes it is needed to chmod the lpc21isp_hr_linux.exe do this by running `sudo chmod 775 lpc21isp_hr_linux.exe.
+
 
 ## HWLIB
 **Error compiling using `pin_out.set()`, `pin_in.get()`**
