@@ -12,6 +12,7 @@ Do this by running `git pull` and `git submodule update --recursive` if it is th
 
 **changing serial port for flashing**<br>
 the default serial port on windows is *COM2* on linux this is */dev/ttyACM0* some arduino's have other serial ports or for some reason you used these ports for something else, you can change the serial port in the Makefile.due on the line that says `SERIAL_PORT ?= COM2` change the COM2 to your desired comport.
+**NOTE** if you change the serial port do not push the Makefile.due
 
 **Terminal error on linux after flashing**<br>
 ![](https://media.discordapp.net/attachments/547757276086403074/558253205667184671/unknown.png?width=720&height=246)
