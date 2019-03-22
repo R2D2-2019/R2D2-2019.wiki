@@ -177,7 +177,7 @@ Earthquakes can also cause ground displacements. Ground displacements are moveme
 A robot arm can assist in a variety of tasks in earthquake environments. If a victim gets covered under large pieces of debris, a robot arm attached to a vehicle can lift these pieces of (heavy) debris and free the victim potentially.
 
 ## 2.ii Available arms
-In this section we will show you the robot arms we found in an enumeration, based on the requirements talked about earlier. It is good to know that customized, professional and accurate robot arms are not just for sale on some webpage. There are companies who specializes in robotic arms. We are a University of Applied Science, so we probably won't spend €90.000 (RobotWorx, n.d.) on a robotic arm. However, for this research, we will ignore this available budget, and still compare it with other robotic arms. See the enumeration below. Furthermore, we won't go into too much detail in this enumeration. Note that the Do It Yourself robot arm is just an example. You can make it as big, or as small as you'd like. 
+In this section we will show you the robot arms we found in an enumeration, based on the requirements talked about earlier. We will also list the arms we currently have in stock at our Computer Science Lab. It is good to know that customized, professional and accurate robot arms are not just for sale on some webpage. There are companies who specializes in robotic arms. We are a University of Applied Science, so we probably won't spend €90.000 (RobotWorx, n.d.) on a robotic arm. However, for this research, we will ignore this available budget, and still compare it with other robotic arms. See the enumeration below. Furthermore, we won't go into too much detail in this enumeration. Note that the Do It Yourself robot arm is just an example. You can make it as big, or as small as you'd like. 
 
 * [DIY 4DOF Acryl Robot Arm](https://elektronicavoorjou.nl/product/diy-4dof-acryl-robot-arm/)
 * DIY robot arm, see [example](https://howtomechatronics.com/tutorials/arduino/diy-arduino-robot-arm-with-smartphone-control/)
@@ -186,6 +186,10 @@ In this section we will show you the robot arms we found in an enumeration, base
 * [Advanced Rootic Manipulator (ARM 3.0) Closed Loop](https://www.robotshop.com/ca/en/advanced-robotic-manipulator-arm-3.html)
 * [FANUC R-1000iA/120F-7B](https://www.fanuc.eu/be/en/robots/robot-filter-page/r-1000-series/r-1000ia-120f7b)
 
+Currently available in the Computer Science Lab:
+* A few [uArm Swift Pro's](https://store.ufactory.cc/products/uarm-swift-pro-main-body-accessories-excluded)
+* 1x [UR3 from Gibas](https://www.universal-robots.com/media/240787/ur3_us.pdf)
+* Multiple [4DOF robot arms](https://elektronicavoorjou.nl/product/diy-4dof-acryl-robot-arm/)
 
 
 ## 2.iii Properties
