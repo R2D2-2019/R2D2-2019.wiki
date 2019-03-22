@@ -12,7 +12,7 @@ Modules may not rely on the existence of another module or external hardware.<br
 Modules must not be able to be split into two or more modules and still be able to conform to all module requirements.
 
 ## Results wielding
-All operations on a module's interface must alter the state of the module, the state of the real world or mutate information.
+All operations on a module's interface must alter the state of the module, the state of the real world or retrieve the state of the module.
 
 # Trello module description requirements
 <sup>Modules that do not abide to these requirements may not be placed under the *Modules* list</sup>
