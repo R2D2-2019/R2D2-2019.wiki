@@ -58,9 +58,9 @@ TODO:
         1. [Earthquake](#2ic-earthquake)
     1. [Available arms](#2ii-available-arms)
     1. [Properties](#2iii-properties)
-1. 
-1.
-1.
+1. [Comparisons](#3-comparisons)
+1. [Recommendations](#4-recommendations)
+1. [References](#References)
 
 # 1. Preface
 As the abstract has clarified us, this research paper is about robot arms for Swarm Robotics. The main problem of finding a proper robot arm is that robot arms can be expensive depending on their precision and lifting power. It will also come in handy if we know how precise this robot arm has to be for these so called, “rescue operations”. Of course, rescue operations is a very broad term, so we will explain that in section [2.i](#2i-rescue-operations).
