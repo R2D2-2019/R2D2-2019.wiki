@@ -29,7 +29,7 @@ Then, you need to download the g++ cross compiler for ARM:
 
 Extract the tar.bz2 somewhere on your system. You need to add `**parent dir**/gcc-arm-none-eabi-8-2018-q4-major/bin` to your path. This will enable the build system to build using `arm-none-eabi-g++`.
 
-After installing all the packages clone the [R2D2-Build](https://github.com/R2D2-2019/R2D2-build) repo by typing the following command `git clone add link here`
+After installing all the packages clone the [R2D2-Build](https://github.com/R2D2-2019/R2D2-build) repo by typing the following command `git clone --recursive  https://github.com/R2D2-2019/R2D2-build`
 At this point everything should be working fine.
 
 ## Working with it:
