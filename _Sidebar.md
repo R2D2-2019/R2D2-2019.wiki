@@ -39,5 +39,9 @@
 20. [[Swarm Simulation]]
 21. [[Voice Interaction]]
 
-
+## LIBRARIES:
+1. [[I2C_library]]
+2. [[USART_library]]
+3. [[Communication library]]
+4. [[Datastructures]]
 
