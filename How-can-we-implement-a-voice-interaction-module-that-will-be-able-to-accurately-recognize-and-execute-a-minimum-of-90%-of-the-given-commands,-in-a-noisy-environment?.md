@@ -1,6 +1,7 @@
 # Responsible Persons:
-Niels()
-Gerrit()
+Niels(What methods exist to extract a word from an audio stream?)
+Gerrit(In what manner does noise influence voice recognition?, creating wiki pages, little bit of help with Niels)
+Bryan(In which ways can the system be activated by voice?)
 
 # Management summary 
 
