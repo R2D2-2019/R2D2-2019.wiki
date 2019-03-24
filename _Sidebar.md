@@ -38,6 +38,9 @@
 19. [[Swarm Controller]]
 20. [[Swarm Simulation]]
 21. [[Voice Interaction]]
+22. [Swarm UI](https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-UI)
+22. [Swarm Server](https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-Server)
+22. [Swarm Logic](https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-Logic)
 
 ## LIBRARIES:
 1. [[I2C_library]]
