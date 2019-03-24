@@ -24,7 +24,7 @@ For all the information look at this [document](https://docs.google.com/document
 ### Management summary
 
 ## In which ways can the system be activated by voice?
-**Classic VAD Methods:**
+**Classic VAD Methods:** <br>
 When someone speaks in to a microphone the sound that enters the microphone goes up in level. This level can be registered. if the registered level is above a above a certain threshold. than we can be said that someone is talking. 
 - **Energy Threshold Method** <br>
 One of the earlier VAD methods where the energy of a signal is monitored and compared to a set threshold. This is assuming that the energy levels in the presence of speech is a lot larger than that of the background noise.
