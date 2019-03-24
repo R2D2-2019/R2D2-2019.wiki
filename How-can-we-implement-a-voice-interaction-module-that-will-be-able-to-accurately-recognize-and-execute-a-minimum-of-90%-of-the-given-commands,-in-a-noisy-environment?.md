@@ -19,5 +19,6 @@ In general all degradation on a clean speech signal is considered to be bad for 
 (abbreviated SNR or S/N) This term is used to give an impression of the proportion clean signal compared to the noise in a signal. If for example the SNR is 30db the clean signal is 30db louder than the background noise.
 
 ## What methods exist to extract a word from an audio stream?
-For all the information look at this (document)[https://docs.google.com/document/d/1bu1xSBANk6y15Tq1egFJk19OXBGGR70rEpUsuIXEg8M/edit?usp=sharing]
+For all the information look at this (document) 
+ [https://docs.google.com/document/d/1bu1xSBANk6y15Tq1egFJk19OXBGGR70rEpUsuIXEg8M/edit?usp=sharing]
 ### Management summary
