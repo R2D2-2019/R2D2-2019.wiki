@@ -9,7 +9,7 @@ Gerrit()
 # Hypothesis
 
 # Research
-# 
+
 # sub questions
 ## In what manner does noise influence voice recognition?
 The effect of noise on voice recognition systems vary wildly, it mostly depends on the kind of noise that is introduced to the clean signal. A clean signal is described as having a SNR of 30db, although in most situations this is not realistic. In most cases the influence of noise will either cause a shift in the sample, or change the shape of it. Resulting in the recognition system not being able to make a choice if the sample is recognized. 
@@ -21,3 +21,5 @@ In general all degradation on a clean speech signal is considered to be bad for 
 ## What methods exist to extract a word from an audio stream?
 For all the information look at this [document](https://docs.google.com/document/d/1bu1xSBANk6y15Tq1egFJk19OXBGGR70rEpUsuIXEg8M/edit?usp=sharing)
 ### Management summary
+
+## 
