@@ -1,5 +1,3 @@
-## Hardware I2C-library
-
 ## This library currently only supports the arduino DUE hardware TWI interface
 
 ### Including this library
