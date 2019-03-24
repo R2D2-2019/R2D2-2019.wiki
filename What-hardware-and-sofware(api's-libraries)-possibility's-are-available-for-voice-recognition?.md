@@ -1,11 +1,11 @@
 # Responsible Persons:
-Gerrit(researching hardware implementations, combining into one document, making wiki-page ), 
-Joost (researching input and output), 
-Niels (researching input and output), 
-Bryan(researching some hardware implementations), 
-Timo(researching some hardware implementations), 
-Jasper Z (researching libraries), 
-Ramon(researching libraries)
+Gerrit(researching hardware implementations, combining into one document, making wiki-page ), <br>
+Joost (researching input and output), <br>
+Niels (researching input and output), <br>
+Bryan(researching some hardware implementations), <br> 
+Timo(researching some hardware implementations), <br>
+Jasper Z (researching libraries), <br>
+Ramon(researching libraries)<br>
 
 # Management summary 
 During the research of this sprint we have come to the conclusion there are 2 major ways to implement a voice interaction module. Using software and using hardware. Both have pros and cons regarding the context of the project. Using one of the two availability's does not exclude the use of multiple techniques, especially in the case of a hardware implementation. However, hardware does have other added benefits that cannot be overlooked. Below are some arguments for using either. 
@@ -21,7 +21,7 @@ The software based option relies on using libraries or/and API’s such as googl
 ||Most require a stable internet connection|
 
 ## Hardware:
-This option relies on using a seperate chipset that connects to a microcontroller using UART for example. This method is self containing and requires only coding to be done to work with the external chip making it possibly completely modular and unreliant on other modules. Below we will specify some pro’s and con’s for this method.
+This option relies on using a separate chipset that connects to a microcontroller using UART for example. This method is self containing and requires only coding to be done to work with the external chip making it possibly completely modular and unreliable on other modules. Below we will specify some pro’s and con’s for this method.
 
 
 |Pro's   | Con's   |
@@ -48,24 +48,24 @@ Based on the information in these spreadsheets we can now advise the best altern
 We recommend using the Simple VR chipset. Not only is it a very affordable option, it offers great functionality regarding the adding/removing of detectable voice lines. It also can store and recognize up to 64 (categories) x 2000 (individual) commands. It is not speaker dependent and outputs is in UART format, creating a solid input for the module to work with.
 
 Pros:
-Completely modular and unreliant on other modules
-Lots of commands
-Good mid range price
-Easily workable and customizable
-Able to work with other modules on one Arduino
+- Completely modular and unreliant on other modules
+- Lots of commands
+- Good mid range price
+- Easily workable and customizable
+- Able to work with other modules on one Arduino
 
 Cons:
-Requires UART library / implementation
+- Requires UART library / implementation
 
 ### Software:
 **Google API:**
 Our second recommendation is to use the google API. The Google API is one of the best speech recognition API there is to find out there. Paired with one of the best voice interaction databases out there. A possible challenge is to have the swarm robots have a constant internet connection to be able to use the Google API.
 
 Pros:
-Lots of documentation
-Big database
-Reliable
-Multilingual
+- Lots of documentation
+- Big database
+- Reliable
+- Multilingual
 
 Cons:
-Requires a permanent internet connection
+- Requires a permanent internet connection
