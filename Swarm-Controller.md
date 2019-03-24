@@ -1,4 +1,4 @@
-
+# Update: Module has been split into 3 separate modules. Details are listed in the recommendation for the board.
 
 # Recommendation for the board:
 We (as of now group #2) recommend the following decisions to be made regarding the realisation of the swarm controller:
