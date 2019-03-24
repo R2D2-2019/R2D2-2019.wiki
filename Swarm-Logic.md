@@ -1,4 +1,3 @@
-# Swarm Logic
 "What would be the best way to use robot process automation for the Swarm Controller Logic of R2D2?"
 
  ## Responsible Persons
