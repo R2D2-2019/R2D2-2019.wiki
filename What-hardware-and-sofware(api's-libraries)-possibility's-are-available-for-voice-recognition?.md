@@ -39,8 +39,8 @@ We expect to find a few software implementations mainly because these are widely
 
 # Research
 we decided to make spreadsheets for both choices so 1 for library information and 1 for hardware implementations use the links below to check the spreadsheets with information.
-- [Hardware] (https://docs.google.com/spreadsheets/d/1pSSkxXs21PXJWX_YPozmB7qm0qaSPByM9Fqhp-ktzpE/edit?usp=sharing) 
-- [Software] (https://docs.google.com/spreadsheets/d/1rGCMWd891eq5iVB-rCsf8QwLe6USx-3z8HB5fknfpSw/edit?usp=sharing)
+- [Hardware](https://docs.google.com/spreadsheets/d/1pSSkxXs21PXJWX_YPozmB7qm0qaSPByM9Fqhp-ktzpE/edit?usp=sharing) 
+- [Software](https://docs.google.com/spreadsheets/d/1rGCMWd891eq5iVB-rCsf8QwLe6USx-3z8HB5fknfpSw/edit?usp=sharing)
 
 Based on the information in these spreadsheets we can now advise the best alternative of both options:
 ### Hardware: 
