@@ -1,0 +1,71 @@
+# Responsible Persons:
+Gerrit(researching hardware implementations, combining into one document, making wiki-page ), 
+Joost (researching input and output), 
+Niels (researching input and output), 
+Bryan(researching some hardware implementations), 
+Timo(researching some hardware implementations), 
+Jasper Z (researching libraries), 
+Ramon(researching libraries)
+
+# Management summary 
+During the research of this sprint we have come to the conclusion there are 2 major ways to implement a voice interaction module. Using software and using hardware. Both have pros and cons regarding the context of the project. Using one of the two availability's does not exclude the use of multiple techniques, especially in the case of a hardware implementation. However, hardware does have other added benefits that cannot be overlooked. Below are some arguments for using either. 
+
+## Software:
+The software based option relies on using libraries or/and API’s such as google speech or microsoft speech. Using this method we rely on input from the microphone module in some sort of audio format. Below we will specify some pro’s and con’s for this method.
+
+|Pro's   | Con's   |
+|--|--|
+| Flexible audio format | Possible loss of audio quality |
+|Readily workable using more libraries| Licensing|
+| Cheaper | Requires more effort | 
+||Most require a stable internet connection|
+
+## Hardware:
+This option relies on using a seperate chipset that connects to a microcontroller using UART for example. This method is self containing and requires only coding to be done to work with the external chip making it possibly completely modular and unreliant on other modules. Below we will specify some pro’s and con’s for this method.
+
+
+|Pro's   | Con's   |
+|--|--|
+| Completely separate hardware | Difficult to add new commands (to some) |
+|Can be made unreliable of other modules|Price(these modules add some extra cost) |
+|Doesn’t require an internet connection |  Requires more interfacing| 
+|Easily workable and modifiable||
+
+# Context
+Voice Interaction can be implemented in a few different ways, in this part of the research we discuss hardware implementations using separate modules and software implementations using API's and/or libraries. 
+
+# Hypothesis
+We expect to find a few software implementations mainly because these are widely used in modern day computing such as cortana, google home and amazon Alexa. On the other hand we expect to find some hardware chipsets that will handle voice interaction on their own. At the end we will present the pro's and con's of both methods 
+
+# Research
+we decided to make spreadsheets for both choices so 1 for library information and 1 for hardware implementations use the links below to check the spreadsheets with information.
+- [Hardware] (https://docs.google.com/spreadsheets/d/1pSSkxXs21PXJWX_YPozmB7qm0qaSPByM9Fqhp-ktzpE/edit?usp=sharing) 
+- [Software] (https://docs.google.com/spreadsheets/d/1rGCMWd891eq5iVB-rCsf8QwLe6USx-3z8HB5fknfpSw/edit?usp=sharing)
+
+Based on the information in these spreadsheets we can now advise the best alternative of both options:
+### Hardware: 
+**Simple VR Module:**
+We recommend using the Simple VR chipset. Not only is it a very affordable option, it offers great functionality regarding the adding/removing of detectable voice lines. It also can store and recognize up to 64 (categories) x 2000 (individual) commands. It is not speaker dependent and outputs is in UART format, creating a solid input for the module to work with.
+
+Pros:
+Completely modular and unreliant on other modules
+Lots of commands
+Good mid range price
+Easily workable and customizable
+Able to work with other modules on one Arduino
+
+Cons:
+Requires UART library / implementation
+
+### Software:
+**Google API:**
+Our second recommendation is to use the google API. The Google API is one of the best speech recognition API there is to find out there. Paired with one of the best voice interaction databases out there. A possible challenge is to have the swarm robots have a constant internet connection to be able to use the Google API.
+
+Pros:
+Lots of documentation
+Big database
+Reliable
+Multilingual
+
+Cons:
+Requires a permanent internet connection
