@@ -23,4 +23,10 @@ In general all degradation on a clean speech signal is considered to be bad for 
 For all the information look at this [document](https://docs.google.com/document/d/1bu1xSBANk6y15Tq1egFJk19OXBGGR70rEpUsuIXEg8M/edit?usp=sharing)
 ### Management summary
 
-## 
+## In which ways can the system be activated by voice?
+**Classic VAD Methods:**
+- **Energy Threshold Method** <br>
+One of the earlier VAD methods where the energy of a signal is monitored and compared to a set threshold. This is assuming that the energy levels in the presence of speech is a lot larger than that of the background noise.
+- **Zero Crossing Rate Method** <br>
+In this method the zero crossing rate(The rate at which a signal changes) fore each analysis window is calculated and compared with a set threshold. This is assuming that the zero crossing rate of noise is considerably larger than that of the speech signal. This is accurate at high signal to noise ratios(SNR, which is a measure that compares the level(often in decibels) of a desired signal to the background noise) values. However, this has problems at low SNR’s, especially in the presence of periodic noise and speech with high zero crossing rates.
+
