@@ -12,9 +12,13 @@ As a firefighter, I want to be able to stay on the outside of buildings which ve
 
 ## Subquestions
 [Fire types](#Firetypes)
+
 [Fire detection](#Firedetection)
+
 [Waterproofing the robot](#Waterproofing)
+
 [Fireproofing the robot](#Fireproofing)
+
 [Field research](#Fieldresearch)
 
 
