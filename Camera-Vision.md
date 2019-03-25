@@ -9,7 +9,7 @@
 
 ***
 
-<p align="center"><b>Camera/Vision</b></p>
+<p align="center"><b>Camera Vision</b></p>
 
 ***
 
@@ -24,8 +24,14 @@
 # Introduction to Camera and Vision
 
 # Tabel of contentes
+* Reseach and advice documents
+* Recommendations
 
-# Research and advice
+## Research and advice documents 
+* Heat vision 
+* Depth view 
+* Vain detection 
+* RGB Camera 
 
 ## Recommendations
 ### References
