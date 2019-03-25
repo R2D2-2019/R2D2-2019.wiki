@@ -14,7 +14,7 @@ Field experiments regarding the UI will be conducted in the week of the 25th.
 The Swarm UI is a branch of the swarm controller. The swarm controller allows the operator to control the swarm. The Swarm UI functions of the interface of the swarm controller and is therefore vital to the viability of the entire R2D2 project.
 
 ## Hypothesis
-We assume that our CLI will not be good enough and will require finetuning from the target audience.
+Our first version of the command line interface will not be good enough and will require finetuning by implementing feedback from the target audience.
 
 ## Research
 The research and the sub questions can be found in the document listed below. Due to HU policy this URL will be deactivated after thirty minutes. If this is the case, please leave a comment or send a message internally and the URL will be updated again.
