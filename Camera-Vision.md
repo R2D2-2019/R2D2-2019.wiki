@@ -21,8 +21,11 @@
 
 
 
-# 2. Introduction to Camera and Vision
+# Introduction to Camera and Vision
 
+# Tabel of contentes
 
-## 4. Recommendations
-## References
+# Research and advice
+
+## Recommendations
+### References
