@@ -132,3 +132,6 @@ Tim
 |[[Swarm Controller]]  | 2           | 2 | 2 | … |
 |[[Swarm Simulation]]  | 6           | 6 | 6 | … |
 |[[Voice Interaction]] | 8           | 8 | 8 | … |
+|[[Swarm UI]]          | …           | … | 2 | … |
+|[[Swarm Server]]      | …           | … | 2 | … |
+|[[Swarm Logic]]       | …           | … | 2 | … |
