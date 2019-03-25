@@ -1,2 +1,2 @@
 # Navigation Module
-Low priority
+This module is low priority
