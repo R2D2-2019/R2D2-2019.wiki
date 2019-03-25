@@ -35,12 +35,12 @@ This module is relevant for robots that need to find there way through areas.
    https://trello.com/c/NvbBwCeV/8-which-module-is-responsible-for-keeping-record-of-the-current-location-of-the-robot-on-the-map
 * Will we use real-time communication with navigation or will we generate one set route?
    https://trello.com/c/Y6V88TmR/9-will-we-use-real-time-communication-with-navigation-or-will-we-generate-one-set-route
-* Can the map be visualized? 
-   https://trello.com/c/drrX70VR/10-can-the-map-be-visualized
 * What input do we support?
 https://trello.com/c/xBOSmvo6/6-what-input-do-we-support4
 * How do we save the map inside this module?
 https://trello.com/c/QS8GwU79/3-how-do-we-save-the-map-inside-this-module7
+* Writing the library ourselves?
+https://docs.google.com/document/d/11-C_Oo0dINKAQr-dFJl7cYksmcmM-oQtC15KxfClw_Q/edit?usp=sharing
 
 ## Definition of Ready
 -----
