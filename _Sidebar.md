@@ -45,6 +45,6 @@
 ## LIBRARIES:
 1. [[I2C_library]]
 2. [[USART_library]]
-3. [[Communication library]]
+3. [[Internal communication library]]
 4. [[Datastructures]]
 
