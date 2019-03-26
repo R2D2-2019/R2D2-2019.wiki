@@ -8,7 +8,7 @@ After .o files are generated compiling voor arduino or for native they don't wor
 
 **UPDATING build repo**<br>
 It is recommended to update your build repo everyday:
-Do this by running `git pull` and `git submodule update --recursive` if it is the first time you update and don't have the submodules yet you might need to rung `git submodule update --init --recursive` <br>
+Do this by running `git pull` and `git submodule update --recursive` if it is the first time you update and don't have the submodules yet you might need to rung `git submodule update --init --recursive` do this in the main directory of R2D2-build<br>
 It is **important** to check if the makefile.(link,due,pi) or .travis.yml in the template folders has changed if so you should paste the new version from the template into your module.
 
 **changing serial port for flashing**<br>
