@@ -207,14 +207,13 @@ https://www.arduino.cc/en/Tutorial/SimpleAudioPlayer
 
 ### Compressed
 ---
-***Lossy*** <br>
+#### Lossy compression
 Lossy compression mean the compressed file is **NOT** able to return to it's original state. Some data will be lost in the compression. That's why lossy compressed audio files contain lower quality audio. For example the AAC file format uses a algorithm that detects frequencies that a human shouldn't be able to hear and removes these.
 Because these files contain less data the sizes will be smaller. This could be an advantage when you don't have much room but still want to be able to play a song or voice.
 A lossy compressed MP3 audio file consumes 4-5MB of space while a lossless compressed WAV takes 30MB. This is close to 6 times larger.
-https://www.lifewire.com/what-makes-an-audio-format-lossy-2438561 
 An well known example of a lossy compressed audio file is MP3. The file format MP3 is one of the most popular/used lossy audio formats on the world. 
 
-***Lossless*** <br>
+#### Lossless compression
 Lossless compression means the compressed file is able to return to it is original state using decompression. Different file types have different compression ratios, this is the difference in size between the original file and the compressed file.
 
 As you can see in the figure 1 the compression ratio of a WAVE is 100.0%, this means the file is uncompressed. 
@@ -306,6 +305,7 @@ We chose to start prototyping using a mp3 module which we had in stock because t
 
 [1] Harris, M. (2019, February 18). What Makes an Audio Format Lossy? [Blog post]. 
 Retrieved February 26, 2019, from https://www.lifewire.com/what-makes-an-audio-format-lossy-2438561 <br>
+[Lossy compression](#Lossy-compression)
 
 [2] Zolin, S. (2017, August 29). Audio Formats Comparison. 
 Retrieved February 18, 2019, from http://fmedia.firmdev.com/audio-formats <br>
