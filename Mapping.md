@@ -247,6 +247,71 @@ On embedded platforms there is a common practice to use GPIO pins to measure the
 I would advice writing a wrapper around the chrono time code. Chrono is one of the most used methods to measure the execution time and is cross platform. Because you write a wrapper you can implement different time measurement methods within this wrapper when a certain platform is not supported like some micro controllers. For further information about chrono: https://en.cppreference.com/w/cpp/chrono 
 
 
+### Libraries
+#### BreezySlam
+##### How does the library work?
+Creating the map
+The map is create using the map constructor which initializes a map_t located in coreslam. map_t contains the following data:
+```
+pixel_t * pixels;
+int size_pixels;
+double size_meters;
+double scale_pixels_per_mm;
+```
+After initializing the struct it calls core_slam::map_init() which sets all the data of map_t. The size_pixels and size_meters are given to the map_init method and this data is used to allocated the required space to store the maps. size_meters is used to calculate the scale_per_pixel_per_mm using size_pixels.
+
+The pixels are allocated on the heap using safe_malloc. Because we use safe_malloc we need to free the pixels on destruction of the map object. Otherwise there will be memory leak.
+The map is stored as a one dimensional array which is not really easy to expand when the map is starting to get to small. You have to increase the size of the array and move the values of the map to other locations because the index will change if the width gets bigger. Width + 10 is the next row in the array if the width gets bigger the last 10 values of every row should be unknown hence this is not case if you don’t move the value to the correct indexes.
+ 
+##### My thoughts about creating the map
+Using malloc is a c style way of allocating heap object. I would recommend using new instead because we’re using c++.
+New and delete could be a slower but because it is a wrapper around the malloc and free function. New and delete also calls the constructor or deconstructor of the allocated space resulting in a bit more overhead.
+
+Using new and delete results in more type safe code, because the raw memory is turning into actual objects and you can use smart pointers to auto deconstruct the pixels.
+I would recommend to use 2D array and if the heap is available vectors to make it easier to expand the maps at run time. You can create these containers on the heap if needed and available.
+
+In this Implementation a pixel represents a given amount of millimeters in the grid. This might not be the most efficient way to store the map. Because unknown areas still costs memory. We might be able to implement this in another way to create smaller maps which are almost completely known and give them some meta data to connect the smaller maps together. We have to research if this is valid solution. Because implementing this might be to difficult and a total waste of time.
+
+##### Destroying the map
+The content(pixels) of the map is destroyed using the map_free function this happens in the deconstructor of the Map class. In this function free is called using map→pixels. The map is destroyed by calling delete in the Map class deconstructor. 
+
+My thoughts about destroying the map
+Because this libraries does not use smart pointers you have to free the memory yourself. For safety reasons I would recommend using new keyword to create and put it into a smart pointer to auto destruct the object. This reduces the chance of memory leaks.
+Updating the map
+Updating the map is done using scans and odometry if this option is enabled.
+Odometry enabled
+This option is enabled using argv[2] and is passed to the code using the makefile. The odometry data is stored in a *.dat file located in the examples folder. The values are passed to Rover::computePoseChange which passes it to WheeledRobot::computePoseChange. Here the data is used to compute the change in position using the known data about the wheels. The PoseChange is calculated and returned. This PoseChange is passed to the algorithms::update method with the PoseChange parameter. The steps which follow are the same as when the odometry is disables. The only difference is that the PoseChange is not zero.
+Odometry disabled
+Update is called without a PoseChange. The algorithms::update method without the PoseChange parameter is used. In that method there is a dummy PoseChange created with all values set to zero. Using that PoseChange the update with the PoseChange parameter is called. The steps which follow are the same as when the odometry is enabled. The only difference is that the PoseChange is zero.
+I will give a brief description what happens next. Otherwise this will get really technical very quickly. The PoseChange of the algorithm class is updated, The map and pointcloud are updated using the given scan. The most important step is coreslam::map_update here the pixels are updated using map_lazer_ray.
+
+My thoughts about updating the map
+Updating the map is very readable although there is not much documented. I would like more documentation to make it easier to understand what is happening. The code seems like it’s written by an C programmer. Unnecessary use of this→, very pointer heavy programming instead of references, etc..
+
+The implementation seems pretty good, but the way it is written is hard to understand when not familiar with the code. Parameter names like x1, y2, xp could be anything and heavy use of abbreviations. This obviously doesn’t match the way we want to design our code in the project.
+Testing the efficiency
+Code used to test in the update loop:
+```
+auto start = std::chrono::high_resolution_clock::now();
+slam->update(lidar);
+auto end = std::chrono::high_resolution_clock::now();
+	auto elapsed = end - start;
+cumulative += elapsed.count();
+```
+Code used to output the average outside the update loop:
+```
+std::cout << "\nAverage: " << cumulative / nscans << "\n";
+```
+
+Average: 12552832
+~ 12 milliseconds
+
+##### Should we use this library?
+* The library is not well documented.
+* The code is C like instead of c++. Some code isn’t type safe and minimal use of smart pointer or other memory management commonly used in modern c++.
+I would recommend not using the library like it is now. We can use this library to implement our own version, but the way this is programmed is hard to maintain in the long run.
+
+
 ### Writing the library ourselves?
 Original .doc file: 
 https://docs.google.com/document/d/11-C_Oo0dINKAQr-dFJl7cYksmcmM-oQtC15KxfClw_Q/edit?usp=sharing
@@ -307,3 +372,5 @@ Measuring execution time in UNIX? [Forum post]. (2007, August 8). Retrieved Marc
 Using <sys/time.h> [Forum post]. (2017, May 15). Retrieved March 15, 2019, from https://ubuntuforums.org/showthread.php?t=444246 <br>
 [Unix measure code execution time](#Unix)
 
+Why are new()/delete() slower than malloc()/free()? [Forum post]. (2010, February 1). Retrieved May 16, 2019, from https://stackoverflow.com/questions/2570552/why-are-new-delete-slower-than-malloc-free <br>
+[Creating the map memory usage](#My-thoughts-about-creating-the-map)
