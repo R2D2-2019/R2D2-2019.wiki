@@ -1,5 +1,19 @@
+## Responsible persons
+> Twan (write page about research documentation)
+
+## Management summary 
+Reliable is an abstract word, however as discussed with the CEO, "The most accurate you can get, is accurate enough". Without researching multiple GPS receivers, we cannot say what is best.
+
+## Context
+As an engineer I want to know which how reliable GPS is based on up time and precision. 
+
+## Hypothesis
+GPS is the oldest GNSS out there so it will probably be reliable enough for use in a rescue robot. 
+
 It depends. What a great answer right. No but really, it depends on a lot of factors.
 Looking at GPS receivers there are a lot of different types, prices & sizes of modules.
+
+##Research
 
 You’ll need 4 channels to determine your position, this is including elevation. While there are 24 satellites online , does it make sense to use a ‘66’ channel module? 
 
@@ -19,5 +33,9 @@ However, if you have two correlators, you've just halved that time because you c
 Let’s say we use the NEO-6M, with 50 correlators. It could take somewhere between 0.6 and 1.2 seconds to find you location. Which is pretty fast for a small module that only costs you 5 euro.
 
 -- MORE INFORMATION NEEDED --
+
+##Sources
+
+
 
 
