@@ -27,7 +27,7 @@
 8. [[Load Sensor]]
 9. [[Location Detector]]
 10. [[Mapping]]
-11. [[Sonar]]
+11. [[Measuring distance|Measuring-distance]]
 12. [[Microphone]]
 13. [[Moving Platform]]
 14. [[Navigation]]
