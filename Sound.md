@@ -88,6 +88,7 @@ In a silent situation the volume should not be as loud as in the noisy situation
 
 The dB scale
 <details>
+
 | dB  | Power ratio     | Can be compared with | Measured by ear |
 |-----|-----------------|-----------------------|-----------------|
 | 140 | 100000000000000 | Gunshot               | Pain            |
@@ -111,20 +112,40 @@ A jet engine recorded with a distance of 1 yard produces a sound pressure level 
 Sounds as loud as this should be produced by some kind of other module.
 
 # 4. What sound output is desired
-### Pitch
-Like I've told before a simple pitch could be achieved by a speaker. You can also think of a air raid as a sufficient audio output. The advantage of a air raid is the amount of decibels it's able to create.
+
+## Pitch
+When it comes to hearing pitch plays an important role. The human ear can hear some frequencies better than others. For example the bass is much harder to hear than the range of our voices. 
+
+![](https://www.researchgate.net/profile/Mariana_Alves-pereira/publication/330369141/figure/fig1/AS:715024192516101@1547486460550/Frequency-response-curve-for-the-dBA-metric-applied-to-the-range-of-highest-human.png)
+(source: Acoustics and Biological Structures)
+
+The use of a frequency between 800 and 7000 Hz for tones will appear more clearly to the ear. 
 
 ### Voice
-When you want to output a simple voice you need to store it files.
+The sound we produce is to inform the surrounding humans. But what do we want to inform them of? When you get out of your car and you hear a simple beeping, we know that the lights are still on. We get information from our surroundings that isn’t always spoken text. If someone is starting to drive, that someone will not know what the beeping means. That someone will understand that something is wrong and that the car is trying to tell something. If you get a notification on your phone, you check your phone and see what is going on. We can tell the difference between a call and a message. In general we use the screen to get our information. There are use cases where a voice is not   We want our product to be clear as can desired. Maybe some of the swarm robots have a different function and fine with just a battery low beep. 
+
+|                   | Beeps | Tones | Sound / Voice |
+|-------------------|-------|-------|-------|
+| Warn              | X     | X     | X     |
+| Inform know users |       | X     | X     |
+| Inform everyone   |       |       | X     |
+
+For this reason the use of a voice can be useful for occasions such as instructions how to get out of a building. 
+
+## Advice
+We recommend the use tones between 800 and 7000Hz and a voice in case a clear instruction is needed. We recommend using a female voice since the hearing is better with a slightly higher pitch. This will be the mos
 
 # 5. What hardware can be used
 The product owner demanded direct results. Because of this we used a mp3 player we had in stock. before any real research was done,
 
-##The mp3 player in stock
+## The mp3 player in stock
+
+![r2d2_mp3_wires](https://user-images.githubusercontent.com/22635990/55038904-9460e900-5022-11e9-8714-5d2dc7ac1d7f.PNG)
+
 This particular module has no pin support for arduino. So the board was measured for input. 
 The buttons work by a pulldown, meaning if the voltage from 3.3v drops to 0. The button is pressed. The way to trigger this is by connecting the grounds and connect the button pin to an open collector pin on on the arduino.
 
-##Dynamics
+### Dynamics
 When the board is connected to power and playable file can be found on the USB or SD card, the board will directly start playing. This is not preferred. The rest of the settings have a memory function so here’s a list of dynamics:
 * Auto start when powered on
 * Volume is always set to 50% after restart
@@ -136,10 +157,10 @@ When the board is connected to power and playable file can be found on the USB o
 These are not the ideal functions for this scope. We don’t want to play a track of battery low instead of is somebody stuck in a fire?
 
 ## DFplayer
-
+![](https://www.dfrobot.com/wiki/images/thumb/a/ab/Miniplayer_pin_map.png/550px-Miniplayer_pin_map.png)
 The DFPlayer Mini MP3 Player For Arduino is a small and low price MP3 module with an simplified output directly to the speaker. The module can be used as a stand alone module with attached battery, speaker and push buttons or used in combination with any other with RX/TX capabilities (Source: www.dfrobot.com).
 
-
+![dfplayer_bb](https://user-images.githubusercontent.com/22635990/55036438-ee5db080-501a-11e9-9a63-d185d2a3f7fc.png)
 
 This board has an extended interface over the other board we had in stock but loses the amplifier. With this module sound can be controlled and be use to send the right message at the right time. 
 
@@ -155,8 +176,8 @@ The arduino DUE as a Pulse-width modulation chip that can handle 8 channels. Mea
 
 The following pins can be used where the H is standard high and L low. The number behind H or L is the channel number. The rest indicates the pin how it’s marked on the board (Source: Old code of Stein Bout & Olivier):
 
-
 ### Supported pinout
+
 <details>
 
 | Channel | Ports                                               |
@@ -170,15 +191,11 @@ The following pins can be used where the H is standard high and L low. The numbe
 | PWM_CH6 | H6_D45, L6_D7                                       |
 | PWM_CH7 | L7_D6                                               |
 
+More on this can be found here https://forum.arduino.cc/index.php?topic=453208.0 
 </details>
 
 ## Advice
-I would advice better hardware for a part of the devices that have to actively interact with surroundings to help. A DFPlayer seems to be the best option since it was designed for spoken messages for information and to be combined with external hardware such as an arduino. 
-
-https://nl.aliexpress.com/item/LEORY-DFPlayer-Mini-MP3-Speler-Module-voor-Arduino-24-bit-DAC-Output-Voice-Module-Ondersteuning-MP3/32849088916.html?albbt=Google_7_shopping&isdl=y&slnk=&albslr=226267550&src=google&acnt=494-037-6276&aff_platform=google&crea=nl32849088916&netw=u&plac=&albcp=1706100219&mtctp=&aff_short_key=UneMJZVf&gclid=CjwKCAiA_P3jBRAqEiwAZyWWaMl7cMt-1bQvWsR3hhOt3h3fiTQzWkYU8iNePNwRfwBRENVCC0M0mhoCJ6kQAvD_BwE&albag=73428776544&albch=shopping&albagn=888888&trgt=296904914040&device=c&gclsrc=aw.ds
-
-But since this might come in late for this project. I suggest to buy from a dutch store for a bit more like here: https://www.hobbyelectronica.nl/product/mini-mp3-player-module/
-
+I would advice better hardware for a part of the devices that have to actively interact with surroundings to help. A DFPlayer seems to be the best option since it was designed for spoken messages for information and to be combined with external hardware such as an arduino. This module can be purchased on [aliexpress](https://nl.aliexpress.com/item/LEORY-DFPlayer-Mini-MP3-Speler-Module-voor-Arduino-24-bit-DAC-Output-Voice-Module-Ondersteuning-MP3/32849088916.html?albbt=Google_7_shopping&isdl=y&slnk=&albslr=226267550&src=google&acnt=494-037-6276&aff_platform=google&crea=nl32849088916&netw=u&plac=&albcp=1706100219&mtctp=&aff_short_key=UneMJZVf&gclid=CjwKCAiA_P3jBRAqEiwAZyWWaMl7cMt-1bQvWsR3hhOt3h3fiTQzWkYU8iNePNwRfwBRENVCC0M0mhoCJ6kQAvD_BwE&albag=73428776544&albch=shopping&albagn=888888&trgt=296904914040&device=c&gclsrc=aw.ds) and [hobbyelectronica](https://www.hobbyelectronica.nl/product/mini-mp3-player-module/).
 
 
 # 6. Input and Output and it's commands
@@ -186,8 +203,6 @@ But since this might come in late for this project. I suggest to buy from a dutc
 The sound input is output dependent.<br>
 If the output is only a high or low pitch with a duration the input will be the pitch and the duration.<br>
 Is the output a song/voice the input should be a file or some kind of data which contains the song data.
-<br><br>
-The input can be 
 
 ### Audio files and differences
 Using a speaker a bot could be able to play a basic sound based on a pitch and duration. Creating a tone could be done using PWM or any other way to turn set a pin low and high quickly. Using this pitch you can create basic recognizable sound patterns.
@@ -238,13 +253,6 @@ Classic Vivaldi <br>
 
 ## Output
 
-The sound we produce is to inform the surrounding humans. But what do we want to inform them of? When you get out of your car and you hear a simple beeping, we know that the lights are still on. We get information from our surroundings that isn’t always spoken text. If someone is starting to drive, that someone will not know what the beeping means. That someone will understand that something is wrong and that the car is trying to tell something. If you get a notification on your phone, you check your phone and see what is going on. We can tell the difference between a call and a message. In general we use the screen to get our information. There are use cases where a voice is not   We want our product to be clear as can desired. Maybe some of the swarm robots have a different function and fine with just a battery low beep. 
-
-|                   | Beeps | Tones | Sound |
-|-------------------|-------|-------|-------|
-| Warn              | X     | X     | X     |
-| Inform know users |       | X     | X     |
-| Inform everyone   |       |       | X     |
 
 
 ## Summery of Input and Output as code
@@ -301,16 +309,19 @@ https://trello.com/c/b5lEgvUF/72-brandon-kroes asked us what the input of our mo
 We chose to start prototyping using a mp3 module which we had in stock because the product owner wanted to see quick results as fast as possible to keep the costs low. 
 
 # 8. Sources
+<details>
 
-[1] Harris, M. (2019, February 18). What Makes an Audio Format Lossy? [Blog post]. 
+1. Harris, M. (2019, February 18). What Makes an Audio Format Lossy? [Blog post]. 
 Retrieved February 26, 2019, from https://www.lifewire.com/what-makes-an-audio-format-lossy-2438561 <br>
 [Lossy compression](#Lossy-compression)
 
-[2] Zolin, S. (2017, August 29). Audio Formats Comparison. 
+1. Zolin, S. (2017, August 29). Audio Formats Comparison. 
 Retrieved February 18, 2019, from http://fmedia.firmdev.com/audio-formats <br>
 [File comparison table](#File-comparison)
 
-[3] Moore, C. (2017, June 26). Audio Codecs: What They Are and Why They Matter. 
+1. Moore, C. (2017, June 26). Audio Codecs: What They Are and Why They Matter. 
 Retrieved February 18, 2019, from https://www.tomsguide.com/us/what-are-audio-codecs,review-4469.html <br>
-<details>
+
+1. Alves-pereira, M., Rapley, B., H. C. Bakker, H., & Summers, R. (2019a, January). Acoustics and Biological Structures. Retrieved March 26, 2019, from https://www.researchgate.net/publication/330369141_Acoustics_and_Biological_Structures
+
 </details>
