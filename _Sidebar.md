@@ -1,7 +1,7 @@
 # Table of Contents
 1. [Main Page](https://github.com/R2D2-2019/R2D2-2019/wiki)
-2. [Module defintion and Template](https://github.com/R2D2-2019/R2D2-2019/wiki/Module-definition)
-3. [Module Template Page](https://github.com/R2D2-2019/R2D2-2019/wiki/Module-Page-Template-(Wiki))
+2. [Module defintion and Template trello](https://github.com/R2D2-2019/R2D2-2019/wiki/Module-definition)
+3. [Module Template Page wiki](https://github.com/R2D2-2019/R2D2-2019/wiki/Module-Page-Template-(Wiki))
 4. [Definition of Ready](https://github.com/R2D2-2019/R2D2-2019/wiki/Definition-of-Ready)
 5. [Definition of Done](https://github.com/R2D2-2019/R2D2-2019/wiki/Definition-of-Done)
 6. [Scrum Teams, Modules and Product Owners](https://github.com/R2D2-2019/R2D2-2019/wiki/Scrum-Teams)
