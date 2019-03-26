@@ -49,8 +49,6 @@ This module is relevant for robots that need to find there way through areas.
 https://trello.com/c/xBOSmvo6/6-what-input-do-we-support4
 * How do we save the map inside this module?
 https://trello.com/c/QS8GwU79/3-how-do-we-save-the-map-inside-this-module7
-* Writing the library ourselves?
-https://docs.google.com/document/d/11-C_Oo0dINKAQr-dFJl7cYksmcmM-oQtC15KxfClw_Q/edit?usp=sharing
 
 ## Writing the library ourselves?
 Original .doc file: 
