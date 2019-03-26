@@ -42,6 +42,23 @@ https://trello.com/c/QS8GwU79/3-how-do-we-save-the-map-inside-this-module7
 * Writing the library ourselves?
 https://docs.google.com/document/d/11-C_Oo0dINKAQr-dFJl7cYksmcmM-oQtC15KxfClw_Q/edit?usp=sharing
 
+## Writing the library ourselves?
+Original .doc file: 
+https://docs.google.com/document/d/11-C_Oo0dINKAQr-dFJl7cYksmcmM-oQtC15KxfClw_Q/edit?usp=sharing
+
+If we write the library ourselves we can make it precisely as we want. We will have complete control of the development and the updates. There won’t be any unforeseen patches that may break anything. 
+
+However, if we make the library ourselves it will cost a lot of development time and the library will probably have a lot of first use issues that we may only find by using it. However we can’t always afford any mistakes while it is in use.
+
+If we use another library that has a good reputation and exists for some time now, the change of it still having a lot of bugs is small. But if we where to find any bugs in that library we would have to wait until the developer of that library fixes it, if this is our own library we can just fix it as fast as we need it to be fixed.
+
+A lot of these issues can be fixed by making our own library from an existing library. We choose a good open course library and modify it to our needs and no longer update it from the original source. This may bring along some legal matters that have to be looked at depending on the license of the library we would use for this.
+
+### conclusion
+It depends on the library options. If we can find a library that meets our requirements and has a license that we can work with, using an external library would be the way to go. 
+
+But if that is not the case it would be better to make our own.
+
 ## Definition of Ready
 -----
 
