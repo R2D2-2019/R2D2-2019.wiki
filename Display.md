@@ -20,7 +20,7 @@ The product owner wanted us to look up different screens. These screens have to 
 * small
 * generally applicable
 
-<details>
+<details><summary>Display's</summary>
 
 ### Currently available displays:
 
