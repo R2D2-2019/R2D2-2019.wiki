@@ -8,8 +8,8 @@ After .o files are generated compiling voor arduino or for native they don't wor
 
 **UPDATING build repo**<br>
 It is recommended to update your build repo everyday:
-Do this by running `git pull` and `git submodule update --recursive` if it is the first time you update and don't have the submodules yet you might need to rung `git submodule update --init --recursive`
-It is important to check if the makefile.(link,due,pi) or .travis.yml in the template folders has changed if so you should paste the new version from the template into your module.
+Do this by running `git pull` and `git submodule update --recursive` if it is the first time you update and don't have the submodules yet you might need to rung `git submodule update --init --recursive` <br>
+It is **important** to check if the makefile.(link,due,pi) or .travis.yml in the template folders has changed if so you should paste the new version from the template into your module.
 
 **changing serial port for flashing**<br>
 the default serial port on windows is *COM2* on linux this is */dev/ttyACM0* some arduino's have other serial ports or for some reason you used these ports for something else, you can change the serial port in the Makefile.due on the line that says `SERIAL_PORT ?= COM2` change the COM2 to your desired comport.
