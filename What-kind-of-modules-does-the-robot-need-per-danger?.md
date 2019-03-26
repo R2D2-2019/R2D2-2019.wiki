@@ -2,7 +2,7 @@
 ## Responsible Persons
 Vera (Write page about research documentation) 
 ## Management summary
-In the table below is an overview of all modules necessary per danger.
+In the table below is an overview of all modules necessary per danger. For more quality, click [here](https://cdn.discordapp.com/attachments/555469528843288626/560135701123825674/modules_per_danger.JPG)
 
 ![Figure 1, Modules per danger [1]]( https://cdn.discordapp.com/attachments/555469528843288626/560135701123825674/modules_per_danger.JPG)
 
