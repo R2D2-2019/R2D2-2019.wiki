@@ -51,7 +51,7 @@ TODO:
 1. [What hardware can be used](#5-What-hardware-can-be-used)
 1. [Input and Output and it's commands](#6-Input-and-Output-and-it's-commands)
 1. [Final decision](#7-Final-decision)
-1. [References](#8-References)
+1. [Sources](#8-Sources)
 
 # 1. Preface
 As the abstract has clarified us, this research paper is about sound for swarm robotics. The main question of the research is how can we use sound to improve the use of the robots during but not limited to “rescue operations”. Rescue operations have many different dynamics form the regular world. This module is most effected by the background noise to interrupt the message. For this reason the importance of loudness and the clearness wil be amplified.
@@ -195,7 +195,7 @@ This file format is very small and easy to use. I would recommend using this ove
 http://www.nomad.ee/micros/rtttl.shtml <br>
 
 The researches for the different formats like: `ACC, MP3, FLAC`  is put here in the details since the hardware mentioned earlier can only support MP3.
-<details>
+
 https://www.arduino.cc/en/Tutorial/SimpleAudioPlayer
 
 ### Compressed
@@ -217,25 +217,21 @@ https://www.tomsguide.com/us/what-are-audio-codecs,review-4469.html
 
 ---
 
-### File sizes
-http://fmedia.firmdev.com/audio-formats/
+### File comparison
 
+Classic Vivaldi <br>
 
-Source file: A classic symphony by Vivaldi
-
-| Filetype    | Settings 	| Bytes  	| Decoding sec 	| Encoding sec 	|
-| :---:         |:---:          | :---:         | :---:         | :---:         | 
-| WAVE      	| Audio CD 	| 56024684 	| 0	        | 0		|
-| FLAC      	| q6      	| 29916278 	| 0.41		| 1.2		|
-| WavPack 	| "normal"      | 29808098 	| 1.2		| -		|
-| APE 		| "normal"      | 29094944 	| 2.89		| -		|
-| OptimFROG 	| preset=2      | 27222439 	| 5		| 8.56		|
-| Vorbis 	| q7.0      	| 8018413 	| 1.04		| 5.53		|
-| Opus 		| br=192      	| 7672907 	| 1.61		| 6.16		|
-| MPEG-1 	| V2      	| 7394749 	| 0.57		| 5.75		|
-| AAC LC 	| br=224      	| 8952339 	| 1.62		| 7.85		|
-
-</details>
+| Filetype  | Settings  | Size(MB) | Decoding sec  |
+|-----------|-----------|----------|---------------|
+| WAVE      | Audio CD  | 56.02    | 0             |
+| FLAC      | q6        | 29.92    | 0.41          |
+| WavPack   | "normal"  | 29.81    | 1.2           |
+| APE       | "normal"  | 29.09    | 2.89          |
+| OptimFROG | preset=2  | 27.22    | 5             |
+| Vorbis    | q7.0      | 8.02     | 1.04          |
+| Opus      | br=192    | 7.67     | 1.61          |
+| MPEG-1    | V2        | 7.39     | 0.57          |
+| AAC LC    | br=224    | 8.95     | 1.62          |
 
 ## Output
 
@@ -301,6 +297,16 @@ https://trello.com/c/b5lEgvUF/72-brandon-kroes asked us what the input of our mo
 
 We chose to start prototyping using a mp3 module which we had in stock because the product owner wanted to see quick results as fast as possible to keep the costs low. 
 
-# 8 References
+# 8. Sources
+
+[1] Harris, M. (2019, February 18). What Makes an Audio Format Lossy? [Blog post]. 
+Retrieved February 26, 2019, from https://www.lifewire.com/what-makes-an-audio-format-lossy-2438561 <br>
+
+[2] Zolin, S. (2017, August 29). Audio Formats Comparison. 
+Retrieved February 18, 2019, from http://fmedia.firmdev.com/audio-formats <br>
+[File comparison table](#File-comparison)
+
+[3] Moore, C. (2017, June 26). Audio Codecs: What They Are and Why They Matter. 
+Retrieved February 18, 2019, from https://www.tomsguide.com/us/what-are-audio-codecs,review-4469.html <br>
 <details>
 </details>
