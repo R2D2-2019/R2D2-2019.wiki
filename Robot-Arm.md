@@ -59,7 +59,7 @@ TODO:
     1. [Available arms](#2ii-available-arms)
     1. [Properties](#2iii-properties)
 1. [Comparisons](#3-comparisons)
-1. [Control of robot arms](#4-control-robot-arms)
+1. [Control of robot arms](#4-control-of-robot-arms)
 1. [Recommendations](#5-recommendations)
 1. [References](#References)
 
@@ -283,20 +283,20 @@ Cons:
 
 # 4. Control of robot arms
 
-###Introduction
+### Introduction
 We want to create a universal library to control multiple types of robot arms. For this, we have to know how we can control each robot. The library we want to create must be in C++, because this is the most relevant language in our context, as this will most likely be implemented on a (Arduino) microcontroller and C++ affords us a good performance. In this section we explored the possible ways of controlling our robots using C++.
 
-###uArm swift pro
+### uArm swift pro
 For the uArm Swift pro there is the uArm library available. This library provides a basic interface for Python. (Ufactory, 2017)  The downside of this software is that there is no support for C++ which we’d prefer to use, however it is a (albeit inconvenient) possibility to combine C++ and Python code.
 
 The uArm is controlled with Gcode, so we could utilise a C++ to Gcode parser for our program. This parser will send the desired commands to the arm from a C++ program. An example is GPR, the C++ Gcode parser from Dilon Huff. (Huff, 2017)
 
-###UR3
+### UR3
 The UR3 from Gibas can be controlled with the software from Universal Robots (UR) which can be found on their website or using the UR script language. The disadvantage with the software is that it has no direct C++ interface. (Universal Robots, z.d.) However, with script programming you can send a raw script command from an external program, which we can make using C++. The script will then be sent from the host to the robot via a socket connection. (Skovsgaard, 2018) This can also be done using RS-232 connection, so that there is no TCP Port implementation needed.
  
 Another way to implement an interface with C++ could be with a library as the free XML-RPC library. This library uses XML documents that contain procedure calls and sends it to a remote server, which is the UR3 in our case. (Kidd, 2001) The downsides to this method are that it might take more memory use and is more complex to implement as opposed to using script programming.
 
-###4-DOF DIY Robot arm
+### 4-DOF DIY Robot arm
 The 4DOF robot arms we have available don’t have any software on their own yet, but we can connect and control the arm with the Arduino Due. If we’d like to control them with the same interface as the others we’ll have to control the servo motors in the arm separately.
  
 To control a servo motor you need pulse width modulation (PWM) to control the electrical pulses.  The servo motor will need a pulse every 20 milliseconds and the length of the pulse will determine the angle wherein the motor rotates. For example, a 1.5ms pulse will make the motor turn to the 90° position. Shorter than 1.5ms moves it in the counter clockwise direction toward the 0° position, and any longer than 1.5ms will turn the servo in a clockwise direction toward the 180° position. (Jameco Electronics, z.d.) (Halherta, 2014)
