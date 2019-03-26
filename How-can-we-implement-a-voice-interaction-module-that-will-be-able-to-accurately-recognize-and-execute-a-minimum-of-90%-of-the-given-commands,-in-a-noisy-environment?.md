@@ -6,6 +6,7 @@ Bryan(In which ways can the system be activated by voice?)
 # Management summary 
 
 # Context
+To get a grip on voice interaction it is necessary to do some research. Only then can one make an educated choice whether to develop their own system, use an already developed one or a combination of both. Through this research we mean to answer in what way a voice interaction module can be implemented without the use of third party solutions.
 
 # Hypothesis
 
