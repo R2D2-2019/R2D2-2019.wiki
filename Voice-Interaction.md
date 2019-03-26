@@ -14,7 +14,7 @@
 ## Requirements
 The requirements derived from the user stories, further defined through interviews with stakeholders.
 - Able to interpret a single spoken word as a system command.
-- Able to operate without physical contact of operator and robot.
+- Able to access and operate the module without physical contact of operator.
 
 
 # Hypothesis
