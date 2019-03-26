@@ -10,9 +10,6 @@ As an engineer I want to know which how reliable GPS is based on up time and pre
 ## Hypothesis
 GPS is the oldest GNSS out there so it will probably be reliable enough for use in a rescue robot. 
 
-It depends. What a great answer right. No but really, it depends on a lot of factors.
-Looking at GPS receivers there are a lot of different types, prices & sizes of modules.
-
 ##Research
 You’ll need 4 channels to determine your position, this is including elevation. While there are 24 satellites online , does it make sense to use a ‘66’ channel module? 
 
