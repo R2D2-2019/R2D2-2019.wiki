@@ -18,7 +18,7 @@
 
 ## Modules
 1. [[Camera/Vision]]
-2. [[Communication]]
+2. [[(External) communication|Communication]]
 3. [[Display]]
 4. [[End Effectors]]
 5. [[Fire Extinguisher]]
