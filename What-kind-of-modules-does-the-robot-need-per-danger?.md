@@ -1,5 +1,5 @@
-# What kind of modules does the robot need per danger?
- ## Responsible Persons
+
+## Responsible Persons
 Vera (Write page about research documentation) 
 ## Management summary
 In the table below is an overview of all modules necessary per danger.
