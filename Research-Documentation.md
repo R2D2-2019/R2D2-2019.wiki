@@ -52,10 +52,12 @@ Write down the initial hypothesis, it is no problem if this ends up being wrong,
 
 Start with a link to your .doc file if you have any. That way, information in the original working document won’t be lost. (What did you do before the research; how did you come to your research subject?)
 
-List the methods you’ve used.  
-Give account for the choices you’ve made in the research.  
-Clearly and concisely list the results of your research, be carefull not to mix up the results and your conclusions.  
-Finally draw your conclusion, this should be as comprehensive as you can make it. Be sure you not only list the final conclusion, but do touch upon those you have discarded as well. That way, engineers that read your research won’t think you’ve missed something and explore the option themselves, but can be sure about the result. 
+* List the methods you’ve used.  
+* Give account for the choices you’ve made in the research.  
+* Clearly and concisely list the results of your research.
+     - Be carefull not to mix up the results and your conclusions.  
+* Finally draw your conclusion.
+     - This should be as comprehensive as you can make it. Be sure you not only list the final conclusion, but do touch upon those you have discarded as well. That way, engineers that read your research won’t think you’ve missed something and explore the option themselves, but can be sure about the result. 
 > i.e: “How did the results lead to your conclusion?”.
 
 ## Sub questions
