@@ -1,12 +1,13 @@
 ## Description module
 -----
 **Short Description:**
-this module will be used to read the distance to objects in a direction.
-This can be used for different situations and sub-modules will specify different sensors.
+
+This module will be used to read the distance to objects in a direction.
+It can be used for different situations and sub-modules will specify different sensors.
 
 **Examples**
 - Distance to the ground for a flying drone.
-- Distance to the nearest object in front of the robot.
+- Distance to the nearest object in front or around the robot.
 
 **Sub-modules**
 Sub-modules will be made for different types of distance detection, that will require different sensors. A flying drone will need to measure large distances to the ground, and a driving robot needs to measure more close-range and precise distances to obstacles.
@@ -24,8 +25,9 @@ Sub-modules will be made for different types of distance detection, that will re
 - sensor data
 
 **Output**
-- distance in meters
-distance output unit can be different for sub-modules.
+- distance in centimeters
+
+Distance output unit can be different for sub-modules, depending on accuracy.
 
 ## Why is this module relevant?
 -----
@@ -42,9 +44,10 @@ We need to research different types of distance detection. We will search for th
 
 **Things to look for**
 - Speed
-- Accuracy
-- energy use
-- physical size and weight
+- Range
+- Latency
+- Stability (e.g. packet loss)
+- Physical size and weight
 
 ## Definition of Ready
 -----
@@ -56,7 +59,7 @@ We need to research different types of distance detection. We will search for th
  * The robot can measure the distance to an object in a chosen direction.
  * There are sub-modules for the different types of measuring that are selected.
 
-This will eneable robots to measure distance to objects and make decisions based on this information.
+This will enable robots to measure distance to objects and make decisions based on this information.
 
 ## Attachments
 https://trello.com/c/RQMbLlkb/170-sonar-distance-sensor
