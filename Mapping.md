@@ -69,7 +69,7 @@ https://trello.com/c/QS8GwU79/3-how-do-we-save-the-map-inside-this-module7
 
 ### How to measure library code execution time?
 #### C++
-##### std::chrono::high_resolution_clock
+##### Chrono
 std::chrono::high_resolution_clock::now(); can be used to get a value representing the current time. If you do this before and after the executed code you can subtract the end from the start like this.
 
 ```
@@ -203,11 +203,12 @@ OpenLogic Boulder, CO. (2013, December 10). What's keeping you from using open s
 Frequently Answered Questions | Open Source Initiative. (n.d.). Retrieved March 21, 2019, from https://opensource.org/faq 
 Licenses & Standards | Open Source Initiative. (n.d.). Retrieved March 21, 2019, from https://opensource.org/licenses 
 
-Dicanio, G. (2016, July 15). How to measure execution time intervals in C++. Retrieved March 15, 2019, from https://www.pluralsight.com/blog/software-development/how-to-measure-execution-time-intervals-in-c--
-[Chrono high resolution clock](#std::chrono::high_resolution_clock)
+Dicanio, G. (2016, July 15). How to measure execution time intervals in C++. Retrieved March 15, 2019, from https://www.pluralsight.com/blog/software-development/how-to-measure-execution-time-intervals-in-c-- <br>
+[Chrono high resolution clock](#Chrono)
 
-Measuring execution time in UNIX? [Forum post]. (2007, August 8). Retrieved March 15, 2019, from https://arstechnica.com/civis/viewtopic.php?t=69995
+Measuring execution time in UNIX? [Forum post]. (2007, August 8). Retrieved March 15, 2019, from https://arstechnica.com/civis/viewtopic.php?t=69995 <br>
 [Unix measure code execution time](#Unix)
 
-Using <sys/time.h> [Forum post]. (2017, May 15). Retrieved March 15, 2019, from https://ubuntuforums.org/showthread.php?t=444246
+Using <sys/time.h> [Forum post]. (2017, May 15). Retrieved March 15, 2019, from https://ubuntuforums.org/showthread.php?t=444246 <br>
+[Unix measure code execution time](#Unix)
 
