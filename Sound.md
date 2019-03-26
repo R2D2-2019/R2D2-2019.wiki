@@ -1,9 +1,6 @@
 # THIS WIKI IS CURRENTLY WORKED ON
-# PLEASE DO NOT CHANGE
 
 
-Wiki
---------------------------------------------------
 <p align="center">
   <img src="http://www.hu.nl/static/images/share.png" width="30%" height="30%">
 </p>
@@ -42,11 +39,15 @@ TODO:
 
 # Table of contents
 1. [Preface](#1-preface)
-1. [Introduction to robot arms](#2-introduction-to-robot-arms)
-    1. [Rescue Operations](#i-rescue-operations)
-1. [Comparisons](#3-comparisons)
-1. [Recommendations](#4-recommendations)
-1. [References](#References)
+1. [Main question](#2-Main-question)
+    1. [Description module](#Description-module)
+    1. [Why is this module relevant?](#Why-is-this-module-relevant?)
+1. [How loud should the device be](#3-How-loud-should-the-device-be)
+1. [What sound output is desired](#4-What-sound-output-is-desired)
+1. [What hardware can be used](#5-What-hardware-can-be-used)
+1. [Input and Output and it's commands](#6-Input-and-Output-and-it's-commands)
+1. [Final decision](#7-Final-decision)
+1. [References](#8-References)
 
 # 1. Preface
 As the abstract has clarified us, this research paper is about sound for swarm robotics. The main question of the research is how can we use sound to improve the use of the robots during but not limited to “rescue operations”. Rescue operations have many different dynamics form the regular world. This module is most effected by the background noise to interrupt the message. For this reason the importance of loudness and the clearness wil be amplified.
@@ -58,7 +59,7 @@ The sound module is responsible for playing sounds. The module should be able to
 During a rescue operation it is important to be able to communicate with humans.
 We want to give it's surrounding awareness without the need of reading in an emergency situation
 
-# Main question
+# 2. Main question
 > What is the best way to communicate with surrounding humans to inform them with as minimal hardware and expenses as possible.
 
 ## Theoretical Framework:
@@ -69,17 +70,17 @@ Minimal hardware: As less hardware without compromising the functionality of the
 ## Sub questions
 * How loud should the device be?
 * What sound output is desired?
-* 
 
 ## User story
 -----
 * As a Developer I want to know what the robot is doing and if it needs somthing (Battery low).
 * As a User I want to be informed on helpful information
 
-# How loud should the device be
+# 3. How loud should the device be
+
 
 The dB scale
-
+<details>
 | dB  | Power ratio     | Can be compared with | Measured by ear |
 |-----|-----------------|-----------------------|-----------------|
 | 140 | 100000000000000 | Gunshot               | Pain            |
@@ -93,18 +94,19 @@ The dB scale
 | 60  | 1000000         | Normal conversation   | Quiet           |
 | 50  | 100000          | Quiet office          | Quiet           |
 | 40  | 10000           | Whisper               | Faint           |
-
 </details>
+
+
 https://boomspeaker.com/noise-level-chart-db-level-chart/
 
-# What sound output is desired
+# 4. What sound output is desired
 ### Pitch
 Like I've told before a simple pitch could be achieved by a speaker. You can also think of a air raid as a sufficient audio output. The advantage of a air raid is the amount of decibels it's able to create.
 
 ### Voice
 When you want to output a simple voice you need to store it  files.
 
-# What hardware can be used
+# 5. What hardware can be used
 The product owner demanded direct results. Because of this we used a mp3 player we had in stock. before any real research was done,
 
 ##The mp3 player in stock
@@ -168,7 +170,7 @@ But since this might come in late for this project. I suggest to buy from a dutc
 
 
 
-# Input and Output and it's commands
+# 6. Input and Output and it's commands
 ## Input
 The sound input is very output dependent.<br>
 If the output is only a high or low pitch with a duration the input will be the pitch and the duration.<br>
@@ -242,43 +244,59 @@ The sound we produce is to inform the surrounding humans. But what do we want to
 | Inform everyone   |       |       | X     |
 
 
-## Summery of Input and Output
+## Summery of Input and Output as code
 * A Frequency for a certain time
-  * `unsigned int: Frequency in HZ, unsigned int: time in ms`
-  * `string: RTTTL`
+```
+void play(unsigned int hz, unsigned int duration_in_ms)
+void play_rtttl(hwlib::string RTTTL)
+```
 * An input for an external driver 
+```
+        void set_time_out(unsigned long time_out_duration);
+        void next();
+        void previous();
+        void play(int file_number = 1);
+        void volume_up();
+        void volume_down();
+        void volume(uint8_t volume);
+        void eq(uint8_t eq);
+        void loop(int file_number);
+        void output_device(uint8_t device);
+        void sleep();
+        void reset();
+        void start();
+        void pause();
+        void play_folder(uint8_t folder_number, uint8_t file_number);
+        void output_setting(bool enable, uint8_t gain);
+        void enable_loop_all();
+        void disable_loop_all();
+        void play_mp3_folder(int file_number);
+        void advertise(int file_number);
+        void play_large_folder(uint8_t folder_number, uint16_t file_number);
+        void stop_advertise();
+        void stop();
+        void loopFolder(int folder_number);
+        void random_all();
+        void enable_loop();
+        void disable_loop();
+        void enable_dac();
+        void disable_dac();
+        int read_state();
+        int read_volume();
+        int read_eq();
+        int read_file_counts(uint8_t device);
+        int read_current_file_number(uint8_t device);
+        int read_file_counts_in_folder(int folder_number);
+        int read_file_counts();
+        int read_folder_counts();
+        int read_current_file_number();
+```
 
-## Research
------
-
-
-
---- 
-
-
-### Final decision
+# 7. Final decision
 https://trello.com/c/b5lEgvUF/72-brandon-kroes asked us what the input of our module will be. Brandon is looking for the best way to store recorded samples using the https://trello.com/c/gWzkgR5t/164-microphone. Our input should support the recorded samples of the https://trello.com/c/gWzkgR5t/164-microphone. So we will wait for further information about the way they'll store their data.
 
 We chose to start prototyping using a mp3 module which we had in stock because the product owner wanted to see quick results as fast as possible to keep the costs low. 
 
-<br><br><br>
-### Prototype mp3 player
-Sound research
-By Olivier
-
-
-
-
-The mp3 player in stock
-Dynamics
-Advice
-
-
-
-
-
-
-
-For the rest of the devices that do not require actively helping humans. A tone would be advised from the output of the arduino pwm chip.
-
-The module will in both scenarios be very quiet. An extra amplifier is probably needed.
+# 8 References
+<details>
+</details>
