@@ -10,11 +10,11 @@ As a user, I want to be aware of my surroundings so I know where to go.
 
 ## Responsible Persons
 
-> Youri M
-Jalu
-Mark
-Olivier
-Gregory
+> Youri M,
+Jalu,
+Mark,
+Olivier,
+Gregory,
 Bart
 
 Huib Aldewereld (Provided vital input for the document)
