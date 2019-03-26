@@ -39,3 +39,5 @@ Location is used for a lot of applications within this project. Such as but not 
 ## [How does GPS work?](https://github.com/R2D2-2019/R2D2-2019/wiki/How-does-GPS-work%3F)
 
 # Research
+
+## [Which GNSS is best suited for rescue operations?](https://github.com/R2D2-2019/R2D2-2019/wiki/Which-GNSS-is-best-suited-for-rescue-operations%3F)
