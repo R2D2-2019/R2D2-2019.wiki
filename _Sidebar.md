@@ -15,6 +15,7 @@
 14. [[FAQ]]
 15. [[Tests]]
 16. [[(peer) code reviews]]
+17. [Git Statistics](https://r2d2-2019.github.io/stats/)
 
 ## Modules
 1. [[Camera/Vision]]
