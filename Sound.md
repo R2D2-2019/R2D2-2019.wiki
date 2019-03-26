@@ -1,38 +1,92 @@
+# THIS WIKI IS CURRENTLY WORKED ON
+# PLEASE DO NOT CHANGE
+
+
+Wiki
+--------------------------------------------------
+<p align="center">
+  <img src="http://www.hu.nl/static/images/share.png" width="30%" height="30%">
+</p>
+<br>
+<p align="center">Hogeschool Utrecht</p>
+<p align="center">R2D2 2019</p>
+<p align="center">2018_TCTI-R2D2-17_3_V</p>
+
+
+***
+
+<p align="center"><b>Sound Research Document</b></p>
+
+***
+
+<p align="center">
+  <b><i>Authors:</i></b><br>
+  Youri M<br>
+  Olivier<br>
+  <b><i>Proofreader:</i></b><br>
+  Huib Aldewereld
+</p>
+
+
+
+## Management summary
+To answer the main question:
+> What is the best way to communicate with surrounding humans to inform them with as minimal hardware and expenses as possible.
+
+TODO: 
+    Het probleem: wat is de aanleiding en waarom wordt het advies uitgebracht?
+    Het advies: welke maatregelen worden voorgesteld om het probleem op te lossen?
+    De argumentatie: waarom worden deze maatregelen voorgesteld?
+    De consequenties: wat zijn de kosten en welke werkzaamheden moeten er verricht worden om de maatregelen door te voeren?
+
+
+# Table of contents
+1. [Preface](#1-preface)
+1. [Introduction to robot arms](#2-introduction-to-robot-arms)
+    1. [Rescue Operations](#i-rescue-operations)
+1. [Comparisons](#3-comparisons)
+1. [Recommendations](#4-recommendations)
+1. [References](#References)
+
+# 1. Preface
+As the abstract has clarified us, this research paper is about sound for swarm robotics. The main question of the research is how can we use sound to improve the use of the robots during but not limited to “rescue operations”. Rescure operations have many different dynamics form the regualr world. This module is most effected by the background noise to interupt the message. For this reason the importance of loudness and the clearness wil be amplified.
+
 ## Description module
------
-
-The sound module is responsible for playing sounds. The module should be able to play some sort of file like mp3, wav, flac, etc.. The module should be able to convert this data into an analog signal.
-
-## User story
------
-
-* As a robot I want to play a selected sound to communicate with the outside world.
-
-
-## Input
-## Output
------
-
+The sound module is responsible for playing sounds. The module should be able to play some sort of file like mp3 or somthing as simple as to output a frequency. 
 
 ## Why is this module relevant?
------
-
 During a rescue operation it is important to be able to communicate with humans.
+We want to give it's surrounding awarness whithout the need of reading in an emergancy situation
 
+# Main question
+> What is the best way to communicate with surrounding humans to inform them with as minimal hardware and expenses as possible.
 
+## Theoretical Framework:
+Scope research: R2D2 2019 swarm robotics
+Humans: Anyone with or without knowledge of the project.
+Minimal hardware: As less hardware without compromising the functionality of the desired product.
 
+## Sub questions
+* How loud should the device be?
+* What sound output is desired?
+* What hardware can be used
 
-## Research
+## User storys
 -----
-**Broad initial research** <br>
-By Youri M
+* As a Developer I want to know what the robot is doing and if it needs somthing (Battery low).
+* As a User I want to be informed on helpful information
 
-The sound input is very output dependent.
-If the ouput is only a high or low pitch with a duration the input will be the pitch and the duration.
+
+# Input and Output and it's commands
+## Input
+The sound input is very output dependent.<br>
+If the ouput is only a high or low pitch with a duration the input will be the pitch and the duration.<br>
 Is the output a song/voice the input should be a file or some kind of data which contains the song data.
+<br><br>
+The input can be 
 
-### Pitch
-Using a piezzo buzzer a bot could be able to play a basic sound based on a pitch and duration. Creating a tone could be done using PWM or any other way to turn set a pin low and high quickly. Using this pitch you can create basic recognizable sound patterns.
+### Audio files and differances
+Using a speaker a bot could be able to play a basic sound based on a pitch and duration. Creating a tone could be done using PWM or any other way to turn set a pin low and high quickly. Using this pitch you can create basic recognizable sound patterns.
 
 You could for example take a look at RTTTL thisis a Ring Tone Text Transfer Language used to create ringtones of old Nokia phones.
 A RTTTL file looks like this: 
@@ -42,9 +96,9 @@ http://merwin.bespin.org/t4a/specs/nokia_rtttl.txt
 This file format is very small and easy to use. I would recommend using this over a different audio format, because this cost way less memory than other options.
 
 http://www.nomad.ee/micros/rtttl.shtml <br>
-Many implemtation can be found to ouput these RTTTL files.
 
-### Audio file
+The reaserches for the different formats like: `ACC, MP3, FLAC`  is put here in the details since the hardware menioned earlyer can only support MP3.
+<details>
 https://www.arduino.cc/en/Tutorial/SimpleAudioPlayer
 
 ### Compressed
@@ -56,8 +110,6 @@ A lossy compressed MP3 audio file consumes 4-5MB of space while a lossless compr
 https://www.lifewire.com/what-makes-an-audio-format-lossy-2438561 
 An well known example of a lossy compressed audio file is MP3. The file format MP3 is one of the most popular/used lossy audio formats on the world. 
 
----
-
 ***Lossless*** <br>
 Lossless compression means the compressed file is able to return to it’s original state using decompression. Different file types have different compression ratios, this is the difference in size between the original file and the compressed file.
 
@@ -68,13 +120,13 @@ https://www.tomsguide.com/us/what-are-audio-codecs,review-4469.html
 
 ---
 
-### file sizes
-
+### File sizes
 http://fmedia.firmdev.com/audio-formats/
 
-Classic Vivaldi
 
-| Filetype      | Settings 	| Bytes  	| Decoding sec 	| Encoding sec 	|
+Source file: A classic symphony by Vivaldi
+
+| Filetype    | Settings 	| Bytes  	| Decoding sec 	| Encoding sec 	|
 | :---:         |:---:          | :---:         | :---:         | :---:         | 
 | WAVE      	| Audio CD 	| 56024684 	| 0	        | 0		|
 | FLAC      	| q6      	| 29916278 	| 0.41		| 1.2		|
@@ -85,6 +137,29 @@ Classic Vivaldi
 | Opus 		| br=192      	| 7672907 	| 1.61		| 6.16		|
 | MPEG-1 	| V2      	| 7394749 	| 0.57		| 5.75		|
 | AAC LC 	| br=224      	| 8952339 	| 1.62		| 7.85		|
+
+</details>
+
+## Output
+
+The sound we produce is to inform the surrounding humans. But what do we want to inform them of? When you get out of your car and you hear a simple beeping, we know that the lights are still on. We get information from our surroundings that isn’t always spoken text. If someone is starting to drive, that someone will not know what the beeping means. That someone will understand that something is wrong and that the car is trying to tell something. If you get a notification on your phone, you check your phone and see what is going on. We can tell the difference between a call and a message. In general we use the screen to get our information. There are usecases where a voice is not   We want our product to be clear as can desired. Maybe some of the swarm robots have a different function and fine with just a battery low beep. 
+
+|                   | Beeps | Tones | Sound |
+|-------------------|-------|-------|-------|
+| Warn              | X     | X     | X     |
+| Inform know users |       | X     | X     |
+| Inform everyone   |       |       | X     |
+
+
+## Summery of Input and Output
+* A Frequency for a sertain time
+  * `unsigned int: Frequncy in HZ, unsigned int: time in ms`
+  * `string: RTTTL`
+* An input for an external driver 
+
+## Research
+-----
+
 
 
 --- 
@@ -103,46 +178,84 @@ https://trello.com/c/b5lEgvUF/72-brandon-kroes asked us what the input of our mo
 We chose to start prototyping using a mp3 module which we had in stock because the product owner wanted to see quick results as fast as possible to keep the costs low. 
 
 <br><br><br>
-<br><br><br>
 ### Prototype mp3 player
+Sound research
 By Olivier
 
 
+
 
-#### The mp3 player in stock
+The mp3 player in stock
+Dynamics
+Advice
+
+
+
+
+The mp3 player in stock
 The product owner demanded direct results. Because of this we used a mp3 player we had in stock. 
 
 This particular module has no pin support for arduino. So the board was measured for input. 
 The buttons work by a pulldown, meaning if the voltage from 3.3v drops to 0. The button is pressed. The way to trigger this is by connecting the grounds and connect the button pin to an open collector pin on on the arduino.
 
-#### Dynamics
+Dynamics
 When the board is connected to power and playable file can be found on the USB or SD card, the board will directly start playing. This is not preferred. The rest of the settings have a memory function so here’s a list of dynamics
-* Autostart when powered on
-* Volume is always set to 50% after restart
-* It remembers what track it was playing last and start from the beginning of that track
-* There is no way to tell when a songs over (The reason why there is no song select)
-* Volume 60 makes the loudest noise without any distortion
-* Volume up is triggered by next and back button at the same time
+Autostart when powered on
+Volume is always set to 50% after restart
+It remembers what track it was playing last and start from the beginning of that track
+There is no way to tell when a songs over (The reason why there is no song select)
+Volume 60 makes the loudest noise without any distortion
+Volume up is triggered by next and back button at the same time
 
 These are not the ideal functions for this scope. We don’t want to play a track of battery low instead of is somebody stuck in a fire?
-Advice
-I would advice better hardware. A DFPlayer seems to be the best option since it was designed for spoken messages for information and to be combined with external hardware such as an arduino. 
+
+DFplayer
+
+The DFPlayer Mini MP3 Player For Arduino is a small and low price MP3 module with an simplified output directly to the speaker. The module can be used as a stand alone module with attached battery, speaker and push buttons or used in combination with any other with RX/TX capabilities (Source: www.dfrobot.com).
+
+
+
+This board has an extended interface over the other board we had in stock but loses the amplifier. With this module sound can be controlled and be use to send the right message at the right time. 
+
+The development will be based of an arduino library made by the manufacturer (Source: DFrobot github).This will have to be changed to the library to work with hwlib but there’s no need for a research in what the device can do and how to interact with it. (full chipset documentation)
+
+Arduino DUE
+Buzzer
+The arduino can be used to power a buzzer. This is not much harder than to set the output of a pin to high. This can only beep on one frequency but is the most simple and cost effect way to warn its surroundings.
+Inteval on / off
+We could also use a speaker (with amplifier) to set 
+PWM Chip
+The arduino DUE as a Pulse-width modulation chip that can handle 8 channels. Meaning that the board is not using any processing power during the use of the chip as long as there isn’t more than 8 different frequencies used. To make it a bit more complicated is that the pins on the board that are marked PWM are not PWM at all.  
+
+The following pins can be used where the H is standard high and L low. The number behind H or L is the channel number. The rest indicates the pin how it’s marked on the board (Source: Old code of Stein Bout & Olivier):
+
+
+### Supported pinout
+<details>
+
+| Channel | Ports                                               |
+|---------|-----------------------------------------------------|
+| PWM_CH0 | H0_RX0, H0_SDA, H0_D35, L0_LEDTX, L0_DAC1, L0_D34   |
+| PWM_CH1 | H1_D42, H1_SCL, H1_D37, L1_RX2, L1_A8, L1_D36       |
+| PWM_CH2 | H2_TX2, H2_D53, H2_D39, L2_D43, L2_A9, L2_D38       |
+| PWM_CH3 | H3_TX0, H3_DAC0, H3_D41, L3_CANTX0, L3_PB19, L3_D40 |
+| PWM_CH4 | H4_PC20 (No Physical pinout), L4_D9                 |
+| PWM_CH5 | H5_D44, L5_D8                                       |
+| PWM_CH6 | H6_D45, L6_D7                                       |
+| PWM_CH7 | L7_D6                                               |
+
+</details>
+
+
+
+# Advice
+I would advice better hardware for a part of the devices that have to actively interact with surroundings to help. A DFPlayer seems to be the best option since it was designed for spoken messages for information and to be combined with external hardware such as an arduino. 
 
 https://nl.aliexpress.com/item/LEORY-DFPlayer-Mini-MP3-Speler-Module-voor-Arduino-24-bit-DAC-Output-Voice-Module-Ondersteuning-MP3/32849088916.html?albbt=Google_7_shopping&isdl=y&slnk=&albslr=226267550&src=google&acnt=494-037-6276&aff_platform=google&crea=nl32849088916&netw=u&plac=&albcp=1706100219&mtctp=&aff_short_key=UneMJZVf&gclid=CjwKCAiA_P3jBRAqEiwAZyWWaMl7cMt-1bQvWsR3hhOt3h3fiTQzWkYU8iNePNwRfwBRENVCC0M0mhoCJ6kQAvD_BwE&albag=73428776544&albch=shopping&albagn=888888&trgt=296904914040&device=c&gclsrc=aw.ds
 
 But since this might come in late for this project. I suggest to buy from a dutch store for a bit more like here: https://www.hobbyelectronica.nl/product/mini-mp3-player-module/
 
-The module will probably be very quiet. An extra amplifier might be needed.
 
-## Definition of Ready
------
-* It is clear what the input should be to communicate with this module using the communication layer.
-* It is clear what the output should be.
-* It is clear what hardware we are going to use and what we want to use.
+For the rest of the devices that do not require actively helping humans. A tone would be advised from the output of the arduino pwm chip.
 
-
-## Definition of Done
------
-Robots are able to play a specific sound using the communication layer.
-
-## Attachments
+The module will in both scenarios be very quiet. An extra amplifier is probably needed.
