@@ -26,9 +26,8 @@
 
 # Reponsible Persons
 
->Youri M, Olivier: created docment v1.0 <br>
-Huib Aldewereld: feedback v1.0 <br>
-Olivier: Reorganized document v1.1
+>Youri M, Olivier
+Huib Aldewereld (Provided vital input for the document)
 
 ## Management summary
 To answer the main question:
