@@ -8,6 +8,17 @@ This module create a map using incoming data. This map is stored and is easily r
 
 As a user, I want to be aware of my surroundings so I know where to go.
 
+## Responsible Persons
+
+> Youri M
+Jalu
+Mark
+Olivier
+Gregory
+Bart
+
+Huib Aldewereld (Provided vital input for the document)
+
 ## Input
 -----
 
