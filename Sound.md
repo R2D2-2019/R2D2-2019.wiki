@@ -81,7 +81,11 @@ Minimal hardware: As less hardware without compromising the functionality of the
 * As a User I want to be informed on helpful information
 
 # 3. How loud should the device be
+Sound is measured using decibels. This is a logaritmic scale, this means the measurement is based on orders of magnitute instead of a linear scale.
+If the amount of decibels is twice as much as some other amount then this doesn't mean the sound or strenght is twice as loud.
 
+Depending on the situation the module should be able to output the right loudness. In a noisy situation the output of this module should overrule the other sounds.
+In a silent situation the volume should not be as loud as in the noisy situation. So there should be a range where this module should be able to ouput.
 
 The dB scale
 <details>
@@ -98,17 +102,21 @@ The dB scale
 | 60  | 1000000         | Normal conversation   | Quiet           |
 | 50  | 100000          | Quiet office          | Quiet           |
 | 40  | 10000           | Whisper               | Faint           |
-</details>
-
 
 https://boomspeaker.com/noise-level-chart-db-level-chart/
+</details>
+
+As we can see in the table above the sound pressure level of a normal conversation is 60 dB. This is the minimum we want to achieve.
+We should be able to output noise as loud as a normal conversation so we can for example have a computer talk to a human.
+A jet engine recorded with a distance of 1 yard produces a sound pressure level of 130 dB. We don't expect our module to produce sound as loud as this.
+Sounds as loud as this should be produced by some kind of other module.
 
 # 4. What sound output is desired
 ### Pitch
 Like I've told before a simple pitch could be achieved by a speaker. You can also think of a air raid as a sufficient audio output. The advantage of a air raid is the amount of decibels it's able to create.
 
 ### Voice
-When you want to output a simple voice you need to store it  files.
+When you want to output a simple voice you need to store it files.
 
 # 5. What hardware can be used
 The product owner demanded direct results. Because of this we used a mp3 player we had in stock. before any real research was done,
@@ -176,7 +184,7 @@ But since this might come in late for this project. I suggest to buy from a dutc
 
 # 6. Input and Output and it's commands
 ## Input
-The sound input is very output dependent.<br>
+The sound input is output dependent.<br>
 If the output is only a high or low pitch with a duration the input will be the pitch and the duration.<br>
 Is the output a song/voice the input should be a file or some kind of data which contains the song data.
 <br><br>
@@ -191,7 +199,6 @@ A RTTTL file looks like this:
 http://merwin.bespin.org/t4a/specs/nokia_rtttl.txt 
 
 This file format is very small and easy to use. I would recommend using this over a different audio format, because this cost way less memory than other options.
-
 http://www.nomad.ee/micros/rtttl.shtml <br>
 
 The researches for the different formats like: `ACC, MP3, FLAC`  is put here in the details since the hardware mentioned earlier can only support MP3.
@@ -201,19 +208,17 @@ https://www.arduino.cc/en/Tutorial/SimpleAudioPlayer
 ### Compressed
 ---
 ***Lossy*** <br>
-Lossy compression mean the compressed file is **NOT** able to return to it's original state. Some data will be lost in the compression. That's why lossy compressed audio files contain lower quality audio. For example the AAC file format uses a algorithm that detects frequencies that a human shouldn't be able to hear and removes these. 
+Lossy compression mean the compressed file is **NOT** able to return to it's original state. Some data will be lost in the compression. That's why lossy compressed audio files contain lower quality audio. For example the AAC file format uses a algorithm that detects frequencies that a human shouldn't be able to hear and removes these.
 Because these files contain less data the sizes will be smaller. This could be an advantage when you don't have much room but still want to be able to play a song or voice.
 A lossy compressed MP3 audio file consumes 4-5MB of space while a lossless compressed WAV takes 30MB. This is close to 6 times larger.
 https://www.lifewire.com/what-makes-an-audio-format-lossy-2438561 
 An well known example of a lossy compressed audio file is MP3. The file format MP3 is one of the most popular/used lossy audio formats on the world. 
 
 ***Lossless*** <br>
-Lossless compression means the compressed file is able to return to it’s original state using decompression. Different file types have different compression ratios, this is the difference in size between the original file and the compressed file.
+Lossless compression means the compressed file is able to return to it is original state using decompression. Different file types have different compression ratios, this is the difference in size between the original file and the compressed file.
 
-Figure 1 http://fmedia.firmdev.com/audio-formats/ <br>
 As you can see in the figure 1 the compression ratio of a WAVE is 100.0%, this means the file is uncompressed. 
-FLAC is a open-source lossless audio codec. That’s why it’s great for software developers. The downside of FLAC is that the files are very big compared to lossy compressed audio files such as mp3. 
-https://www.tomsguide.com/us/what-are-audio-codecs,review-4469.html
+FLAC is a open-source lossless audio codec. That’s why it’s great for software developers. The downside of FLAC is that the files are very big compared to lossy compressed audio files such as mp3.
 
 ---
 
@@ -235,7 +240,7 @@ Classic Vivaldi <br>
 
 ## Output
 
-The sound we produce is to inform the surrounding humans. But what do we want to inform them of? When you get out of your car and you hear a simple beeping, we know that the lights are still on. We get information from our surroundings that isn’t always spoken text. If someone is starting to drive, that someone will not know what the beeping means. That someone will understand that something is wrong and that the car is trying to tell something. If you get a notification on your phone, you check your phone and see what is going on. We can tell the difference between a call and a message. In general we use the screen to get our information. There are usecases where a voice is not   We want our product to be clear as can desired. Maybe some of the swarm robots have a different function and fine with just a battery low beep. 
+The sound we produce is to inform the surrounding humans. But what do we want to inform them of? When you get out of your car and you hear a simple beeping, we know that the lights are still on. We get information from our surroundings that isn’t always spoken text. If someone is starting to drive, that someone will not know what the beeping means. That someone will understand that something is wrong and that the car is trying to tell something. If you get a notification on your phone, you check your phone and see what is going on. We can tell the difference between a call and a message. In general we use the screen to get our information. There are use cases where a voice is not   We want our product to be clear as can desired. Maybe some of the swarm robots have a different function and fine with just a battery low beep. 
 
 |                   | Beeps | Tones | Sound |
 |-------------------|-------|-------|-------|
