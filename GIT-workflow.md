@@ -7,6 +7,7 @@ Whenever a new feature is ready, it can be merged in the release branch by the r
 Every feature has its own branch. This branch will be created from the most current release branch. All feature branches follow the same naming guidelines in the form of &quot;feature-(name of feature)&quot;.
 ## Hotfix- and patch-branches
 A patch-branch is made when there is a bug in the release branch it is used to fix said bug. The same goes for the hotfix branch but for the master branch. These branches are made under supervision of the leads of a lead and/or a scrummaster. Patch or hotfix branches are similarly named as feature branches &quot;hotfix-(description)&quot; or &quot;patch-(description)&quot; .
+**Note: ** all spaces are replaced with underscores(_) just like file names for example 'feature-Noise_reduction'.
 ## Merging
 When a feature is ready it is essential that the release branch is merged into the feature branch to avoid merge conflicts in the release branch. After the merging is completed a pull request is made and is pulled when reviewed.
 
