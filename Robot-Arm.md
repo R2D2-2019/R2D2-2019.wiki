@@ -326,3 +326,10 @@ By implementing and using the PWM we can control the joints of the arms and impl
 (Auburn University, n.d.) Auburn University. (n.d.). Breaking the Fire Triangle. Retrieved 17 March 2019, from https://www.auburn.edu/academic/forestry_wildlife/fire/breaking.htm
 <br><br>
 (UPSeis, n.d.) UPSeis. (n.d.). What Are Earthquake Hazards? Retrieved March 20, 2019, from http://www.geo.mtu.edu/UPSeis/hazards.html
+Halherta. (2014, July 16). Drive a Servo Motor with The Raspberry Pi's PWM1 Peripheral in C++ · Hertaville.com. Retrieved from http://www.hertaville.com/rpiservo.html
+Huff, D. (2017, October 19). A C++ Parser for GCODE - Dillon Huff. Retrieved from http://www.dillonbhuff.com/?p=399
+Jameco Electronics. (n.d.). How Do Servo Motors Work? Retrieved from https://www.jameco.com/jameco/workshop/howitworks/how-servo-motors-work.html
+Kidd, E. (2001). XML-RPC for C and C++: Description. Retrieved from http://xmlrpc-c.sourceforge.net/
+Skovsgaard, Z. L. (2018, July 25). Script from host to robot via socket connection. Retrieved from http://www.zacobria.com/universal-robots-knowledge-base-tech-support-forum-hints-tips/knowledge-base/script-from-host-to-robot-via-socket-connection/
+Ufactory. (2017). uArm Swift Pro Developer Guide. Retrieved from http://download.ufactory.cc/docs/en/uArm-Swift-Pro-Develper-Guide-171013.pdf
+Universal Robots. (n.d.). UR3 collaborative table-top robot arm that automates almost anything. Retrieved from https://www.universal-robots.com/products/ur3-robot/
