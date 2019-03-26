@@ -3,13 +3,13 @@ A module that sends what type of button is pressed from the controller or keyboa
 
 ---
 
-##Table of content
-- [User stories](#User-stories)
-- [Input](#Input)
-- [Output](#Output)
-- [Why is this module relevant?](#Why-is-this-module-relevant?)
-- [Research](#Research)
--- [How does a controller work?](#How-does-a-controller-work?)
+## Table of content
+- [User stories](#user-stories)
+- [Input](#input)
+- [Output](#output)
+- [Why is this module relevant?](#why-is-this-module-relevant?)
+- [Research](#research)
+* [How does a controller work?](#how-does-a-controller-work?)
 
 ---
 
