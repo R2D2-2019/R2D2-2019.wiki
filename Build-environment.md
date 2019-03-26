@@ -34,6 +34,9 @@ After installing all the packages clone the [R2D2-Build](https://github.com/R2D2
 At this point everything should be working fine.
 
 ## Working with it:
+**UPDATING build repo**<br>
+It is recommended to update your build repo everyday:
+Do this by running `git pull` and `git submodule update --recursive` if it is the first time you update and don't have the submodules yet you might need to rung `git submodule update --init --recursive`
 
 **Note:** On linux platforms the `bmptk-make` command should be replaced with `make`
 
