@@ -14,7 +14,6 @@ It depends. What a great answer right. No but really, it depends on a lot of fac
 Looking at GPS receivers there are a lot of different types, prices & sizes of modules.
 
 ##Research
-
 You’ll need 4 channels to determine your position, this is including elevation. While there are 24 satellites online , does it make sense to use a ‘66’ channel module? 
 
 You can only search for one satellite per correlator, so the primary reason to increase correlators past twelve is to improve the time to first fix, and the main reason to improve that is for power consumption. While only 4 satellites are needed to get a 3D fix, good receivers use more satellites in its position algorithm to get a more accurate fix. So only a 4 channel receiver is required, but a 12 channel receiver can get more accuracy.
@@ -35,6 +34,7 @@ Let’s say we use the NEO-6M, with 50 correlators. It could take somewhere betw
 -- MORE INFORMATION NEEDED --
 
 ##Sources
+To be added
 
 
 
