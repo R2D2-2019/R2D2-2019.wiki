@@ -4,7 +4,7 @@ A module that sends what type of button is pressed from the controller or keyboa
 ---
 
 ##Table of content
-[User stories] (#User stories)
+[User stories] (#User-stories)
 
 ---
 
