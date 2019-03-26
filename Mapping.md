@@ -15,8 +15,7 @@ Jalu,
 Mark,
 Olivier,
 Gregory,
-Bart
-
+Bart,
 Huib Aldewereld (Provided vital input for the document)
 
 ## Input
