@@ -24,7 +24,11 @@
   Huib Aldewereld
 </p>
 
+# Reponsible Persons
 
+>Youri M, Olivier: created docment v1.0 <br>
+Huib Aldewereld: feedback v1.0 <br>
+Olivier: Reorganized document v1.1
 
 ## Management summary
 To answer the main question:
