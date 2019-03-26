@@ -12,8 +12,10 @@ GPS is the oldest GNSS out there so it will probably be the best.
 
 ## Research
 Because there are multiple GNS-systems it is important to select the system best suited for the project. This will be summarised in a table but other uses will be summarised below. 
+
+
 |  **Technology**  | **Accuracy** |  **Status** | **Total satellites** | **Type** | **Coverage**| 
-|--|--|--|--|--|--|--|
+| --- | --- | --- | --- | --- | --- | --- |
 | GPS[^3],[^4] | 500 - 30 cm | Operational | 33, (31 in orbit as of 25/02/2019) | Military,Civilian | Global |
 | BeiDou[^5],[^6] | 100cm (public), 1cm (paid) | Operational | 22 operational as of 25/02/2019 | Civilian, Commercial | Global |
 | Galileo[^1],[^2] | 280 - 738 cm | Operational | 26, (24 operational as of 25/02/2019) | Military, Civilian | Global |
