@@ -6,6 +6,8 @@
 | 1 |Description  |
 | 2 |Interface description  |
 | 3 |Research  |
+|    |
+[What kind of modules does the robot need per danger?](https://github.com/R2D2-2019/R2D2-2019/wiki/What-kind-of-modules-does-the-robot-need-per-danger?) |
 | 4 |UML Diagrams  |
 
 ## 1. Description
