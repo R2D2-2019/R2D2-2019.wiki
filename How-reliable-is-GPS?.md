@@ -5,7 +5,7 @@
 Reliable is an abstract word, however as discussed with the CEO, "The most accurate you can get, is accurate enough". Without researching multiple GPS receivers, we cannot say what is best.
 
 ## Context
-As an engineer I want to know which how reliable GPS is based on up time and precision. 
+As an engineer I want to know how reliable GPS is based on up time and precision. 
 
 ## Hypothesis
 GPS is the oldest GNSS out there so it will probably be reliable enough for use in a rescue robot. 
