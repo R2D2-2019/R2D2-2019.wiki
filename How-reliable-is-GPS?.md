@@ -30,6 +30,9 @@ Let’s say we use the NEO-6M, with 50 correlators. It could take somewhere betw
 
 -- MORE INFORMATION NEEDED --
 
+## Conclusion
+Conclusion can only be taken after a few of the receivers have been tested, from now on using the NEO-6M, the conclusion would be that the it's pretty reliable at low cost. It has been tested inside of buildings and it's accurate to around 10 meters. Since it's inside of a building this is pretty good. Using this method outside of the building we are going to be getting more accurate readings.
+
 ## Sources
 To be added
 
