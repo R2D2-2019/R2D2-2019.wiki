@@ -1,5 +1,6 @@
 ## Description module
 Interface to drive to different types of end effectors.
+The Uarm swift pro is the default robot arm picked by the ceo on 27/3
 
 -----
 ## User story
