@@ -126,7 +126,7 @@ The sound we produce is to inform the surrounding humans. But what do we want to
 |                   | Beeps | Tones | Sound / Voice |
 |-------------------|-------|-------|-------|
 | Warn              | X     | X     | X     |
-| Inform know users |       | X     | X     |
+| Inform known users |       | X     | X     |
 | Inform everyone   |       |       | X     |
 
 For this reason the use of a voice can be useful for occasions such as instructions how to get out of a building. 
