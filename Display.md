@@ -20,6 +20,8 @@ The product owner wanted us to look up different screens. These screens have to 
 * small
 * generally applicable
 
+Based on those criteria we set out to build a list of the displays that are currently available in the lab-shop and displays we could potentially order. We have tried to include as many displays as possible that fit the general criteria without including duplicates. This list is also not exhaustive.
+
 <details><summary>Display's</summary>
 
 ### Currently available displays:
@@ -79,12 +81,16 @@ ___
 
 At this moment it looks like "one size fits all" is the most convenient solution. A relative small color display should be enough for all the applications that have to be made on the robot.
 
+The product owner has instructed us to implement a few displays to be able to make a better decision based on lab tests that we can only execute with an implementation. 
+For now the PO has chose to have us implement two OLED displays.
 
 ___
 
 ## Are there displays that have an advantage over the other displays?
 
 Except the size of some displays, resolution and the hardware interface, makes it little sense to buy new screens at the moment.
+
+The main difference would be display technology, OLED versus LCD. The advantages will be made clear once we conclude our testing fase.
 
 ___
 
