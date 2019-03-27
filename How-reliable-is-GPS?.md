@@ -37,6 +37,8 @@ We asked the CEO what 'Reliable' is, and the answer to the question was:
 
 > The most accurate you can do, is accurate enough.
 
+-- Up time will be tested in future research
+
 ## Sources
 To be added
 
