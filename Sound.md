@@ -107,9 +107,11 @@ https://boomspeaker.com/noise-level-chart-db-level-chart/
 </details>
 
 As we can see in the table above the sound pressure level of a normal conversation is 60 dB. This is the minimum we want to achieve.
-We should be able to output noise as loud as a normal conversation so we can for example have a computer talk to a human.
-A jet engine recorded with a distance of 1 yard produces a sound pressure level of 130 dB. We don't expect our module to produce sound as loud as this.
-Sounds as loud as this should be produced by some kind of other module.
+We should be able to output noise as loud as a normal conversation so we can for example have a computer talk to a human. During the rescue oprations the sound should be more than 15 bD over the background noise. 
+[Source] (https://myllu.llu.edu/newsoftheweek/story/?id=13032) the sound level of a louder situation will be around 75 dB. 
+
+## Advice
+We advice 60 dB ( normal conversation ) for regular use and 90 dB ( piano ) for emergencies. 
 
 # 4. What sound output is desired
 
