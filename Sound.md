@@ -1,6 +1,3 @@
-# THIS WIKI IS CURRENTLY WORKED ON
-
-
 <p align="center">
   <img src="http://www.hu.nl/static/images/share.png" width="30%" height="30%">
 </p>
@@ -31,7 +28,7 @@ Huib Aldewereld (Provided vital input for the document)
 
 ## Management summary
 To answer the main question:
-> What is the best way to communicate with surrounding humans to inform them with as minimal hardware and expenses as possible.
+> What is the best way to communicate with surrounding humans to inform them with as minimal hardware and expenses as possible. The problem we are trying to tackle is the need for information when a screen cannot be seen. We advise the use of tones for normal use made by the PWM chip on the arduino due and voice by the DFPlayer when clear information is needed. Not all robots of the swarm need the extended hardware to accomplish the voice sound that will be given by an Mp3 file on a microSD. The extra cost of sound will be around two euro per device. The sound should be 60 dB in normal use and 90 in emergency cases.
 
 TODO: 
     Het probleem: wat is de aanleiding en waarom wordt het advies uitgebracht?
@@ -108,7 +105,7 @@ https://boomspeaker.com/noise-level-chart-db-level-chart/
 
 As we can see in the table above the sound pressure level of a normal conversation is 60 dB. This is the minimum we want to achieve.
 We should be able to output noise as loud as a normal conversation so we can for example have a computer talk to a human. During the rescue oprations the sound should be more than 15 bD over the background noise. 
-[Source] (https://myllu.llu.edu/newsoftheweek/story/?id=13032) the sound level of a louder situation will be around 75 dB. 
+[Source](https://myllu.llu.edu/newsoftheweek/story/?id=13032) the sound level of a louder situation will be around 75 dB. 
 
 ## Advice
 We advice 60 dB ( normal conversation ) for regular use and 90 dB ( piano ) for emergencies. 
@@ -135,7 +132,7 @@ The sound we produce is to inform the surrounding humans. But what do we want to
 For this reason the use of a voice can be useful for occasions such as instructions how to get out of a building. 
 
 ## Advice
-We recommend the use tones between 800 and 7000Hz and a voice in case a clear instruction is needed. We recommend using a female voice since the hearing is better with a slightly higher pitch. This will be the mos
+We recommend the use tones between 800 and 7000Hz and a voice in case a clear instruction is needed. We recommend using a female voice since the hearing is better with a slightly higher pitch. 
 
 # 5. What hardware can be used
 The product owner demanded direct results. Because of this we used a mp3 player we had in stock. before any real research was done,
