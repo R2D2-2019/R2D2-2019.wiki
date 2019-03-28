@@ -174,13 +174,13 @@ So, it is theoretically possible in real-time if all bots start from the same lo
 #### Do we compute on the bot, server or both?
 
 ##### Server
-Fast (+)
-Possible to use multiple bots (+)
-The output from the bot needs to be transferred first (-)
+-Fast (+)
+- Possible to use multiple bots (+)
+- The output from the bot needs to be transferred first (-)
 ##### Bot
-The data can be used directly (+)
-Slow (-)
-Only one bot at a time (-)
+- The data can be used directly (+)
+- Slow (-)
+- Only one bot at a time (-)
 
 Viewing the points above, computing at the server has more benefits than computing on the bot. Beside that, the map will be used by the Navigation Module which also runs on the server side. So, we will run this module on the server.
 
