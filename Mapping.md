@@ -155,8 +155,8 @@ We will be using a computer/laptop as the server. Therefore, the faster the comp
 
 Arduino Due uses an ATmega328P, the specifications are as follow: 
 
-| Flash Memory | 32 KB (ATmega328P) of which 0.5 KB used by bootloader |
 | --- | --- |
+| Flash Memory | 32 KB (ATmega328P) of which 0.5 KB used by bootloader |
 | SRAM | 2 KB (ATmega328P) |
 | EEPROM | 1 KB (ATmega328P) | 
 | ClockSpeed | 16MHz | 
