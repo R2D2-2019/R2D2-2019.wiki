@@ -46,7 +46,7 @@ Put the Management summary for the research here.
 
 ## 4. UML diagrams
 
-Deze tutorial komt direct van [StackEdit](https://stackedit.io/app)
+this tutorial is directly copied from [StackEdit](https://stackedit.io/app)
 You can render UML diagrams using [Mermaid](https://mermaidjs.github.io/). For example, this will produce a sequence diagram:
 
 ```mermaid
