@@ -153,7 +153,6 @@ We will be using a computer/laptop as the server. Therefore, the faster the comp
 
 #### How much compute power does the bot has?
 
-table template
 | - | Kalman | EM | Occupancy grids |
 | --- | --- | --- | --- |
 | **representation** | Landmark location | obstacles mark| Occupancy grids |
@@ -163,19 +162,22 @@ table template
 
 #### If we use sever, is it possible to get more input sources for one map in real-time?
 
-Yes, it is possible to use more input sources (multiply inputs). However, it is not possible to generate the map in real time, except if all moving platforms start form the same position. The reason for this is because moving platforms don’t know their starting location and orientation. Moving platforms use a technique called Odometry. 
-“Odometry is the use of data from moving sensors to estimate change in position over time. Odometry is used by some robots, whether they be legged or wheeled, to estimate (not determine) their position relative to a starting location. This method is sensitive to errors due to the integration of velocity measurements over time to give position estimates. Rapid and accurate data collection, equipment calibration, and processing are required in most cases for odometry to be used effectively.” 
+Yes, it is possible to use more input sources (multiply inputs). However, it is not possible to generate the map in real time, except if all moving platforms start form the same position. The reason for this is because moving platforms don’t know their starting location and orientation. Moving platforms use a technique called Odometry.
+
+“Odometry is the use of data from moving sensors to estimate change in position over time. Odometry is used by some robots, whether they be legged or wheeled, to estimate (not determine) their position relative to a starting location. This method is sensitive to errors due to the integration of velocity measurements over time to give position estimates. Rapid and accurate data collection, equipment calibration, and processing are required in most cases for odometry to be used effectively.”
+
 Therefor if multiple moving platforms move from the same location/position it is possible to make the map in Realtime.
 But sometimes is this option not fast enough or not efficient enough. Another method of doing it is with multiple pairs of moving platforms. In this method it is not possible to generate the map in real-time. Multiple moving platforms starting from different locations are estimated to bump into each other later, when this happens, they can calculate each other relative positions (assuming the moving platforms can recognize each other). Then the data the multiple moving platforms can be fused to generate one map. 
+
 So, it is theoretically possible in real-time if all bots start from the same location.
 
 #### Do we compute on the bot, server or both?
 
-#####Server
+##### Server
 Fast (+)
 Possible to use multiple bots (+)
 The output from the bot needs to be transferred first (-)
-#####Bot
+##### Bot
 The data can be used directly (+)
 Slow (-)
 Only one bot at a time (-)
