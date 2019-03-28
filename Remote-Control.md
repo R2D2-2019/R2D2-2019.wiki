@@ -1,5 +1,5 @@
 # Description module
-A module that sends what type of button is pressed from the controller or keyboard. It then convert it to the agreed format to the central module
+A module that reads what type of button is pressed from a PS2 controller and which direction the analog sticks are pushed. The module also read from a "Trust Formula race master" wheel which direction its pulled, which of its pedals is pressed and from a PC keyboard.
 
 ---
 
@@ -11,7 +11,14 @@ A module that sends what type of button is pressed from the controller or keyboa
 - [Research](#research)
     + [How does a controller work?](#how-does-a-controller-work)
     + [Why do we need to make an own controller?](#why-do-we-need-to-make-an-own-controller)
+    + [What does a PS2 controller send?](#what-does-a-ps2-controller-send)
 - [Sources](#sources)
+
+---
+
+## Responsible Persons
+> Tony(Researcher)
+> Marty(Researcher)
 
 ---
 
@@ -23,6 +30,8 @@ As an operator I want to control different robots with the same controller.
 As an operator I want no noise in sending data to the robot.
 
 As an operator I want an easy to use controls for the robot.
+
+As an operator I want to use different kinds of controllers.
 
 ---
 
@@ -50,15 +59,16 @@ pc. More research and time are required for designing, creating and testing a cu
 controller. With an existing controller you only need to research what the format of the output is and
 decode the data on the pc. While you can make a controller with cheap components, you can buy
 USB-controllers at web shops for a low prize.
+### What does a PS2 controller send?
 
 
 
 ---
 ## Sources
-Lu, W. (2003). Evolution of Video Game Controllers. Retrieved March 8, 2019, from https://web.stanford.edu/group/htgg/cgi-bin/drupal/sites/default/files2/wlu_2003_1.pdf [1]
+[1] Lu, W. (2003). Evolution of Video Game Controllers. Retrieved March 8, 2019, from https://web.stanford.edu/group/htgg/cgi-bin/drupal/sites/default/files2/wlu_2003_1.pdf
 
-Tyson, J. (2018, 28 June). How PlayStation 2 Works. Retrieved March 4, 2019, from https://electronics.howstuffworks.com/ps2.htm [2]
+[2] Tyson, J. (2018, 28 June). How PlayStation 2 Works. Retrieved March 4, 2019, from https://electronics.howstuffworks.com/ps2.htm
 
-Anarion. (2010, 7 January). Introduction To Using LibUSB-1.0 - C++ Tutorials | Dream.In.Code. Retrieved March 9, 2019, from https://www.dreamincode.net/forums/topic/148707-introduction-to-using-libusb-10/ [3]
+[3] Anarion. (2010, 7 January). Introduction To Using LibUSB-1.0 - C++ Tutorials | Dream.In.Code. Retrieved March 9, 2019, from https://www.dreamincode.net/forums/topic/148707-introduction-to-using-libusb-10/
 
-Ada L0ve Lace & Djack. (2014, 9 februari). DS4-USB - PS4 Developer wiki. Retrieved March 10, 2019, from https://www.psdevwiki.com/ps4/DS4-USB [4]
+[4] Ada L0ve Lace & Djack. (2014, 9 februari). DS4-USB - PS4 Developer wiki. Retrieved March 10, 2019, from https://www.psdevwiki.com/ps4/DS4-USB
