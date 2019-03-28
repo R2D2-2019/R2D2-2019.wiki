@@ -12,6 +12,7 @@ A module that reads what type of button is pressed from a PS2 controller and whi
     + [How does a controller work?](#how-does-a-controller-work)
     + [Why do we need to make an own controller?](#why-do-we-need-to-make-an-own-controller)
     + [What does a PS2 controller send?](#what-does-a-ps2-controller-send)
+    + [What does a Trust Formula game master wheel and pedals send?](#what-does-a-trust-formula-game-master-wheel-and-pedals-send)
 - [Sources](#sources)
 
 ---
@@ -61,6 +62,10 @@ controller. With an existing controller you only need to research what the forma
 decode the data on the pc. While you can make a controller with cheap components, you can buy
 USB-controllers at web shops for a low prize.
 ### What does a PS2 controller send?
+
+### What does a Trust Formula game master wheel and pedals send?
+
+
 
 
 
