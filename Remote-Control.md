@@ -9,7 +9,7 @@ A module that reads what type of button is pressed from a PS2 controller and whi
 - [Output](#output)
 - [Why is this module relevant?](#why-is-this-module-relevant)
 - [Research](#research)
-    + [How does a controller work?](#how-does-a-controller-work)
+    + [How does a PS2 controller work?](#how-does-a-ps2-controller-work)
     + [Why do we need to make an own controller?](#why-do-we-need-to-make-an-own-controller)
     + [What does a PS2 controller send?](#what-does-a-ps2-controller-send)
     + [What does a Trust Formula game master wheel and pedals send?](#what-does-a-trust-formula-game-master-wheel-and-pedals-send)
@@ -18,8 +18,7 @@ A module that reads what type of button is pressed from a PS2 controller and whi
 ---
 
 ## Responsible Persons
-> Tony(Researcher)
-
+> Tony(Researcher) 
 > Marty(Researcher)
 
 ---
@@ -53,7 +52,7 @@ All robots need a type of controller to be given instructions. But we don't want
 
 ---
 ## Research
-### How does a controller work?
+### How does a PS2 controller work?
 For a handheld game controller all buttons have a tiny curved disk that is very conductive. It pushes against a strip which than raises the level of conductivity of the strip. With this technology it has a small sense of pressure-sensitivity. The input of a 2-axis joystick is how much the potentiometer resistance is measured with a 5k ohm as center. [1] 
 ### Why do we need to make a own controller?
 The project owner told us to not make an controller, but to use an existing controller to connect with a
