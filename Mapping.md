@@ -49,6 +49,8 @@ This module is relevant for robots that need to find there way through areas.
 https://trello.com/c/xBOSmvo6/6-what-input-do-we-support4
 * How do we save the map inside this module?
 https://trello.com/c/QS8GwU79/3-how-do-we-save-the-map-inside-this-module7
+* Where will this moduel be deployed?
+https://trello.com/c/Rin0ivx3
 
 ### How do we save the map inside this module?
 
@@ -132,6 +134,57 @@ When creating map you are almost certain to get some noise from incoming data li
 	* Research vector compression 
 	* Map saving multiple robots
 	* In depth noise filter research
+
+### Where will mapping module be deployed?
+
+original .doc file : https://drive.google.com/open?id=16cZD7pOMRSPiOa732exqk1AtgB3gVG_4
+
+#### If we choose server, what will be used as a server?
+
+Looking at the available sources and purpose, a laptop/computer is good enough. It can also easily be carried to any location. 
+
+#### What is the 'bot' used for mapping the location?
+
+Again, looking at the available sources and purpose of this module, the bot will be an Arduino Due. 
+
+#### How much compute power does the server has?
+
+We will be using a computer/laptop as the server. Therefore, the faster the computer is the better. The minimal we would like to recommend is a 2 GHz (gigahertz) processor and 8 GB (Gigabyte) of RAM.
+
+#### How much compute power does the bot has?
+
+table template
+| - | Kalman | EM | Occupancy grids |
+| --- | --- | --- | --- |
+| **representation** | Landmark location | obstacles mark| Occupancy grids |
+| **uncertainty** | Posterior poses and map | Most likely map | Posterior map |
+| **Sensor noise** | Gaussian |	any| any |
+| **Map cycles** | yes| yes | - |
+
+#### If we use sever, is it possible to get more input sources for one map in real-time?
+
+Yes, it is possible to use more input sources (multiply inputs). However, it is not possible to generate the map in real time, except if all moving platforms start form the same position. The reason for this is because moving platforms don’t know their starting location and orientation. Moving platforms use a technique called Odometry. 
+“Odometry is the use of data from moving sensors to estimate change in position over time. Odometry is used by some robots, whether they be legged or wheeled, to estimate (not determine) their position relative to a starting location. This method is sensitive to errors due to the integration of velocity measurements over time to give position estimates. Rapid and accurate data collection, equipment calibration, and processing are required in most cases for odometry to be used effectively.” 
+Therefor if multiple moving platforms move from the same location/position it is possible to make the map in Realtime.
+But sometimes is this option not fast enough or not efficient enough. Another method of doing it is with multiple pairs of moving platforms. In this method it is not possible to generate the map in real-time. Multiple moving platforms starting from different locations are estimated to bump into each other later, when this happens, they can calculate each other relative positions (assuming the moving platforms can recognize each other). Then the data the multiple moving platforms can be fused to generate one map. 
+So, it is theoretically possible in real-time if all bots start from the same location.
+
+#### Do we compute on the bot, server or both?
+
+#####Server
+Fast (+)
+Possible to use multiple bots (+)
+The output from the bot needs to be transferred first (-)
+#####Bot
+The data can be used directly (+)
+Slow (-)
+Only one bot at a time (-)
+
+Viewing the points above, computing at the server has more benefits than computing on the bot. Beside that, the map will be used by the Navigation Module which also runs on the server side. So, we will run this module on the server.
+
+#### Do we save the map on the bot?
+
+The bot has the space to save the map on it, but if we save the map on the bot there will be several disadvantages. First, the map will have a certain size limit. Second, we need to send the data to the server anyway for other modules, so if we save it on the bot as well it will be double. Third and last, this is only an option if we only want to use one bot for 1 area, this limits the system to be using multiple bots for 1 area. We also decided that we will be using a server to compute the map. So, we don’t save the map on the bot. 
 
 ### List of possible libraries we could use
 
