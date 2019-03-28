@@ -53,21 +53,22 @@ All robots need a type of controller to be given instructions. But we don't want
 
 ---
 ## Research
-### How does a PS2 controller work?
-For a handheld game controller all buttons have a tiny curved disk that is very conductive. It pushes against a strip which than raises the level of conductivity of the strip. With this technology it has a small sense of pressure-sensitivity. The input of a 2-axis joystick is how much the potentiometer resistance is measured with a 5k ohm as center. [1] 
 ### Why do we need to make a own controller?
 The project owner told us to not make an controller, but to use an existing controller to connect with a
 pc. More research and time are required for designing, creating and testing a custom-made
 controller. With an existing controller you only need to research what the format of the output is and
 decode the data on the pc. While you can make a controller with cheap components, you can buy
 USB-controllers at web shops for a low prize.
+### How does a PS2 controller work?
+For a handheld game controller all buttons have a tiny curved disk that is very conductive. It pushes against a strip which than raises the level of conductivity of the strip. With this technology it has a small sense of pressure-sensitivity. The input of a 2-axis joystick is how much the potentiometer resistance is measured with a 5k ohm as center. [1] 
 ### What does a PS2 controller send?
-
+# TO DO
+### How do we connect a PS2 controller to a robot?
+We create a vector that contains a byte with the data of a button or the X- and Y value of the joysticks
 ### What does a Trust Formula game master wheel and pedals send?
-
-
-
-
+# TO DO
+### How do we make the data packages the same?
+We are busy with a 
 
 ---
 ## Sources
