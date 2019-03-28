@@ -100,6 +100,17 @@ Hot-swappable batteries can be very useful to charge the robots almost instantly
 -----
 ## Research
 
+Power -  sprint 2
+
+To select a fitting battery for our rescue robot we need a defined task for the robot, a defined operating time of the robot and all hardware components need to be defined. For now the recommendation is to use available batteries (DC 12680) at the Hogeschool Utrecht until there is more information of which electric consuming hardware components will be used in R2D2. 
+
+Optionally if new batteries have to be bought now, [HERE](https://docs.google.com/spreadsheets/d/1C5KRy-nTvRm5PLsXKd8GRW_ovjF6523nHGNDsYlBA14/edit#gid=1671342516)is the is the rough estimate, and [HERE](https://docs.google.com/spreadsheets/d/1thzdI7DtK0CHfUXiRLVtD4TX2bXXSNWSonEpCrDGStk/edit#gid=0)is the battery comparison.
+
+Recommendations:
+- List of specific hardware used in R2D2
+- Create a backlog item for research of voltage regulator circuit
+- a big power user are the accumulators, there is yet no research of it
+
 
 ### Sources
 
