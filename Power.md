@@ -114,16 +114,6 @@ Recommendations:
 
 ### Sources
 
-Jingliang Zhang, Jay Lee,
-A review on prognostics and health monitoring of Li-ion battery,
-Journal of Power Sources,
-Volume 196, Issue 15,
-2011,
-Pages 6007-6014,
-ISSN 0378-7753,
-https://doi.org/10.1016/j.jpowsour.2011.03.101.
-(http://www.sciencedirect.com/science/article/pii/S0378775311007865)
-
 -----
 
 ## Definition of Ready
