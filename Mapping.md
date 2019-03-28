@@ -153,12 +153,12 @@ We will be using a computer/laptop as the server. Therefore, the faster the comp
 
 #### How much compute power does the bot has?
 
-| - | Kalman | EM | Occupancy grids |
-| --- | --- | --- | --- |
-| **representation** | Landmark location | obstacles mark| Occupancy grids |
-| **uncertainty** | Posterior poses and map | Most likely map | Posterior map |
-| **Sensor noise** | Gaussian |	any| any |
-| **Map cycles** | yes| yes | - |
+Arduino Due uses an ATmega328P, the specifications are as follow: 
+
+| Flash Memory | 32 KB (ATmega328P) of which 0.5 KB used by bootloader |
+| SRAM | 2 KB (ATmega328P) | 
+| EEPROM | 1 KB (ATmega328P) | 
+| ClockSpeed | 16MHz | 
 
 #### If we use sever, is it possible to get more input sources for one map in real-time?
 
@@ -174,7 +174,7 @@ So, it is theoretically possible in real-time if all bots start from the same lo
 #### Do we compute on the bot, server or both?
 
 ##### Server
--Fast (+)
+- Fast (+)
 - Possible to use multiple bots (+)
 - The output from the bot needs to be transferred first (-)
 ##### Bot
