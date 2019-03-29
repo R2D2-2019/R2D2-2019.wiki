@@ -7,9 +7,9 @@
 | 2 |Interface description  |
 | 3 |Research  |
 | 3.1| [What kind of modules does the robot need per danger?](https://github.com/R2D2-2019/R2D2-2019/wiki/What-kind-of-modules-does-the-robot-need-per-danger%3F) |
-| 3.2| [Which disasters are the most deathly](https://github.com/R2D2-2019/R2D2-2019/wiki/Which-disasters-are-the-most-deathly)|
+| 3.2| [Which disasters are the most deathly?](https://github.com/R2D2-2019/R2D2-2019/wiki/Which-disasters-are-the-most-deathly)|
 | 3.3| [What kind of disasters will be occurring in the future?](https://github.com/R2D2-2019/R2D2-2019/wiki/What-kind-of-disasters-will-be-occurring-in-the-future%3F)|
-|3.4| [Which dangers can occur per disaster](https://github.com/R2D2-2019/R2D2-2019/wiki/Which-dangers-can-occur-per-disaster%3F)
+|3.4| [Which dangers can occur per disaster?](https://github.com/R2D2-2019/R2D2-2019/wiki/Which-dangers-can-occur-per-disaster%3F)
 | 4 |UML Diagrams  |
 
 ## 1. Description
