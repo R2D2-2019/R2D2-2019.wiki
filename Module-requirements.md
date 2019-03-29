@@ -1,6 +1,6 @@
 # Content
 
-- [[MoSCoW analysis]]
+- [MoSCoW analysis](#moscow)
 - [Modules:](#modules)
    - [Camera/Vision](#cameravision)
    - [Communication](#communication)
@@ -29,7 +29,7 @@
 
 ***
 
-# MoSCoW analysis 
+# [MoSCoW analysis](#modules) 
 To be added
 
 ***
