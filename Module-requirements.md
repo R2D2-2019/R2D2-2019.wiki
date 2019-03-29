@@ -2,30 +2,30 @@
 
 - [[MoSCoW analysis]]
 - [Modules:](#modules)
-   - [[Camera/Vision]]
-   - [[Communication]]
-   - [[Display]]
-   - [[End Effectors]]
-   - [[Fire Extinguisher]]
-   - [[Hazard Detection]]
-   - [[Health Monitor]]
-   - [[Load Sensor]]
-   - [[Location Detector]]
-   - [[Mapping]]
-   - [[Microphone]]
-   - [[Moving Platform]]
-   - [[Navigation]]
-   - [[Power]]
-   - [[Remote Control]]
-   - [[Robot-Arm]]
-   - [[Sound]]
-   - [[Sonar]]
-   - [[Swarm Controller]]
-   - [[Swarm Logic]]
-   - [[Swarm Server]]
-   - [[Swarm Simulation]]
-   - [[Swarm UI]]
-   - [[Voice Interaction]]
+   - [Camera/Vision](#cameravision)
+   - [Communication](#communication)
+   - [Display](#display)
+   - [End Effectors](#endeffectors)
+   - [Fire Extinguisher](#fire-extinguisher)
+   - [Hazard Detection](#hazard-detection)
+   - [Health Monitor](#health-monitor)
+   - [Load Sensor](#load-sensor)
+   - [Location Detector](#location-detector)
+   - [Mapping](#mapping)
+   - [Microphone](#microphone)
+   - [Moving Platform](#moving-platform)
+   - [Navigation](#navigation)
+   - [Power](#power)
+   - [Remote Control](#remote-control)
+   - [Robot-Arm](#robotarm)
+   - [Sound](#sound)
+   - [Sonar](#sonar)
+   - [Swarm Controller](#swarm-controller)
+   - [Swarm Logic](#swarm-logic)
+   - [Swarm Server](#swarm-server)
+   - [Swarm Simulation](#swarm-simulation)
+   - [Swarm UI](#swarm-ui)
+   - [Voice Interaction](#voice-interaction)
 
 ***
 
@@ -34,52 +34,52 @@ To be added
 
 ***
 
-# Modules: [](#modules)
-## Camera/Vision
+# [Modules:](#modules)
+### [Camera/Vision](#cameravision)
 
-## Communication
+### [Communication](#communication)
 
-## Display
+### [Display](#display)
 
-## End Effectors
+### [End Effectors](#endeffectors)
 
-## Fire Extinguisher
+### [Fire Extinguisher](#fire-extinguisher)
 
-## Hazard Detection
+### [Hazard Detection](#hazard-detection)
 
-## Health Monitor
+### [Health Monitor](#health-monitor)
 
-## Load Sensor
+### [Load Sensor](#load-sensor)
 
-## Location Detector
+### [Location Detector](#location-detector)
 
-## Mapping
+### [Mapping](#mapping)
 
-## Microphone
+### [Microphone](#microphone)
 
-## Moving Platform
+### [Moving Platform](#moving-platform)
 
-## Navigation
+### [Navigation](#navigation)
 
-## Power
+### [Power](#power)
 
-## Remote Control
+### [Remote Control](#remote-control)
 
-## Robot-Arm
+### [Robot-Arm](#robotarm)
 
-## Sound
+### [Sound](#sound)
 
-## Sonar
+### [Sonar](#sonar)
 
-## Swarm Controller
+### [Swarm Controller](#swarm-controller)
 
-## Swarm Logic
+### [Swarm Logic](#swarm-logic)
 
-## Swarm Server
+### [Swarm Server](#swarm-server)
 
-## Swarm Simulation
+### [Swarm Simulation](#swarm-simulation)
 
-## Swarm UI
+### [Swarm UI](#swarm-ui)
 
-## Voice Interaction
+### [Voice Interaction](#voice-interaction)
 
