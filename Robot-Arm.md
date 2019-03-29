@@ -197,10 +197,10 @@ Currently available in the Computer Science Lab:
 Before we are going to show you a table of all the robot arms that might be a potential candidate for this project, we would like you to show the next graph. Keep in mind that this graph is not 100% accurate, it is just an indication. This information is based on the following source (Yaskawa America, Inc.- Motoman Robotics Div, n.d.) plus the robot arms we found, further in the document.
 
 <p align="center">
-  <img src="https://i.imgur.com/4XjVExp.png" width="70%" height="70%">
+  <img src="https://i.imgur.com/4XjVExp.png" width="100%" height="100%">
 </p>
 
-This graph shows that robotic arms starting from 200 to 400 kg can start to perform really heavy tasks.
+This graph shows that robotic arms starting from 300 to 400 kg can start to perform really heavy tasks.
 
 https://www.robotshop.com/en/dr-robot-jaguar-robotic-arm.html <br>
 https://www.robotshop.com/en/advanced-robotic-manipulator-arm-3.html
