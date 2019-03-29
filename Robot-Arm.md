@@ -30,24 +30,11 @@
 <br><br><br><br>
 
 ## Abstract
-This research paper is about which robot arm has the most favorable strength/lightness ratio, so that it can be applied to Swarm Robotics, with as main question: 
-> ‘‘Which robotic arm has the most favorable strength / lightness ratio, so that it can participate in as many emergency areas as possible in comparison with other robotic arms, while remaining affordable?’’.
+This research paper is about which robotic arm is suitable in Rescue Operations. This research is necessary because a robot arm not only becomes more expensive if it can lift more, but also becomes heavier. The weight of the arm should be taken into account as this research is in the context of Robo Rescue and these robotic vehicles are powered by batteries. Thus draining faster as they become heavier. A small robot arm is recommended as the size of the moving platform is limited. The budget that the University of Applied Sciences Utrecht can use is limited to 5000 euros. 
+<br><br>
+When we keep the weight, budget, lifting capacity and size of the arm in mind, we can draw the following conclusion.
 
-The applied research method is “Triangulation Framework”, which is commonly used in the Information and Communication Technology sector.
-<br>
-According to how much money we have to spend, different robotic arms can be advised. The robotic arm with the most common grounds is ... and costs ...
-
-TODO:
-In dit stukje tekst zal er nog zo kort mogelijk beschreven moeten worden wat de resultaten zijn van het onderzoek en de discussie. Zie: https://explorable.com/writing-an-abstract
-
-## Management summary
-TODO: 
-
-    Het probleem: wat is de aanleiding en waarom wordt het advies uitgebracht?
-    Het advies: welke maatregelen worden voorgesteld om het probleem op te lossen?
-    De argumentatie: waarom worden deze maatregelen voorgesteld?
-    De consequenties: wat zijn de kosten en welke werkzaamheden moeten er verricht worden om de maatregelen door te voeren?
-
+http://libguides.usc.edu/writingguide/abstract
 
 # Table of contents
 1. [Preface](#1-preface)
