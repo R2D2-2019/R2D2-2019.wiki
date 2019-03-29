@@ -1,7 +1,7 @@
 # Content
 
 - [[MoSCoW analysis]]
-- [[Modules:]]
+- [[modules]]
    - [[Camera/Vision]]
    - [[Communication]]
    - [[Display]]
@@ -34,7 +34,7 @@ To be added
 
 ***
 
-[create an anchor](#Modules:)
+[## Modules](#modules)
 ## Camera/Vision
 
 ## Communication
