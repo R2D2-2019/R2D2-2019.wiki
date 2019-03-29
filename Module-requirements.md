@@ -1,7 +1,7 @@
 # Content
 
 - [[MoSCoW analysis]]
-- [[Modules]]
+- [[Modules:]]
    - [[Camera/Vision]]
    - [[Communication]]
    - [[Display]]
