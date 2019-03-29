@@ -13,10 +13,10 @@
 
 |index| subject |
 |--|--|
-| 1 |[Description](#1.-Description)  |
-| 2 |[Interface description](#2.-Interface-description)  |
-| 3 |[Research](#3.-Research)  |
-| 4 |[UML Diagrams](4.-UML-diagrams)  |
+| 1 |[Description](#1-Description)  |
+| 2 |[Interface description](#2-Interface-description)  |
+| 3 |[Research](#3-Research)  |
+| 4 |[UML Diagrams](4-UML-diagrams)  |
 
 ## 1. Description
 The external communication module is responsible for the following communication types:
@@ -52,16 +52,16 @@ The base station support direct remote control of an individual robot. This mean
 TODO: create management summary
 
 ### Table of contents
-1. [Selected available wireless protocols](#1.-Selected-available-wireless-protocols)
-2. [Research question](#2.-Research-question)
-        2.1. [Main question](#2.1.-Main-question)
-        2.2. [Sub questions](#2.2.-Sub-questions)
-3. [Methods](#3.-Methods)
-4. [Researched technologies](#4.-Researched-technologies)
-5. [Theory](#5.-Theory)
-6. [Field](#6.-Field)
-7. [Results](#7.-Results)
-8. [Summary and Conclusion](#8.-Summary-and-Conclusion)
+1. [Selected available wireless protocols](#1-Selected-available-wireless-protocols)
+2. [Research question](#2-Research-question)
+        2.1. [Main question](#2.1-Main-question)
+        2.2. [Sub questions](#2.2-Sub-questions)
+3. [Methods](#3-Methods)
+4. [Researched technologies](#4-Researched-technologies)
+5. [Theory](#5-Theory)
+6. [Field](#6-Field)
+7. [Results](#7-Results)
+8. [Summary and Conclusion](#8-Summary-and-Conclusion)
 
 ### 1. Selected available wireless protocols
 1.  IEEE 802.11 b/g/n (Wifi)
