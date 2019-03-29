@@ -68,7 +68,7 @@ We create a vector that contains a byte with the data of a button or the X- and 
 ### What does a Trust Formula game master wheel and pedals send?
 # TO DO
 ### How do we make the data packages the same?
-We are busy with a 
+# TO DO
 
 ---
 ## Sources
