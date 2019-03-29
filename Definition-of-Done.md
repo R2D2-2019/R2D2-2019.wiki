@@ -3,7 +3,7 @@ A backlog item can only be classified as done if it adheres to the following cri
 - All described functionality is implemented.
 - Passes all made tests that follow the [wiki test guidelines](TESTS).
 - Diagram(s) is/are made/updated if relevant.
-- Code is documented as specified to guidelines on this wiki.
+- Code is documented as specified to [guidelines](style guide) on this wiki.
 - Code has been reviewed internally by the team.
 - Trello card concerning module has been updated on project trello board.
 - Wiki concerning module has been updated.
