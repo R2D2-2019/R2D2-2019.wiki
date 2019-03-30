@@ -65,5 +65,5 @@ Make sure that there is a safe escape route. At a nuclear accident, they need to
 See table below for the overview. In this table per danger (rows), are the necessary modules shown
 ![Figure 1, Modules per danger [1]]( https://cdn.discordapp.com/attachments/555469528843288626/560135701123825674/modules_per_danger.JPG)
 ## Sources
-Link to paper of Vera
+Schoonderwoerd, V. (2019, maart) Which dangers can occur per disaster?. Retrieved 10 March, from https://github.com/R2D2-2019/R2D2-2019/wiki/Which-dangers-can-occur-per-disaster%3F
 
