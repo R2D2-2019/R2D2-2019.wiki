@@ -4,7 +4,7 @@ Vera (Write page about research documentation)
 
 # Management summary
 
-In the table below, there is an overview of all dangers per hazard. For more quality, click [here](https://cdn.discordapp.com/attachments/555469528843288626/561140280435146752/dangers_per_hazard.JPG)
+In the table below, there is an overview of all dangers per disaster. For more quality, click [here](https://cdn.discordapp.com/attachments/555469528843288626/561140280435146752/dangers_per_hazard.JPG)
 ![figure 1, hazard per danger](https://cdn.discordapp.com/attachments/555469528843288626/561140280435146752/dangers_per_hazard.JPG)
 
 # Context
