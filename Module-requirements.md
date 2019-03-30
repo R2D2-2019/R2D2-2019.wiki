@@ -1,3 +1,4 @@
+
 # Content
 
 - [MoSCoW analysis](#moscow)
@@ -46,6 +47,10 @@ To be added
 ### [Fire Extinguisher](#fire-extinguisher)
 
 ### [Hazard Detection](#hazard-detection)
+- The first disaster area the robot should help, is in an area with collapsed buildings. Specifically: these buildings are houses.
+	- Source: [Decisions sprint 3](https://drive.google.com/file/d/1MSAUETDmQUw_0ZeeSNjUNzTeAKGedAh4/view)
+- Extinguishing fire, is \***not**\* a priority
+	- Source: [Decisions sprint 3](https://drive.google.com/file/d/1MSAUETDmQUw_0ZeeSNjUNzTeAKGedAh4/view)
 
 ### [Health Monitor](#health-monitor)
 
