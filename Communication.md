@@ -53,8 +53,8 @@ The base station support direct remote control of an individual robot. This mean
 2.  LoRa
 3.  Enhanced ShockBurst (ESB)
 
-**3.2. Research question**
-**3.2.1. Main question**
+**3.2. Research question**<br>
+**3.2.1. Main question**<br>
 Which of the selected available wireless protocol provides the most bandwidth, smallest amount of packet loss and the least amount of latency when communicating 50 meters or further on an embedded device?
 
 **3.2.2. Sub questions**
@@ -64,11 +64,11 @@ Which of the selected available wireless protocol provides the most bandwidth, s
 
 **3.2.3. Field tests**
 
-1.  IEEE 802.11 b/g/n (Wifi)
+1.  IEEE 802.11 b/g/n (Wifi)<br>
  "**What is the maximum range of the ESP8266 while maintaining no packet loss?**" ([Measurement report](https://drive.google.com/open?id=1VM1M4yqs7OQBlBe_0exeZ8eW2mgkKjXX4OmHkfrJxMo))
 The maximum range of the ESP8266 is around 150 meters. Increasing the range further will result in huge delays, packet loss and even connection loss. This however can be increased with an external antenna, since this ESP8266 module uses an PCB antenna.
 
-2.  Enhanced ShockBurst (ESB)
+2.  Enhanced ShockBurst (ESB)<br>
 **What is the maximum range of the NRF24L01 while maintaining packet losses below 40%? ([Measurement report](https://drive.google.com/open?id=1aTC5qk_C4MwuxpVKJ4HR_R5y227OdYptUusE0p6N-O4))**
 The maximum range of the NRF24L01 is around 80 meters. Increasing the range further will result in huge delays, packet loss and even connection loss.
 
