@@ -1,4 +1,17 @@
-## Description module
+# Power
+
+|index| subject |
+|--|--|
+| 1 |Description  |
+| 2 |User story  |
+| 3 |Input/Output  |
+| 4 | Why is this module relevant? |
+| 5 | Possibilities |
+|6 | Research |
+| 7 | Sources |
+| 8 | Attachments |
+
+## Description
 
 This module is about providing the rescue robots with power.
 
@@ -35,10 +48,10 @@ Wireless charging can be used to charge the robot, this is very useful because t
 
 **Positives:**
 - No cable
-- Easy to implement
+- Easy to implement (can be bought)
 
 **Negatives:**
-- Slow(er) charging
+- Slower charging (compared to regular cable charging) [1]
 
 ### Solar panels
 Solar can be used to charge the robots, this can be useful because it can be used while supporting rescue workers.
@@ -48,7 +61,7 @@ Solar can be used to charge the robots, this can be useful because it can be use
 - Can be used while in use
 
 **Negatives:**
-- Slow(er) charging
+- Slow(er) charging (compared to regular cable charging)
 - Needs sun
 
 ### A robot that is able to charge other robots when they are deployed
@@ -62,7 +75,7 @@ A robot made to charge other robots when in need, this could be automated so the
 **Negatives:**
 - Needs some sort of 'docking' mechanism with other robots
 - Also needs to be transported to a disaster area (may be heavy)
-- Hard(er) to implement
+- Needs a lot of research
 
 ### Single battery
 Robots need batteries to work wirelessly, a single battery is a good solution.
@@ -73,8 +86,8 @@ Robots need batteries to work wirelessly, a single battery is a good solution.
 - Cost effective
 
 **Negatives:**
-- Higher chance at battery failure (compared to redundant)
-- Not able to hot-swap batteries 
+- Battery failure is fatal for the robot (as it no longer has any power)
+- Not able to implement hot-swap batteries (as it requires 2 or more batteries to be possible)
 
 ### Redundant batteries
 Redundant batteries are 2 batteries of which 1 serves just as a backup incase of damage to the other battery, and when the first battery is empty will be used as the primary battery.
@@ -84,18 +97,18 @@ Redundant batteries are 2 batteries of which 1 serves just as a backup incase of
 - Option to add hot-swapping (next item)
 
 **Negatives:**
-- Battery failures are not very common
-- More time to implement
+- Battery failures are not very common (1 in 200 000) [2]
+- Takes more time to implement compared to singe battery as this needs more research to be done
 
 ### Hot-swappable batteries 
-Hot-swappable batteries can be very useful to charge the robots almost instantly without powering off the robot, this is done by replacing one of the redundant batteries (the robot will switch to the other battery), then place back a charged battery, now the same can be done to the other battery.
+Hot-swappable batteries can be useful to charge the robots without powering off the robot, this is done by replacing one of the redundant batteries (the robot will switch to the other battery), then place back a charged battery, now the same can be done to the other battery.
 
 **Positives:**
-- Very easy way to (instantly) charge the robots
+- comparatively (in comparison to wireless, solar and charging robot) easy way to charge the robots
 
 **Negatives:**
 - Battery failures are not very common
-- Hard(er) to implement
+- Takes more time to implement then a simple single battery
 
 -----
 ## Research
@@ -104,7 +117,7 @@ Power -  sprint 2
 
 To select a fitting battery for our rescue robot we need a defined task for the robot, a defined operating time of the robot and all hardware components need to be defined. For now the recommendation is to use available batteries (DC 12680) at the Hogeschool Utrecht until there is more information of which electric consuming hardware components will be used in R2D2. 
 
-Optionally if new batteries have to be bought now, [HERE](https://docs.google.com/spreadsheets/d/1C5KRy-nTvRm5PLsXKd8GRW_ovjF6523nHGNDsYlBA14/edit#gid=1671342516)is the is the rough estimate, and [HERE](https://docs.google.com/spreadsheets/d/1thzdI7DtK0CHfUXiRLVtD4TX2bXXSNWSonEpCrDGStk/edit#gid=0)is the battery comparison.
+Optionally if new batteries have to be bought now, [HERE](https://docs.google.com/spreadsheets/d/1C5KRy-nTvRm5PLsXKd8GRW_ovjF6523nHGNDsYlBA14/edit#gid=1671342516) is the is the rough estimate, and [HERE](https://docs.google.com/spreadsheets/d/1thzdI7DtK0CHfUXiRLVtD4TX2bXXSNWSonEpCrDGStk/edit#gid=0) is the battery comparison.
 
 Recommendations:
 - List of specific hardware used in R2D2
@@ -113,6 +126,11 @@ Recommendations:
 
 
 ### Sources
+
+ [1] Tom Rolfe, T. (2018, 7 april). Charging speeds: wireless vs. wired vs. fast charging. Geraadpleegd op 31 maart 2019, van http://www.tapsmart.com/tips-and-tricks/charging-speeds-wireless-vs-wired-vs-fast-charging/
+
+ [2] BatteryUniversity. (2019, 23 januari). Safety Concerns with Li-ion Batteries – Battery University. Geraadpleegd op 31 maart 2019, van https://batteryuniversity.com/learn/article/safety_concerns_with_li_ion
+
 
 -----
 
