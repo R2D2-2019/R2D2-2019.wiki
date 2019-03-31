@@ -30,7 +30,7 @@ This module will be used to read the distance to objects in a direction. It can 
 
 
 ### Output
-- distance in centimeters
+- distance in milimeters
 
 
 ## 3. Research
