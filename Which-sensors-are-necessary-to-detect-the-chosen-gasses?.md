@@ -1,0 +1,1 @@
+![](https://docs.google.com/spreadsheets/d/e/2PACX-1vQhGU4lDW6RwRK2fc5EbRW5oyJuw1Icd6aEHEFnItDDfhsjCZ_pHijHqYAixLGOpXJ_eOjoCz7NiZe0/pub?gid=0&single=true&output=pdf)
