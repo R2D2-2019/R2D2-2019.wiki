@@ -1,7 +1,7 @@
-"What would be the best way to use robot process automation for the Swarm Controller Logic of R2D2?"
+"Can we use Robotic Process Automation (RPA) to automate more operator processes in the R2D2 Swarm Controller logic base?"
 
- ## Responsible Persons
-24-03-2019: Christy and Brandon (#2)
+ ## Responsible People
+31-03-2019: Christy and Brandon (#2)
 
 ## Management summary
 Further research required.
