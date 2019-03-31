@@ -16,7 +16,7 @@
 | 1 |[Description](#1-Description)  |
 | 2 |[Interface description](#2-Interface-description)  |
 | 3 |[Research](#3-Research)  |
-| 4 |[Recommendation](4-Recommendation)  |
+| 4 |[Recommendation](#4-Recommendation)  |
 
 ## 1. Description
 The external communication module is responsible for the following communication types:
@@ -65,11 +65,11 @@ Which of the selected available wireless protocol provides the most bandwidth, s
 **3.2.3. Field tests**
 
 1.  IEEE 802.11 b/g/n (Wifi)<br>
- "**What is the maximum range of the ESP8266 while maintaining no packet loss?**" ([Measurement report](https://drive.google.com/open?id=1VM1M4yqs7OQBlBe_0exeZ8eW2mgkKjXX4OmHkfrJxMo))
+ "**What is the maximum range of the ESP8266 while maintaining no packet loss?**" ([Measurement report](https://drive.google.com/open?id=1VM1M4yqs7OQBlBe_0exeZ8eW2mgkKjXX4OmHkfrJxMo))<br>
 The maximum range of the ESP8266 is around 150 meters. Increasing the range further will result in huge delays, packet loss and even connection loss. This however can be increased with an external antenna, since this ESP8266 module uses an PCB antenna.
 
 2.  Enhanced ShockBurst (ESB)<br>
-**What is the maximum range of the NRF24L01 while maintaining packet losses below 40%? ([Measurement report](https://drive.google.com/open?id=1aTC5qk_C4MwuxpVKJ4HR_R5y227OdYptUusE0p6N-O4))**
+**What is the maximum range of the NRF24L01 while maintaining packet losses below 40%? ([Measurement report](https://drive.google.com/open?id=1aTC5qk_C4MwuxpVKJ4HR_R5y227OdYptUusE0p6N-O4))**<br>
 The maximum range of the NRF24L01 is around 80 meters. Increasing the range further will result in huge delays, packet loss and even connection loss.
 
 ### 3.1. More research documentation
