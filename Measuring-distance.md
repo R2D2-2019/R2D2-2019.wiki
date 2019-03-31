@@ -48,8 +48,7 @@ This module will be used to read the distance to objects in a direction. It can 
 We tested the VL53L0X-V2 sensor in different circumstances varying in distance, surface colours & external light sources. According to the measurements we can derive that the sensor is accurate to approximately 180cm. Farther than 180cm the distance sensor becomes too inaccurate for one measurement. It is possible to take the average from more than one measurement and take that value to work with, but the measurement will become a lot slower. We also found out that an external IR source can easily disturb the signal to get non usable results.<br>
 Read the measurement report for more information and viewing the testresults.
 2. ...(LIDAR) ([Measurement report]())<br>
-3. ...(Ultrasonic ranging) ([Measurement report]
-(https://docs.google.com/document/d/1QmQFwRL439EYA3UnYbLBBlZyezIV4B4Fddj_RQWc5EU/edit))<br>
+3. ...(Ultrasonic ranging) ([Measurement report](https://docs.google.com/document/d/1QmQFwRL439EYA3UnYbLBBlZyezIV4B4Fddj_RQWc5EU/edit))<br>
 We tested the HC-SR04 sensor in distances up to 4 meters, with different circumstances. Focusing mainly on the effect of wind and the shape of objects. From the tests we can derive that the sensor is accurate (1% deviation) up to 4 meters with normal circumstances (low-medium wind, flat object). High wind and a smaller/rounder object will cause the sensor to be less accurate. (up to 7.5% deviation).<br>
 Read the measurement report for more information and the test results.
 
