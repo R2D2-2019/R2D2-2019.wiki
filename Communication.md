@@ -13,10 +13,10 @@
 
 |index| subject |
 |--|--|
-| 1 |[Description](#1.-Description)  |
-| 2 |[Interface description](#2.-Interface-description)  |
-| 3 |[Research](#3.-Research)  |
-| 4 |[UML Diagrams](4.-UML-diagrams)  |
+| 1 |[Description](#1-Description)  |
+| 2 |[Interface description](#2-Interface-description)  |
+| 3 |[Research](#3-Research)  |
+| 4 |[Recommendation](4-Recommendation)  |
 
 ## 1. Description
 The external communication module is responsible for the following communication types:
@@ -75,5 +75,4 @@ The maximum range of the NRF24L01 is around 80 meters. Increasing the range furt
 ### 3.1. More research documentation
 [Research document](https://drive.google.com/open?id=1YEv0rRthWBPvho3einJ44LrPwxoyvZtkPtMgxCMLkpQ)
 
-## 4. UML diagrams
-To be made in a later stage
+## 4. Recommendation
