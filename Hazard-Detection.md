@@ -10,6 +10,8 @@
 | 3.2| [What kind of disasters will be occurring in the future?](https://github.com/R2D2-2019/R2D2-2019/wiki/What-kind-of-disasters-will-be-occurring-in-the-future%3F)|
 |3.3| [Which dangers can occur per disaster?](https://github.com/R2D2-2019/R2D2-2019/wiki/Which-dangers-can-occur-per-disaster%3F)
 | 3.4| [What kind of modules does the robot need per danger?](https://github.com/R2D2-2019/R2D2-2019/wiki/What-kind-of-modules-does-the-robot-need-per-danger%3F) |
+| 3.5| [Check if CO is relevant to collapsing buildings](https://github.com/R2D2-2019/R2D2-2019/wiki/Check-if-CO-is-relevant-to-collapsing-buildings)
+| 3.6| [Research Carbon Monoxide Sensor MQ7](https://github.com/R2D2-2019/R2D2-2019/wiki/Research-Carbon-Monoxide-Sensor---MQ7)
 | 4 |UML Diagrams  |
 
 ## 1. Description
