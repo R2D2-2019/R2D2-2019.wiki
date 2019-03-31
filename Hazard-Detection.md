@@ -12,6 +12,7 @@
 | 3.4| [What kind of modules does the robot need per danger?](https://github.com/R2D2-2019/R2D2-2019/wiki/What-kind-of-modules-does-the-robot-need-per-danger%3F) |
 | 3.5| [Check if CO is relevant to collapsing buildings](https://github.com/R2D2-2019/R2D2-2019/wiki/Check-if-CO-is-relevant-to-collapsing-buildings)
 | 3.6| [Research Carbon Monoxide Sensor MQ7](https://github.com/R2D2-2019/R2D2-2019/wiki/Research-Carbon-Monoxide-Sensor---MQ7)
+| 3.7 | [What is the best method for detecting holes in the surface?](https://github.com/R2D2-2019/R2D2-2019/wiki/What-is-the-best-method-for-detecting-holes-in-the-surface%3F#what-is-the-best-method-to-use-for-detecting-sinkholes) |
 | 4 |UML Diagrams  |
 
 ## 1. Description
