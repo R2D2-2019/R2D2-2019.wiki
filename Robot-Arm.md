@@ -51,20 +51,22 @@ http://libguides.usc.edu/writingguide/abstract
 1. [References](#References)
 
 # 1. Preface
-As the abstract has clarified us, this research paper is about robot arms for Swarm Robotics. The main problem of finding a proper robot arm is that robot arms can be expensive depending on their precision and lifting power. It will also come in handy if we know how precise this robot arm has to be for these so called, “rescue operations”. Of course, rescue operations is a very broad term, so we will explain that in section [2.i](#2i-rescue-operations).
+This research paper is about which robotic arm is suitable in Rescue Operations applied in Swarm Robotics. The main problem of finding a proper robot arm is that robot arms can be expensive depending on their precision and lifting power. It is advantageous to know how precise this robot arm has to be for these Rescue Operations. Of course, Rescue Operations is a very broad term, so we explain that in section [2.i](#2i-rescue-operations).
 
 
 # 2. Introduction to robot arms
-First of all, let us explain to you what robot arms are.
+First of all, let us explain what robot arms are.
 
 > ‘‘Robot arms are programmable multi-functional mechanical devices designed to move material, parts, tools, or specialized devices through variable programmed motions to perform a variety of tasks.’’ (OSHA, 2019a)
 
-Robot arms are expensive. Not per say the production of it, but the development of it. We're talking the development of the software here. But why? Well, robot arms may not look complex at all, (they look like arms after all) but it requires very complex algorithms to determine what the fastest way from point A to B is, in 3D space. There are some solutions for this, such as using feedback by using camera's (2013a, 1 November). Look at this undermentioned picture for example. There are a lot of axis you have to take into account.
+Robot arms are expensive. Not per say the production of it, but the development of it. We are talking the development of the software here. Robot arms do not look complex at all, but it requires very complex algorithms to determine what the fastest way from point A to B is, in 3D space. There are solutions for this, such as using feedback by using camera's (2013a, 1 November). Look at this undermentioned picture for example. There are a lot of axis you have to take into account.
 
 <p align="center">
   <img src="https://global.yamaha-motor.com/business/robot/lineup/ya/ya-7/img/index/img_001.jpg" width="70%" height="70%">
 </p>
-
+<p align="center">
+  <em>Fig. 1.a A robotic arm with 7 shafts</em>
+</p>
 
 ## 2.i Rescue Operations
 Rescue Operations. What are they? Rescue operations are operations /../
