@@ -38,9 +38,9 @@ This module will be used to read the distance to objects in a direction. It can 
 
 | Index | Protocol |
 |--|--|
-| 1 |[Time-of-Flight (ToF) laser-ranging module] |
-| 2 |[Laser Imaging Detection And Ranging (LIDAR)] |
-| 3 |[Ultrasonic ranging] |
+| 1 |Time-of-Flight (ToF) laser-ranging module |
+| 2 |Laser Imaging Detection And Ranging (LIDAR) |
+| 3 |Ultrasonic ranging] |
 
 **3.2. Field tests**
 
