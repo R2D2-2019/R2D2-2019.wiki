@@ -72,7 +72,8 @@ The maximum range of the ESP8266 is around 150 meters. Increasing the range furt
 **What is the maximum range of the NRF24L01 while maintaining packet losses below 40%? ([Measurement report](https://drive.google.com/open?id=1aTC5qk_C4MwuxpVKJ4HR_R5y227OdYptUusE0p6N-O4))**<br>
 The maximum range of the NRF24L01 is around 80 meters. Increasing the range further will result in huge delays, packet loss and even connection loss.
 
-### 3.1. More research documentation
-[Research document](https://drive.google.com/open?id=1YEv0rRthWBPvho3einJ44LrPwxoyvZtkPtMgxCMLkpQ)
+### 3.1. More research documentation [link](https://drive.google.com/open?id=1YEv0rRthWBPvho3einJ44LrPwxoyvZtkPtMgxCMLkpQ)
 
 ## 4. Recommendation
+
+Considering the different protocols and test results, we recommend that the 802.11 b/g/n protocol is used during the project for intrasystem communication.
