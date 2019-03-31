@@ -48,9 +48,29 @@ The base station support direct remote control of an individual robot. This mean
 
 ## 3. Research
 
-### "**What is the maximum range of the ESP8266 while maintaining no packet loss?**" ([Measurement report](https://drive.google.com/open?id=1VM1M4yqs7OQBlBe_0exeZ8eW2mgkKjXX4OmHkfrJxMo))
+**3.1. Selected available wireless protocols**
+1.  IEEE 802.11 b/g/n (Wifi)
+2.  LoRa
+3.  Enhanced ShockBurst (ESB)
 
+**3.2. Research question**
+**3.2.1. Main question**
+Which of the selected available wireless protocol provides the most bandwidth, smallest amount of packet loss and the least amount of latency when communicating 50 meters or further on an embedded device?
+
+**3.2.2. Sub questions**
+1.  Which of the selected available wireless protocols provides the most bandwidth when communicating 50 meters or further on an embedded device?
+2.  Which of the selected available wireless protocols provides the smallest amount of packet loss when communicating 50 meters or further on an embedded device?
+3.  Which of the selected available wireless protocols provides the least amount of latency when communicating 50 meters or further on an embedded device?
+
+**3.2.3. Field tests**
+
+1.  IEEE 802.11 b/g/n (Wifi)
+ "**What is the maximum range of the ESP8266 while maintaining no packet loss?**" ([Measurement report](https://drive.google.com/open?id=1VM1M4yqs7OQBlBe_0exeZ8eW2mgkKjXX4OmHkfrJxMo))
 The maximum range of the ESP8266 is around 150 meters. Increasing the range further will result in huge delays, packet loss and even connection loss. This however can be increased with an external antenna, since this ESP8266 module uses an PCB antenna.
+
+2.  Enhanced ShockBurst (ESB)
+**What is the maximum range of the NRF24L01 while maintaining packet losses below 40%? ([Measurement report](https://drive.google.com/open?id=1aTC5qk_C4MwuxpVKJ4HR_R5y227OdYptUusE0p6N-O4))**
+The maximum range of the NRF24L01 is around 80 meters. Increasing the range further will result in huge delays, packet loss and even connection loss.
 
 ### 3.1. More research documentation
 [Research document](https://drive.google.com/open?id=1YEv0rRthWBPvho3einJ44LrPwxoyvZtkPtMgxCMLkpQ)
