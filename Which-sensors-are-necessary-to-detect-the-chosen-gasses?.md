@@ -1,1 +1,1 @@
-![](https://docs.google.com/spreadsheets/d/e/2PACX-1vQhGU4lDW6RwRK2fc5EbRW5oyJuw1Icd6aEHEFnItDDfhsjCZ_pHijHqYAixLGOpXJ_eOjoCz7NiZe0/pub?gid=0&single=true&output=pdf)
+![Diagram](https://cdn.discordapp.com/attachments/562027817835954206/562028721846878218/sensors_-_Blad1_1-1.jpg)
