@@ -1,4 +1,20 @@
 # What is the best method to use for detecting sinkholes?
+
+## Responsible Persons
+Bas E
+
+## Management Summary
+The best way to implement detection for holes in the surface is to combine the thermal camera, visual light camera and distance sensor method. Depending on the budget, sensors can be added to the swarm. Most of the robots will have a distance sensor, some will have a visual light camera and a few will have a thermal camera. This way every robot helps to scout for holes. Robots can communicate the found holes so that all robots can avoid them.
+
+---
+
+## Hypothesis
+The expected outcome is that using computer vision will be the best solution for detecting sinkholes.
+
+---
+
+# Research 
+
 ### Introduction
 Sinkholes can appear on the surface after an earthquake or after random surface collapses(often on wel hydrated locations). Holes in for example burning building will also need te be detected. 
 There are multiple ways to detect those (sink)holes for a robot. This research will compare the possibilities and give an advice on which possibility is best to use.
