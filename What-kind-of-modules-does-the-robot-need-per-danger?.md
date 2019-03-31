@@ -1,20 +1,20 @@
 
-## Responsible Persons
+# Responsible Persons
 Vera (Write page about research documentation) 
-## Management summary
+# Management summary
 In the table below is an overview of all modules necessary per danger. For more quality, click [here](https://cdn.discordapp.com/attachments/555469528843288626/560135701123825674/modules_per_danger.JPG)
 
 ![Figure 1, Modules per danger [1]]( https://cdn.discordapp.com/attachments/555469528843288626/560135701123825674/modules_per_danger.JPG)
 
-## Context
+# Context
 To determine which disaster the robot should focus on, I have made an overview of which dangers occur per danger. This will give an overview to pick up other disasters, because if all dangers for floods are covered for example, our robot’s feature could be expanded. If a hurricane has just one module extra with reference to the floods, that one feature can be implemented and the robot is able to help in another disaster area. 
 
-## Hypothesis
+# Hypothesis
 I don’t know which disaster have which specifical modules yet.
 
-## Research
+# Research
 To retrieve this information, I made use of my other research. This research already consist of information about the dangers per disaster. 
-# Results
+
 ## Sinkhole
 To avoid sinkholes, the robot need to detect whether there is a gap in front of him. If there is, he needs to warn other robots/ rescue workers of victims. This way, nobody will fall into it. If the gap is too large, he cannot avoid it. Then flying robots are needed.
 ## Drowning
@@ -64,6 +64,6 @@ Make sure that there is a safe escape route. At a nuclear accident, they need to
 # Conclusion
 See table below for the overview. In this table per danger (rows), are the necessary modules shown
 ![Figure 1, Modules per danger [1]]( https://cdn.discordapp.com/attachments/555469528843288626/560135701123825674/modules_per_danger.JPG)
-## Sources
+# Sources
 Schoonderwoerd, V. (2019, March) Which dangers can occur per disaster?. Retrieved 10 March, from https://github.com/R2D2-2019/R2D2-2019/wiki/Which-dangers-can-occur-per-disaster%3F
 
