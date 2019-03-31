@@ -1,61 +1,55 @@
-## Description module
------
-**Short Description:**
 
-This module will be used to read the distance to objects in a direction.
-It can be used for different situations and sub-modules will specify different sensors.
+<p align="center">Hogeschool Utrecht</p>
+<p align="center">
+  <img src="http://www.hu.nl/static/images/share.png" width="30%" height="30%">
+</p>
+<p align="center">R2D2</p>
 
-**Examples**
-- Distance to the ground for a flying drone.
-- Distance to the nearest object in front or around the robot.
 
-**Sub-modules**
-Sub-modules will be made for different types of distance detection, that will require different sensors. A flying drone will need to measure large distances to the ground, and a driving robot needs to measure more close-range and precise distances to obstacles.
+***
+<p align="center"><b style="font-size:30px;">Measuring distance</b></p>
 
-## User story
+***
 
-- As a robot I want to detect my distance to objects precisely over short distances.
 
-- As a robot I want to detect my distance to objects over long distances.
+|index| subject |
+|--|--|
+| 1 |[Description](#1-Description)  |
+| 2 |[Interface description](#2-Interface-description)  |
+| 3 |[Research](#3-Research)  |
+| 4 |[Recommendation](#4-Recommendation)
 
+
+## 1. Description
+This module will be used to read the distance to objects in a direction. It can be used for different situations and sub-modules will specify different sensors.
+
+
+## 2. Interface description
 ### Input
 - sensor data
+
 
 ### Output
 - distance in centimeters
 
-Distance output unit can be different for sub-modules, depending on accuracy.
 
-## Why is this module relevant?
+## 3. Research
+**3.1. Selected available distance measure protocols**
 
-This module will be needed for many situations and for (almost) every robot:
-Drones will need it to know their distance to the ground to function properly.
-Driving robots will need it to detect objects.
+| Index | Protocol |
+|--|--|
+| 1 |[Time-of-Flight (ToF) laser-ranging module] |
+| 2 |[Laser Imaging Detection And Ranging (LIDAR)] |
+| 3 |[Ultrasonic ranging] |
 
-## Research
+**3.2. Field tests**
 
-**Types**
-We need to research different types of distance detection. We will search for the best sensors / methods to detect distance for these situations:
-- short / precise distances through air
-- long distances through air
+1. VL53L0X-V2 (ToF laser-ranging module) ([Measurement report](https://docs.google.com/document/d/1MWeEW61KNsyQ_keQ_ossVDN89bjvfXbSv4JHlYLqyxU/edit))<br>
+We tested the VL53L0X-V2 sensor in different circumstances varying in distance, surface colours & external light sources. According to the measurements we can derive that the sensor is accurate to approximately 180cm. Farther than 180cm the distance sensor becomes too inaccurate for one measurement. It is possible to take the average from more than one measurement and take that value to work with, but the measurement will become a lot slower. We also found out that an external IR source can easily disturb the signal to get non usable results.<br>
+Read the measurement report for more information and viewing the testresults.
+2. ...(LIDAR) ([Measurement report]())<br>
+3. ...(Ultrasonic ranging) ([Measurement report]())<br>
 
-**Things to look for**
-- Speed
-- Range
-- Latency
-- Stability (e.g. packet loss)
-- Physical size and weight
 
-## Definition of Ready
 
- * It is clear what methods of measuring are going to be used for this module.
- * It is clear what hardware is going to be used for measuring the distance.
-
-## Definition of Done
- * The robot can measure the distance to an object in a chosen direction.
- * There are sub-modules for the different types of measuring that are selected.
-
-This will enable robots to measure distance to objects and make decisions based on this information.
-
-## Attachments
-https://trello.com/c/RQMbLlkb/170-sonar-distance-sensor
+## 4. Recommendation
