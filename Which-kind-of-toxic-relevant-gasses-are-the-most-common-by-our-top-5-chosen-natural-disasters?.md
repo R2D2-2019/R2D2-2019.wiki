@@ -41,10 +41,10 @@ I have made 5 sub-questions based on the top 5 common disasters. From which a co
 ## Conclusion:
 The most toxic/relevant gasses/vapors by our top 5 chosen natural disasters. Are the gasses that are located inside our homes. Like:
 - carbon monoxide
-- hydrogen cyanide [[4]()]
-- asbestos (old buildings) [[7]()]
-- mercury [[7]()]
-- radon [[7]()]
+- hydrogen cyanide [[4](#sources)]
+- asbestos (old buildings) [[7](#sources)]
+- mercury [[7](#sources)]
+- radon [[7](#sources)]
 
 We should add an oxygen gas sensor for specific operations. (cave, fire, mines)
 
@@ -55,9 +55,9 @@ We should add an oxygen gas sensor for specific operations. (cave, fire, mines)
 Floods have nothing to do with dangerous gasses in the Active phase. Passive could it be released by the force of a flood (think of broken gas pipes). Toxic gasses/vapors can also be released because the water moves the gas more easily than solids (like buried chemicals in the earth will be released by a flood).
 
 ### Which gasses/vapors will be toxic or relevant by floods?
-The most common gasses and vapors are the gasses who are already in every house. In specific (list of gasses). Besides that, there will be more gasses or vapors that will be released but that is specific by place like hydrogen cyanide in Chertsey because there where gas canisters and munition of WW2 buried in the ground [[2]()]
+The most common gasses and vapors are the gasses who are already in every house. In specific (list of gasses). Besides that, there will be more gasses or vapors that will be released but that is specific by place like hydrogen cyanide in Chertsey because there where gas canisters and munition of WW2 buried in the ground [[2](#sources)]
 
-Only when there is a cave or mine flooded it is necessary to calculate the oxygen of the place where the victim are [[1]()] and the amount of earth gassed there are so that we could alarm the victims/rescuers to not use any object that make a spark [[5]()]
+Only when there is a cave or mine flooded it is necessary to calculate the oxygen of the place where the victim are [[1](#sources)] and the amount of earth gassed there are so that we could alarm the victims/rescuers to not use any object that make a spark [[5](#sources)]
 
 ## Which gasses/vapors will be toxic or relevant by extreme weather?
 Extreme weather is split into 4 categories:
@@ -70,7 +70,7 @@ Extreme weather is split into 4 categories:
 #### Difference between them
 Hurricane, Typhoons and Cyclones are almost the same only the specific sea where they are formed is the reason why they have different names, Tornadoes are formed on land so they differ between these four.
 
-but any of them has a direct relation with releasing toxic gasses. but in the passive relation (when it destroys something) it could release a variety of toxic gasses. [[3]()]
+but any of them has a direct relation with releasing toxic gasses. but in the passive relation (when it destroys something) it could release a variety of toxic gasses. [[3](#sources)]
 
 ### Which gasses/vapors wil be toxic or relevant by extreme weather?
 I conclude that there will not be any gasses or dampt relevant by extreme weather. Only if the extreme weather will be placed by a chemical plant or industry terrain. If that's the case you have to do research on which toxic gasses they use in their factories.
@@ -79,7 +79,7 @@ I conclude that there will not be any gasses or dampt relevant by extreme weathe
 Extreme temperatures doesn't have to do with toxic gasses or vapors. Only when there is a forest fire but that is the post-effect of extreme temperatures. 
 
 ## Which kind of toxic/relevant gasses/vapors are the most common by earthquakes?
-Earthquakes doesn't have to do with toxic gasses or vapors directly. It's more the post-effect of it, when during a earthquake buildings (especially building who has to do with toxic gasses) could be collapsed or be damaged [[6]()]. So I conclude that the most toxic/relevant gasses/vapors that are common by earthquakes the toxic gasses that are located in neighbors. You could add some toxic gasses to the list if the robot is only located for a specific place.
+Earthquakes doesn't have to do with toxic gasses or vapors directly. It's more the post-effect of it, when during a earthquake buildings (especially building who has to do with toxic gasses) could be collapsed or be damaged [[6](#sources)]. So I conclude that the most toxic/relevant gasses/vapors that are common by earthquakes the toxic gasses that are located in neighbors. You could add some toxic gasses to the list if the robot is only located for a specific place.
 
 ## Which kind of toxic/relevant gasses/vapors are the most common by landslides?
 The most common toxic/relevant gasses/vapors by landslides are really specific by place. Are there chemical industries, houses, shallow sources of earth gas.
