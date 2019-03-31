@@ -14,6 +14,7 @@
 | 3.6| [Research Carbon Monoxide Sensor MQ7](https://github.com/R2D2-2019/R2D2-2019/wiki/Research-Carbon-Monoxide-Sensor---MQ7)
 | 3.7 | [What is the best method for detecting holes in the surface?](https://github.com/R2D2-2019/R2D2-2019/wiki/What-is-the-best-method-for-detecting-holes-in-the-surface%3F#what-is-the-best-method-to-use-for-detecting-sinkholes) |
 | 3.8 | [Which kind of toxic relevant gasses are the most common by our top 5 chosen natural disasters?](https://github.com/R2D2-2019/R2D2-2019/wiki/Which-kind-of-toxic-relevant-gasses-are-the-most-common-by-our-top-5-chosen-natural-disasters%3F) |
+| 3.9 | [Which sensors are necessary to detect the chosen gasses?](https://github.com/R2D2-2019/R2D2-2019/wiki/Which-sensors-are-necessary-to-detect-the-chosen-gasses%3F) |
 | 4 |UML Diagrams  |
 
 ## 1. Description
