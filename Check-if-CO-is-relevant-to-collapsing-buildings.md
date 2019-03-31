@@ -1,3 +1,7 @@
+## Responsible Persons
+Vera (Write page about research documentation)
+
+## Research
 Sometimes the result of a building that collapses is a carbon monoxide leak. (Dolan, 2018) CO can also arise with thermal degradation. (Pacheco-Torgal, Jalali and Fucic, 2012) It is harmful to help in such disaster areas since it is a toxic gas. Therefore, it is necessary to have a CO detection.
 
 ## References
