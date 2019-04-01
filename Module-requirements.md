@@ -97,6 +97,10 @@
 ### [Swarm Simulation](#swarm-simulation)
 
 ### [Swarm UI](#swarm-ui)
+- Able to send commands to individual robots
+- Able to send commands to groups of robots
+- Able to show what commands can be used
+
 
 ### [Voice Interaction](#voice-interaction)
 - Able to interpret a single spoken word as a system command.
