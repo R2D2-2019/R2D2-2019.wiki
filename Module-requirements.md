@@ -67,6 +67,8 @@ To be added
 ### [Navigation](#navigation)
 
 ### [Power](#power)
+- Robot moet half uur kunnen werken. 
+   - Source: [Decisions sprint 3](https://drive.google.com/file/d/1MSAUETDmQUw_0ZeeSNjUNzTeAKGedAh4/view)
 
 ### [Remote Control](#remote-control)
 
