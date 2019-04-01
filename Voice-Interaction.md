@@ -16,7 +16,7 @@ The requirements derived from the user stories, further defined through intervie
 - Able to interpret a single spoken word as a system command.
 - Able to access and operate the module without physical contact of operator.
 - Has to be speaker independent.
-- Has to be stand-alone
+- Has to be stand-alone.
 
 # Hypothesis
 
