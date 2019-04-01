@@ -53,7 +53,8 @@ Write down the initial hypothesis, it is no problem if this ends up being wrong,
 Start with a link to your .doc file if you have any. That way, information in the original working document won’t be lost. (What did you do before the research; how did you come to your research subject?)
 
 * List the methods you’ve used.  
-* Give account for the choices you’ve made in the research.  
+* Give account for the choices you’ve made in the research.
+* Always report the sources you've used, like in this example source by[(V Steensel, 2019)](https://github.com/R2D2-2019/R2D2-2019/wiki/Research-Documentation/)   
 * Clearly and concisely list the results of your research.
      - Be carefull not to mix up the results and your conclusions.  
 * Finally draw your conclusion.
@@ -74,3 +75,6 @@ The format used is APA, you can generate this format with multiple tools.
 > Example: [https://www.scribbr.nl/plagiaat-checker/apa-generator/](https://www.scribbr.nl/plagiaat-checker/apa-generator/)
 
 Make sure to use wiki anchors to link back to the part of the text where you’re using the source.
+
+Page Sources:
+V Steensel, N. (2019, 1 april). Testpage. Consulted from https://www.test.nl
