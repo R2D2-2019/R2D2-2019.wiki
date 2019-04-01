@@ -21,7 +21,7 @@ In the chapter *Ground Platforms*, team 4 will present a fair comparison between
 
 The chapter *Marine Platforms* will give a look at the possibilities of robots on water, both super and sub nautic vehicles have been researched. Amphibious vehicles have not been researched, as the team made the decision that it wanted to properly differentiate between all of the elements, and not have (for now) a cross-over drone. 
 
-In *Comparison matrix* a matrix will be presented that sums up the previous chapters in an easy to understand matrix.
+In *Comparison matrix* a matrix will be presented that sums up the previous chapters in a clear matrix.
 
 ### 3.1.1 Aerial platforms
 
