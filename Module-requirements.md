@@ -43,6 +43,8 @@
 ### [Display](#display)
 
 ### [End Effectors](#endeffectors)
+ - Must be able to pick up a small object with the size 3 cm³.
+ - Must be able to pick up a small object with the size 5 cm³
 
 ### [Fire Extinguisher](#fire-extinguisher)
 
