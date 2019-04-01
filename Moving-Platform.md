@@ -117,7 +117,7 @@ One major flaw however is the fact that for balance purposes most modules need t
 
 For the ground platform we are comparing treads vs wheels.
 
-**Wheels** |   |   | **Threads** |
+**Wheels** |   | **Threads** |  |
 --- | --- | --- | ---
 Pros | cons | pros | cons
 low production costs | has difficulties driving over obstacles | power efficiency | less maneuverability
