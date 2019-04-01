@@ -1,17 +1,17 @@
-#1.Description
+# 1.Description
 
 The modules sole responsibility is to be a platform that is able to move different modules from point 'A' to point 'B'. This module could be aerial, ground-based or a nautical vehicle. For ease of testing and chance of realization of the product the CEO has chosen that the 'Moving Platform' module has to be a ground based vehicle for now. In the next few weeks team 4 will be testing several different ground based vehicles that are available from the 'Turing-lab'.
 
-#2.Interface description
+# 2.Interface description
 ##input:
 Signal to motor to reach a certain amount of wheel rotation.
 
-##output:
+## output:
 Signal from motor that give a rotational value (depends on chosen motor).
 
-#3.Research
+# 3.Research
 
-##Analysis of a Fixed Wing Drone.
+## Analysis of a Fixed Wing Drone.
 
 
 The fixed wing drone is the fastest of all drones. A consumer fixed wing drone can reach speeds of 80 km/h, and has an average air time of 45 minutes. This gives the fixed wing drone the potential of reaching targets 60 km away, though it won’t have the fuel to return to the location it came from. By adjusting the material of which the fixed wing drone is made, it could achieve greater air time, and thus have a bigger action radius. A thin skin of solar panels, combined with broad wings could give this type of craft a considerable boost in longevity, though at an increased cost.
@@ -23,14 +23,14 @@ Another great benefit of the fixed wing drone, is the fact that there are a lot 
 Our advice is, after taking the pros and cons list into consideration, to have a fixed wing drone be used for aerial overview and nothing else, this in combination with a hot swappable battery give this type of drone the power of an eagles perspective on any type of large scaled disaster site.
 
 
-###Pros Fixed wing drone:
+### Pros Fixed wing drone:
     High action radius
     Fast
     Continuous air time
     Overview of site
     Modular potential
 
-###Cons Fixed wing drone:
+### Cons Fixed wing drone:
     More difficult to fly than other aerial drones
     Higher risk in use 
     Never stationary in air
@@ -39,7 +39,7 @@ Our advice is, after taking the pros and cons list into consideration, to have a
 
 The last thing to consider when deciding on what type of drone to choose is the price. The total price of a single drone comes down to what kind of material the drone should be built from, and the quality of modules the drone holds. This can vary wildly and it comes down to what you want to drone to do. A single fixed wing drone can come as cheap as EU 150,- up to EU 30,000.
 
-##Analysis of a zeppelin/blimp drone
+## Analysis of a zeppelin/blimp drone
 Introduction
 Airships, blimps, balloons and/or zeppelins have been used since the late 1800’s as an inventive way to travel and transport goods. The zeppelin was constructed because people wanted a more controllable type of balloon because they can stay afloat for a really long time.
 Types
@@ -71,7 +71,7 @@ For the most part, the quadcopter is a strong and agile drone. The fastest quadc
 
 One major flaw however is the fact that for balance purposes most modules need to be hung at the bottom of the drone. This is because otherwise the quadcopter has the tendency to be tip over. Other than that, the quadcopter drone is a real versatile aerial drone, it comes in many different sizes and materials and has a decent amount of carrying capacity.
 
-###Pros quadcopter drone:
+### Pros quadcopter drone:
     Flexible
     Easily deployable
     Decent range
@@ -80,13 +80,13 @@ One major flaw however is the fact that for balance purposes most modules need t
     Good modular potential
     Strong swarm potential
 
-###Cons quadcopter drone:
+###  Cons quadcopter drone:
     Somewhat fragile
     Limited airtime
     Low amount of modulair carrying capacity 
 
 
-
+
 Ground platform
 Introduction
 For the ground platform we are comparing treads vs wheels.
@@ -132,12 +132,12 @@ materials
 weight growth potential
 
 
-###Costs
+### Costs
 There is a big *initial* price difference between wheels and continuous tracks,
 but keep in mind that we are not just looking at the initial price. We need to take a few more things in mind. The first thing that probably came to your mind is the maintenance costs.
 Whilst new wheels are much cheaper than tracks, the big downside of them is that wheels need to be replaced more often. Wheels have about 600 hours of operational use, while tracks have up to 1’600 hours of operational use. The second point we need to think about is downtime. Wheels run a much bigger risk of breaking in the form that they could run flat and need replacing.
 
-###Speed and Efficiency
+### Speed and Efficiency
 While both wheeled and threaded vehicles can reach high enough top speeds, wheeled vehicles can do so much easier. This mostly has to do with friction. Friction is a force that is applied in the opposite direction of velocity. Treads often have more surface area connected to the ground they are moving on, than wheel based vehicles do. That extra area does make them very stable, but at a cost. The catch is that if you increase the connected area between the vehicle and the surface, you also increase its friction. Meaning you will need more power to compensate for the extra countering friction. This is where efficiency comes into play. Efficiency is the ratio between power and performance. Threaded vessels need more power to get the same performance compared to similar wheeled vehicles which have significantly less area touching the ground.
 
 The reason why threaded vehicles still exist has everything to do with function. Threaded vehicles use their treads as big “wheels”. The benefit of having such enormous “wheels” is that it is harder for them to lose connection to the ground. Imagine a small river running through a forest. When you drive over that river, a smaller diameter wheel might get stuck and won’t be able anymore to exert its force onto the ground to push itself forward, thus resulting in your vehicle getting stuck. Tracks on the other hand can cross over the gap as long as they are longer than the gap is wide.
@@ -158,8 +158,8 @@ looking at our possible operational sites the tracks can easily handle these kin
 They is very versatile for the types of applications we can foresee.
 
 
-##Marine platform
-###Introduction
+## Marine platform
+### Introduction
 For the marine platform we have decided to research two different options. A standard boat and a submarine. The reason we have chosen for those two options is because you can either be in the water or on top of the water.
 
 Going for a marine platform is going to be a more expensive option than the other two. This is because there are no available marine platforms in the TI lab. So if the company decides to make a boat or submarine all parts have to be bought.
@@ -221,7 +221,7 @@ The problem with the receiving system is that radio transmission cannot reach th
 Overall speaking making use of an underwater platform is not a good choice. It is difficult to test, it can become quite costly and difficult to either create one ourselves or to buy one. If we really do want an underwater platform more research is required but right now it is a waste of time as the cons heavily outweigh the pros.
 
  
-#Comparison of platforms
+# Comparison of platforms
 
 x
 Ground
