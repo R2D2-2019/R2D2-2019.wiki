@@ -54,7 +54,7 @@ Start with a link to your .doc file if you have any. That way, information in th
 
 * List the methods you’ve used.  
 * Give account for the choices you’ve made in the research.
-* Always report the sources you've used, like in this example source by[(V Steensel, 2019)](https://github.com/R2D2-2019/R2D2-2019/wiki/Research-Documentation/)   
+* Always report the sources you've used, like in this example source by[(V Steensel, 2019)](https://github.com/R2D2-2019/R2D2-2019/wiki/Research-Documentation/#Sources)   
 * Clearly and concisely list the results of your research.
      - Be carefull not to mix up the results and your conclusions.  
 * Finally draw your conclusion.
