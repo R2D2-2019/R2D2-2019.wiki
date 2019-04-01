@@ -137,10 +137,10 @@ Figure 1
 
 The 5v Dc-Dc booster Ce8301 is tested in the lab with the following test configuration in figure 2 which resulted in figure 3. figure 3 shows that the measurements show only result from 1.5 input voltage because the measurement tool didn`t show any voltage. From 3.5 volt the booster gives a 5-volt output voltage.
 
-![](images/image2.png)  
+![]([Imgur](https://i.imgur.com/Fsmkr30.png))  
 figure 2
 
-Figure 3 ![](images/image1.png)
+Figure 3 ![]([Imgur](https://i.imgur.com/uL9xsWX.png))
 
 ----------
 
@@ -157,13 +157,13 @@ On the market are also voltage regulators available which bring back the voltage
 | Spanningsregelaar   - DC/DC-schakelregelaar TRU COMPONENTS W78-ADJ ModuLEl | 3,3V                | 12v                 | -                  | 35V                | 1         | 15,03      |
 Figure 4
 
-![](images/image3.png)  
+![]([Imgur](https://i.imgur.com/fjRtiOL.png)  
 figure 5
 
-![](images/image5.png)  
+![]([Imgur](https://i.imgur.com/8eC9LO0.png)  
 figure 6
 
-![](images/image4.png)  
+![]([Imgur](https://i.imgur.com/724A1SA.png))  
 figure 7. The same measurement circuit as in figure 5 but the l7805CV has been replaced with the LM1117T-3.3 NOPB
 
 ----------
