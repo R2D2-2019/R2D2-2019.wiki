@@ -3,7 +3,7 @@
 The modules sole responsibility is to be a platform that is able to move different modules from point 'A' to point 'B'. This module could be aerial, ground-based or a nautical vehicle. For ease of testing and chance of realization of the product the CEO has chosen that the 'Moving Platform' module has to be a ground based vehicle for now. In the next few weeks team 4 will be testing several different ground based vehicles that are available from the 'Turing-lab'.
 
 # 2.Interface description
-##input:
+## input:
 Signal to motor to reach a certain amount of wheel rotation.
 
 ## output:
