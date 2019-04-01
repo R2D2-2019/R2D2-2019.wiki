@@ -7,11 +7,15 @@ The modules sole responsibility is to be a platform that is able to move differe
 Signal to motor to reach a certain amount of wheel rotation.
 
 ### output:
-Signal from motor that give a rotational value (depends on chosen motor).
+Signal from motor that gives a rotational value (depends on chosen motor).
 
 # 3.Research
 
-## Analysis of a Fixed Wing Drone.
+## 3.1 Comparison of different platforms
+
+### 3.1.1 Aerial platforms
+
+#### 3.1.1.1 Analysis of a Fixed Wing Drone.
 
 
 The fixed wing drone is the fastest of all drones. A consumer fixed wing drone can reach speeds of 80 km/h, and has an average air time of 45 minutes. This gives the fixed wing drone the potential of reaching targets 60 km away, though it won’t have the fuel to return to the location it came from. By adjusting the material of which the fixed wing drone is made, it could achieve greater air time, and thus have a bigger action radius. A thin skin of solar panels, combined with broad wings could give this type of craft a considerable boost in longevity, though at an increased cost.
@@ -23,23 +27,25 @@ Another great benefit of the fixed wing drone, is the fact that there are a lot 
 Our advice is, after taking the pros and cons list into consideration, to have a fixed wing drone be used for aerial overview and nothing else, this in combination with a hot swappable battery give this type of drone the power of an eagles perspective on any type of large scaled disaster site.
 
 
-### Pros Fixed wing drone:
-    High action radius
-    Fast
-    Continuous air time
-    Overview of site
-    Modular potential
+##### 3.1.1.2 Pros Fixed wing drone:
 
-### Cons Fixed wing drone:
-    More difficult to fly than other aerial drones
-    Higher risk in use 
-    Never stationary in air
-    Limited space for modules
-    Modules need to be lightweight
+- High action radius
+- Fast
+- Continuous air time
+- Overview of site
+- Modular potential
+
+##### 3.1.1.3 Cons Fixed wing drone:
+
+- More difficult to fly than other aerial drones
+- Higher risk in use 
+- Never stationary in air
+- Limited space for modules
+- Modules need to be lightweight
 
 The last thing to consider when deciding on what type of drone to choose is the price. The total price of a single drone comes down to what kind of material the drone should be built from, and the quality of modules the drone holds. This can vary wildly and it comes down to what you want to drone to do. A single fixed wing drone can come as cheap as EU 150,- up to EU 30,000.
 
-## Analysis of a zeppelin/blimp drone
+#### 3.1.1.4 Analysis of a zeppelin/blimp drone
 Introduction
 Airships, blimps, balloons and/or zeppelins have been used since the late 1800’s as an inventive way to travel and transport goods. The zeppelin was constructed because people wanted a more controllable type of balloon because they can stay afloat for a really long time.
 Types
@@ -71,7 +77,7 @@ For the most part, the quadcopter is a strong and agile drone. The fastest quadc
 
 One major flaw however is the fact that for balance purposes most modules need to be hung at the bottom of the drone. This is because otherwise the quadcopter has the tendency to be tip over. Other than that, the quadcopter drone is a real versatile aerial drone, it comes in many different sizes and materials and has a decent amount of carrying capacity.
 
-### Pros quadcopter drone:
+##### Pros quadcopter drone:
     Flexible
     Easily deployable
     Decent range
@@ -80,56 +86,28 @@ One major flaw however is the fact that for balance purposes most modules need t
     Good modular potential
     Strong swarm potential
 
-###  Cons quadcopter drone:
+#####  Cons quadcopter drone:
     Somewhat fragile
     Limited airtime
     Low amount of modulair carrying capacity 
 
 
 
-Ground platform
-Introduction
+### Ground platform
+
+#### Introduction
+
 For the ground platform we are comparing treads vs wheels.
 
-
-Pros/Cons
-wheels
-
-
-treads
-
-
-pros
-cons
-pros
-cons
-low production costs
-drive-over obstacles
-power efficiency
-less maneuverability
-speed
-snow
-traction
-difficult to repair
-maneuverability
-Downtime
-moving on rough terrain
-lower speed
-lightweight
-short life
-aesthetics
-
-
-simplicity
-
-
-less ground impact
-
-
-materials
-
-
-weight growth potential
+**Wheels** |   |   | **Threads** |
+--- | --- | --- | ---
+Pros | cons | pros | cons
+low production costs | has difficulties driving over obstacles | power efficiency | less maneuverability
+speed | has difficulties driving over snow | traction | difficult to repair
+maneuverability | downtime | moving on rough terrain | lower speed
+lightweight | short life | aesthetics | 
+simplicity |   | less ground impact | 
+materials |   | weight growth potential | 
 
 
 ### Costs
