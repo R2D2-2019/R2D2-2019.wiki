@@ -68,7 +68,7 @@ To be added
 - Low Prio no requirements given
 
 ### [Power](#power)
-- Robot moet half uur kunnen werken. 
+- Robot has to be powered for 30 minutes. 
    - Source: [Decisions sprint 3](https://docs.google.com/document/d/1QQUhlcxuAnmmwvAK1XzLYEoASVg9IGZqZEXUE82li2c/view)
 
 ### [Remote Control](#remote-control)
