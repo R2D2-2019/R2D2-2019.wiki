@@ -32,17 +32,18 @@
 ## Abstract
 This research paper is about which robotic arm is suitable in Rescue Operations. This research is necessary because a robot arm not only becomes more expensive if it can lift more, but also becomes heavier. The weight of the arm should be taken into account as this research is in the context of Robo Rescue and these robotic vehicles are powered by batteries. Thus draining faster as they become heavier. A small robot arm is recommended as the size of the moving platform is limited. The budget that the University of Applied Sciences Utrecht can use is limited to 5000 euros. 
 <br><br>
-When we keep the weight, budget, lifting capacity and size of the arm in mind, we can draw the following conclusion.
+When we keep the weight, budget, lifting capacity and size of the arm in mind, we can draw the following conclusion [we will draw conclusion when the desired information is known].
 
 http://libguides.usc.edu/writingguide/abstract
 
 # Table of contents
 1. [Preface](#1-preface)
+    1. [Purpose & main question](#1i-purpose--main-question)
+    1. [Theoretical framework](#1ii-theoretical-framework)
+        1. [Fire](#1ia-fire)
+        1. [Gasleak](#1ib-gasleak)
+        1. [Earthquake](#1ic-earthquake)
 1. [Introduction to robot arms](#2-introduction-to-robot-arms)
-    1. [Rescue Operations](#i-rescue-operations)
-        1. [Fire](#2ia-fire)
-        1. [Gasleak](#2ib-gasleak)
-        1. [Earthquake](#2ic-earthquake)
     1. [Available arms](#2ii-available-arms)
     1. [Properties](#2iii-properties)
 1. [Comparisons](#3-comparisons)
@@ -51,33 +52,18 @@ http://libguides.usc.edu/writingguide/abstract
 1. [References](#References)
 
 # 1. Preface
-This research paper is about which robotic arm is suitable in Rescue Operations applied in Swarm Robotics. The main problem of finding a proper robot arm is that robot arms can be expensive depending on their precision and lifting power. It is advantageous to know how precise this robot arm has to be for these Rescue Operations. Of course, Rescue Operations is a very broad term, so we explain that in section [2.i](#2i-rescue-operations).
+This research paper is about which robotic arm is suitable in Rescue Operations applied in Swarm Robotics. The main problem of finding a proper robot arm is that robot arms can be expensive depending on their precision and lifting power. It is also advantageous to know how precise this robot arm has to be for our Rescue Operations. We will explain about Rescue Operations in the [theoretical framework](#1ii-theoretical-framework)
 
+## 1.i Purpose & main question
+The purpose of the robot arms in Robo Rescue is to assist rescue staff, assist other robots in the swarm and to operate indepentantly.
 
-# 2. Introduction to robot arms
-First of all, let us explain what robot arms are.
+## 1.ii Theoretical framework
 
-> ‘‘Robot arms are programmable multi-functional mechanical devices designed to move material, parts, tools, or specialized devices through variable programmed motions to perform a variety of tasks.’’ (OSHA, 2019a)
-
-Robot arms are expensive. Not per say the production of it, but the development of it. We are talking the development of the software here. Robot arms do not look complex at all, but it requires very complex algorithms to determine what the fastest way from point A to B is, in 3D space. There are solutions for this, such as using feedback by using camera's (2013a, 1 November). Look at this undermentioned picture for example. There are a lot of axis you have to take into account.
-
-<p align="center">
-  <img src="https://global.yamaha-motor.com/business/robot/lineup/ya/ya-7/img/index/img_001.jpg" width="70%" height="70%">
-</p>
-<p align="center">
-  <em>Fig. 1.a A robotic arm with 7 shafts</em>
-</p>
-
-## 2.i Rescue Operations
-Rescue Operations. What are they? Rescue operations are operations /../
-<br><br>
-In the following few headings, the sub-questions of the main question will be answered.
-
-### 2.i.a Fire
+### 1.i.a Fire
 The following sub-question applies to this heading:
 > In event of a fire, how can a robot arm assist (a person/victim) without harming the victims and itself?
 
-Let's kick off this section by looking at the types of fires there are and when the material most robot arms are made off, will melt. (Wildfire Today, 2012b), (Cityfire, 2018a).
+Let's kick off this section by looking at the types of fires there are and when the material most robot arms are made off, will melt. [[1]](#references), [[2]](#references).
 
 |Type                 |Temperature  |
 |---------------------|:-----------:|
@@ -102,7 +88,7 @@ Now, let's take a look at extinguishing a fire. A fire needs three elements: oxy
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Fire_tetrahedron.svg/1024px-Fire_tetrahedron.svg.png" width="50%" height="50%">
 </p>
 
-The following enumeration will show what to think about, when removing one of the three elements. Please note that removing fuel from the fire does not prevent the fire from continuing burning. It just prevents the fire from spreading. The fire continues to burn until the fuel that is still available is consumed. This method is commonly used in wildfires (Auburn University, n.d.).
+The following enumeration will show what to think about, when removing one of the three elements. Please note that removing fuel from the fire does not prevent the fire from continuing burning. It just prevents the fire from spreading. The fire continues to burn until the fuel that is still available is consumed. This method is commonly used in wildfires [[3]](#references).
 
 * Oxygen
     * Fire blankets;
@@ -122,11 +108,11 @@ Now allow us to return to the sub-question of this section. Depending on what ki
 
 Furthermore, fire can release toxic gasses, and proper gas masks needs to be worn to prevent inhaling these toxic gasses. A robot arm attached to a vehicle can pick up and bring a gas mask to the victim. The disadvantage is however, that the victim needs to be in a state that he/she is still able to apply this gas mask to him-/herself. The weight of the gas mask will be discussed in section [2.i.b Gasleak](#2ib-gasleak).
 
-### 2.i.b Gasleak
+### 1.i.b Gasleak
 The following sub-question applies to this heading:
 > In event of a gasleak, how can a robot arm assist (a person/victim) without harming the victims and itself?
 
-First of all, let us take a look at the following table (Gas Alarm Systems, 2012a). The table describes the top 3 most toxic gasses currently known. Also, it'll give you an indication of the side effects and how it is recognized (signs).
+First of all, let us take a look at the following table [8](#references). The table describes the top 3 most toxic gasses currently known. Also, it'll give you an indication of the side effects and how it is recognized (signs).
 
 | Number | Gas | Side effects | Signs |
 |--------|-----|--------------|-------|
@@ -134,7 +120,7 @@ First of all, let us take a look at the following table (Gas Alarm Systems, 2012
 | 2 | Arsine | - Destroys red blood cells | - Severe headaches <br> - Haemolytic anaemia <br> - nephropathy <br> |
 | 3 | Chlorine |  - Irritates the respiratory system <br> - Lung damage |  - Coughing <br> - Vomiting <br> |
 
-Humans are not capable of keeping alive long in these environments as you understand. Either a gas mask will be required or external oxygen. So, that's why our robot arm will transport a gas mask or external oxygen. A gas mask is not very heavy and external oxygen doesn't have to be either. In planes for example, they use a Chemical Oxygen Generator (COG) because a plane has to be light as possible so you can't just bring a huge metal oxygen tank. The COG will generate oxygen based on chemical reactions (Skybrary, 2016a). Example of a COG:
+Humans are not capable of keeping alive long in these environments as you understand. Either a gas mask will be required or external oxygen. So, that's why our robot arm will transport a gas mask or external oxygen. A gas mask is not very heavy and external oxygen doesn't have to be either. In planes for example, they use a Chemical Oxygen Generator (COG) because a plane has to be light as possible so you can't just bring a huge metal oxygen tank. The COG will generate oxygen based on chemical reactions [[9]](#references)(Skybrary, 2016a). Example of a COG:
 
 <p align="center">
   <img src="https://2.bp.blogspot.com/-ly5oKKHYRPs/WRRfSzwrBnI/AAAAAAAAFYQ/dhQRDiIOdRYY7d_oL_m93RLrRSPRQDH-QCLcB/s1600/7.png" width="40%" height="40%">
@@ -144,7 +130,7 @@ So, COGs and gas masks. That is how a robot arm can assist in gas leaks. The rob
 <br><br>
 Another way a robotic arm can help in such areas, is by searching and locating victims. Once a victim has been found, the robot will send location information to notify the rescue workers. In order to recognize a victim, a camera can be placed in the robot end effector. This way, a robot arm with >= 4 DOF (Degrees Of Freedom) can perform a detailed inspection on the victim, a lot of body parts of the victim can be checked. With such a camera arm the robot would also be able to move through small holes in walls to check for victims on the other side.
  
-### 2.i.c Earthquake
+### 1.i.c Earthquake
 The following sub-question applies to this heading:
 > In event of an earthquake, how can a robot arm assist (a person/victim) without harming the victims and itself?
 
@@ -158,7 +144,7 @@ The first main hazard of earthquakes is that it can cause damage to other object
 
 Another very dangerous occurence during earthquakes is 'liquefaction'. Liquefaction is when pieces of sand or soil get mixed with water during moderate or strong earthquakes. This will result in the ground becoming very soft, thus causing a quicksand effect. If this happens underneath a building it may start to lean, tip over, or sink several feet. After the shaking, the ground firms up again and the water settles back to its original position. This hazard obviously will only happen when the area has groundwater in it. <br>
 
-Earthquakes can also cause ground displacements. Ground displacements are movements of multiple surfaces relative to each other. This can cause grooves in a surface if the movement relative of each other, are opposite. But it really depends on what the movements are of the surfaces (UPSeis, n.d.). One example is shown below.
+Earthquakes can also cause ground displacements. Ground displacements are movements of multiple surfaces relative to each other. This can cause grooves in a surface if the movement relative of each other, are opposite. But it really depends on what the movements are of the surfaces [[10]](#references). One example is shown below.
 
 <p align="center">
   <img src="https://patbrittenden.files.wordpress.com/2012/01/ch-quake.jpg" width="50%" height="50%">
@@ -166,8 +152,29 @@ Earthquakes can also cause ground displacements. Ground displacements are moveme
 
 A robot arm can assist in a variety of tasks in earthquake environments. If a victim gets covered under large pieces of debris, a robot arm attached to a vehicle can lift these pieces of (heavy) debris and free the victim potentially.
 
+# 2. Introduction to robot arms
+First of all, let us explain what robot arms are.
+
+> ‘‘Robot arms are programmable multi-functional mechanical devices designed to move material, parts, tools, or specialized devices through variable programmed motions to perform a variety of tasks.’’ [[4]](#references)
+
+Robot arms are expensive. Not per say the production of it, but the development of it. We are talking the development of the software here. Robot arms do not look complex at all, but it requires very complex algorithms to determine what the fastest way from point A to B is, in 3D space. There are solutions for this, such as using feedback by using camera's [[5]](#references). Look at this undermentioned picture for example. There are a lot of axis you have to take into account.
+
+<p align="center">
+  <img src="https://global.yamaha-motor.com/business/robot/lineup/ya/ya-7/img/index/img_001.jpg" width="70%" height="70%">
+</p>
+<p align="center">
+  <em>Fig. 1.a A robotic arm with 7 shafts</em>
+</p>
+
+## 2.i Rescue Operations
+Rescue Operations. What are they? Rescue operations are operations /../
+<br><br>
+In the following few headings, the sub-questions of the main question will be answered.
+
+
+
 ## 2.ii Available arms
-In this section we will show you the robot arms we found in an enumeration, based on the requirements talked about earlier. We will also list the arms we currently have in stock at our Computer Science Lab. It is good to know that customized, professional and accurate robot arms are not just for sale on some webpage. There are companies who specializes in robotic arms. We are a University of Applied Science, so we probably won't spend €90.000 (RobotWorx, n.d.) on a robotic arm. However, for this research, we will ignore this available budget, and still compare it with other robotic arms. See the enumeration below. Furthermore, we won't go into too much detail in this enumeration. Note that the Do It Yourself robot arm is just an example. You can make it as big, or as small as you'd like. 
+In this section we will show you the robot arms we found in an enumeration, based on the requirements talked about earlier. We will also list the arms we currently have in stock at our Computer Science Lab. It is good to know that customized, professional and accurate robot arms are not just for sale on some webpage. There are companies who specializes in robotic arms. We are a University of Applied Science, so we probably won't spend €90.000 [[6]](#references) on a robotic arm. However, for this research, we will ignore this available budget, and still compare it with other robotic arms. See the enumeration below. Furthermore, we won't go into too much detail in this enumeration. Note that the Do It Yourself robot arm is just an example. You can make it as big, or as small as you'd like. 
 
 * [DIY 4DOF Acryl Robot Arm](https://elektronicavoorjou.nl/product/diy-4dof-acryl-robot-arm/)
 * DIY robot arm, see [example](https://howtomechatronics.com/tutorials/arduino/diy-arduino-robot-arm-with-smartphone-control/)
@@ -183,7 +190,7 @@ Currently available in the Computer Science Lab:
 
 
 ## 2.iii Properties
-Before we are going to show you a table of all the robot arms that might be a potential candidate for this project, we would like you to show the next graph. Keep in mind that this graph is not 100% accurate, it is just an indication. This information is based on the following source (Yaskawa America, Inc.- Motoman Robotics Div, n.d.) plus the robot arms we found, further in the document.
+Before we are going to show you a table of all the robot arms that might be a potential candidate for this project, we would like you to show the next graph. Keep in mind that this graph is not 100% accurate, it is just an indication. This information is based on the following source [[7]](#references) plus the robot arms we found, further in the document.
 
 <p align="center">
   <img src="https://i.imgur.com/4XjVExp.png" width="100%" height="100%">
@@ -295,37 +302,77 @@ By implementing and using the PWM we can control the joints of the arms and impl
 
 ## 5. Recommendations
 ## References
-<details>
-(OSHA, 2019a) OSHA. (z.d.). OSHA Technical Manual (OTM) | Section IV: Chapter 4 - Industrial Robots and Robot System Safety | Occupational Safety and Health Administration. Retrieved 10 March 2019, from https://www.osha.gov/dts/osta/otm/otm_iv/otm_iv_4.html
+[1] (Wildfire Today, 2012a) Wildfire Today. (2012, 13 September). At what temperature does a forest fire burn? Retrieved 17 March 2019, from https://wildfiretoday.com/2011/02/26/at-what-temperature-does-a-forest-fire-burn/
+
 <br><br>
-(IEEE Xplore, 2013a) IEEE Xplore. Controlling a robotic arm in the 3D space with stereo vision - IEEE Conference Publication. Retrieved at 11 March 2019, from https://ieeexplore.ieee.org/document/6716380
+
+[2] (Cityfire, 2018a) Cityfire. (2018, 6 December). The Temperature Of Fire - City Fire Protection. Retrieved 17 March 2019, from https://www.cityfire.co.uk/news/the-temperature-of-fire/
+
 <br><br>
-(RobotWorx. (n.d.)). RobotWorx. How Much Do Industrial Robots Cost? Retrieved 11 March 2019, from https://www.robots.com/faq/how-much-do-industrial-robots-cost
+
+[3] (Auburn University, n.d.) Auburn University. (n.d.). Breaking the Fire Triangle. Retrieved 17 March 2019, from https://www.auburn.edu/academic/forestry_wildlife/fire/breaking.htm
+
 <br><br>
-(Yaskawa America, Inc.- Motoman Robotics Div, n.d.) Yaskawa America, Inc.- Motoman Robotics Div. (n.d.). Motoman Industrial Robots. Retrieved 12 March 2019, from https://www.motoman.com/industrial-robots
+
+[4] (OSHA, 2019a) OSHA. (n.d.). OSHA Technical Manual (OTM) | Section IV: Chapter 4 - Industrial Robots and Robot System Safety | Occupational Safety and Health Administration. Retrieved 10 March 2019, from https://www.osha.gov/dts/osta/otm/otm_iv/otm_iv_4.html
+
 <br><br>
-(Gas Alarm Systems, 2012a) Gas Alarm Systems. (2012, 23 March). 3 of the World's Most Dangerous Gases. Retrieved 14 March 2019, from https://www.ranker.com/list/3-of-the-world_s-most-dangerous-gases/gas-detection
+
+[5] (IEEE Xplore, 2013a) IEEE Xplore. Controlling a robotic arm in the 3D space with stereo vision - IEEE Conference Publication. Retrieved at 11 March 2019, from https://ieeexplore.ieee.org/document/6716380
+
+
 <br><br>
-(Skybrary, 2016a) SKYbrary. (2016a, 17 juli). Chemical Oxygen Generators - SKYbrary Aviation Safety. Retrieved 14 March 2019, from https://www.skybrary.aero/index.php/Chemical_Oxygen_Generators
+
+[6] (RobotWorx. (n.d.)). RobotWorx. How Much Do Industrial Robots Cost? Retrieved 11 March 2019, from https://www.robots.com/faq/how-much-do-industrial-robots-cost
+
+
 <br><br>
-(Wildfire Today, 2012b) Wildfire Today. (2012, 13 September). At what temperature does a forest fire burn? Retrieved 17 March 2019, from https://wildfiretoday.com/2011/02/26/at-what-temperature-does-a-forest-fire-burn/
+
+[7] (Yaskawa America, Inc.- Motoman Robotics Div, n.d.) Yaskawa America, Inc.- Motoman Robotics Div. (n.d.). Motoman Industrial Robots. Retrieved 12 March 2019, from https://www.motoman.com/industrial-robots
+
+
 <br><br>
-(Cityfire, 2018a) Cityfire. (2018, 6 December). The Temperature Of Fire - City Fire Protection. Retrieved 17 March 2019, from https://www.cityfire.co.uk/news/the-temperature-of-fire/
+
+[8] (Gas Alarm Systems, 2012a) Gas Alarm Systems. (2012, 23 March). 3 of the World's Most Dangerous Gases. Retrieved 14 March 2019, from https://www.ranker.com/list/3-of-the-world_s-most-dangerous-gases/gas-detection
+
+
 <br><br>
-(Auburn University, n.d.) Auburn University. (n.d.). Breaking the Fire Triangle. Retrieved 17 March 2019, from https://www.auburn.edu/academic/forestry_wildlife/fire/breaking.htm
+
+[9] (Skybrary, 2016a) SKYbrary. (2016a, 17 juli). Chemical Oxygen Generators - SKYbrary Aviation Safety. Retrieved 14 March 2019, from https://www.skybrary.aero/index.php/Chemical_Oxygen_Generators
+
+
 <br><br>
-(UPSeis, n.d.) UPSeis. (n.d.). What Are Earthquake Hazards? Retrieved March 20, 2019, from http://www.geo.mtu.edu/UPSeis/hazards.html
+
+[10] (UPSeis, n.d.) UPSeis. (n.d.). What Are Earthquake Hazards? Retrieved March 20, 2019, from http://www.geo.mtu.edu/UPSeis/hazards.html
+
+
 <br><br>
-Halherta. (2014, July 16). Drive a Servo Motor with The Raspberry Pi's PWM1 Peripheral in C++ · Hertaville.com. Retrieved from http://www.hertaville.com/rpiservo.html
+
+[11] (Halherta, 2014a) (2014a, July 16). Drive a Servo Motor with The Raspberry Pi's PWM1 Peripheral in C++ · Hertaville.com. Retrieved from http://www.hertaville.com/rpiservo.html
+
+
 <br><br>
-Huff, D. (2017, October 19). A C++ Parser for GCODE - Dillon Huff. Retrieved from http://www.dillonbhuff.com/?p=399
+
+[12] (Huff, D., 2017a) (2017a, October 19). A C++ Parser for GCODE - Dillon Huff. Retrieved from http://www.dillonbhuff.com/?p=399
+
+
 <br><br>
-Jameco Electronics. (n.d.). How Do Servo Motors Work? Retrieved from https://www.jameco.com/jameco/workshop/howitworks/how-servo-motors-work.html
+
+[13] (Jameco Electronics., n.d.) (n.d.). How Do Servo Motors Work? Retrieved from https://www.jameco.com/jameco/workshop/howitworks/how-servo-motors-work.html
+
+
 <br><br>
-Kidd, E. (2001). XML-RPC for C and C++: Description. Retrieved from http://xmlrpc-c.sourceforge.net/
+
+[14] (Kidd, E., n.d.) (2001). XML-RPC for C and C++: Description. Retrieved from http://xmlrpc-c.sourceforge.net/
+
+
 <br><br>
-Skovsgaard, Z. L. (2018, July 25). Script from host to robot via socket connection. Retrieved from http://www.zacobria.com/universal-robots-knowledge-base-tech-support-forum-hints-tips/knowledge-base/script-from-host-to-robot-via-socket-connection/
+
+[15] (Skovsgaard, Z. L., 2018b) (2018, July 25). Script from host to robot via socket connection. Retrieved from http://www.zacobria.com/universal-robots-knowledge-base-tech-support-forum-hints-tips/knowledge-base/script-from-host-to-robot-via-socket-connection/
+
+
 <br><br>
-Ufactory. (2017). uArm Swift Pro Developer Guide. Retrieved from http://download.ufactory.cc/docs/en/uArm-Swift-Pro-Develper-Guide-171013.pdf
+
+[16] (Ufactory., 2017b) (2017). uArm Swift Pro Developer Guide. Retrieved from http://download.ufactory.cc/docs/en/uArm-Swift-Pro-Develper-Guide-171013.pdf
 <br><br>
-Universal Robots. (n.d.). UR3 collaborative table-top robot arm that automates almost anything. Retrieved from https://www.universal-robots.com/products/ur3-robot/
+[17] (Universal Robots., n.d.) (n.d.). UR3 collaborative table-top robot arm that automates almost anything. Retrieved from https://www.universal-robots.com/products/ur3-robot/
