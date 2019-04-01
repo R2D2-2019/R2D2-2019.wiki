@@ -1,17 +1,17 @@
-1.Description
++++1.Description
 
 The modules sole responsibility is to be a platform that is able to move different modules from point 'A' to point 'B'. This module could be aerial, ground-based or a nautical vehicle. For ease of testing and chance of realization of the product the CEO has chosen that the 'Moving Platform' module has to be a ground based vehicle for now. In the next few weeks team 4 will be testing several different ground based vehicles that are available from the 'Turing-lab'.
 
-2.Interface description
-*input:
++++2.Interface description
++*input:
 Signal to motor to reach a certain amount of wheel rotation.
 
-*output:
++*output:
 Signal from motor that give a rotational value (depends on chosen motor).
 
-3.Research
++++3.Research
 
-Analysis of a Fixed Wing Drone.
+++Analysis of a Fixed Wing Drone.
 
 
 The fixed wing drone is the fastest of all drones. A consumer fixed wing drone can reach speeds of 80 km/h, and has an average air time of 45 minutes. This gives the fixed wing drone the potential of reaching targets 60 km away, though it won’t have the fuel to return to the location it came from. By adjusting the material of which the fixed wing drone is made, it could achieve greater air time, and thus have a bigger action radius. A thin skin of solar panels, combined with broad wings could give this type of craft a considerable boost in longevity, though at an increased cost.
@@ -23,14 +23,14 @@ Another great benefit of the fixed wing drone, is the fact that there are a lot 
 Our advice is, after taking the pros and cons list into consideration, to have a fixed wing drone be used for aerial overview and nothing else, this in combination with a hot swappable battery give this type of drone the power of an eagles perspective on any type of large scaled disaster site.
 
 
-Pros Fixed wing drone:
++Pros Fixed wing drone:
     High action radius
     Fast
     Continuous air time
     Overview of site
     Modular potential
 
-Cons Fixed wing drone:
++Cons Fixed wing drone:
     More difficult to fly than other aerial drones
     Higher risk in use 
     Never stationary in air
@@ -39,7 +39,7 @@ Cons Fixed wing drone:
 
 The last thing to consider when deciding on what type of drone to choose is the price. The total price of a single drone comes down to what kind of material the drone should be built from, and the quality of modules the drone holds. This can vary wildly and it comes down to what you want to drone to do. A single fixed wing drone can come as cheap as EU 150,- up to EU 30,000.
 
-Analysis of a zeppelin/blimp drone
++++Analysis of a zeppelin/blimp drone
 Introduction
 Airships, blimps, balloons and/or zeppelins have been used since the late 1800’s as an inventive way to travel and transport goods. The zeppelin was constructed because people wanted a more controllable type of balloon because they can stay afloat for a really long time.
 Types
@@ -71,7 +71,7 @@ For the most part, the quadcopter is a strong and agile drone. The fastest quadc
 
 One major flaw however is the fact that for balance purposes most modules need to be hung at the bottom of the drone. This is because otherwise the quadcopter has the tendency to be tip over. Other than that, the quadcopter drone is a real versatile aerial drone, it comes in many different sizes and materials and has a decent amount of carrying capacity.
 
-Pros quadcopter drone:
++Pros quadcopter drone:
     Flexible
     Easily deployable
     Decent range
@@ -80,7 +80,7 @@ Pros quadcopter drone:
     Good modular potential
     Strong swarm potential
 
-Cons quadcopter drone:
++Cons quadcopter drone:
     Somewhat fragile
     Limited airtime
     Low amount of modulair carrying capacity 
