@@ -13,6 +13,16 @@ Signal from motor that gives a rotational value (depends on chosen motor).
 
 ## 3.1 Comparison of different platforms
 
+**Preface research Moving Platform**
+
+In the chapter *Aerial Platforms* team 4 will research the different options for aerial drones. We will have an indepth look at the ‘fixed wing drones’, the ‘blimp drones’ and the quad copters. We will take a look at the pros and cons of each individual type of drones, and less at the material based construction, since this looking at the material is more of an economic look, while our team wants to establish an objective look at the capabilities of the drone types.
+
+In the chapter *Ground Platforms*, team 4 will present a fair comparison between land vehicle drones with threads and with wheels. We have decided to exclude individual moving legs or bipedal humanoid droids for a multitude of reasons, one being the lack of actual expertise to realistically develop such a bot. Hence, comparing threads versus wheels offers the possibility to go deeper into the research and not being distracted by a nonsensical time waster such as walking droids.
+
+The chapter *Marine Platforms* will give a look at the possibilities of robots on water, both super and sub nautic vehicles have been researched. Amphibious vehicles have not been researched, as the team made the decision that it wanted to properly differentiate between all of the elements, and not have (for now) a cross-over drone. 
+
+In *Comparison matrix* a matrix will be presented that gives a comparison between the different platforms.
+
 ### 3.1.1 Aerial platforms
 
 #### 3.1.1.1 Analysis of a Fixed Wing Drone.
