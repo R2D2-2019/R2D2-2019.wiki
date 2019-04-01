@@ -1,5 +1,4 @@
 # Swarm Server
-"What would be the ideal command line interface for the Swarm Controller of R2D2?"
 
  ## Responsible Persons
 24-03-2019: Nico & en Brandon(SC) (#2)
