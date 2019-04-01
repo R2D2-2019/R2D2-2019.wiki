@@ -2,7 +2,7 @@
 "What would be the ideal command line interface for the Swarm Controller of R2D2?"
 
  ## Responsible Persons
-24-03-2019: Jens, Bas R & en Brandon (#2)
+24-03-2019: Jens, Bas R & Brandon (#2)
 
 ## Management summary
 Due to exams the target audience was unavailable in the set time frame.
