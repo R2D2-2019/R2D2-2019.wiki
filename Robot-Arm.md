@@ -52,10 +52,10 @@ http://libguides.usc.edu/writingguide/abstract
 1. [References](#References)
 
 # 1. Preface
-This research paper is about which robotic arm is suitable in Rescue Operations applied in Swarm Robotics. The main problem of finding a proper robot arm is that robot arms can be expensive depending on their precision and lifting power. It is also advantageous to know how precise this robot arm has to be for our Rescue Operations. We will explain about Rescue Operations in the [theoretical framework](#1ii-theoretical-framework)
+This research paper is about which robotic arm is suitable in Rescue Operations applied in Swarm Robotics. The main problem of finding a proper robot arm is that robot arms can be expensive depending on their precision and lifting power. It is also advantageous to know how precise this robot arm has to be for our Rescue Operations. We will explain about Rescue Operations in the [theoretical framework](#1ii-theoretical-framework).
 
 ## 1.i Purpose & main question
-The purpose of the robot arms in Robo Rescue is to assist rescue staff, assist other robots in the swarm and to operate indepentantly.
+The purpose of this research paper is to select the . We will explain what the robot arm is going to do in the [theoretical framework](#1ii-theoretical-framework) section.
 
 ## 1.ii Theoretical framework
 
@@ -112,7 +112,7 @@ Furthermore, fire can release toxic gasses, and proper gas masks needs to be wor
 The following sub-question applies to this heading:
 > In event of a gasleak, how can a robot arm assist (a person/victim) without harming the victims and itself?
 
-First of all, let us take a look at the following table [8](#references). The table describes the top 3 most toxic gasses currently known. Also, it'll give you an indication of the side effects and how it is recognized (signs).
+First of all, let us take a look at the following table [[8]](#references). The table describes the top 3 most toxic gasses currently known. Also, it'll give you an indication of the side effects and how it is recognized (signs).
 
 | Number | Gas | Side effects | Signs |
 |--------|-----|--------------|-------|
@@ -304,75 +304,33 @@ By implementing and using the PWM we can control the joints of the arms and impl
 ## References
 [1] (Wildfire Today, 2012a) Wildfire Today. (2012, 13 September). At what temperature does a forest fire burn? Retrieved 17 March 2019, from https://wildfiretoday.com/2011/02/26/at-what-temperature-does-a-forest-fire-burn/
 
-<br><br>
-
 [2] (Cityfire, 2018a) Cityfire. (2018, 6 December). The Temperature Of Fire - City Fire Protection. Retrieved 17 March 2019, from https://www.cityfire.co.uk/news/the-temperature-of-fire/
 
-<br><br>
+[3] (Auburn University, n.d.) Auburn University. (n.d.). Breaking the Fire Triangle. Retrieved 17 March 2019, from https://www.auburn.edu/academic/forestry_wildlife/fire/breaking.html
 
-[3] (Auburn University, n.d.) Auburn University. (n.d.). Breaking the Fire Triangle. Retrieved 17 March 2019, from https://www.auburn.edu/academic/forestry_wildlife/fire/breaking.htm
+[4] OSHA. (n.d.). OSHA Technical Manual (OTM) | Section IV: Chapter 4 - Industrial Robots and Robot System Safety | Occupational Safety and Health Administration. Retrieved 10 March 2019, from https://www.osha.gov/dts/osta/otm/otm_iv/otm_iv_4.html
 
-<br><br>
+[5] IEEE Xplore. (2013) Controlling a robotic arm in the 3D space with stereo vision - IEEE Conference Publication. Retrieved at 11 March 2019, from https://ieeexplore.ieee.org/document/6716380
 
-[4] (OSHA, 2019a) OSHA. (n.d.). OSHA Technical Manual (OTM) | Section IV: Chapter 4 - Industrial Robots and Robot System Safety | Occupational Safety and Health Administration. Retrieved 10 March 2019, from https://www.osha.gov/dts/osta/otm/otm_iv/otm_iv_4.html
+[6] RobotWorx. (n.d.) How Much Do Industrial Robots Cost? Retrieved 11 March 2019, from https://www.robots.com/faq/how-much-do-industrial-robots-cost
 
-<br><br>
+[7] Yaskawa America, Inc.- Motoman Robotics Div. (n.d.). Motoman Industrial Robots. Retrieved 12 March 2019, from https://www.motoman.com/industrial-robots
 
-[5] (IEEE Xplore, 2013a) IEEE Xplore. Controlling a robotic arm in the 3D space with stereo vision - IEEE Conference Publication. Retrieved at 11 March 2019, from https://ieeexplore.ieee.org/document/6716380
+[8] Gas Alarm Systems. (2012, 23 March). 3 of the World's Most Dangerous Gases. Retrieved 14 March 2019, from https://www.ranker.com/list/3-of-the-world_s-most-dangerous-gases/gas-detection
 
+[9]  SKYbrary. (2016a, 17 juli). Chemical Oxygen Generators - SKYbrary Aviation Safety. Retrieved 14 March 2019, from https://www.skybrary.aero/index.php/Chemical_Oxygen_Generators
+[10]  UPSeis. (n.d.). What Are Earthquake Hazards? Retrieved March 20, 2019, from http://www.geo.mtu.edu/UPSeis/hazards.html
 
-<br><br>
+[11] Halherta. (2014a, July 16). Drive a Servo Motor with The Raspberry Pi's PWM1 Peripheral in C++ · Hertaville.com. Retrieved from http://www.hertaville.com/rpiservo.html
 
-[6] (RobotWorx. (n.d.)). RobotWorx. How Much Do Industrial Robots Cost? Retrieved 11 March 2019, from https://www.robots.com/faq/how-much-do-industrial-robots-cost
+[12] Huff, D.(2017a, October 19). A C++ Parser for GCODE - Dillon Huff. Retrieved from http://www.dillonbhuff.com/?p=399
 
+[13] Jameco Electronics. (n.d.). How Do Servo Motors Work? Retrieved from https://www.jameco.com/jameco/workshop/howitworks/how-servo-motors-work.html
 
-<br><br>
+[14] Kidd, E.(2001). XML-RPC for C and C++: Description. Retrieved from http://xmlrpc-c.sourceforge.net/
 
-[7] (Yaskawa America, Inc.- Motoman Robotics Div, n.d.) Yaskawa America, Inc.- Motoman Robotics Div. (n.d.). Motoman Industrial Robots. Retrieved 12 March 2019, from https://www.motoman.com/industrial-robots
+[15] Skovsgaard (2018, July 25). Script from host to robot via socket connection. Retrieved from http://www.zacobria.com/universal-robots-knowledge-base-tech-support-forum-hints-tips/knowledge-base/script-from-host-to-robot-via-socket-connection/
 
+[16] Ufactory. (2017). uArm Swift Pro Developer Guide. Retrieved from http://download.ufactory.cc/docs/en/uArm-Swift-Pro-Develper-Guide-171013.pdf
 
-<br><br>
-
-[8] (Gas Alarm Systems, 2012a) Gas Alarm Systems. (2012, 23 March). 3 of the World's Most Dangerous Gases. Retrieved 14 March 2019, from https://www.ranker.com/list/3-of-the-world_s-most-dangerous-gases/gas-detection
-
-
-<br><br>
-
-[9] (Skybrary, 2016a) SKYbrary. (2016a, 17 juli). Chemical Oxygen Generators - SKYbrary Aviation Safety. Retrieved 14 March 2019, from https://www.skybrary.aero/index.php/Chemical_Oxygen_Generators
-
-
-<br><br>
-
-[10] (UPSeis, n.d.) UPSeis. (n.d.). What Are Earthquake Hazards? Retrieved March 20, 2019, from http://www.geo.mtu.edu/UPSeis/hazards.html
-
-
-<br><br>
-
-[11] (Halherta, 2014a) (2014a, July 16). Drive a Servo Motor with The Raspberry Pi's PWM1 Peripheral in C++ · Hertaville.com. Retrieved from http://www.hertaville.com/rpiservo.html
-
-
-<br><br>
-
-[12] (Huff, D., 2017a) (2017a, October 19). A C++ Parser for GCODE - Dillon Huff. Retrieved from http://www.dillonbhuff.com/?p=399
-
-
-<br><br>
-
-[13] (Jameco Electronics., n.d.) (n.d.). How Do Servo Motors Work? Retrieved from https://www.jameco.com/jameco/workshop/howitworks/how-servo-motors-work.html
-
-
-<br><br>
-
-[14] (Kidd, E., n.d.) (2001). XML-RPC for C and C++: Description. Retrieved from http://xmlrpc-c.sourceforge.net/
-
-
-<br><br>
-
-[15] (Skovsgaard, Z. L., 2018b) (2018, July 25). Script from host to robot via socket connection. Retrieved from http://www.zacobria.com/universal-robots-knowledge-base-tech-support-forum-hints-tips/knowledge-base/script-from-host-to-robot-via-socket-connection/
-
-
-<br><br>
-
-[16] (Ufactory., 2017b) (2017). uArm Swift Pro Developer Guide. Retrieved from http://download.ufactory.cc/docs/en/uArm-Swift-Pro-Develper-Guide-171013.pdf
-<br><br>
-[17] (Universal Robots., n.d.) (n.d.). UR3 collaborative table-top robot arm that automates almost anything. Retrieved from https://www.universal-robots.com/products/ur3-robot/
+[17] Universal Robots.(n.d.). UR3 collaborative table-top robot arm that automates almost anything. Retrieved from https://www.universal-robots.com/products/ur3-robot/
