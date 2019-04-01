@@ -215,6 +215,7 @@ The problem with the receiving system is that radio transmission cannot reach th
 
 Overall speaking making use of an underwater platform is not a good choice. It is difficult to test, it can become quite costly and difficult to either create one ourselves or to buy one. If we really do want an underwater platform more research is required but right now it is a waste of time as the cons heavily outweigh the pros.
 
+### 3.1.4 Comparison matrix
 
 X | Threaded | Wheeled | Blimp | Drone (fixed wing) | Quadcopter | Boat | Submarine
 --- | --- | --- | --- | --- | --- | --- | ---
