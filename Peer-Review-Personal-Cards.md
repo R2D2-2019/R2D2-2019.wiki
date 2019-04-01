@@ -3,9 +3,9 @@ Sprint 4 forward, all employees are required to participate in peer review on th
 ## Finding and Using the Rubrick
 When peer-reviewing a card, the initial screen provides an option to leave a comment. This field can be used for general remarks, e.g. on inconsistencies in the format of the card. For a complete review, the Rubrick is to be used. The Rubrick can be found by using the button in the top-right corner. All the fields within the Rubrick /should/ autosave when filled in.
 
-(image)
+[[images/cards0.png]]
 
-(image)
+[[images/cards1.png]]
 
 ## Inapplicable Criteria
 Especially in the earlier sprints, not every item in the Rubrick may yet be applicable. When you are unable to review a particular item due to lack of material, mark the item as "NA" in the rightmost column, and assign half points to that item. Please make sure to differentiate between items being not applicable because, for example, no programming has been done on a given module, and items not being applicable because no work has been done despite being available. In the latter case, 0 points is the appropriate grade.
