@@ -219,7 +219,7 @@ The 5v Dc-Dc booster Ce8301 is tested in the lab with the following test configu
 ![](https://imgur.com/Fsmkr30)
 figure 2
 
-![](https://imgur.com/uL9xsWX)
+![]([Imgur](https://i.imgur.com/uL9xsWX.png))
 Figure 3
 
 ----------
