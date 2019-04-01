@@ -48,9 +48,9 @@ To be added
 
 ### [Hazard Detection](#hazard-detection)
 - The first disaster area the robot should help, is in an area with collapsed buildings. Specifically: these buildings are houses.
-	- Source: [Decisions sprint 3](https://drive.google.com/file/d/1MSAUETDmQUw_0ZeeSNjUNzTeAKGedAh4/view)
+	- Source: [Decisions sprint 3](https://docs.google.com/document/d/1QQUhlcxuAnmmwvAK1XzLYEoASVg9IGZqZEXUE82li2c/view)
 - Extinguishing fire, is \***not**\* a priority
-	- Source: [Decisions sprint 3](https://drive.google.com/file/d/1MSAUETDmQUw_0ZeeSNjUNzTeAKGedAh4/view)
+	- Source: [Decisions sprint 3](https://docs.google.com/document/d/1QQUhlcxuAnmmwvAK1XzLYEoASVg9IGZqZEXUE82li2c/view)
 
 ### [Health Monitor](#health-monitor)
 
@@ -68,7 +68,7 @@ To be added
 
 ### [Power](#power)
 - Robot moet half uur kunnen werken. 
-   - Source: [Decisions sprint 3](https://drive.google.com/file/d/1MSAUETDmQUw_0ZeeSNjUNzTeAKGedAh4/view)
+   - Source: [Decisions sprint 3](https://docs.google.com/document/d/1QQUhlcxuAnmmwvAK1XzLYEoASVg9IGZqZEXUE82li2c/view)
 
 ### [Remote Control](#remote-control)
 
