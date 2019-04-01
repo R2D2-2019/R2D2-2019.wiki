@@ -10,6 +10,7 @@ Signal to motor to reach a certain amount of wheel rotation.
 Signal from motor that give a rotational value (depends on chosen motor).
 
 3.Research
+
 Analysis of a Fixed Wing Drone.
 
 
@@ -23,18 +24,18 @@ Our advice is, after taking the pros and cons list into consideration, to have a
 
 
 Pros Fixed wing drone:
-High action radius
-Fast
-Continuous air time
-Overview of site
-Modulair potential
+    High action radius
+    Fast
+    Continuous air time
+    Overview of site
+    Modular potential
 
 Cons Fixed wing drone:
-More difficult to fly than other aerial drones
-Higher risk in use 
-Never stationary in air
-Limited space for modules
-Modules need to be lightweight
+    More difficult to fly than other aerial drones
+    Higher risk in use 
+    Never stationary in air
+    Limited space for modules
+    Modules need to be lightweight
 
 The last thing to consider when deciding on what type of drone to choose is the price. The total price of a single drone comes down to what kind of material the drone should be built from, and the quality of modules the drone holds. This can vary wildly and it comes down to what you want to drone to do. A single fixed wing drone can come as cheap as EU 150,- up to EU 30,000.
 
@@ -47,7 +48,9 @@ We can point out the following types of airships that will be useful for our pro
 ·  	Blimp: an airship that maintains it shape by over-pressurizing the gas inside the balloon
 ·  	Balloon: an airship that is generally controlled by heating air inside the airbag.
  
-Making a zeppelin will be costlier than a blimp because of the construction of the skeleton that has to be made from aluminium or another light metal or alloy. A blimp can easily be home made as shown in this article: https://www.instructables.com/id/Arduino-Radio-Controlled-Hydrogen-Blimp/
+Making a zeppelin will be costlier than a blimp because of the construction of the skeleton that has to be made from aluminium or another light metal or alloy. A blimp can easily be home made as shown in this article:
+
+https://www.instructables.com/id/Arduino-Radio-Controlled-Hydrogen-Blimp/
  
 It is evident that a blimp will be more cost effective to produce, even more than a drone since it mostly consists of an inflated bag filled with a lighter-than-air gas. 
 Lifting gasses
@@ -69,18 +72,18 @@ For the most part, the quadcopter is a strong and agile drone. The fastest quadc
 One major flaw however is the fact that for balance purposes most modules need to be hung at the bottom of the drone. This is because otherwise the quadcopter has the tendency to be tip over. Other than that, the quadcopter drone is a real versatile aerial drone, it comes in many different sizes and materials and has a decent amount of carrying capacity.
 
 Pros quadcopter drone:
-Flexible
-Easily deployable
-Decent range
-High speed
-Stationary in air
-Good modular potential
-Strong swarm potential
+    Flexible
+    Easily deployable
+    Decent range
+    High speed
+    Stationary in air
+    Good modular potential
+    Strong swarm potential
 
 Cons quadcopter drone:
-Somewhat fragile
-Limited airtime
-Low amount of modulair carrying capacity 
+    Somewhat fragile
+    Limited airtime
+    Low amount of modulair carrying capacity 
 
 
 
@@ -155,11 +158,6 @@ looking at our possible operational sites the tracks can easily handle these kin
 They is very versatile for the types of applications we can foresee.
 
 
-
-
-
-
-
 Marine platform
 Introduction
 For the marine platform we have decided to research two different options. A standard boat and a submarine. The reason we have chosen for those two options is because you can either be in the water or on top of the water.
@@ -172,28 +170,28 @@ With boat platform we mean a marine platform that floats on water, and can only 
 
 To start, a look at the costs involved will be taken. Here, it is important to note that there are no boat platforms available in Turing lab, therefore new platforms will have to bought. The price for these platforms vary greatly, depending on the material, size and whether they are enclosed or not. Some examples:
 DH 7010-08 boat hull (open top):
-Price: $9.80
-Length: 39 cm
-Opentop? Yes
-Link to AliExpress
+    Price: $9.80
+    Length: 39 cm
+    Opentop? Yes
+    Link to AliExpress
 
 DH 7010-08 boat hull (enclosed)
-Price: $15.30
-Length: 39 cm
-Opentop? No
-Link to AliExpress
+    Price: $15.30
+    Length: 39 cm
+    Opentop? No
+    Link to AliExpress
 
 FT012 boat hull
-Price: $26.99
-Length: 46cm
-Opentop? No
-Link to AliExpress
+    Price: $26.99
+    Length: 46cm
+    Opentop? No
+    Link to AliExpress
 
 H750 boat hull
-Price: $144.90
-Length: 75cm
-Opentop? No
-Link to AliExpress
+    Price: $144.90
+    Length: 75cm
+    Opentop? No
+    Link to AliExpress
 
 Overall, a boat platform is not necessarily more expensive than ground or air platforms. But the boat platforms will have to bought, while some ground- and air platforms are already available in Turing lab.
 
@@ -218,7 +216,7 @@ The boat including ballast weights, watertight lid;
 A propulsion system;
 Steering system;
 A receiver system
-The problem with the receiving system is that radio transmission cannot reach the platform in deep water. So the vehicle has to be either fully automatic, driven with a cable, optical or using an acoustic modem which is rather expensive and a lot of research is still happening for this kind of transmission. Another problem with an underwater platform is that the option to make it modulair is rather difficult as the the platform has to be fully waterproof. 
+The problem with the receiving system is that radio transmission cannot reach the platform in deep water. So the vehicle has to be either fully automatic, driven with a cable, optical or using an acoustic modem which is rather expensive and a lot of research is still happening for this kind of transmission. Another problem with an underwater platform is that the option to make it modular is rather difficult as the the platform has to be fully waterproof. 
 
 Overall speaking making use of an underwater platform is not a good choice. It is difficult to test, it can become quite costly and difficult to either create one ourselves or to buy one. If we really do want an underwater platform more research is required but right now it is a waste of time as the cons heavily outweigh the pros.
 
