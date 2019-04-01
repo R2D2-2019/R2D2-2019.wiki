@@ -27,7 +27,7 @@ Another great benefit of the fixed wing drone, is the fact that there are a lot 
 Our advice is, after taking the pros and cons list into consideration, to have a fixed wing drone be used for aerial overview and nothing else, this in combination with a hot swappable battery give this type of drone the power of an eagles perspective on any type of large scaled disaster site.
 
 
-##### 3.1.1.2 Pros Fixed wing drone:
+**Pros Fixed wing drone:**
 
 - High action radius
 - Fast
@@ -35,7 +35,7 @@ Our advice is, after taking the pros and cons list into consideration, to have a
 - Overview of site
 - Modular potential
 
-##### 3.1.1.3 Cons Fixed wing drone:
+**Cons Fixed wing drone:**
 
 - More difficult to fly than other aerial drones
 - Higher risk in use 
