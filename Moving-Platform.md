@@ -226,6 +226,9 @@ deployability | + | + | -- | +++ | +++ | - | ---
 testability | +++ | +++ | ++ | ++ | ++ | --- | ---
 complexity | -- | + | - | - | - | - | ---
 action radius | ++ | + | +++ | +++ | ++ | - | ---
+modularity | +++ | +++ | ++ | -- | + | -- | ---
+carrying capacity | +++ | + | +++ | -- | + | - | --
+size | + | + | --- | + | ++ | + | -
 
 
 As you can see in the table above is that ground and air have a lot of positive points. Water has a lot of negative points and we advice to put the priority of water down. Ground will most likely be the most important platform as you can use it in a lot of different situations. The costs of ground is also pretty cheap because a lot of resources are available from the Turing lab. This also counts for air.
