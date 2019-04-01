@@ -30,7 +30,7 @@
 <br><br><br><br>
 
 ## Abstract
-This research paper is about which robotic arm is suitable in Rescue Operations. This research is necessary because a robot arm not only becomes more expensive if it can lift more, but also becomes heavier. The weight of the arm should be taken into account as this research is in the context of Robo Rescue and these robotic vehicles are powered by batteries. Thus draining faster as they become heavier. A small robot arm is recommended as the size of the moving platform is limited. The budget that the University of Applied Sciences Utrecht can use is limited to 5000 euros. 
+This research paper is about which robotic arm is suitable in Rescue Operations. This research is necessary because a robot arm not only becomes more expensive if it can lift more, but also becomes heavier. The weight of the arm should be taken into account as this research is in the context of Robo Rescue and these robotic vehicles are powered by batteries. Thus draining faster as they become heavier. A small robot arm is recommended as the size of the [moving platform](https://github.com/R2D2-2019/R2D2-2019/wiki/Moving-Platform) is limited. The budget that the University of Applied Sciences Utrecht can use is limited to 5000 euros. 
 <br><br>
 When we keep the weight, budget, lifting capacity and size of the arm in mind, we can draw the following conclusion [we will draw conclusion when the desired information is known].
 
