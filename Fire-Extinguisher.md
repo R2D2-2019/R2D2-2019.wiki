@@ -24,7 +24,6 @@ When the location of the fire has been detected, the robot will use its extingui
 
 ## Research
 ### Different fire types:
-To be able to determine what kind of 
 https://trello.com/c/0wCLzAEz/7-fire-types-1
 
 ### Fire detection:
