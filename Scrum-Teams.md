@@ -129,7 +129,7 @@ Tim
 |[[Robot-Arm]]         | 9           | 9 | 9 | 9 | … |
 |[[Sound]]             | 3           | 3 | 3 | 3 | … |
 |[[Sonar]]             | 7           | 7 | 7 | 7 | … |
-|[[Swarm Controller]]  | 2           | 2 | 2 | 2 | … |
+|[[Swarm Controller]]  | 2           | 2 | 2 | X | … |
 |[[Swarm Logic]]       | …           | … | 2 | 2 | … |
 |[[Swarm Server]]      | …           | … | 2 | 2 | … |
 |[[Swarm Simulation]]  | 6           | 6 | 6 | 6 | … |
