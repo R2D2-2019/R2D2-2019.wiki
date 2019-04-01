@@ -1,3 +1,5 @@
+
+
 # Power
 
 |index| subject |
@@ -112,6 +114,169 @@ Hot-swappable batteries can be useful to charge the robots without powering off 
 
 -----
 ## Research
+Power - sprint 3
+# Main question
+
+Witch solutions are available so that independent on what battery type the has been chosen for the roving robot’s system it will get power.
+
+The Arduino due has been chosen as the main microcontroller for the roving robot project. The Arduino due has an usb port which required 5 voltage and has a protection when the current is too high at 500mAh (Arduino Due store, 2019). Because the Arduino due requires a 5-voltage input and some sensor requires 3.3 voltage input the research will be focused on how to get a 5-voltage input. To get a 3.3 voltage will also be researched for secondary components like sensors.  
+
+# Dc-Dc Step up Converter.
+
+If the chosen battery has an voltage below 5 volt there is the option to use a dc-dc step up converter wich will boost the votlage to 5 volt. Figure 1 compares 3 step up converters. There are to adjustable converters which can be used to configure the output voltage. the 5v DC-DC Booster ce8301 has a fixed output. The 5v DC-DC Booster ce8301 has also an USB type-A output connector.
+
+
+|                                    | Input voltage min | Input voltage max | Output voltage min | Output voltage max |
+|------------------------------------|-------------------|-------------------|--------------------|--------------------|
+| lm2577   STEP-UP spanningsregelaar | 3.5 V             | 55V               | 5 V                | 55 V               |
+| MT3608                             | 2V                | 24v               | 5V                 | 28V                |
+| 5V   DC-DC Booster CE8301          | 0,9               | 5v                | 5v                 | 5v                 |
+Figure 1
+
+----------
+
+The 5v Dc-Dc booster Ce8301 is tested in the lab with the following test configuration in figure 2 which resulted in figure 3. figure 3 shows that the measurements show only result from 1.5 input voltage because the measurement tool didn`t show any voltage. From 3.5 volt the booster gives a 5-volt output voltage.
+
+![](images/image2.png)  
+figure 2
+
+Figure 3 ![](images/image1.png)
+
+----------
+
+Step down voltage regulator  
+On the market are also voltage regulators available which bring back the voltage to a lower voltage. The most common voltage outputs are 3.3 , 5 and 9 volt. In Figure 4 there is a comparison of different voltage regulator and 2 has been tested with the test result in Figure 6 and 7. The test results show that from 6 volt input with the L7805CV will gives an 5 volt output and the LM1117T-3.3 NOPB will give from a input of 4.5 volt a 3.3 volt output.
+
+|                                                                            | uitgansspanning min | uitgansspanning max | Ingansspanning min | Ingansspanning max | max amper | prijs euro |
+|----------------------------------------------------------------------------|---------------------|---------------------|--------------------|--------------------|-----------|------------|
+| L7805CV                                                                    | 5v                  | 5v                  | -                  | 35v                | 1.5       | 0.75       |
+| LM1117T-3.3   NOPB                                                         | 3.3v                | 3.3v                | -                  | 15V                | 1.5       | 2.90       |
+| AMS1117   5V Spanningregelaar                                              | 5v                  | 5v                  | 6V                 | 12V                | 0.8       | 0.95       |
+| AMS1117   3.3V Spanningregelaar                                            | 3.3V                | 3.3v                | 4.5V               | 7V                 | 0.8       | 0.95       |
+| Texas   Instruments LM2936DTX-5.0/NOPB                                     | 5v                  | 5v                  | -                  | 40V                | 0.50      | 2.20       |
+| Spanningsregelaar   - DC/DC-schakelregelaar TRU COMPONENTS W78-ADJ ModuLEl | 3,3V                | 12v                 | -                  | 35V                | 1         | 15,03      |
+Figure 4
+
+![](images/image3.png)  
+figure 5
+
+![](images/image5.png)  
+figure 6
+
+![](images/image4.png)  
+figure 7. The same measurement circuit as in figure 5 but the l7805CV has been replaced with the LM1117T-3.3 NOPB
+
+----------
+
+Conclusion  
+The solutions that are available for types of batteries that have a lower voltage input voltage than 5 volt the 5v Dc-DC booster ce3801 is the cheapest option and the MT3608 is an option if the engineer want to configure the output voltage.
+
+Recommendation  
+The engineer can use a step-up converter when the battery voltage is lower than 5 voltage but the performance won\`t be well with low voltage. A battery with a voltage above 3.5 volt is recommend. The step down voltage regulators works really well and the L7805CV is a cheap option but there can be also chosen for a configure voltage regulator for 15.03 euro\`s which give the engineer more flexibility.  
+  
+
+----------
+
+# Sources:
+
+5V DC-DC Booster CE8301. (2019, march). Opgehaald van HobbyElectronica: https://www.hobbyelectronica.nl/product/5v-dc-dc-booster-ce8301/
+
+AMS1117 3.3V Spanningregelaar. (2019, march). Opgehaald van HobbyElectronica: https://www.hobbyelectronica.nl/product/ams1117-3-3v-spanningregelaar/?gclid=CjwKCAjw1dzkBRBWEiwAROVDLCagFsXu6HRtEMVRH\_gTdqNi4lEpswpQL5bqr0kVj6hSNJg0LgraHhoCVsoQAvD\_BwE
+
+AMS1117 5V Spanningregelaar. (2019, march). Opgehaald van HobbyElectronica: https://www.hobbyelectronica.nl/product/ams1117-5v-spanningregelaar/?gclid=CjwKCAjw1dzkBRBWEiwAROVDLJ7LiV21PywuIVFR\_VI1NIXmtp8-hbrQ7DOWbnMRNfOErkp1z8BCJxoCCVMQAvD\_BwE
+
+Arduino Due store. (2019, march). Opgehaald van Arduino: https://store.arduino.cc/due
+
+datasheet l78. (2019, march). Opgehaald van farnell: http://www.farnell.com/datasheets/1805459.pdf?_ga=2.101378241.1501298064.1553470194-459073002.1552321898
+
+LM1117T-3.3 NOPB. (2019, march). Opgehaald van HobbyElectronica: https://www.hobbyelectronica.nl/product/lm1117t-3-3-nopb/
+
+LM1577/LM2577 SIMPLE SWITCHER® Step-Up Voltage Regulator datasheet. (2019, march). Opgehaald van product info: http://www.produktinfo.conrad.com/datenblaetter/1600000-1699999/001612776-da-01-en-MF\_LM2577\_DC\_DC\_VOLTAGE\_STEP\_UP\_\_BOOST\_.pdf
+
+MT3608 datasheet. (2019, march). Opgehaald van olimex: https://www.olimex.com/Products/Breadboarding/BB-PWR-3608/resources/MT3608.pdf
+
+Spanningsregelaar - DC/DC-schakelregelaar TRU COMPONENTS W78-ADJ Modul Positief Instelbaar 1 A. (2019, march). Opgehaald van Conrad: https://www.conrad.nl/p/spanningsregelaar-dcdc-schakelregelaar-tru-components-w78-adj-modul-positief-instelbaar-1-a-1566636# Main question
+
+Witch solutions are available so that independent on what battery type the has been chosen for the roving robot’s system it will get power.
+
+The Arduino due has been chosen as the main microcontroller for the roving robot project. The Arduino due has an usb port which required 5 voltage and has a protection when the current is too high at 500mAh (Arduino Due store, 2019). Because the Arduino due requires a 5-voltage input and some sensor requires 3.3 voltage input the research will be focused on how to get a 5-voltage input. To get a 3.3 voltage will also be researched for secondary components like sensors.  
+
+# Dc-Dc Step up Converter.
+
+If the chosen battery has an voltage below 5 volt there is the option to use a dc-dc step up converter wich will boost the votlage to 5 volt. Figure 1 compares 3 step up converters. There are to adjustable converters which can be used to configure the output voltage. the 5v DC-DC Booster ce8301 has a fixed output. The 5v DC-DC Booster ce8301 has also an USB type-A output connector.
+
+|                                    | Input voltage min | Input voltage max | Output voltage min | Output voltage max | price euro |
+|------------------------------------|-------------------|-------------------|--------------------|--------------------|------------|
+| lm2577   STEP-UP spanningsregelaar | 3.5 V             | 55V               | 5 V                | 55 V               | 11.99      |
+| MT3608                             | 2V                | 24v               | 5V                 | 28V                | 2          |
+| 5V   DC-DC Booster CE8301          | 0,9               | 5v                | 5v                 | 5v                 | 1.45       |
+Figure 1
+
+----------
+
+The 5v Dc-Dc booster Ce8301 is tested in the lab with the following test configuration in figure 2 which resulted in figure 3. figure 3 shows that the measurements show only result from 1.5 input voltage because the measurement tool didn`t show any voltage. From 3.5 volt the booster gives a 5-volt output voltage.
+
+![](https://imgur.com/Fsmkr30)
+figure 2
+
+![](https://imgur.com/uL9xsWX)
+Figure 3
+
+----------
+
+Step down voltage regulator  
+On the market are also voltage regulators available which bring back the voltage to a lower voltage. The most common voltage outputs are 3.3 , 5 and 9 volt. In Figure 4 there is a comparison of different voltage regulator and 2 has been tested with the test result in Figure 6 and 7. The test results show that from 6 volt input with the L7805CV will gives an 5 volt output and the LM1117T-3.3 NOPB will give from a input of 4.5 volt a 3.3 volt output.
+
+
+|                                                                            | uitgansspanning min | uitgansspanning max | Ingansspanning min | Ingansspanning max | max amper | prijs euro |
+|----------------------------------------------------------------------------|---------------------|---------------------|--------------------|--------------------|-----------|------------|
+| L7805CV                                                                    | 5v                  | 5v                  | -                  | 35v                | 1.5       | 0.75       |
+| LM1117T-3.3   NOPB                                                         | 3.3v                | 3.3v                | -                  | 15V                | 1.5       | 2.90       |
+| AMS1117   5V Spanningregelaar                                              | 5v                  | 5v                  | 6V                 | 12V                | 0.8       | 0.95       |
+| AMS1117   3.3V Spanningregelaar                                            | 3.3V                | 3.3v                | 4.5V               | 7V                 | 0.8       | 0.95       |
+| Texas   Instruments LM2936DTX-5.0/NOPB                                     | 5v                  | 5v                  | -                  | 40V                | 0.50      | 2.20       |
+| Spanningsregelaar   - DC/DC-schakelregelaar TRU COMPONENTS W78-ADJ ModuLEl | 3,3V                | 12v                 | -                  | 35V                | 1         | 15,03      |
+Figure 4
+
+![](https://imgur.com/fjRtiOL) 
+figure 5
+
+![](https://imgur.com/8eC9LO0)
+figure 6
+
+![](https://imgur.com/724A1SA)  
+figure 7. The same measurement circuit as in figure 5 but the l7805CV has been replaced with the LM1117T-3.3 NOPB
+
+----------
+
+Conclusion  
+The solutions that are available for types of batteries that have a lower voltage input voltage than 5 volt the 5v Dc-DC booster ce3801 is the cheapest option and the MT3608 is an option if the engineer want to configure the output voltage.
+
+Recommendation  
+The engineer can use a step-up converter when the battery voltage is lower than 5 voltage but the performance won\`t be well with low voltage. A battery with a voltage above 3.5 volt is recommend. The step down voltage regulators works really well and the L7805CV is a cheap option but there can be also chosen for a configure voltage regulator for 15.03 euro\`s which give the engineer more flexibility.  
+  
+
+----------
+
+# Sources:
+
+5V DC-DC Booster CE8301. (2019, march). Opgehaald van HobbyElectronica: https://www.hobbyelectronica.nl/product/5v-dc-dc-booster-ce8301/
+
+AMS1117 3.3V Spanningregelaar. (2019, march). Opgehaald van HobbyElectronica: https://www.hobbyelectronica.nl/product/ams1117-3-3v-spanningregelaar/?gclid=CjwKCAjw1dzkBRBWEiwAROVDLCagFsXu6HRtEMVRH\_gTdqNi4lEpswpQL5bqr0kVj6hSNJg0LgraHhoCVsoQAvD\_BwE
+
+AMS1117 5V Spanningregelaar. (2019, march). Opgehaald van HobbyElectronica: https://www.hobbyelectronica.nl/product/ams1117-5v-spanningregelaar/?gclid=CjwKCAjw1dzkBRBWEiwAROVDLJ7LiV21PywuIVFR\_VI1NIXmtp8-hbrQ7DOWbnMRNfOErkp1z8BCJxoCCVMQAvD\_BwE
+
+Arduino Due store. (2019, march). Opgehaald van Arduino: https://store.arduino.cc/due
+
+datasheet l78. (2019, march). Opgehaald van farnell: http://www.farnell.com/datasheets/1805459.pdf?_ga=2.101378241.1501298064.1553470194-459073002.1552321898
+
+LM1117T-3.3 NOPB. (2019, march). Opgehaald van HobbyElectronica: https://www.hobbyelectronica.nl/product/lm1117t-3-3-nopb/
+
+LM1577/LM2577 SIMPLE SWITCHER® Step-Up Voltage Regulator datasheet. (2019, march). Opgehaald van product info: http://www.produktinfo.conrad.com/datenblaetter/1600000-1699999/001612776-da-01-en-MF\_LM2577\_DC\_DC\_VOLTAGE\_STEP\_UP\_\_BOOST\_.pdf
+
+MT3608 datasheet. (2019, march). Opgehaald van olimex: https://www.olimex.com/Products/Breadboarding/BB-PWR-3608/resources/MT3608.pdf
+
+Spanningsregelaar - DC/DC-schakelregelaar TRU COMPONENTS W78-ADJ Modul Positief Instelbaar 1 A. (2019, march). Opgehaald van Conrad: https://www.conrad.nl/p/spanningsregelaar-dcdc-schakelregelaar-tru-components-w78-adj-modul-positief-instelbaar-1-a-1566636
 
 Power -  sprint 2
 
