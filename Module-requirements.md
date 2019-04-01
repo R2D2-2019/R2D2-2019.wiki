@@ -65,6 +65,7 @@ To be added
 ### [Moving Platform](#moving-platform)
 
 ### [Navigation](#navigation)
+- Low Prio no requirements given
 
 ### [Power](#power)
 - Robot moet half uur kunnen werken. 
@@ -73,6 +74,9 @@ To be added
 ### [Remote Control](#remote-control)
 
 ### [Robot-Arm](#robotarm)
+- Robot arm can never collide with itself or the other parts of the robot. 
+   - External objects are out of scope.
+- For now the uArm swift pro and the 4DOF arms are priority
 
 ### [Sound](#sound)
 
