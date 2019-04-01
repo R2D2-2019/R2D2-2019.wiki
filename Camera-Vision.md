@@ -30,7 +30,7 @@
 ## Research and advice documents 
 * Heat vision 
 * Depth view 
-* Vain detection 
+* Vein detection 
 * RGB Camera 
 
 ## Recommendations
