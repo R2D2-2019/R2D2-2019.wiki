@@ -41,6 +41,10 @@
 ### [Communication](#communication)
 
 ### [Display](#display)
+ - Must be able to draw pixels on a display
+ - Should be able to draw text on a display
+ - Could draw images to a display
+ - Could have a color mode
 
 ### [End Effectors](#endeffectors)
  - Must be able to pick up a small object with the size 3 cm³.
