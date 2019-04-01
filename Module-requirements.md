@@ -93,4 +93,6 @@ To be added
 ### [Swarm UI](#swarm-ui)
 
 ### [Voice Interaction](#voice-interaction)
-
+- Speaker independent.
+- Easy commands related to moving.
+- Independent of the internet.
