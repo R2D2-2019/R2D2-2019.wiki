@@ -1,1 +1,1 @@
-![Diagram](https://cdn.discordapp.com/attachments/562027817835954206/562028721846878218/sensors_-_Blad1_1-1.jpg)
+![Diagram](https://cdn.discordapp.com/attachments/562027817835954206/562765861715443713/sensor.jpg)
