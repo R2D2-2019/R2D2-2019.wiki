@@ -43,8 +43,8 @@ Start with a link to your .doc file if you have any. That way, information in th
 
 | index | question |
 |--|--|
-|1| [Which disasters are the most deathly?](https://github.com/R2D2-2019/R2D2-2019/wiki/_new#1-which-disasters-are-the-most-deathly) |
-|2| [What kind of disasters will be occurring in the future?](https://github.com/R2D2-2019/R2D2-2019/wiki/_new#2-what-kind-of-natural-disasters-will-be-occurring-in-the-future) |
+|1| [Which disasters are the most deathly?](https://github.com/R2D2-2019/R2D2-2019/wiki/Which-dangers,-that-can-occur-in-commonly-occuring-disasters-in-the-future,-need-to-be-detected#1-which-disasters-are-the-most-deathly) |
+|2| [What kind of disasters will be occurring in the future?](https://github.com/R2D2-2019/R2D2-2019/wiki/Which-dangers,-that-can-occur-in-commonly-occuring-disasters-in-the-future,-need-to-be-detected#2-what-kind-of-natural-disasters-will-be-occurring-in-the-future) |
 |3||
 |4||
 
