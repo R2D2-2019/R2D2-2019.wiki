@@ -1,25 +1,27 @@
-# Swarm UI
-"What would be the ideal command line interface for the Swarm Controller of R2D2?"
 
- ## Responsible Persons
-24-03-2019: Jens, Bas R & Brandon (#2)
+## Description module
+The Swarm UI module is responsible for giving an interface to swarm. It contains a user interface that allows the users to execute commands that end up on the server.
+There are two types of user interfaces
+-	GUI (Graphical User Interface)
+-	CLI (Command Line Interface)
+The current state of the Swarm UI merely contains the CLI interface. GUI might be added later down the road, but no plans have been made.
+The Swarm UI doesn’t need to be on an embedded system.
 
-## Management summary
-Due to exams, the target audience was unavailable in the set time frame.
-Field experiments regarding the UI will be conducted in the week of the 25th.
+## User story
+As a swarm operator I want to be able to control the swarm with ease with a user interface.
+
+## Input
+User input 
+## Output
+Commands for the swarm server
+
+## Why is this module relevant?
+The swarm needs to be able to communicate with the operator and vice versa, this is the role of Swarm UI. 
+
+## Definition of Done
+- Approval from the executive board based on the presented usage (does it do what it should?)
+- Tested by developers
+- Peer Reviewed
+- Merge approval by leads
 
 
-## Context
-“As an operator, I want to be able to control the swarm via an interface.”
-The Swarm UI is a branch of the swarm controller. The swarm controller allows the operator to control the swarm. The Swarm UI functions of the interface of the swarm controller and is therefore vital to the viability of the entire R2D2 project.
-
-## Hypothesis
-Our first version of the command line interface will not be good enough and will require finetuning by implementing feedback from the target audience.
-
-
-## Demos
-As of 27-03-2019 and the following [git commit](https://github.com/R2D2-2019/swarm_controller/tree/2311b1a60f2ecf0e444a6bdef70f7b092d06418a), the program was like in [this Trello card](https://trello.com/c/x4pJDcLX/4-building-mock-cli-8).
-
-## Research
-The research and the sub-questions can be found in the document listed below. Due to HU policy, this URL will be deactivated after thirty minutes. If this is the case, please leave a comment or send a message internally and the URL will be updated again.
-https://hogeschoolutrecht-my.sharepoint.com/:f:/g/personal/jens_bouman_student_hu_nl/EtnS4K_PV7xHiT2j5OGKJuEBFYDjbw2097Qge7VELxRPLw?e=JtGArJ
