@@ -13,6 +13,7 @@ A module that reads what type of button is pressed from a PS2 controller and whi
     + [Why do we need to make an own controller?](#why-do-we-need-to-make-an-own-controller)
     + [What does a PS2 controller send?](#what-does-a-ps2-controller-send)
     + [What does a Trust Formula game master wheel and pedals send?](#what-does-a-trust-formula-game-master-wheel-and-pedals-send)
+    + [Does libusb work with an Arduino Due?](#does-libusb-work-with-an-arduino-due)
 - [Sources](#sources)
 
 ---
@@ -69,6 +70,8 @@ We create a vector that contains a byte with the data of a button or the X- and 
 # TO DO
 ### How do we make the data packages the same?
 # TO DO
+### Does libusb work with an Arduino Due?
+We can't communicate with the Arduino Due using libusb. When you print the list of connected devices, you can find the Arduino Due However, Windows sees the Arduino Due as a COM-port. A solution for this is using a library for serial communication.
 
 ---
 ## Sources
