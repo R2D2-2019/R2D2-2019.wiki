@@ -10,10 +10,16 @@
 
 
 ## Management summary
->to do
+The most imported hazards in a top 5, ranked from most frequent to least frequent, would be:
 
-In short, write down what the outcome of the research was, or write “further research required”.  
-Although the outcome will become clear in the next parts of the page, management often wants to see in  a brief overview  what the results were, it is up to engineers using this research to read the entire document, and understand the implications of the results.
+1. Flood
+2. Extreme weather (hurricanes, typhoons, cyclones and tornadoes)
+3. Extreme temperatures
+4. Earthquakes
+5. Landslides
+
+In the [table](https://cdn.discordapp.com/attachments/555469528843288626/560135701123825674/modules_per_danger.JPG) underneath you can see the detection methods needed per disaster.
+![Disastermodule table](https://cdn.discordapp.com/attachments/555469528843288626/560135701123825674/modules_per_danger.JPG)
 
 ## Context
 
