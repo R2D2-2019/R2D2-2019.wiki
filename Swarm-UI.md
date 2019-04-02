@@ -25,4 +25,5 @@ The swarm needs to be able to communicate with the operator and vice versa, this
 - Merge approval by leads
 
 ## Research
-- ("What would be the ideal command line interface for the Swarm Controller of R2D2?")[https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-UI:-CLI-Research]
+
+- ["What would be the ideal command line interface for the Swarm Controller of R2D2?"](https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-UI:-CLI-Research)
