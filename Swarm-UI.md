@@ -39,7 +39,7 @@ The swarm needs to be able to communicate with the operator and vice versa, this
 
 ## Development Log
 ### Sprint 4
-This sprint the code of the command line interface was changed to make adding commands easier, the addressing of separate robots has been added, and we have created a small test that first-year students can fill out to give us feedback and we have.
+This sprint the code of the command line interface was changed to make adding commands easier, the addressing of separate robots has been added, and we have created a small test that first-year students can fill out to give us feedback.
 
 ### Sprint 3
 During the third sprint we’ve started programming a mockup commandline interface. This was mainly the structure of commands and the tree-like form it would take. This also includes chaining commands.
