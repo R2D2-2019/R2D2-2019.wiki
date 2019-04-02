@@ -1,5 +1,3 @@
-# Swarm Server
-
 ## Responsible Persons
 24-03-2019: Nico & en Brandon(SC) (#2)
 
