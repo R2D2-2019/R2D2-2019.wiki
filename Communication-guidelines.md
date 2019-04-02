@@ -8,6 +8,8 @@ If you have a very specific question you can ask a lead anyway but it is not men
 
 The table below gives a indication wich lead is best to ask certain questions. 
 **Note:** In the bases each lead should be able to provide a answer to all questions.
+
+
 |LEAD   | SUBJECT  |
 |--|--|
 | Patrick | GIT troubles(branch naming etc.), travis-ci |
