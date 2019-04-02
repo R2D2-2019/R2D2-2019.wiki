@@ -1,0 +1,44 @@
+# Table of Contents
+1. [Description module](#description-module)
+2. [User story](#user-story)
+3. [Input](#input)
+4. [Output](#output)
+5. [Why is this module relevant?](#why-is-this-module-relevant)
+6. [Definition of Ready](#definition-of-ready)
+6. [Definition of Done](#definition-of-done)
+7. [Development Log](#development-log) 
+
+## Description module
+
+The microphone module is used to record audio and convert it to a digital stream.
+The module should also manage to some degree or incorporate a chosen audio standard. The common consensus dictates that it would be best to make use of a widely used standard. Due to the nature of modularity that has been chosen within the R2D2 project, communication regarding the usage of the recorded audio is of vital importance. In large this has to do with the following few points:
+
+- The Techleads have (at this time) expressed their intention to make use of the embedded development board [Arduino Due](http://www.geeetech.com/wiki/index.php/Arduino_DUE). For the purpose of storage and processing we need to be able to keep the processing time low, the file size small yet still be able to receive adequate results. **TL;DR** We aren't able to use large (data size) and processing intensive files
+- Preliminary [research](https://www.researchgate.net/profile/Dominique_Vaufreydaz/publication/3922251_The_effect_of_speech_and_audio_compression_on_speech_recognition_performance/links/09e4150d06b6186de3000000/The-effect-of-speech-and-audio-compression-on-speech-recognition-performance.pdf?origin=publication_detail) has shown that the relation between the audio quality (bit rate & sampling size) needs to be of adequate quality in order to distinct words. The criteria of adequate quality increases (higher bit rate and higher sampling size) by the amount of words and the amount phonetic matches that a word has. **TL;DR** Voice detection: More words requires better quality to differentiate. 
+ 
+
+## User story
+
+As a robot operator I want to be able to record audio in order to make (if possible, automated) decisions based on the input I've received.
+
+## Input
+Analog sound
+## Output
+Digital audio stream based on a pre-existing standard (E.g MP3, AAC or MPEG). 
+
+## Why is this module relevant?
+Being able to record audio and convert it to a digital stream is a requisite for usage in the field when it comes to 
+- Recording for the purpose of voice commands
+- Recording for the purpose of streaming
+
+## Definition of Ready
+- Assigned to a team
+
+## Definition of Done
+- Approval from the executive board based on the presented usage (does it do what it should?)
+- Tested by developers
+- Peer Reviewed
+- Merge approval by leads
+
+## Development Log
+ 
