@@ -6,6 +6,7 @@
 5. [Why is this module relevant?](#why-is-this-module-relevant)
 6. [Definition of Done](#definition-of-done)
 7. [Research](#research) 
+8. [Development Log](#development-log) 
 
 ## Description module
 The Swarm UI module is responsible for giving an interface to swarm. It contains a user interface that allows the users to execute commands that end up on the server.
@@ -35,3 +36,5 @@ The swarm needs to be able to communicate with the operator and vice versa, this
 ## Research
 
 - ["What would be the ideal command line interface for the Swarm Controller of R2D2?"](https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-UI:-CLI-Research)
+
+## Development Log
