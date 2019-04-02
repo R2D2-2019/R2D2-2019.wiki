@@ -41,4 +41,5 @@ Being able to record audio and convert it to a digital stream is a requisite for
 - Merge approval by leads
 
 ## Development Log
+So far we started using a 'trial and error' method. We are using the MAX9814 electred microphone with amp, at first we were using an arduino due but after some hwlib problems with the adc_pins we have decided that we will switch to the raspberry Pi. The raspberry pi has more processing power so we will run into less problems, however it lacks analog pins so we will have to get an external adc chip. We are currently working on figuring out what chip would be best for this.
  
