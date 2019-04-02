@@ -1,4 +1,4 @@
-# Communication guidelines:
+# Communication guidelines
 In the basis all, questions will be directed at the scrummaster of your team. The scrummaster will then give you an answer or post the question in the lead+scrum master Telegram chat. This way, all leads and scrum masters will be able to answer the question and keep duplicate questions from occurring. 
 
 This is not meant to keep you from addressing questions to a lead but rather to make the process more streamlined.
