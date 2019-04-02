@@ -30,21 +30,17 @@ Before we can start detecting hazards, we first need to know what kind of hazard
 We expect that the trend of natural disasters will not change a lot in the future. This means that disasters with lots of casualties that happend in the last years will end on top of the list. Think of disasters like floods and earthquakes.
 
 ## Research
-> to do
+This research is divided in sub-questions. The answers of those questions will result in a conclusion for this question. First we needed to decide which disasters needed research. After some research, a list of commonly happening disasters was created. Then we continued to research those disasters. 
+The list is as follows:
+1. Flood
+2. Extreme weather (hurricanes, typhoons, cyclones and tornadoes)
+3. Extreme temperatures
+4. Earthquakes
+5. Landslides
 
-Start with a link to your .doc file if you have any. That way, information in the original working document won’t be lost. (What did you do before the research; how did you come to your research subject?)
-
-* List the methods you’ve used.  
-* Give account for the choices you’ve made in the research.
-* Always report the sources you've used, like in this example source by[(V Steensel, 2019)](https://github.com/R2D2-2019/R2D2-2019/wiki/Research-Documentation/#Sources)   
-* Clearly and concisely list the results of your research.
-     - Be carefull not to mix up the results and your conclusions.  
-* Finally draw your conclusion.
-     - This should be as comprehensive as you can make it. Be sure you not only list the final conclusion, but do touch upon those you have discarded as well. That way, engineers that read your research won’t think you’ve missed something and explore the option themselves, but can be sure about the result. 
-> i.e: “How did the results lead to your conclusion?”.
+This list in combination with some input from the PO resulted in focusing on broken buildings. Also a new module arose: Gas detecion. 
 
 ## Sub questions
-> to do
 
 | index | question |
 |--|--|
@@ -389,16 +385,3 @@ Schoonderwoerd, V. (2019, March) Which dangers can occur per disaster?. Retrieve
 
 --- 
 
-
-## Sources
-> to do
-
-Provide links to all sources used, and a short description of it’s contents.  
-The format used is APA, you can generate this format with multiple tools.
-
-> Example: [https://www.scribbr.nl/plagiaat-checker/apa-generator/](https://www.scribbr.nl/plagiaat-checker/apa-generator/)
-
-Make sure to use wiki anchors to link back to the part of the text where you’re using the source.
-
-Page Sources:
-V Steensel, N. (2019, 1 april). Testpage. Consulted from https://www.test.nl
