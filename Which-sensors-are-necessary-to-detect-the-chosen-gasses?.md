@@ -17,6 +17,7 @@ The following are the result from the datasheets of the sensors
  3. Hydrogen (H2)
  
  **relative not sensitive:**
+
  4. Ethanol (alcohol)
  5. Methane (CH4)
  6. CO
@@ -28,8 +29,9 @@ The following are the result from the datasheets of the sensors
  1. Ethanol (C2H5OH)
  
  **relative not sensitive:**
- 2. Hydrogen (H2)
- 3. Carbon monoxide (CO)
+ 
+2. Hydrogen (H2)
+3. Carbon monoxide (CO)
  
  #### MQ7:
  ![enter image description here](https://cdn.discordapp.com/attachments/562027817835954206/562777316028055553/unknown.png)
@@ -40,7 +42,8 @@ The following are the result from the datasheets of the sensors
  2. Carbon monoxide (CO)
 
  **relative not sensitive:**
- 3. LPG
+ 
+3. LPG
  4. Methane (CH4)
  5. Ethanol (alcohol)
  
@@ -50,7 +53,8 @@ The following are the result from the datasheets of the sensors
  1. hydrogen (H2)
 
  **relative not sensitive:**
- 2. Methane (CH4)
+ 
+2. Methane (CH4)
  3. Carbon monoxide (CO)
  4. Ethanol (Alcohol)
  
@@ -70,6 +74,7 @@ The following are the result from the datasheets of the sensors
 5. Methane
 
  **relative not sensitive:**
+
 6. Carbon monoxide(CO)
 
  #### cle-0731-400:
@@ -100,7 +105,7 @@ There are several cross sensitivities but they aren't chosen or the sensor is re
 
 1. Radon
 
-#### ME2-O2-D20
+#### ME2-O2-D20:
 ![](https://cdn.discordapp.com/attachments/562027817835954206/562785093786271748/unknown.png)
 
 1. O2
