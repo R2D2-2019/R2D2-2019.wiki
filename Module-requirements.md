@@ -62,6 +62,7 @@
 	- Source: [Decisions sprint 3](https://docs.google.com/document/d/1QQUhlcxuAnmmwvAK1XzLYEoASVg9IGZqZEXUE82li2c/view)
 
 ### [Health Monitor](#health-monitor)
+low priority, no requirements given.
 
 ### [Load Sensor](#load-sensor)
 
@@ -72,6 +73,9 @@
 ### [Microphone](#microphone)
 
 ### [Moving Platform](#moving-platform)
+- platform must move over land
+- platform must be able to move a 5x5x5cm object.
+- platform must be able to mount different modules
 
 ### [Navigation](#navigation)
 - Low Prio no requirements given
