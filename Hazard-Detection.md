@@ -24,12 +24,10 @@ The input received depends on the connected modules, when a module for detecting
 The output of the hazard detection depends on the connected input modules and the connected output modules. The module will make an estimate on how hazardous the current situation is. If it detects any hazards it will send data to relevant modules, what will mostly be the location of a threat to the relevant module.
 
 ## 3. Research
-### ["Which disasters are the most deathly?"]
 
-![Global deaths from natural disasters 2010 - 2018 (EM-DAT)](https://cdn.discordapp.com/attachments/553506933706063885/553646198247129105/unknown.png)
+### [Which dangers, that can occur in commonly occuring disasters in the future, need to be detected](https://github.com/R2D2-2019/R2D2-2019/wiki/Which-dangers,-that-can-occur-in-commonly-occuring-disasters-in-the-future,-need-to-be-detected#which-dangers-that-can-occur-in-commonly-occurring-disasters-in-the-future-need-to-be-detected)
 
-### ["What kind of disasters will be occurring in the future?"]
-The top 5, ranked from most frequent to least frequent, would be:
+The most imported hazards in a top 5, ranked from most frequent to least frequent, would be:
 
 1. Flood
 2. Extreme weather (hurricanes, typhoons, cyclones and tornadoes)
@@ -37,12 +35,8 @@ The top 5, ranked from most frequent to least frequent, would be:
 4. Earthquakes
 5. Landslides
 
-### ["Which dangers are relevant for each disaster?"]
-![Relevant dangers](https://cdn.discordapp.com/attachments/555768357773901834/555768540129525771/Dangers_per_disaster.jpg)
-
-### ["What kind of modules does the robot need per disaster?"]
-
-![Modules per danger](https://cdn.discordapp.com/attachments/555768357773901834/555768546488090645/modules_per_danger.jpg)
+In the [table](https://cdn.discordapp.com/attachments/555469528843288626/560135701123825674/modules_per_danger.JPG) underneath you can see the detection methods needed per disaster.
+![Disastermodule table](https://cdn.discordapp.com/attachments/555469528843288626/560135701123825674/modules_per_danger.JPG)
 
 ### ["What is the best method for detecting holes in the surface?"]
 
