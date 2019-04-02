@@ -25,19 +25,19 @@
 <br>
 
 
-> ‘‘Which robotic arm has the most favorable strength / lightness ratio, so that it can participate in as many emergency areas as possible in comparison with other robotic arms, while remaining affordable?’’
+> ‘‘In which of the following calamities: (forest) fires, gas leaks and earthquakes, is there a robot arm that can operate in most of these calamities, in order to help people and other robots so that it positively influences the life expectancy of people and other robots?’’
 
 <br><br><br><br>
 
 ## Abstract
-This research paper is about which robotic arm is suitable in Rescue Operations. This research is necessary because a robot arm not only becomes more expensive if it can lift more, but also becomes heavier. The weight of the arm should be taken into account as this research is in the context of Robo Rescue and these robotic vehicles are powered by batteries. Thus draining faster as they become heavier. A small robot arm is recommended as the size of the [moving platform](https://github.com/R2D2-2019/R2D2-2019/wiki/Moving-Platform) is limited. The budget that the University of Applied Sciences Utrecht can use is limited to 5000 [ask PO for exact amount money available] euros. 
+This research paper is about which robotic arm is suitable in rescue operations. This research is necessary because a robot arm not only becomes more expensive if it can lift more, but also becomes heavier. The weight of the arm should be taken into account as this research is in the context of Robo Rescue and these robotic vehicles are powered by batteries. Thus draining faster as they become heavier. A small robot arm is recommended as the size of the [moving platform](https://github.com/R2D2-2019/R2D2-2019/wiki/Moving-Platform) is limited. The budget that the University of Applied Sciences Utrecht can use is limited to 5000 [ask PO for exact amount money available] euros. 
 <br><br>
 When we keep the weight, budget, lifting capacity and size of the arm in mind, we can draw the following conclusion [we will draw conclusion when the desired information is known].
 
-http://libguides.usc.edu/writingguide/abstract
+[[This link is for development of the paper only]](http://libguides.usc.edu/writingguide/abstract)
 
 # Table of contents
-1. [Preface](#1-preface)
+1. [Introduction](#1-Introduction)
     1. [Purpose & main question](#1i-purpose--main-question)
     1. [Theoretical framework](#1ii-theoretical-framework)
         1. [Fire](#1ia-fire)
@@ -51,13 +51,16 @@ http://libguides.usc.edu/writingguide/abstract
 1. [Recommendations](#5-recommendations)
 1. [References](#References)
 
-# 1. Preface
-This research paper is about which robotic arm is suitable in Rescue Operations applied in Swarm Robotics. The main problem of finding a proper robot arm is that robot arms can be expensive depending on their precision and lifting power. It is also advantageous to know how precise this robot arm has to be for our Rescue Operations. We will explain about Rescue Operations in the [theoretical framework](#1ii-theoretical-framework).
+# 1. Introduction
+Nowadays, a lot of processes becomes automated. From gigantic factories to small parts such as lighting in our houses, but also, rescue operations. A major advantage of automated rescue operations is that the risk of casualties is reduced because there are simply fewer people present. Automated rescue operations can be accomplished by swarm robots. Swarm robots are numerous, autonomous, small robots to accomplish a task. They coordinate the behaviors of a large number of relatively simple robots in a decentralized manner [[18]](#references). [A robot arm is advantageous here because...]
 
 ## 1.i Purpose & main question
-The purpose of this research paper is to select the . We will explain what the robot arm is going to do in the [theoretical framework](#1ii-theoretical-framework) section.
+The purpose of this research is to determine what a robot arm can do in the event of (forest) fires, earthquakes and gas leaks, and find a suitable robot arm that can fulfill these needs. In order to determine what a robotic arm can do, we must first describe what the dangers are of these calamities and what to take into account when dealing in these environments. The main question therefore is:
+<br>
+> ‘‘In which of the following calamities: (forest) fires, gas leaks and earthquakes, is there a robot arm that can operate in most of these calamities, in order to help people and other robots so that it positively influences the life expectancy of people and other robots?’’
 
 ## 1.ii Theoretical framework
+In the following few sections, we will describe the theoretical framework of this research. We will discuss the dangers of the calamities and what a robot arm must be able to do and withstand, in order to have a positive impact in these situations.
 
 ### 1.i.a Fire
 The following sub-question applies to this heading:
@@ -334,3 +337,5 @@ By implementing and using the PWM we can control the joints of the arms and impl
 [16] Ufactory. (2017). uArm Swift Pro Developer Guide. Retrieved from http://download.ufactory.cc/docs/en/uArm-Swift-Pro-Develper-Guide-171013.pdf
 
 [17] Universal Robots.(n.d.). UR3 collaborative table-top robot arm that automates almost anything. Retrieved from https://www.universal-robots.com/products/ur3-robot/
+
+[18] TechTarget. (2017, June). What is swarm robotics? - Definition from WhatIs.com. Retrieved April 2, 2019, from https://searchenterpriseai.techtarget.com/definition/swarm-robotics
