@@ -15,11 +15,14 @@ As a robot arm module I want to be able to get the physical length of an end eff
 - Movement
 
 -----
+
 ## Why is this module relevant?
+
 Because we want to be able to send universal commands to different types of end effectors!
 
 -----
-##Research
+
+## Research
 
 ### Available end effectors
 The following end effectors are in company possession and available for use:
