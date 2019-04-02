@@ -1,3 +1,11 @@
+# Table of Contents
+1. [Description module](#description-module)
+2. [User story](#user-story)
+3. [Input](#input)
+4. [Output](#output)
+5. [Why is this module relevant?](#why-is-this-module-relevant?)
+6. [Definition of Done](#definition-of-done)
+7. [Research](#research) ## Research
 
 ## Description module
 The Swarm UI module is responsible for giving an interface to swarm. It contains a user interface that allows the users to execute commands that end up on the server.
