@@ -1,4 +1,4 @@
-# Swarm UI
+# Main question
 "What would be the ideal command line interface for the Swarm Controller of R2D2?"
 
  ## Responsible Persons
