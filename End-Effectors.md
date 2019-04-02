@@ -20,5 +20,11 @@ Because we want to be able to send universal commands to different types of end 
 
 -----
 ##Research
-This module is not being worked on at this point in time
+
+### Available end effectors
+The following end effectors are in company possession and available for use:
+- uArm Metallic Universal Holder
+- uArm Metallic Gripper
+- uArm Suction Cup
+
 
