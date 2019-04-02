@@ -14,5 +14,5 @@ The table below gives an indication which lead is best to ask certain questions.
 |--|--|
 | Patrick | GIT troubles (branch naming etc.), Travis-CI |
 |Lex|Internal and external communication, global architecture|
-|Nicky | Wiki and research| 
+|Nicky | Wiki, research  and Git troubles| 
 |Gerrit| Build-environment, Travis-CI, code review process|
