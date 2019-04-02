@@ -18,6 +18,7 @@
 17. [[Module requirements]]
 18. [Git Statistics](https://r2d2-2019.github.io/stats/)
 19. [[Peer Review Personal Cards]]
+20. [[Communication guidelines]]
 
 ## Modules
 1. [[Camera/Vision]]
