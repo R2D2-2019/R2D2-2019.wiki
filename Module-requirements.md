@@ -106,7 +106,7 @@
 
 
 ### [Voice Interaction](#voice-interaction)
-- Able to interpret a single spoken word as a system command.
-- Able to access and operate the module without physical contact of operator.
-- Has to be speaker independent.
-- Has to be stand-alone.
+ - Able to interpret a single spoken word as a system command.
+ - Able to access and operate the module without physical contact of operator.
+ - Has to be speaker independent.
+ - Has to function without a internet connection.
