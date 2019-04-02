@@ -6,6 +6,7 @@
 | 1 |Description  |
 | 2 |Interface description  |
 | 3 |Research  |
+|3. 0| [Which dangers, that can occur in commonly occuring disasters in the future, need to be detected?](https://github.com/R2D2-2019/R2D2-2019/wiki/Which-dangers,-that-can-occur-in-commonly-occuring-disasters-in-the-future,-need-to-be-detected#which-dangers-that-can-occur-in-commonly-occurring-disasters-in-the-future-need-to-be-detected)|
 | 3.1| [Which disasters are the most deathly?](https://github.com/R2D2-2019/R2D2-2019/wiki/Which-disasters-are-the-most-deathly)|
 | 3.2| [What kind of disasters will be occurring in the future?](https://github.com/R2D2-2019/R2D2-2019/wiki/What-kind-of-disasters-will-be-occurring-in-the-future%3F)|
 |3.3| [Which dangers can occur per disaster?](https://github.com/R2D2-2019/R2D2-2019/wiki/Which-dangers-can-occur-per-disaster%3F)
