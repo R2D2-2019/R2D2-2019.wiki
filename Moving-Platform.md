@@ -17,4 +17,4 @@ Signal from motor that gives a rotational value (depends on chosen motor).
 
 ## Turtle tests
 
-[Is the Turtle platform viable for as a platform for this project?](https://docs.google.com/document/d/1Wl8Jc8dQhgmvReSVAW0TXWP8dQDaPD5YwkMXFR2-Qu0/edit?usp=sharing)
+[Is the Turtle platform viable as a platform for this project?](https://docs.google.com/document/d/1Wl8Jc8dQhgmvReSVAW0TXWP8dQDaPD5YwkMXFR2-Qu0/edit?usp=sharing)
