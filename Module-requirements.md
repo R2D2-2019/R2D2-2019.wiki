@@ -4,7 +4,7 @@
 - [MoSCoW analysis](#moscow)
 - [Modules:](#modules)
    - [Camera/Vision](#cameravision)
-   - [Communication](#communication)
+   - [(External) Communication|Communication](#communication)
    - [Display](#display)
    - [End Effectors](#endeffectors)
    - [Fire Extinguisher](#fire-extinguisher)
@@ -38,7 +38,10 @@
 # [Modules:](#modules)
 ### [Camera/Vision](#cameravision)
 
-### [Communication](#communication)
+### [(External) Comunication](#communication)
+ - Must facilitate in robot-to-robot communication
+ - Must facilitate in robot-to-base and base-to-robot communication
+ - Must provide a dynamic addressing mode for robots
 
 ### [Display](#display)
  - Must be able to draw pixels on a display
