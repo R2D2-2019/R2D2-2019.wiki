@@ -45,6 +45,8 @@ The base station support direct remote control of an individual robot. This mean
 -   When receiving: The received message is given to the internal communication system.
 -   When sending: A message is send out to the ether.
 
+#### In code
+The interface of the external communication module is integrated into the interface of the internal communicatino module. This combination provides a more powerful and natural interface. For sending frames to external destinations, please refer to the documentation of the internal communication module.
 
 ## 3. Research
 
