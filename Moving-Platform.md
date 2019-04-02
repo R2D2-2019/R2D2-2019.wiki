@@ -19,7 +19,7 @@ In this research a comparison between different ground, marine and aerial platfo
 
 ## Turtle tests
 
-In these tests the Turtle platform was tested the following:
+In these tests the Turtle platform was tested on the following:
 
 - Speed
 - Turn rate
