@@ -2,8 +2,7 @@
 
 ## Responsible Persons
 
-> Bas E ()
-> to do
+> Bas E (Writing this page)
 
 > Vera (worked out 2 sub-questions: "Which dangers can occur per disaster?" and "What kind of modules does the robot need per disaster?")
 
