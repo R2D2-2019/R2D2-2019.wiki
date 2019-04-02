@@ -6,8 +6,8 @@ If your question is quite specific, and asking the question through a scrummmast
 
 **IMPORTANT:** First check the [[FAQ]] page and the wiki page corresponding to your questions, often the information is already posted here.
 
-The table below gives a indication which lead is best to ask certain questions. <br>
-**Note:** In the basis each lead should be able to provide a answer to all questions.
+The table below gives an indication which lead is best to ask certain questions. <br>
+**Note:** In the basis each lead should be able to provide an answer to all questions.
 
 
 |LEAD   | SUBJECT  |
