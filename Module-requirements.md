@@ -85,6 +85,7 @@ low priority, no requirements given.
    - Source: [Decisions sprint 3](https://docs.google.com/document/d/1QQUhlcxuAnmmwvAK1XzLYEoASVg9IGZqZEXUE82li2c/view)
 
 ### [Remote Control](#remote-control)
+- The controllers chosen are a PS2 controller and a Trust Formula race master and its pedals.
 
 ### [Robot-Arm](#robotarm)
 - Robot arm can never collide with itself or the other parts of the robot. 
