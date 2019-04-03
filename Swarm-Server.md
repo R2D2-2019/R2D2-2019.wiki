@@ -6,7 +6,7 @@
 5. [Why is this module relevant?](#why-is-this-module-relevant)
 6. [Definition of Done](#definition-of-done)
 7. [Research](#Research) 
-8. [Development Log](#Development-Log) 
+8. [Development Log](#Development Log) 
 
  ## Responsible Persons
 24-03-2019: Nico & en Brandon(SC) (#2)
@@ -38,7 +38,7 @@ The research and the sub questions can be found in the document listed below. Du
 
 https://hogeschoolutrecht-my.sharepoint.com/:f:/g/personal/jens_bouman_student_hu_nl/Eny5qg6NUUtLpGlGe3WNIF4BoR-RPcjFunl6fXTfi929lw?e=TCJnDr
 
-## Development-Log
+## Development Log
 
 ### Sprint 4
 Going off of a comment made by the PO we researched what type of database best fits the development model that came out of previous research. The lead programmers decided to change course a bit halfway through this sprint and were going to give a presentation about topics like external communication between modules, directly affecting the swarm server module. Because of this it was decided to postpone a first implementation until further notice.
