@@ -35,7 +35,7 @@ The output description contains all data or actions that the module outputs. Thi
 
 ## 3. Research
 
-### "Are there IP66 'watertight' Steppenmotors suited for prolonged use in a floating bot?" (make this a link to this research's page)
+### "Are there IP66 'watertight' Steppermotors suited for prolonged use in a floating boat?" (make this a link to this research's page)
 
 Put the Management summary for the research here.
 
