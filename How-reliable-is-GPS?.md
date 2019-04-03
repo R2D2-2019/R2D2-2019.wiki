@@ -26,9 +26,19 @@ Due to the code shifting it can therefore take 30+ seconds to search each satell
 
 However, if you have two correlators, you've just halved that time because you can search for two satellites at once. Get 12 correlators on the job and it takes less than a few seconds.
 
-Let’s say we use the NEO-6M, with 50 correlators. It could take somewhere between 0.6 and 1.2 seconds to find you location. Which is pretty fast for a small module that only costs you 5 euro.
+## Comparison Table for Modules
 
--- MORE INFORMATION NEEDED --
+| Module     | Chipset | Supported GNSS               | Correlators | Price   | Advise |
+|------------|---------|------------------------------|-------------|---------|--------|
+| GG-1802    | M8030   | GPS, GLONASS, BEIDOU GALILEO | 72          | ~6 euro | Yes    |
+| BN-180     | M8030   | GPS, GLONASS, BEIDOU GALILEO | 72          | ~6 euro | Yes    |
+| GN-2630G   | M8030   | GPS, GLONASS, BEIDOU GALILEO | 72          | ~6 euro | Yes    |
+| BN-220     | M8030   | GPS, GLONASS, BEIDOU GALILEO | 72          | ~9 euro | Yes    |
+| BN-250     | M8030   | GPS, GLONASS, BEIDOU GALILEO | 72          | ~9 euro | Yes    |
+| BS-280     | G7020   | GPS, SBAS, QZSS              | 56          | ~6 euro | No     |
+| GN-701     | G7020   | GPS, SBAS, QZSS              | 56          | ~6 euro | No     |
+| GN-1801    | G7020   | GPS, SBAS, QZSS              | 56          | ~7 euro | No     |
+| GY-NEO6MV2 | NEO-6   | GPS                          | Unknown     | ~4 euro | Yes    |
 
 ## Conclusion
 Conclusion can only be taken after a few of the receivers have been tested, from now on using the NEO-6M, the conclusion would be that the it's pretty reliable at low cost. It has been tested inside of buildings and it's accurate to around 10 meters. Since it's inside of a building this is pretty good. Using this method outside of the building we are going to be getting more accurate readings.
