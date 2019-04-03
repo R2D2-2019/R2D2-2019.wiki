@@ -6,7 +6,7 @@
 5. [Why is this module relevant?](#why-is-this-module-relevant)
 6. [Definition of Done](#definition-of-done)
 7. [Research](#Research) 
-8. [Development Log](#Development Log) 
+8. [Development Log](#Development-Log) 
 
  ## Responsible Persons
 24-03-2019: Nico & en Brandon(SC) (#2)
