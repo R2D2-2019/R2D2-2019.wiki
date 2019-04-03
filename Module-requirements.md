@@ -74,6 +74,8 @@ low priority, no requirements given.
 ### [Location Detector](#location-detector)
 - Accuracy: As good as possible is good enough. 
 - Price / Accuracy should be discussed with PO.
+- As discussed with PO it is required we focus on GPS only for now.
+- For some modules it is required to archive greater accuracy, this can be accomplished with multiple methods though for now the focus is pointed at GPS
 
 ### [Mapping](#mapping)
 
