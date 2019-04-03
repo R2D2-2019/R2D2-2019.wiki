@@ -28,17 +28,17 @@ However, if you have two correlators, you've just halved that time because you c
 
 ## Comparison Table for Modules
 
-| Module     | Chipset | Supported GNSS               | Correlators | Price   | Advise |
-|------------|---------|------------------------------|-------------|---------|--------|
-| GG-1802    | M8030   | GPS, GLONASS, BEIDOU GALILEO | 72          | ~6 euro | Yes    |
-| BN-180     | M8030   | GPS, GLONASS, BEIDOU GALILEO | 72          | ~6 euro | Yes    |
-| GN-2630G   | M8030   | GPS, GLONASS, BEIDOU GALILEO | 72          | ~6 euro | Yes    |
-| BN-220     | M8030   | GPS, GLONASS, BEIDOU GALILEO | 72          | ~9 euro | Yes    |
-| BN-250     | M8030   | GPS, GLONASS, BEIDOU GALILEO | 72          | ~9 euro | Yes    |
-| BS-280     | G7020   | GPS, SBAS, QZSS              | 56          | ~6 euro | No     |
-| GN-701     | G7020   | GPS, SBAS, QZSS              | 56          | ~6 euro | No     |
-| GN-1801    | G7020   | GPS, SBAS, QZSS              | 56          | ~7 euro | No     |
-| GY-NEO6MV2 | NEO-6   | GPS                          | Unknown     | ~4 euro | Yes    |
+| Module        | Chipset    | Supported GNSS               | Correlators | Price   | Advise |
+|---------------|------------|------------------------------|-------------|---------|--------|
+| GG-1802[1]    | M8030[5]   | GPS, GLONASS, BEIDOU GALILEO | 72          | ~6 euro | Yes    |
+| BN-180        | M8030[5]   | GPS, GLONASS, BEIDOU GALILEO | 72          | ~6 euro | Yes    |
+| GN-2630G      | M8030[5]   | GPS, GLONASS, BEIDOU GALILEO | 72          | ~6 euro | Yes    |
+| BN-220[2]     | M8030[5]   | GPS, GLONASS, BEIDOU GALILEO | 72          | ~9 euro | Yes    |
+| BN-250        | M8030[5]   | GPS, GLONASS, BEIDOU GALILEO | 72          | ~9 euro | Yes    |
+| BS-280        | G7020[6]   | GPS, SBAS, QZSS              | 56          | ~6 euro | No     |
+| GN-701[4]     | G7020[6]   | GPS, SBAS, QZSS              | 56          | ~6 euro | No     |
+| GN-1801[3]    | G7020[6]   | GPS, SBAS, QZSS              | 56          | ~7 euro | No     |
+| GY-NEO6MV2    | NEO-6      | GPS                          | Unknown     | ~4 euro | Yes    |
 
 Reasons for the not advisable modules is because of the chipset, it's outdated, not supported anymore and most importantly, replaced with the better M8030 chipset. Instead of 56 Channels you get 72. After reading this wiki, I hope you understand why that can make a big difference.
 
@@ -52,7 +52,12 @@ We asked the CEO what 'Reliable' is, and the answer to the question was:
 -- Up time will be tested in future research
 
 ## Sources
-To be added
+• 1. GG-1802 technical specifications for comparison table. Retrieved 03-04-2019 from http://www.stotoncn.com/gnssmodule/showproduct.php?lang=en&id=63
+• 2. BN-220 technical specifications for comparison table. Retrieved 03-04-2019 from https://droneshop.nl/beitian-bn-220-gps-module
+• 3. GM-1801 technical specifications for comparison table. Retrieved 03-04-2019 from http://www.stotoncn.com/gnssmodule/showproduct.php?lang=en&id=61
+• 4. GN-701 technical specifications for comparison table. Retrieved 03-04-2019 from http://www.stotoncn.com/gnssmodule/showproduct.php?lang=en&id=25
+• 5. UBX-M8030 series technical specifications for comparison table. Retrieved 03-04-2019 from https://www.u-blox.com/en/product/ubx-m8030-series
+• 6. UBX-G7020 series technical specifications for comparison table. Retrieved 03-04-2019 from https://www.u-blox.com/en/product/ubx-g7020-series
 
 
 
