@@ -72,6 +72,8 @@ low priority, no requirements given.
 ### [Load Sensor](#load-sensor)
 
 ### [Location Detector](#location-detector)
+- Accuracy: As good as possible is good enough. 
+- Price / Accuracy should be discussed with PO.
 
 ### [Mapping](#mapping)
 
