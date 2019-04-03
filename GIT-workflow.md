@@ -4,7 +4,7 @@ This branch will contain the most recent release of the release branch. The aim 
 ## Release branch
 Whenever a new feature is ready, it can be merged in the release branch by the reviewer provided that they have permission of a lead. The release branch contains only working code which is a bleeding edge version waiting to be reviewed. **No working in the release branch!** For small bugs a patch-branch/hotfix-branch can be made.
 ## Feature branches
-Every feature has its own branch. This branch will be created from the most current release branch. All feature branches follow the same naming guidelines in the form of &quot;feature-(name of feature)&quot;. The contents of feature branches are usually not reviewed. So it's okay to stash your work and or tests on a feature branch.
+Every feature has its own branch. This branch will be created from the most current release branch. All feature branches follow the same naming guidelines in the form of &quot;feature-(name of feature)&quot;. The contents of feature branches are usually not reviewed. So it's okay to stash your work and or test code on a feature branch.
 ## Hotfix- and patch-branches
 A patch-branch is made when there is a bug in the release branch it is used to fix said bug. The same goes for the hotfix branch but for the master branch. These branches are made under supervision of the leads of a lead and/or a scrummaster. Patch or hotfix branches are similarly named as feature branches &quot;hotfix-(description)&quot; or &quot;patch-(description)&quot; .<br><br>
 **Note:** all spaces are replaced with underscores(_) just like file names for example 'feature-Noise_reduction'.
