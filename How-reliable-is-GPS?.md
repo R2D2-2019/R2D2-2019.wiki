@@ -53,10 +53,15 @@ We asked the CEO what 'Reliable' is, and the answer to the question was:
 
 ## Sources
 • 1. GG-1802 technical specifications for comparison table. Retrieved 03-04-2019 from http://www.stotoncn.com/gnssmodule/showproduct.php?lang=en&id=63
+
 • 2. BN-220 technical specifications for comparison table. Retrieved 03-04-2019 from https://droneshop.nl/beitian-bn-220-gps-module
+
 • 3. GM-1801 technical specifications for comparison table. Retrieved 03-04-2019 from http://www.stotoncn.com/gnssmodule/showproduct.php?lang=en&id=61
+
 • 4. GN-701 technical specifications for comparison table. Retrieved 03-04-2019 from http://www.stotoncn.com/gnssmodule/showproduct.php?lang=en&id=25
+
 • 5. UBX-M8030 series technical specifications for comparison table. Retrieved 03-04-2019 from https://www.u-blox.com/en/product/ubx-m8030-series
+
 • 6. UBX-G7020 series technical specifications for comparison table. Retrieved 03-04-2019 from https://www.u-blox.com/en/product/ubx-g7020-series
 
 
