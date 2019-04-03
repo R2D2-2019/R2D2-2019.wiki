@@ -41,7 +41,7 @@ https://hogeschoolutrecht-my.sharepoint.com/:f:/g/personal/jens_bouman_student_h
 ## Development Log
 
 ### Sprint 4
-Going off of a comment made by the PO we researched what type of database best fits the development model that came out of previous research. Halfway through the sprint came up that the lead programmers were considering different options for external module communication, causing us to postpone a first implementation until further notice.
+Halfway through the sprint came up that the lead programmers were considering different options for external module communication, causing us to postpone a first implementation until further notice and continue researching. Going off of a comment made by the PO we researched what type of database best fits the recommendations that came out of previous research.
 
 ### Sprint 3
 During this first sprint we researched a bunch of different topics/possibilities that we want to explore regarding the web technologies behind the swarm server:
