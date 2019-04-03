@@ -6,7 +6,7 @@
 5. [Why is this module relevant?](#why-is-this-module-relevant)
 6. [Definition of Done](#definition-of-done)
 7. [Research](#Research) 
-8. [Development Log](#Development-log) 
+8. [Development Log](#Development Log) 
 
  ## Responsible Persons
 24-03-2019: Nico & en Brandon(SC) (#2)
@@ -38,6 +38,6 @@ The research and the sub questions can be found in the document listed below. Du
 
 https://hogeschoolutrecht-my.sharepoint.com/:f:/g/personal/jens_bouman_student_hu_nl/Eny5qg6NUUtLpGlGe3WNIF4BoR-RPcjFunl6fXTfi929lw?e=TCJnDr
 
-## Development-log
+## Development Log
 
 
