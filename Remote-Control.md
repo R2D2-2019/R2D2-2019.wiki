@@ -9,10 +9,12 @@ A module that reads what type of button is pressed from a PS2 controller and whi
 - [Output](#output)
 - [Why is this module relevant?](#why-is-this-module-relevant)
 - [Research](#research)
-    + [How does a PS2 controller work?](#how-does-a-ps2-controller-work)
     + [Why do we need to make an own controller?](#why-do-we-need-to-make-an-own-controller)
+    + [How does a PS2 controller work?](#how-does-a-ps2-controller-work)
     + [What does a PS2 controller send?](#what-does-a-ps2-controller-send)
+    + [How do we connect a PS2 controller to a robot?](#how-do-we-connect-a-PS2-controller-to-a-robot)
     + [What does a Trust Formula game master wheel and pedals send?](#what-does-a-trust-formula-game-master-wheel-and-pedals-send)
+    + [How do we make the data packages the same?](#how-do-we-make-the-data-packages-the-same)
     + [Does libusb work with an Arduino Due?](#does-libusb-work-with-an-arduino-due)
 - [Sources](#sources)
 
@@ -54,7 +56,7 @@ All robots need a type of controller to be given instructions. But we don't want
 
 ---
 ## Research
-### Why do we need to make a own controller?
+### Why do we need to make an own controller?
 The project owner told us to not make an controller, but to use an existing controller to connect with a
 pc. More research and time are required for designing, creating and testing a custom-made
 controller. With an existing controller you only need to research what the format of the output is and
