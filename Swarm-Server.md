@@ -43,11 +43,13 @@ https://hogeschoolutrecht-my.sharepoint.com/:f:/g/personal/jens_bouman_student_h
 Going off of a comment made by the PO we researched what type of database best fits the development model that came out of previous research. The lead programmers decided to change course a bit halfway through this sprint and were going to give a presentation about topics like external communication between modules, directly affecting the swarm server module. Because of this it was decided to postpone a first implementation until further notice.
 
 ### Sprint 3
-In this first sprint we researched a bunch of different items regarding the web technologies behind the swarm server. We researched the following topics:
+In this first sprint we researched a bunch of different topics/possibilities that we want to explore regarding the web technologies behind the swarm server:
 * Programming languages
 * Frameworks
 * Hosting Solutions
 * Client/server Protocols
 * Content Management Systems
 * Container-centric Management Environments
+
+[The result of this research can be found here.](#Research)
 
