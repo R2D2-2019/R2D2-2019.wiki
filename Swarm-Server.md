@@ -51,5 +51,5 @@ In this first sprint we researched a bunch of different topics/possibilities tha
 * Content Management Systems
 * Container-centric Management Environments
 
-[The result of this research can be found here.](#Research)
+The result of this research can be found [here.](#Research)
 
