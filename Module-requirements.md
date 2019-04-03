@@ -106,17 +106,24 @@ low priority, no requirements given.
 ### [Sonar](#sonar)
 
 ### [Swarm Controller](#swarm-controller)
+- Seperated in the [swarm logic](#swarm-logic), [swarm server](#swarm-server)and [Swarm UI](#swarm-ui) modules
+
 
 ### [Swarm Logic](#swarm-logic)
+- Able to automate very simple and frequent processes
+- Able to communicate with other server side tasks
 
 ### [Swarm Server](#swarm-server)
+- Collects, stores and process swarm information
+
 
 ### [Swarm Simulation](#swarm-simulation)
 
 ### [Swarm UI](#swarm-ui)
+Currently all requirements are directed at the CLI not the GUI:
 - Able to send commands to individual robots
 - Able to send commands to groups of robots
-- Able to show what commands can be used
+- Able to show what commands can be used 
 
 
 ### [Voice Interaction](#voice-interaction)
