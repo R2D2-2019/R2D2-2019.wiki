@@ -54,6 +54,11 @@
  - Must be able to move small object with the size 5 cm³.
 
 ### [Fire Extinguisher](#fire-extinguisher)
+- Must be able to detect if a source of heat is actual fire
+- Must be able to deploy extinguishing agent
+- Must be able to resist water
+- Should be able to perform in high temperatures
+
 
 ### [Hazard Detection](#hazard-detection)
 - The first disaster area the robot should help, is in an area with collapsed buildings. Specifically: these buildings are houses.
