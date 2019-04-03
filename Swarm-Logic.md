@@ -34,7 +34,7 @@ Imagine having a swarm of 40 robots and you want to execute a rescue operation. 
 
 ## Development Log
 ### Sprint 4
-During the second sprint we’ve mostly peer reviewed documents and done inventory. A small portion of time was spent on setting up the wiki.
+During the second sprint we’ve mostly peer reviewed other documents and done inventory. A small portion of time was spent on setting up the wiki. We also refined the RPA research a bit and set it up to be peer reviewed.
 
 ### Sprint 3
-This was the first sprint. The module was introduced later after the separation of the Swarm Controller. The first week consisted of setting up the [board]( https://trello.com/b/fHvCAC8w/swarm-logic) and doing the first part of research regarding [Robot process automation (RPA)]( https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-Logic:-RPA-Research).
+This was the first sprint. The module was introduced later because of the separation of the Swarm Controller. The first week of this module consisted of setting up the [board]( https://trello.com/b/fHvCAC8w/swarm-logic) and doing the research regarding [Robot process automation (RPA)]( https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-Logic:-RPA-Research).
