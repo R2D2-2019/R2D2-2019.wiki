@@ -40,6 +40,8 @@ However, if you have two correlators, you've just halved that time because you c
 | GN-1801    | G7020   | GPS, SBAS, QZSS              | 56          | ~7 euro | No     |
 | GY-NEO6MV2 | NEO-6   | GPS                          | Unknown     | ~4 euro | Yes    |
 
+Reasons for the not advisable modules is because of the chipset, it's outdated, not supported anymore and most importantly, replaced with the better M8030 chipset. Instead of 56 Channels you get 72. After reading this wiki, I hope you understand why that can make a big difference.
+
 ## Conclusion
 Conclusion can only be taken after a few of the receivers have been tested, from now on using the NEO-6M, the conclusion would be that the it's pretty reliable at low cost. It has been tested inside of buildings and it's accurate to around 10 meters. Since it's inside of a building this is pretty good. Using this method outside of the building we are going to be getting more accurate readings.
 
