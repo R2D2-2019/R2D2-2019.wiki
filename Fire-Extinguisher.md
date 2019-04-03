@@ -41,3 +41,16 @@ https://trello.com/c/6om550ca/15-waterproofing-the-robot-5
 ### Fireproofing the robot:
 https://trello.com/c/Ax1vRJqJ/9-fireproofing-the-robot-5
 
+
+## Development Log
+### Sprint 4
+The fire extinguisher has been put on hold and, until further notice, will receive no updates.
+
+### Sprint 3
+Research about waterproofing circuits.
+
+### Sprint 2
+Research about fireproofing the robot and deployment methods. Secondly, we contacted the fire departments of Den Haag and Utrecht about existing fire extinguishing robots. 
+
+### Sprint 1
+The first sprint consists of defining what types of fire exist, where they occur and how to extinguish them.
