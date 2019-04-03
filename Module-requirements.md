@@ -114,7 +114,11 @@ low priority, no requirements given.
 - Able to communicate with other server side tasks
 
 ### [Swarm Server](#swarm-server)
-- Collects, stores and process swarm information
+- Must be written in Python
+- Must have a database set-up for storing incoming robot data
+- Should have a back-end made using Django
+- Could be dockerized and/or hosted in the cloud
+- Must be able to send robot commands
 
 
 ### [Swarm Simulation](#swarm-simulation)
