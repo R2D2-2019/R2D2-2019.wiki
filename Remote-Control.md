@@ -7,6 +7,11 @@ A module that reads what type of button is pressed from a PS2 controller and whi
 - [User stories](#user-stories)
 - [Input](#input)
 - [Output](#output)
+- [Wiring](#wiring)
+- [Low level](#low-level)
+- [High level](#high-level)
+    + [Command byte](#1-command-byte)
+    + [Data byte](#2-data-byte)
 - [Why is this module relevant?](#why-is-this-module-relevant)
 - [Research](#research)
     + [Why do we need to make an own controller?](#why-do-we-need-to-make-an-own-controller)
@@ -46,9 +51,49 @@ The button reacts with a metal disc on the bottom of the button that touches a s
 The 2-axis joystick works with a potentiometer where the resistance is measured to know which direction it is pushed.
 
 ---
+
 ## Output
 The output of a remote controller used with the library "libusb" are sending 6 to 8 bytes of data. 
 The first 4 bytes are reserved for which button is pressed
+
+---
+
+## Wiring
+There are 9 wires for the PS2 controller;
+Brown - Data: Controller -> PlayStation
+Orange - Command: PlayStation -> Controller.
+Grey - Vibration Motors. We can't use it on a Arduino Due because it needs between 7-9 voltage.
+Black - Ground
+Red - Power: 3.3 - 5 voltage
+Yellow - Slave select
+Blue - Clock:100- 500kH/z, 
+White - Unknown
+Green - Acknowledge
+
+---
+
+## Low level
+A PS2 controller sends and receives bytes at the same time(full duplex).
+The clock is held high until a byte is to be sent. It then drops low (active low) to start 8 cylces during which data is simultaneously sent and received. When the clock edge drops low, the values on the line start to change. When the clock goes from low to high, value are actually read. Bytes are transferred LSB (least significant bit) first, so the bits on the left (earlier in time) are less significant.
+
+---
+
+## High level
+Packets exist out of 3 header bytes and then 2, 6 or 18 bytes for commands and controller.
+
+#### 1. Command byte:
+The first byte is always 0x01
+The second byte is 0x41 to find out which buttons are included. only works when in config mode. 0x42 is the main polling command. 0x43 is to enter/exit config mode. 0x44 is to switch to analog or digital(The 4th byte is 0x01 for analog and 0x00 for digital. If the 5th byte is 0x03 locks the controller). 0x45 for more info which controller it is(Only in config mode).
+Third byte is always 0x00
+
+#### 2. Data byte:
+The first byte always 0xFF
+The second byte is 0xnm where n can be 4 for digital mode, 7 for analog and f for config/escape. m is how many 16 bit words follow the header
+The third byte is always 0x5A
+
+if the packet is 5 bytesthe post header bytes are only the buttons per bit.
+if the packet is 9 bytesthe post header bytes are used for settings and info.
+if the packet is 21 bytes the post header are first 2 bytes for vibration then 4 bytes for analog sticks then per byte one button.
 
 ---
 # Why is this module relevant?
