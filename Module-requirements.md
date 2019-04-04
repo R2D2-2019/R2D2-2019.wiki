@@ -128,6 +128,10 @@ low priority, no requirements given.
 
 
 ### [Swarm Simulation](#swarm-simulation)
+At the moment there are not a lot of requirements.
+- No visual interface, all CLI
+- Follow other swarm modules to match their needs
+- Don't simulate one robot, simulate the swarm as a whole to test the swarm control logic.
 
 ### [Swarm UI](#swarm-ui)
 Currently all requirements are directed at the CLI not the GUI:
