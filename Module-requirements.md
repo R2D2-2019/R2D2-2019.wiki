@@ -80,6 +80,9 @@ low priority, no requirements given.
 ### [Mapping](#mapping)
 
 ### [Microphone](#microphone)
+- The microphone module should be able to get a clear audio stream where voices are distinguishable.
+- The microphone module should support saving the audio file in a encoded file format.
+- The microphone module should be compatible with speech recognition.
 
 ### [Moving Platform](#moving-platform)
 - platform must move over land
