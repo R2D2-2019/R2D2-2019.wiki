@@ -37,6 +37,7 @@
 
 # [Modules:](#modules)
 ### [Camera/Vision](#cameravision)
+- after discussion with po this has been divided in multiple modules, those are: Depth camera, Webcam, Thermal Vision, Vein detection
 
 ### [(External) Comunication](#communication)
  - Must facilitate in robot-to-robot communication
