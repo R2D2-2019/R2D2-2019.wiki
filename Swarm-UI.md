@@ -34,12 +34,12 @@ The swarm needs to be able to communicate with the operator and vice versa, this
 - Merge approval by leads
 
 ## Research
-
+- ["Command line interface Github page"](https://github.com/r2d2-2019/swarm_controller)
 - ["What would be the ideal command line interface for the Swarm Controller of R2D2?"](https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-UI:-CLI-Research)
 
 ## Development Log
 ### Sprint 4
-This sprint the code of the command line interface was changed to make adding commands easier, the addressing of separate robots has been added, and we have created a small test that first-year students can fill out to give us feedback.
+This sprint the code of the command line interface was changed to make adding commands easier, the addressing of separate robots has been added, and we have created a small test that first-year students can fill out to give us feedback. The tests will be conducted in sprint 5.
 
 ### Sprint 3
-During the third sprint we’ve started programming a mockup commandline interface. This was mainly the structure of commands and the tree-like form it would take. This also includes chaining commands.
+During the third sprint, we had a chat with first-year students on what they expect a command line interface to have, and after some small ideas, we started. We have started programming a mockup command line interface. This was mainly the structure of commands and the tree-like form it would take. This also includes chaining commands.
