@@ -81,6 +81,8 @@ low priority, no requirements given.
 - For some modules it is required to archive greater accuracy, this can be accomplished with multiple methods though for now the focus is pointed at GPS
 
 ### [Mapping](#mapping)
+- Every device should have their own map. [04/04/2019](https://docs.google.com/document/d/133SeyRf2C5TRiFkhhmKvbQ8kVas_f6FP3qPG1_wAMio)
+- The map must be computed and stored on a server. [04/04/2019](https://docs.google.com/document/d/133SeyRf2C5TRiFkhhmKvbQ8kVas_f6FP3qPG1_wAMio)
 
 ### [Microphone](#microphone)
 - The microphone module should be able to get a clear audio stream where voices are distinguishable.
