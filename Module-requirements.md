@@ -70,6 +70,8 @@
 low priority, no requirements given.
 
 ### [Load Sensor](#load-sensor)
+- as discussed with the PO, research takes a backseat because load sensors are relatively simple devices
+- the load sensor needs to be able to output a accurate measurement of the force being applied. 
 
 ### [Location Detector](#location-detector)
 - Accuracy: As good as possible is good enough. 
