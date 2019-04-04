@@ -108,7 +108,7 @@ low priority, no requirements given.
 - For now the uArm swift pro and the 4DOF arms are priority
 
 ### [Sound](#sound)
-- Minimum volume must more than be conversation level. At least 60 db. [04/04/2019](https://docs.google.com/document/d/1j40LSSsuka0H6Hw7hu4a8O8vzgKLS-yDAgD89M7XEpo)
+- Minimum volume must be more than basic conversation volume level. At least 60 db. [04/04/2019](https://docs.google.com/document/d/1j40LSSsuka0H6Hw7hu4a8O8vzgKLS-yDAgD89M7XEpo)
 - Must be able to generate a given frequency for a given time period. [04/04/2019](https://docs.google.com/document/d/1j40LSSsuka0H6Hw7hu4a8O8vzgKLS-yDAgD89M7XEpo)
 - Must be able to play mp3 files. [04/04/2019](https://docs.google.com/document/d/1j40LSSsuka0H6Hw7hu4a8O8vzgKLS-yDAgD89M7XEpo)
 
