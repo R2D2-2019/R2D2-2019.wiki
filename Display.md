@@ -15,7 +15,7 @@ After a conversation with the product owner, he has decided we will proceed usin
 
 ## Interface description
 
-Input:
+**Input:**  
 Rectangle:
 * location x and y
 * width and height 
