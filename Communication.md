@@ -1,4 +1,5 @@
 
+
 <p align="center">Hogeschool Utrecht</p>
 <p align="center">
   <img src="http://www.hu.nl/static/images/share.png" width="30%" height="30%">
@@ -55,16 +56,19 @@ The interface of the external communication module is integrated into the interf
 2.  LoRa
 3.  Enhanced ShockBurst (ESB)
 
-**3.2. Research question**<br>
-**3.2.1. Main question**<br>
+**3.2. Why these protocols?**
+These protocols have been selected because the hardware is "on-hand" and available. The product owner requested that we move fast and use already-bought hardware to keep costs low, so these have been selected.
+
+**3.3. Research question**<br>
+**3.3.1. Main question**<br>
 Which of the selected available wireless protocol provides the most bandwidth, smallest amount of packet loss and the least amount of latency when communicating 50 meters or further on an embedded device?
 
-**3.2.2. Sub questions**
+**3.3.2. Sub questions**
 1.  Which of the selected available wireless protocols provides the most bandwidth when communicating 50 meters or further on an embedded device?
 2.  Which of the selected available wireless protocols provides the smallest amount of packet loss when communicating 50 meters or further on an embedded device?
 3.  Which of the selected available wireless protocols provides the least amount of latency when communicating 50 meters or further on an embedded device?
 
-**3.2.3. Field tests**
+**3.3.3. Field tests**
 
 1.  IEEE 802.11 b/g/n (Wifi)<br>
  "**What is the maximum range of the ESP8266 while maintaining no packet loss?**" ([Measurement report](https://drive.google.com/open?id=1VM1M4yqs7OQBlBe_0exeZ8eW2mgkKjXX4OmHkfrJxMo))<br>
@@ -74,7 +78,7 @@ The maximum range of the ESP8266 is around 150 meters. Increasing the range furt
 **What is the maximum range of the NRF24L01 while maintaining packet losses below 40%? ([Measurement report](https://drive.google.com/open?id=1aTC5qk_C4MwuxpVKJ4HR_R5y227OdYptUusE0p6N-O4))**<br>
 The maximum range of the NRF24L01 is around 80 meters. Increasing the range further will result in huge delays, packet loss and even connection loss.
 
-### 3.1. More research documentation [link](https://drive.google.com/open?id=1YEv0rRthWBPvho3einJ44LrPwxoyvZtkPtMgxCMLkpQ)
+### 3.4. More research documentation [link](https://drive.google.com/open?id=1YEv0rRthWBPvho3einJ44LrPwxoyvZtkPtMgxCMLkpQ)
 
 ## 4. Recommendation
 
