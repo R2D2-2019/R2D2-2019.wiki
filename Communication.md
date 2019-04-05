@@ -56,7 +56,7 @@ The interface of the external communication module is integrated into the interf
 2.  LoRa
 3.  Enhanced ShockBurst (ESB)
 
-**3.2. Why these protocols?**
+**3.2. Why these protocols?**<br>
 These protocols have been selected because the hardware is "on-hand" and available. The product owner requested that we move fast and use already-bought hardware to keep costs low, so these have been selected.
 
 **3.3. Research question**<br>
