@@ -18,7 +18,7 @@ A module that reads what type of button is pressed from a PS2 controller and whi
     + [How does a PS2 controller work?](#how-does-a-ps2-controller-work)
     + [What does a PS2 controller send?](#what-does-a-ps2-controller-send)
     + [How do we connect a PS2 controller to a robot?](#how-do-we-connect-a-PS2-controller-to-a-robot)
-    + [What does a Trust Formula game master wheel and pedals send?](#what-does-a-trust-formula-game-master-wheel-and-pedals-send)
+    + [How are the buttons and steering wheel of the Trust Formula 1 steering wheel connected to the game port?](#How are the buttons and steering wheel of the Trust Formula 1 steering wheel connected to the game port?)
     + [How do we make the data packages the same?](#how-do-we-make-the-data-packages-the-same)
     + [Does libusb work with an Arduino Due?](#does-libusb-work-with-an-arduino-due)
 - [Sources](#sources)
