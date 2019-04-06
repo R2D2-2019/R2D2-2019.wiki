@@ -118,7 +118,7 @@ We create a vector that contains a byte with the data of a button or the X- and 
 On internet is no information about the connection between the buttons and the controller, so we have to find out our self.
 The first thing that was tried is connecting the game port following the scheme found on wikipedia [5]. This didn't work, the Arduino couldn't read the buttons and potentiometers properly. The next thing tried was opening the wheel and pedals, this dit work. With help of reverse engineering a table is constucted with all the connections.
 | Color inside connector | Game port pin | Button / Joystick                  | Gameport name |
-|------------------------|---------------|------------------------------------|---------------|
+| ---------------------- | ------------- | ---------------------------------- | ------------- |
 | Black                  | 2             | Left upper button Gear shift up    | Button 1      |
 | Brown                  | 7             | Right upper button Gear shift down | Button 2      |
 | Red                    | 10            | Left down button                   | Button 3      |
