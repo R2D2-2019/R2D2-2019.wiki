@@ -120,8 +120,8 @@ The first thing that was tried is connecting the game port following the scheme 
 
 Color inside connector | Game port pin | Button / Joystick                  | Gameport name
 ---------------------- | ------------- | ------------------- | -------------- 
-Black                  | 2             | Left upper button \n Gear shift up    | Button 1   
-Brown                  | 7             | Right upper button \n Gear shift down | Button 2     
+Black                  | 2             | Left upper button <br> Gear shift up    | Button 1   
+Brown                  | 7             | Right upper button <br> Gear shift down | Button 2     
 Red                    | 10            | Left down button                   | Button 3      
 Orange                 | 14            | Right down button                  | Button 4      
 Yellow                 | 3             | Wheel                              | Joystick 1 X  
