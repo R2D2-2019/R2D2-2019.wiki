@@ -113,8 +113,23 @@ For a handheld game controller all buttons have a tiny curved disk that is very 
 # TO DO
 ### How do we connect a PS2 controller to a robot?
 We create a vector that contains a byte with the data of a button or the X- and Y value of the joysticks
-### What does a Trust Formula game master wheel and pedals send?
-# TO DO
+
+### How are the buttons and steering wheel of the Trust Formula 1 steering wheel connected to the game port?
+On internet is no information about the connection between the buttons and the controller, so we have to find out our self.
+The first thing that was tried is connecting the game port following the scheme found on wikipedia [5]. This didn't work, the Arduino couldn't read the buttons and potentiometers properly. The next thing tried was opening the wheel and pedals, this dit work. With help of reverse engineering a table is constucted with all the connections.
+| Color inside connector | Game port pin | Button / Joystick                  | Gameport name |
+|------------------------|---------------|------------------------------------|---------------|
+| Black                  | 2             | Left upper button Gear shift up    | Button 1      |
+| Brown                  | 7             | Right upper button Gear shift down | Button 2      |
+| Red                    | 10            | Left down button                   | Button 3      |
+| Orange                 | 14            | Right down button                  | Button 4      |
+| Yellow                 | 3             | Wheel                              | Joystick 1 X  |
+| Green                  | NC            | NC                                 | NC            |
+| Blue                   | 11            | NC                                 | NC            |
+| Purple                 | 6             | Pedals                             | Joystick 1 Y  |
+| Gray                   | 1             | VCC                                | VCC           |
+| White                  | 4             | Ground                             | Ground        |
+
 ### How do we make the data packages the same?
 # TO DO
 ### Does libusb work with an Arduino Due?
@@ -128,4 +143,6 @@ We can't communicate with the Arduino Due using libusb. When you print the list 
 
 [3] Anarion. (2010, 7 January). Introduction To Using LibUSB-1.0 - C++ Tutorials | Dream.In.Code. Retrieved March 9, 2019, from https://www.dreamincode.net/forums/topic/148707-introduction-to-using-libusb-10/
 
-[4] Ada L0ve Lace & Djack. (2014, 9 februari). DS4-USB - PS4 Developer wiki. Retrieved March 10, 2019, from https://www.psdevwiki.com/ps4/DS4-USB
+[4] Ada L0ve Lace & Djack. (2014, 9 February). DS4-USB - PS4 Developer wiki. Retrieved March 10, 2019, from https://www.psdevwiki.com/ps4/DS4-USB
+
+[5] Wikipedia contributors. (2019, 4 March). Game port - Wikipedia. Geraadpleegd op 5 april 2019, from [https://en.wikipedia.org/wiki/Game_port](https://en.wikipedia.org/wiki/Game_port)
