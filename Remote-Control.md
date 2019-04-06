@@ -30,6 +30,8 @@ A module that reads what type of button is pressed from a PS2 controller and whi
 
 > Marty(Researcher)
 
+> Jasper P(Researcher)
+
 ---
 
 ## User stories
