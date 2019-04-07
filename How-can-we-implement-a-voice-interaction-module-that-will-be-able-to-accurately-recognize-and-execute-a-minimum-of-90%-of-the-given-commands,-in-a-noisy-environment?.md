@@ -50,14 +50,8 @@ The main difference between the: Hidden Markov Model and the Markov Chain is tha
 - **Speaker dependant:**
 Used to fine-tune the robots speech recognition to that of one person often resulting in increased accuracy and the possibility to add a level of security. Common usage of this technique requires the robot to be trained or “enrolled” by the user reading out preset lines of text or isolated vocabulary into the system.
 
-- **Speaker Independent:**
+- **Speaker Indepentent:**
 The robot can analyze and process speech regardless of the voice it is spoken in. The robot is not dependant on learning the users voice patterns. Speaker independent voice recognition is often harder to create.
-
-- **Zero crossing rate:**
-The zero crossing rate is the rate at which the signal changes.
-
-- **Vocoder:**
-a category of voice codec in which you analyze and synthesize a human voice signal for a variety of things, such as: voice encryption, audio data compression, multiplexing and voice transformation. 
 
 # Hypothesis
 
@@ -73,7 +67,18 @@ In general all degradation on a clean speech signal is considered to be bad for 
 (abbreviated SNR or S/N) This term is used to give an impression of the proportion clean signal compared to the noise in a signal. If for example the SNR is 30db the clean signal is 30db louder than the background noise.
 
 ## What methods exist to extract a word from an audio stream?
-For all the information look at this [document](https://docs.google.com/document/d/1bu1xSBANk6y15Tq1egFJk19OXBGGR70rEpUsuIXEg8M/edit?usp=sharing)
+[Full document](https://docs.google.com/document/d/1bu1xSBANk6y15Tq1egFJk19OXBGGR70rEpUsuIXEg8M/edit?usp=sharing)
+
+Research methods used for this topic:
+
+- Interview
+- Literature study
+
+The reason these methods were chosen was because research on speech recognition requires a lot prerequisite knowledge. By interviewing a person with experience (Rik) we managed to create a solid foundation of basic terminology and methodology used in speech recognition. 
+A literature study was also used to research on the topic because the information in other research documents is still relevant today. Methods used in voice interaction have not changed too much since early development within speech recognition with the exception of different approaches to the problem such as AI and machine learning being added.
+
+
+
 ### Management summary
 
 ## In which ways can the system be activated by voice?
@@ -84,5 +89,3 @@ One of the earlier VAD methods where the energy of a signal is monitored and com
 - **Zero Crossing Rate Method** <br>
 In this method the zero crossing rate(The rate at which a signal changes) fore each analysis window is calculated and compared with a set threshold. This is assuming that the zero crossing rate of noise is considerably larger than that of the speech signal. This is accurate at high signal to noise ratios(SNR, which is a measure that compares the level(often in decibels) of a desired signal to the background noise) values. However, this has problems at low SNR’s, especially in the presence of periodic noise and speech with high zero crossing rates.
 
-- **G.729** <br>
-This is actually a vocoder. It is an algorithm that uses a 10 millisecond frame length. G.729 is extended in Annex B (also called G.729b) which gives it a silence compression method which enables voice activity detection.
