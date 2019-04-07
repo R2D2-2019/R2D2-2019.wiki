@@ -1,9 +1,9 @@
 # Responsible Persons:
 Niels(What methods exist to extract a word from an audio stream?) <br>
-Niels(Theoretical Context) <br>
+Niels & Joost(Theoretical Context) <br>
 Niels(Context / Introduction) <br>
 Gerrit(In what manner does noise influence voice recognition?, creating wiki pages, little bit of help with Niels) <br>
-Bryan(In which ways can the system be activated by voice?) <br>
+Bryan & Joost(In which ways can the system be activated by voice?) <br>
 
 # Management summary 
 
@@ -54,6 +54,12 @@ Used to fine-tune the robots speech recognition to that of one person often resu
 
 - **Speaker Indepentent:**
 The robot can analyze and process speech regardless of the voice it is spoken in. The robot is not dependant on learning the users voice patterns. Speaker independent voice recognition is often harder to create.
+
+- **Zero crossing rate:**
+The zero crossing rate is the rate at which the signal changes.
+
+- **Vocoder:**
+a category of voice codec in which you analyze and synthesize a human voice signal for a variety of things, such as: voice encryption, audio data compression, multiplexing and voice transformation. 
 
 # Hypothesis
 We expect the outcome of this research to be very indifferent from what we expected beforehand. We believe that a self made implementation for voice interaction requires too much research, expertise and iterary work to be done before a suitable solution is found.
@@ -214,4 +220,5 @@ When someone speaks in to a microphone the sound that enters the microphone goes
 One of the earlier VAD methods where the energy of a signal is monitored and compared to a set threshold. This is assuming that the energy levels in the presence of speech is a lot larger than that of the background noise.
 - **Zero Crossing Rate Method** <br>
 In this method the zero crossing rate(The rate at which a signal changes) fore each analysis window is calculated and compared with a set threshold. This is assuming that the zero crossing rate of noise is considerably larger than that of the speech signal. This is accurate at high signal to noise ratios(SNR, which is a measure that compares the level(often in decibels) of a desired signal to the background noise) values. However, this has problems at low SNR’s, especially in the presence of periodic noise and speech with high zero crossing rates.
-
+- **G.729** <br>
+This is actually a vocoder. It is an algorithm that uses a 10 millisecond frame length. G.729 is extended in Annex B (also called G.729b) which gives it a silence compression method which enables voice activity detection.
