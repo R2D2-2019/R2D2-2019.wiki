@@ -54,6 +54,7 @@ Used to fine-tune the robots speech recognition to that of one person often resu
 The robot can analyze and process speech regardless of the voice it is spoken in. The robot is not dependant on learning the users voice patterns. Speaker independent voice recognition is often harder to create.
 
 # Hypothesis
+We expect the outcome of this research to be very indifferent from what we expected beforehand. We believe that a self made implementation for voice interaction requires too much research, expertise and iterary work to be done before a suitable solution is found.
 
 # Research
 This Research contains information about creating our own implementation of voice interaction, we divided the whole process into sub questions, in the end all sub questions will answer the main question. For the convenience below a diagram of the process of voice interaction.
@@ -69,7 +70,7 @@ In general all degradation on a clean speech signal is considered to be bad for 
 ## What methods exist to extract a word from an audio stream?
 [Full document](https://docs.google.com/document/d/1bu1xSBANk6y15Tq1egFJk19OXBGGR70rEpUsuIXEg8M/edit?usp=sharing)
 
-Research methods used for this topic:
+**Research Methods**:
 
 - Interview
 - Literature study
@@ -77,7 +78,7 @@ Research methods used for this topic:
 The reason these methods were chosen was because research on speech recognition requires a lot prerequisite knowledge. By interviewing a person with experience (Rik) we managed to create a solid foundation of basic terminology and methodology used in speech recognition. 
 A literature study was also used to research on the topic because the information in other research documents is still relevant today. Methods used in voice interaction have not changed too much since early development within speech recognition with the exception of different approaches to the problem such as AI and machine learning being added.
 
-
+****
 
 ### Management summary
 
