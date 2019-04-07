@@ -185,6 +185,24 @@ Artificial Intelligence Approach:
 The artificial intelligence approach is somewhat of a hybrid approach between the acoustic phonetic approach and the pattern recognition approach. It aims to use the best of either named approaches as it focuses on the knowledge and mathematical based approach as described in the pattern recognition approach. Furthermore it also uses information regarding linguistic and the study of phonetics to develop a set of rules used for classification. 
 There is a lot of freedom in choice of methods regarding the AI approach. However it is structurally more difficult to implement and document since the artificial intelligence coupled to the speech 
 
+### Sources:
+**Research Sources:**
+- https://person2.sol.lu.se/SidneyWood/praate/whatform.html
+- https://arxiv.org/ftp/arxiv/papers/1001/1001.2267.pdf
+- http://hyperphysics.phy-astr.gsu.edu/hbase/Sound/intens.html#c1
+- http://hyperphysics.phy-astr.gsu.edu/hbase/Sound/loud.html
+- http://delivery.acm.org/10.1145/1080000/1075885/p307-young.pdf?ip=84.104.211.41&id=1075885&acc=OPEN&key=4D4702B0C3E38B35%2E4D4702B0C3E38B35%2E4D4702B0C3E38B35%2E6D218144511F3437&__acm__=1552583358_2946e9caba30a7f1ac085601e18f09fd
+- https://arxiv.org/ftp/arxiv/papers/1207/1207.5104.pdf
+
+**Wikipedia pages used for orientation:**
+- https://en.wikipedia.org/wiki/Diphone
+- https://en.wikipedia.org/wiki/Phonetics
+- https://en.wikipedia.org/wiki/Phoneme
+- https://en.wikipedia.org/wiki/Phone_(phonetics)
+- https://en.wikipedia.org/wiki/Markov_chain
+- https://en.wikipedia.org/wiki/Hidden_Markov_model
+
+
 ****
 
 ## In which ways can the system be activated by voice?
