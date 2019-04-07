@@ -1,5 +1,7 @@
 # Responsible Persons:
-Niels(What methods exist to extract a word from an audio stream?) <br> 
+Niels(What methods exist to extract a word from an audio stream?) <br>
+Niels(Theoretical Context) <br>
+Niels(Context / Introduction) <br>
 Gerrit(In what manner does noise influence voice recognition?, creating wiki pages, little bit of help with Niels) <br>
 Bryan(In which ways can the system be activated by voice?) <br>
 
