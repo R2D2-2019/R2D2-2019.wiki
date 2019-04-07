@@ -80,9 +80,7 @@ In general all degradation on a clean speech signal is considered to be bad for 
 The reason these methods were chosen was because research on speech recognition requires a lot prerequisite knowledge. By interviewing a person with experience (Rik) we managed to create a solid foundation of basic terminology and methodology used in speech recognition. 
 A literature study was also used to research on the topic because the information in other research documents is still relevant today. Methods used in voice interaction have not changed too much since early development within speech recognition with the exception of different approaches to the problem such as AI and machine learning being added.
 
-****
-
-### Management summary
+**Management summary:**
 In short the research conducted has showed us what is necessary to create a functional and suitable speech recogntition implementation. Though we know a lot more on the subject we still believe self implementation will be too hard and time consuming to continue working on the matter. 
 
 In short we have found different approaches to voice recognition:
@@ -91,6 +89,8 @@ In short we have found different approaches to voice recognition:
 - Artificial intelligence approach
 
 All three of these approaches have pros and cons, however there is a stong similarity between all three of them.
+
+****
 
 ## In which ways can the system be activated by voice?
 **Classic VAD Methods:** <br>
