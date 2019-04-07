@@ -8,6 +8,11 @@ Bryan(In which ways can the system be activated by voice?) <br>
 # Context
 To get a grip on voice interaction it is necessary to do some research. Only then can one make an educated choice whether to develop their own system, use an already developed one or a combination of both. Through this research we mean to answer in what way a voice interaction module can be implemented without the use of third party solutions.
 
+# Theoretical context 
+- Formant
+A formant is a audio spectral shaping resulting from acoustic resonance in the human vocal tract. In other words formants are concentrations of acoustic amplitude around certain frequencies in the speech sound wave. Different formants exists where these are alone or in combination responsible for different sounds. 
+
+
 # Hypothesis
 
 # Research
