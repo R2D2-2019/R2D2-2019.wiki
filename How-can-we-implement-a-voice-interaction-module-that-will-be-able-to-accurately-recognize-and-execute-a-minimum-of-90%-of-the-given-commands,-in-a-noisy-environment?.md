@@ -81,6 +81,7 @@ The reason these methods were chosen was because research on speech recognition 
 A literature study was also used to research on the topic because the information in other research documents is still relevant today. Methods used in voice interaction have not changed too much since early development within speech recognition with the exception of different approaches to the problem such as AI and machine learning being added.
 
 **Management summary:**
+
 In short the research conducted has showed us what is necessary to create a functional and suitable speech recogntition implementation. Though we know a lot more on the subject we still believe self implementation will be too hard and time consuming to continue working on the matter. 
 
 In short we have found different approaches to voice recognition:
@@ -88,7 +89,101 @@ In short we have found different approaches to voice recognition:
 - Statistical approach
 - Artificial intelligence approach
 
-All three of these approaches have pros and cons, however there is a stong similarity between all three of them.
+These three approaches are not the only ones, however they categorize most of the approaches and methods to voice recognition.
+
+### Results:
+
+Simply said there are a few approaches to speech recognition, these include:
+
+- Acoustic Phonetic
+- Template Based
+- Stochastic
+- Artificial Intelligence
+- Connectionist
+- Dynamic Time Warping
+- Vector Quantization
+
+**Signal Processing:**
+
+In order to accurately extract features from the signal and be able to create an acoustic model, the incoming signal first needs to be processed to workable data. There are several ways of approaching the processing of your samples or being able to get to the point of where you can successfully extract data from your samples. Three common approaches are the: Acoustic Phonetic- , Pattern Recognition- and Artificial Intelligence approach. These approaches differ in the way the features are extracted and stored and how these are processed into words ranging from simple phonetic models to complete prototypical model comparisons.
+
+**Normalizing:**
+
+Often, recorded audio comes spoken in different frequencies as humans do not all have the same voice. Other factors include whether the speech is continuous or not and the volume at which the speech is recorded. However when a person articulates certain sounds, the distance between formants remains roughly the same.
+The frequency at which the formants can occur may differ. When formants can be detected in your samples, you can calculate an offset which you can then utilize to compare it with individual phoneme or translate the recorded audio sample into a normalized model. 
+
+When trying to detect formants there are several ways you can approach the problem, the two common methods include techniques described as: “Peak Picking”. Two methods used to detect such peaks are as follows:
+
+- Method 1: Creating a visual spectrum image and processing the imagery to detect formants around frequential peaks where they can occur. (Libraries such as OpenGL can be used for these applications)
+
+- Method 2: Using buffers or temporary data containers to save and structure sample data, applying                    formulas to detect peaks of volume (dB) around frequencies. This method is otherwise closely related to Vector Quantization. 
+
+Method 1 features a more visual approach. It is in some regards an extension from method 2. Benefits to this method are that it is easier for humans to control and track progress in the program or see how the program is functioning. Method 2 is more resource efficient. When applications use voice detection as background processes, such an implementation can be more desired.
+
+Within these methods, often detecting the first 2 formants is enough to distinguish which vowel or phoneme the computer is dealing with. When you have detected your formants you can work with your data to normalize the samples into temporary model(s) used to extract features from the audio model.
+
+**Feature Extraction:**
+
+The main goal of feature extraction within speech recognition is to locate features within the audio sample to represent the important features of this sample, and to mold the audio sample into a new usable format which is used to store all the useful information in a much more compact form.  
+Once the audio has been normalized and processed the features can be extracted from the audio model generated. There are again multiple approaches to how the features are extracted and how the data containing these features is saved. Some commonly used methods include:
+
+- Principal Component Analysis (PCA)
+- Linear Discriminant Analysis (LDA)
+- Independent Component Analysis (ICA)
+- Linear Predictive Coding
+- Cepstral Analysis
+- Mel-frequency scale analysis
+- Filter bank analysis
+- Mel-frequency cepstrum (MFFCs)
+- Kernel based feature extraction method
+- Wavelet
+- Dynamic feature extractions i(LPC) ii(MFCCs)
+- Spectral subtraction
+- Cepstral mean subtraction
+- RASTA filtering
+- Integrated Phoneme subspace method 
+(IJCSIS) International Journal of Computer Science and Information Security, Vol. 6, No. 3, (2009)
+
+The above listed features have individual feature extraction methods, which are often composed of three major stages. 
+
+Stage 1:
+
+In this stage (which can often be combined with the signal preprocessing step) the audio samples are processed to have the raw features be extracted (formants and other prominent and easily measurable data) from the speech sample at a regular interval. The lower the interval the more of a detailed raw model you end up with. However this is often redundant as it costs more processing power and storage it costs to store and work this data. 
+
+Stage 2:
+
+In the second stage is often where the most important features are extracted. It compiles these into a more detailed feature vector. These features can be static features (formants) or dynamic features (often speaker dependant features).
+
+Stage 3:
+
+The last stage in the feature extraction process picks the most important features detected in stage 2 and summarizes the features found. It combines these into a more compact vector containing the vital information required for the modelling phase of speech recognition. This step is not always present in feature extraction and is dependant on which method or variation you are using. There is no general consensus on what the most optimal presentation of data looks like, however it is important that these vectors should allow for the creation of acoustic models.
+
+**Modelling:**
+
+The modelling phase of speech recognition is one that exists of two parts:
+
+- Acoustic Modelling
+- Language Modelling
+
+Though methods used in either of these parts can be applied to the other as well there are noticeable differences which must not be neglected.
+
+Acoustic modelling is the term used to describe the transition from workable feature data (as described in phase 4 of speech recognition) to actual words or acoustic models. 
+
+Language modelling is a term used to describe the transition from single detected words into a grammatically correct sentence. Though each acoustic model or word has its own impact on how the language model comes to shape, the language model can change the way the acoustic models for some words are interpreted. Some language models forbid the combination of certain grammatically incorrect phrases or sentences forcing the recalculation of plausible words to fit into the sentence.
+As described before the three most common approaches: Acoustic Phonetic, Pattern Recognition and Artificial Intelligence each differ in the way they model the acoustics, the data is saved and the process that calculates which word(s) are present in the recorded audio sample. 
+
+Acoustic Phonetic Approach:
+
+The acoustic phonetic approach is very much focussed on labelling the appropriate features detected in the audio models. It is based off of a concept that within the limited amount of phonemes present within each language, these in theory can be detected by a machine. Which it can use these to structure phonetic units using the labels generated by the feature extraction. These are then used to create words or strings of words. However in practise it is found that this method is not widely used.
+
+Pattern Recognition Approach:
+
+The pattern recognition approach is an approach which is known for its well formulated mathematical and structural approach. It has been found to work consistently and is built around a templating concept. Within the pattern recognition approach it is common to use techniques such as HMM or Hidden Markov Model. The flexibility of this approach also allows for similar techniques to be reused as the method applied, or the structuring of words using features which can also be used for words as a whole or even entire phrases. The two most common approaches within pattern recognition approach are the stochastic approach and template based approach.
+
+Artificial Intelligence Approach:
+
+The artificial intelligence approach is somewhat of a hybrid approach between the acoustic phonetic approach and the pattern recognition approach. It aims to use the best of either named approaches as it focuses on the knowledge and mathematical based approach as described in the pattern recognition approach. Furthermore it also uses information regarding linguistic and the study of phonetics to develop a set of rules used for classification. 
+There is a lot of freedom in choice of methods regarding the AI approach. However it is structurally more difficult to implement and document since the artificial intelligence coupled to the speech 
 
 ****
 
