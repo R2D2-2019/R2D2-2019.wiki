@@ -83,6 +83,14 @@ A literature study was also used to research on the topic because the informatio
 ****
 
 ### Management summary
+In short the research conducted has showed us what is necessary to create a functional and suitable speech recogntition implementation. Though we know a lot more on the subject we still believe self implementation will be too hard and time consuming to continue working on the matter. 
+
+In short we have found different approaches to voice recognition:
+- Acoustic Phonetic approach
+- Statistical approach
+- Artificial intelligence approach
+
+All three of these approaches have pros and cons, however there is a stong similarity between all three of them.
 
 ## In which ways can the system be activated by voice?
 **Classic VAD Methods:** <br>
