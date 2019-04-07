@@ -6,7 +6,12 @@ Bryan(In which ways can the system be activated by voice?) <br>
 # Management summary 
 
 # Context
-To get a grip on voice interaction it is necessary to do some research. Only then can one make an educated choice whether to develop their own system, use an already developed one or a combination of both. Through this research we mean to answer in what way a voice interaction module can be implemented without the use of third party solutions.
+Voice interaction is inevitably a big part in modern day robotics. Having robots be as humanlike and compliant as possible has been a big goal set for the tech industry. For R2D2 voice interaction takes a similar approach and strives to create hands-free robot control adding a whole new level of efficiency to working with robots in disaster struck areas. 
+
+This research page touches on the implementation possibilities of voice interaction within R2D2 robotics as a whole and how this would be most efficiently implemented taking into consideration hardware implementations, software implementations using readily available libraries and API’s and lastly self implementation and development of said software.
+This includes a detailed description of possible self implementation and how we plan to achieve this, broken down into 6 major stages of voice interaction followed up by an advice and conclusion we find to be most suitable for the project.
+
+For R2D2, we strive to find a suitable implementation that we can use to detect at least 90% of given commands in a somewhat noisy environment building further on the idea of creating robots using voice in noisy environments such as disaster areas.
 
 # Theoretical context 
 - **Formant:**
