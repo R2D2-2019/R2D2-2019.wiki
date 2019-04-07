@@ -9,9 +9,44 @@ Bryan(In which ways can the system be activated by voice?) <br>
 To get a grip on voice interaction it is necessary to do some research. Only then can one make an educated choice whether to develop their own system, use an already developed one or a combination of both. Through this research we mean to answer in what way a voice interaction module can be implemented without the use of third party solutions.
 
 # Theoretical context 
-- Formant
+- **Formant:**
 A formant is a audio spectral shaping resulting from acoustic resonance in the human vocal tract. In other words formants are concentrations of acoustic amplitude around certain frequencies in the speech sound wave. Different formants exists where these are alone or in combination responsible for different sounds. 
 
+- **Sampling Rate:**
+A sampling rate is a term used in analog to digital audio conversion. A sampling rate describes the amount of samples of audio, recorded by the system every second displayed in hertz (Hz) or kilohertz (kHz). The higher the sampling rate for an audio recording, the higher quality the recording is. 
+
+- **Sound Intensity:**
+Sound intensity is the amplitude of a sound wave for a certain frequency. In human speech multiple frequencies are combined together to create a more complicated sound wave. The bigger the amplitude for a certain frequency (measured in dB) the higher the intensity of that frequency is in comparison to the other present frequencies. 
+Sound intensity is often used in autonomously detecting formants and extracting useful data from sound waves. 
+
+- **Phone:**
+Within speech recognition a phone is any kind of distinguishable sound, regardless of the contribution to the definition of the word. Phones are not language specific as each language contains their own phones, however phonemes can only be discussed if it is clear to which specific language they refer.
+
+- **Phoneme:**
+Phonemes are single units of sound within words used to distinguish one word from the other. A good example is the difference between: thumb and dumb implying that the phoneme which differentiates these two words is the “th” - /θ/ sound and the “d” - /d/ sound. Phonemes are language specific as these two phonemes would be considered the same in many other languages.
+
+- **Triphone:**
+A triphone is a three long sequence of single phonemes. Triphones are often used in natural language processing and speech recognition to analyze and differentiate the contexts wherein a phoneme can occur in a particular language.
+
+- **Diphone:**
+A diphone is considered an adjacent pair of phones. Often the term is used to describe the transition between the two phones. If a chosen language has P amount of phones, in theory the language can contain a P2 number of possible diphones, however a language naturally has restrictions to what sounds can appear next to each other. In context to speech recognition this can be used to determine possible combinations of formants and phones.
+
+- **Markov Model:**
+A Markov Model is a term used to describe and understand randomly changing systems. It categorizes as a stochastic model, meaning that the probability of a future state only depend on the current state the system is in, not the states that occurred before it. 
+
+- **Markov Chain:**
+A Markov Chain is a process in which a sequence of possible events is mapped/modelled out depending solely on the state attained in the previous event. A Markov Chain can only be a Markov Chain if the state of the future and past states have no influence of the outcome from each individual state going from first to last. This property, going by the name of the Markov Property describes a process in which a prediction of the future state is solely based on the current state and is identical to the prediction if one knew the process’ entire history hence its future and past states are independent.
+
+- **Hidden Markov Model:**
+The Hidden Markov Model describes a system in which it can go through a Markov process/chain with unobserved or hidden states. The Hidden Markov Model is often used in context with statistical processes or statistics processing having close relations to deep learning, machine learning and artificial intelligence (AI). 
+The adjective “Hidden” refers directly to the states through which the model passes, not the parameters of the model. Even though the parameters might be known exactly, the model is still addressed as “Hidden”.
+The main difference between the: Hidden Markov Model and the Markov Chain is that in the Markov Chain the states are visible to the observer and thus the state transition probabilities are the only parameter. In the Hidden Markov Model the states are not directly visible however the output in the form of data or “token” dependent on the state is visible. 
+
+- **Speaker dependant:**
+Used to fine-tune the robots speech recognition to that of one person often resulting in increased accuracy and the possibility to add a level of security. Common usage of this technique requires the robot to be trained or “enrolled” by the user reading out preset lines of text or isolated vocabulary into the system.
+
+- **Speaker Indepentent:**
+The robot can analyze and process speech regardless of the voice it is spoken in. The robot is not dependant on learning the users voice patterns. Speaker independent voice recognition is often harder to create.
 
 # Hypothesis
 
