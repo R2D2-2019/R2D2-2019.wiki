@@ -7,7 +7,7 @@ original .doc file : https://drive.google.com/open?id=16cZD7pOMRSPiOa732exqk1Atg
 
 The following research contains the possible options of deploying platforms for the 2D mapping module. Its listing several type of platforms which its advantages and disadvantages. At the end of this page is the advice for the product owner.
 
-## Table of Contents
+## Research Table of Contents
 
 1. [What are the possible options where the map module can be deployed?](#What-are-the-possible-options-where-the-map-module-can-be-deployed)
 2. [What are the options for using a server?](#What-are-the-options-for-using-a-server)
@@ -15,7 +15,6 @@ The following research contains the possible options of deploying platforms for 
 4. [Is it possible to use a server and receive several input sources to build one map in real-time?](#Is-it-possible-to-use-a-server-and-receive-several-input-sources-to-build-one-map-in-real-time)
 5. [Do we compute on the bot, server or both?](#Do-we-compute-on-the-bot-server-or-both)
 6. [Advice](#Advice)
-## Research Sub-Questions
 
 #### What are the possible options where the map module can be deployed?
 
@@ -78,6 +77,6 @@ Viewing the points above, computing at the server has more benefits than computi
 
 The bot has the space to save the map on it, but if we save the map on the bot there will be several disadvantages. First, the map will have a certain size limit, regarding small saving capacity on the bot. Second, we need to send the data to the server anyway for other modules. Therefor we can better save it on the server, if we save it on the bot as well, there will be two places for saving the map that we probably have to sync. It also doesn’t have any good point of having. Third and last, this is only an option if we only want to use one bot for one area, this limits the system to be using multiple bots for 1 area. We also decided that we will probably be using a server to compute the map. So, **we don’t recommend save the map on the bot.**
 
-#### Advice
+## Advice
 
 Looking at all the advantages and disadvantages of deploying the map module on a server or on the bot itself. We would like to recommend deploying the map module on a server, this includes computing the map and saving it as well. The server we would like to recomend is a computer/PC
