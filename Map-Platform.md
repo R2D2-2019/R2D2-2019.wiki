@@ -13,7 +13,7 @@ The following research contains the possible options of deploying platforms for 
 2. [What are the options for using a server?](#What-are-the-options-for-using-a-server)
 3. [What is the best server to maintain a good performance?](#What-is-the-best-server-to-maintain-a-good-performance)
 4. [Is it possible to use a server and receive several input sources to build one map in real-time?](#Is-it-possible-to-use-a-server-and-receive-several-input-sources-to-build-one-map-in-real-time)
-5. [Do we compute on the bot, server or both?](#Do-we-compute-on-the-bot,-server-or-both)
+5. [Do we compute on the bot, server or both?](#Do-we-compute-on-the-bot-server-or-both)
 6. [Advice](#Advice)
 ## Research Sub-Questions
 
