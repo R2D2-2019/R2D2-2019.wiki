@@ -1,8 +1,11 @@
+
 ## Responsible Person(s)
-> Mark
+-----
+> Mark<br>
+-----
 
 ## How do we save the map inside this module?
-
+------
 original .doc file: https://docs.google.com/document/d/13AGG8FmTJ0Luw_m7Jf484FBKUMH4slGhUZiaVNmHt88/edit?usp=sharing
 
 The following research is about mapping on an embedded system like the Arduino due. An efficient map is important because of the lag of storage capacity on an embedded system. The main map will run on a server so it can be used by multiple autonomous robots. While this does not require optimal storage, the part of the map that is stored on the robot ( in a certain radius around the robot) does.
@@ -10,6 +13,7 @@ The following research is about mapping on an embedded system like the Arduino d
 The basic map will only have 3 types of information. A position can be occupied, unoccupied or unknown. Additional data can be added in a future state of the mapping module and should be taken into account.
 
 ## Table of Contents
+------
 1. [What is the impact of storing additional environment data ](#What-is-the-impact-of-storing-additional-environment-data)
 2. [What datatypes store the data most efficiently](#What-datatypes-store-the-data-most-efficiently)
 3. [What format yield information most efficiently](#What-format-yield-information-most-efficiently)
@@ -21,13 +25,13 @@ The basic map will only have 3 types of information. A position can be occupied,
 5. [Sources](#Sources)
 
 ### What is the impact of storing additional environment data?
-
+------
 When storing additional environment data, there are two types of data options. You can have extra options beside occupied, unoccupied and unknow, like the location of other robots. This way collisions between different robots in the swarm can be avoided. Or a route from point A to B through the map (a position on the route is automatic unoccupied). This types of information will increase the quantity of options.
 
 The impact of additional environment data is larger when multiple types of information within each position is stored. Perhaps you want to store things like the terrain type or height besides if it is occupied.
 
 ### What datatypes store the data most efficiently?
-
+------
 For storing the data as efficiently as possible we need to take a look at the different data types. The size of each data type can depend on the platform so a integer can be represented as 2 bytes instead of 4 bytes [7]. We will focus on a 32 bit size, because where using the Arduino due which uses a 32 bit arm processor.
 
 List with possible data types for storing map data [7].
@@ -44,7 +48,7 @@ List with possible data types for storing map data [7].
 | Long | 4 bytes | 8 bytes | signed | -2,147,483,648..2,147,483,647 |
 
 ### What format yield information most efficiently?
-
+------
 There are multiple options for storing map data. In the next section will take a look at storing map data in a octree, grid with compression and key value.
 
 #### Key value
@@ -128,7 +132,7 @@ https://trello.com/b/5MPe8mXO/mapping-2d
 #### Conclusion map format
 
 ### Which filter or combination of filters is most suited to create accurate map data?
-
+--------
 When creating map you are almost certain to get some noise from incoming data like sensors and current location. While making the map these errors become greater and the map becomes less accurate. To prevent as much noise as possible we’ll need to use a filter. In the table we will have a small summary of some filters [2][3][4][5][6]. 
 
 | - | Kalman | EM | Occupancy grids |
@@ -139,12 +143,12 @@ When creating map you are almost certain to get some noise from incoming data li
 | **Map cycles** | yes| yes | - |
 
 ##### Future research
-	* Research vector compression 
+------
 	* Map saving multiple robots
 	* In depth noise filter research
 
 ## Sources
-
+------
 [1] Crysttian A. Paixão (2015, 23 February). Matrix compression methods. retrieved op 22 March 2019, from https://peerj.com/preprints/849/
 
 [2] Thrun, S.(2002, February). Robot Mapping: A Survey. retrieved op 24 March 2019, van https://pdfs.semanticscholar.org/cbe0/46f24f31aace8b61b36e41392a93225029e0.pdf
