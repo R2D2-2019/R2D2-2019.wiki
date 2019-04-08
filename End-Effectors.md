@@ -1,11 +1,26 @@
 ## Description module
-Interface to drive to different types of end effectors.
-The Uarm swift pro is the default robot arm picked by the ceo on 27/3
+A module to generalize a collection of end effectors so the main system can operate without direct knowledge of the type of end effector.
+And the specified list of the end effectors used within R2D2.
 
 -----
-## User story
-As a system i want to have access to the end effectors module so the system can issue commands to an end effectors.
-As a robot arm module I want to be able to get the physical length of an end effectors so I’m able to calculate and end position.
+## Context
+“In robotics, end effectors are the end robotic parts that attach to robotic arms or appendages. End effectors are instrumental in robot design and engineering, because so much of what robots do involves the manipulation of objects, or other key tasks for which the robot needs some form of a hand, grip or grasping device at the end of a limb.” (https://www.techopedia.com/definition/15220/end-effector)
+In R2D2 the boundary objects that can be found at the end of a robot arm are defined as end effectors. 
+
+### User stories
+The following user stories have been specified:
+- As a system I want to have access to the end effectors module so the system can issue commands to an end effectors.
+- As a robot arm module I want to be able to get the physical length of an end effectors so I’m able to calculate and end position.
+
+### System requirements
+The following system requirements have been specified by the product owner:
+- Must be able to pick up a small object with the size 3 cm³.
+- Must be able to move small object with the size 5 cm³.
+
+The following system requirements are derived from talks with stakeholders:
+- The CEO of R2D2 specified the use of the uArm swift pro. To accommodate the uArm, end effectors must be able to fit.
+- End effectors can be used without the uArm. requiring them to be control independent with the uArm.
+
 
 -----
 ## Input
@@ -18,7 +33,7 @@ As a robot arm module I want to be able to get the physical length of an end eff
 
 ## Why is this module relevant?
 
-Because we want to be able to send universal commands to different types of end effectors!
+To make the system independent of variable end effector hardware.
 
 -----
 
@@ -28,6 +43,10 @@ Because we want to be able to send universal commands to different types of end 
 The following end effectors are in company possession and available for use:
 - uArm Metallic Universal Holder
 - uArm Metallic Gripper
-- uArm Suction Cup
+- uArm Suction 
+
+### 3d printed end effectors
+Multiple end effector designs are available. By default they aren't designed with the uArm in mind. To be able to use them a connecting unit is designed.
+
 
 
