@@ -1,31 +1,62 @@
-## Description module
------
+<p align="center">
+  <img src="http://www.hu.nl/static/images/share.png" width="30%" height="30%">
+</p>
+<br>
+<p align="center">Hogeschool Utrecht</p>
+<p align="center">R2D2 2019</p>
+<p align="center">2018_TCTI-R2D2-17_3_V</p>
 
-This module create a map using incoming data. This map is stored and is easily readable by humans. 2D mapping visualisation handles the visual representation of this map.
+
+***
+
+<p align="center"><b>Mapping Research Document</b></p>
+
+***
+
+<p align="center">
+  <b><i>Authors:</i></b><br>
+  Youri M<br>
+  Olivier<br>
+  Jalu<br>
+  Bart<br>
+  Gregory<br>
+  Mark<br>
+  <b><i>Proofreader:</i></b><br>
+  Huib Aldewereld
+</p>
+
+## Responsible Persons
+-----
+> Youri M<br>
+Jalu<br>
+Mark<br>
+Olivier<br>
+Gregory<br>
+Bart<br>
 
 ## Table of Contents
+----
+Research subpage(s) mapping:
 1. [Map saving](https://github.com/R2D2-2019/R2D2-2019/wiki/Map-saving)
+
+## Description module
+-----
+This module create a map using incoming data. This map is stored and is easily readable by humans. 2D mapping visualisation handles the visual representation of this map.
+
+## Why is this module relevant?
+-----
+This module is relevant for robots that need to find there way through areas.
 
 ## User story
 -----
-
 As a user, I want to be aware of my surroundings so I know where to go.
-
-## Responsible Persons
-
-> Youri M,
-Jalu,
-Mark,
-Olivier,
-Gregory,
-Bart,
-Huib Aldewereld (Provided vital input for the document)
 
 ## Input
 -----
 
 * Distance data
 * Direction
+* Location
 * https://trello.com/c/xBOSmvo6/6-what-input-do-we-support4
 
 ## Output
@@ -34,10 +65,18 @@ Huib Aldewereld (Provided vital input for the document)
 * Mapped representation of a space
 * https://trello.com/c/TDM8BsuF/4-what-is-the-best-output6
 
-## Why is this module relevant?
+## Definition of Ready
 -----
 
-This module is relevant for robots that need to find there way through areas.
+* Input data is known.
+* Output data is known.
+
+## Definition of Done
+-----
+
+* Accurate representation of a area
+* Storing map data
+* Operable map for robots
 
 ## Research
 -----
@@ -221,19 +260,6 @@ A lot of these issues can be fixed by making our own library from an existing li
 It depends on the library options. If we can find a library that meets our requirements and has a license that we can work with, using an external library would be the way to go. 
 
 But if that is not the case it would be better to make our own.
-
-## Definition of Ready
------
-
-* Input data is known.
-* Output data is known.
-
-## Definition of Done
------
-
-* Accurate representation of a area
-* Storing map data
-* Operable map for robots
 
 ## Attachments
 
