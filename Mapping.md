@@ -55,60 +55,72 @@ https://trello.com/c/QS8GwU79/3-how-do-we-save-the-map-inside-this-module7
 * Where will this moduel be deployed?
 https://trello.com/c/Rin0ivx3
 
-### Where will mapping module be deployed?
+### What is the best place to deploy the 2D mapping module to maintain a good performance?
 
 original .doc file : https://drive.google.com/open?id=16cZD7pOMRSPiOa732exqk1AtgB3gVG_4
 
-#### If we choose server, what will be used as a server?
+#### What are the possible options where the map module can be deployed? ?
 
-Looking at the available sources and purpose, a laptop/computer is good enough. It can also easily be carried to any location. 
+This section is limited to only discuss the kind/type of solution, so this doesn’t include the devices. There are 2 types of options we can use. First option is using a server and the second option is using the bot itself.
 
-#### What is the 'bot' used for mapping the location?
-
-Again, looking at the available sources and purpose of this module, the bot will be an Arduino Due. 
-
-#### How much compute power does the server has?
-
-We will be using a computer/laptop as the server. Therefore, the faster the computer is the better. The minimal we would like to recommend is a 2 GHz (gigahertz) processor and 8 GB (Gigabyte) of RAM.
-
-#### How much compute power does the bot has?
-
-Arduino Due uses an ATmega328P, the specifications are as follow: 
+If we use a server, we must send the data to the server and the server will do the computations. This means we have an extra device besides the bot, because we still have the bot to move around. If we use the bot, we don’t need to send the data from the bot to a server. The bot can directly access and use the data from the sensors. 
 
 
-| Flash Memory | 32 KB (ATmega328P) of which 0.5 KB used by bootloader |
-| - | - |
-| SRAM | 2 KB (ATmega328P) |
-| EEPROM | 1 KB (ATmega328P) | 
-| ClockSpeed | 16MHz | 
+#### What are the options for using a server?
 
-#### If we use sever, is it possible to get more input sources for one map in real-time?
+There will be unlimited options if we discuss all the possible devices we could use, therefore this section will be restricted to devices that are available on the spot (TI Lab). 
 
-Yes, it is possible to use more input sources (multiply inputs). However, it is not possible to generate the map in real time, except if all moving platforms start form the same position. The reason for this is because moving platforms don’t know their starting location and orientation. Moving platforms use a technique called Odometry.
+The available devices that can be used as a server are as following; a computer, a Raspberry Pi 3 Model B or an Arduino Due. We will compare its computer power, because we need to maintain a good performance.
 
-“Odometry is the use of data from moving sensors to estimate change in position over time. Odometry is used by some robots, whether they be legged or wheeled, to estimate (not determine) their position relative to a starting location. This method is sensitive to errors due to the integration of velocity measurements over time to give position estimates. Rapid and accurate data collection, equipment calibration, and processing are required in most cases for odometry to be used effectively.”
+Aspect | Arduino Due | Raspberry Pi 3 Model | Computer
+--- | --- | --- | ---
+**Clockspeed** | 180 MHz | 1.2 GHz | ~2GHz Multicores
+**RAM** | 96 KB SRAM | 1GB SDRAM | 4-16 GB 
+**Operating Voltage** | 3.3 V | 3.3 V | 16-22 V
 
-Therefor if multiple moving platforms move from the same location/position it is possible to make the map in Realtime.
+#### What is the best server to maintain a good performance??
+
+#### What are the options for using the bot?
+
+Again, there will be unlimited options if we discuss all the possible devices we could use, therefore this section will be restricted to devices that are available on the spot (TI Lab). However, the bot that will be used is the scope of this project is beyond our decision. This is because another team is doing the moving platform module. 
+
+
+#### Is it possible to use a server and receive several input sources to build one map in real-time?
+
+It is possible to use more input sources (multiply inputs). However, it is not possible to generate the map in real time, except one condition, if all moving platforms start form the same position. The reason for this is because moving platforms don’t know their starting location and orientation. Moving platforms use a technique called Odometry. 
+
+“Odometry is the use of data from moving sensors to estimate change in position over time. Odometry is used by some robots, whether they be legged or wheeled, to estimate (not determine) their position relative to a starting location. This method is sensitive to errors due to the integration of velocity measurements over time to give position estimates. Rapid and accurate data collection, equipment calibration, and processing are required in most cases for odometry to be used effectively.” (Mader, 2011, p. 13)
+
+Therefor if multiple moving platforms move from the same location/position (without needing to know its actual position) it is possible to make the map in Realtime. All the robots start from point 0,0. 
 But sometimes is this option not fast enough or not efficient enough. Another method of doing it is with multiple pairs of moving platforms. In this method it is not possible to generate the map in real-time. Multiple moving platforms starting from different locations are estimated to bump into each other later, when this happens, they can calculate each other relative positions (assuming the moving platforms can recognize each other). Then the data the multiple moving platforms can be fused to generate one map. 
 
-So, it is theoretically possible in real-time if all bots start from the same location.
+Another solution is that the bots know their own position from beginning. If another module (location detection) can give mapping module accurate location of each bot then its possible to do real-time mapping even without all the bots starting from the same location.
+
+So, **it is theoretically possible in real-time** if all bots start from the same location or from different location but given accurate location from location detection module. Also this feature will need a good communication support.
+
 
 #### Do we compute on the bot, server or both?
 
-##### Server
-- Fast (+)
-- Possible to use multiple bots (+)
-- The output from the bot needs to be transferred first (-)
-##### Bot
-- The data can be used directly (+)
-- Slow (-)
-- Only one bot at a time (-)
+After answering some sub other questions, now we can answer this question, where should we do the computation? We will compare the advantages and disadvantages of both the server and the bot.
 
-Viewing the points above, computing at the server has more benefits than computing on the bot. Beside that, the map will be used by the Navigation Module which also runs on the server side. So, we will run this module on the server.
+|               | Server                                                                        | Bot                                                   |
+|---------------|-------------------------------------------------------------------------------|-------------------------------------------------------|
+| Advantages    | Faster Communication                                                          | Direct data acces                                     |
+|               | Possible to use more bot simultaneously                                       |                                                       |
+|               | Navigation module also uses server (direct access from mapping to navigation) |                                                       |
+| Disadvantages | Need to send the data from bot to server (need good communication module)     | Slower computation                                    |
+|               |                                                                               | No possibility to use more than 1 bot  simultaneously |
+
+
+Viewing the points above, computing at the server has more benefits than computing on the bot. Beside that, the map will be used by the Navigation Module which also runs on the server side, which is a big consideration the also do the mapping on server.
 
 #### Do we save the map on the bot?
 
-The bot has the space to save the map on it, but if we save the map on the bot there will be several disadvantages. First, the map will have a certain size limit. Second, we need to send the data to the server anyway for other modules, so if we save it on the bot as well it will be double. Third and last, this is only an option if we only want to use one bot for 1 area, this limits the system to be using multiple bots for 1 area. We also decided that we will be using a server to compute the map. So, we don’t save the map on the bot. 
+The bot has the space to save the map on it, but if we save the map on the bot there will be several disadvantages. First, the map will have a certain size limit, regarding small saving capacity on the bot. Second, we need to send the data to the server anyway for other modules. Therefor we can better save it on the server, if we save it on the bot as well, there will be two places for saving the map that we probably have to sync. It also doesn’t have any good point of having. Third and last, this is only an option if we only want to use one bot for one area, this limits the system to be using multiple bots for 1 area. We also decided that we will probably be using a server to compute the map. So, **we don’t recommend save the map on the bot.**
+
+#### Advice
+
+Looking at all the advantages and disadvantages of deploying the map module on a server or on the bot itself. We would like to recommend deploying the map module on a server, this includes computing the map and saving it as well. The server we would like to recomend is a computer/PC
 
 ### List of possible libraries we could use
 
@@ -126,102 +138,6 @@ The bot has the space to save the map on it, but if we save the map on the bot t
 * Cartographer https://github.com/googlecartographer/cartographer
     > Working (in Ubuntu VM) <br>
     > Testing
-
-### How to measure library code execution time?
-#### C++
-##### Chrono
-std::chrono::high_resolution_clock::now(); can be used to get a value representing the current time. If you do this before and after the executed code you can subtract the end from the start like this.
-
-```
-#include <chrono>
-int main() {
-	auto start = std::chrono::high_resolution_clock::now();
-	// execute the code you want to time.
-	auto end = std::chrono::high_resolution_clock::now();
-	auto elapsed = end - start;
-}
-```
-
-elapsed.count(); could be used to return the amount of seconds the execution lasted. This is very useful when comparing different results.
-
-https://en.cppreference.com/w/cpp/chrono
-
-##### Ctime
-```
-#include<ctime> 
-int main() {
-	auto start_s = clock();
-	//the code you wish to time goes here
-	auto stop_s = clock();
-	auto elapsed = (stop_s - start_s) / double(CLOCKS_PER_SEC) * 1000;
-}
-```
-
-##### Windows time stamps
-Using the windows API you could measure the executing time. Because our project runs on multiple platforms I would not recommend using this method. For the curious readers I will explain how this works. First you need to include the Windows header, note that this is platform specific. This code won’t run on for instance Linux platforms because of this header. After including the header you can use PerformanceCounter(); to get a high resolution timestamp.
-
-```
-#include <Windows.h>
-BOOL WINAPI QueryPerformanceCounter(
-	_Out_ LARGE_INTEGER *lpPerformanceCount
-);
-
-inline long long PerformanceCounter() noexcept {
-	LARGE_INTEGER li;
-	::QueryPerformanceCounter(&li);
-	return li.QuadPart;
-}
-
-int main() {
-	auto start = PerformanceCounter();
-	// execute the code you want to time.
-	auto end = PerformanceCounter();
-	auto elapsed = end - start;
-}
-```
-https://github.com/GiovanniDicanio/StopwatchWin32
-
-In this case the elapsed time is in amount of ticks. To get the elapsed 
-
-```
-BOOL WINAPI QueryPerformanceFrequency(
-	_Out_ LARGE_INTEGER *lpFrequency
-);
-
-inline long long PerformanceFrequency() noexcept {
-	LARGE_INTEGER li;
-	::QueryPerformanceFrequency(&li);
-	return li.QuadPart;
-}
-
-auto frequency = PerformanceFrequency();
-double elapsedMilliseconds = ((end - start) * 1000.0) / frequency;
-```
-https://github.com/GiovanniDicanio/StopwatchWin32
-
-##### Unix
-Just like the windows specific implementation this could method is only usable on one platform, but this time the platform is Unix systems. Gettimeofday receives a pointer to a timeval struct. This struct is filled in the function and can be used to calculate the difference in time after execution shown in de code below. The elapsed time is in milliseconds.
-
-```
-#include <sys/time.h>
-
-struct timeval start, end;
-int main() {
-
-	gettimeofday(&start, NULL);
-	// execute the code you want to time.
-	gettimeofday(&end, NULL);
-	auto elapsed = ((end.tv_sec - start.tv_sec) * 1000)
-	+ (end.tv_usec / 1000 - start.tv_usec / 1000);
-}
-```
-http://man7.org/linux/man-pages/man2/gettimeofday.2.html
-
-##### Embedded microcontrollers
-On embedded platforms there is a common practice to use GPIO pins to measure the time and hook this pin up to a oscilloscope. 
-
-##### Advice
-I would advice writing a wrapper around the chrono time code. Chrono is one of the most used methods to measure the execution time and is cross platform. Because you write a wrapper you can implement different time measurement methods within this wrapper when a certain platform is not supported like some micro controllers. For further information about chrono: https://en.cppreference.com/w/cpp/chrono 
 
 
 ### Libraries
