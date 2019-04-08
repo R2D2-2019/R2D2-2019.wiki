@@ -1,8 +1,23 @@
-### What is the best place to deploy the 2D mapping module to maintain a good performance?
+## Responsible Person(s)
+> Jalu<br>
+
+## What is the best deploying platform for the 2D mapping module to maintain a fast performance for the swarm robots?
 
 original .doc file : https://drive.google.com/open?id=16cZD7pOMRSPiOa732exqk1AtgB3gVG_4
 
-#### What are the possible options where the map module can be deployed? ?
+The following research contains the possible options of deploying platforms for the 2D mapping module. Its listing several type of platforms which its advantages and disadvantages. At the end of this page is the advice for the product owner.
+
+## Table of Contents
+
+1. [What are the possible options where the map module can be deployed?](#What-are-the-possible-options-where-the-map-module-can-be-deployed?)
+2. [What are the options for using a server?](#What-are-the-options-for-using-a-server?)
+3. [What is the best server to maintain a good performance?](#What-is-the-best-server-to-maintain-a-good-performance?)
+4. [Is it possible to use a server and receive several input sources to build one map in real-time?](#Is-it-possible-to-use-a-server-and-receive-several-input-sources-to-build-one-map-in-real-time?)
+5. [Do we compute on the bot, server or both?](#Do-we-compute-on-the-bot,-server-or-both?)
+6. [Advice](#Advice)
+## Research Sub-Questions
+
+#### What are the possible options where the map module can be deployed?
 
 This section is limited to only discuss the kind/type of solution, so this doesn’t include the devices. There are 2 types of options we can use. First option is using a server and the second option is using the bot itself.
 
@@ -21,7 +36,9 @@ Aspect | Arduino Due | Raspberry Pi 3 Model | Computer
 **RAM** | 96 KB SRAM | 1GB SDRAM | 4-16 GB 
 **Operating Voltage** | 3.3 V | 3.3 V | 16-22 V
 
-#### What is the best server to maintain a good performance??
+#### What is the best server to maintain a good performance?
+
+Looking at the discussion earlier, it is clear that the computer has the best computional power. Although these are only the available platforms rightnow, we can asume that computer is the best option. 
 
 #### What are the options for using the bot?
 
