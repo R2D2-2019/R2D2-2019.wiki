@@ -9,6 +9,17 @@ The following research is about mapping on an embedded system like the Arduino d
 
 The basic map will only have 3 types of information. A position can be occupied, unoccupied or unknown. Additional data can be added in a future state of the mapping module and should be taken into account.
 
+## Table of Contents
+1. [What is the impact of storing additional environment data ](#What-is-the-impact-of-storing-additional-environment-data)
+2. [What datatypes store the data most efficiently](#What-datatypes-store-the-data-most-efficiently)
+3. [What format yield information most efficiently](#What-format-yield-information-most-efficiently)
+    1. [Key value](#Key-value)
+    1. [Octree](#Octree)
+    1. [Grid with compression](#Grid-with-compression)
+    1. [Map format testing](#Map-format-testing)
+4. [Which filter or combination of filters is most suited to create accurate map data](#Which-filter-or-combination-of-filters-is-most-suited-to-create-accurate-map-data)
+5. [Sources](#Sources)
+
 ### What is the impact of storing additional environment data?
 
 When storing additional environment data, there are two types of data options. You can have extra options beside occupied, unoccupied and unknow, like the location of other robots. This way collisions between different robots in the swarm can be avoided. Or a route from point A to B through the map (a position on the route is automatic unoccupied). This types of information will increase the quantity of options.
