@@ -9,11 +9,11 @@ The following research contains the possible options of deploying platforms for 
 
 ## Table of Contents
 
-1. [What are the possible options where the map module can be deployed?](#What-are-the-possible-options-where-the-map-module-can-be-deployed?)
-2. [What are the options for using a server?](#What-are-the-options-for-using-a-server?)
-3. [What is the best server to maintain a good performance?](#What-is-the-best-server-to-maintain-a-good-performance?)
-4. [Is it possible to use a server and receive several input sources to build one map in real-time?](#Is-it-possible-to-use-a-server-and-receive-several-input-sources-to-build-one-map-in-real-time?)
-5. [Do we compute on the bot, server or both?](#Do-we-compute-on-the-bot,-server-or-both?)
+1. [What are the possible options where the map module can be deployed?](#What-are-the-possible-options-where-the-map-module-can-be-deployed)
+2. [What are the options for using a server?](#What-are-the-options-for-using-a-server)
+3. [What is the best server to maintain a good performance?](#What-is-the-best-server-to-maintain-a-good-performance)
+4. [Is it possible to use a server and receive several input sources to build one map in real-time?](#Is-it-possible-to-use-a-server-and-receive-several-input-sources-to-build-one-map-in-real-time)
+5. [Do we compute on the bot, server or both?](#Do-we-compute-on-the-bot,-server-or-both)
 6. [Advice](#Advice)
 ## Research Sub-Questions
 
@@ -25,7 +25,7 @@ If we use a server, we must send the data to the server and the server will do t
 
 
 #### What are the options for using a server?
-
+------
 There will be unlimited options if we discuss all the possible devices we could use, therefore this section will be restricted to devices that are available on the spot (TI Lab). 
 
 The available devices that can be used as a server are as following; a computer, a Raspberry Pi 3 Model B or an Arduino Due. We will compare its computer power, because we need to maintain a good performance.
