@@ -21,6 +21,8 @@ On some Linux platforms you might see this error this is easily solved by going 
 R2D2-build/programs/bmptk/tools/ipc21isp_197 and running `nmake /f Makefile clean all` 
 sometimes it is needed to chmod the lpc21isp_hr_linux.exe do this by running `sudo chmod 775 lpc21isp_hr_linux.exe.
 
+> On some linux distros (Ubuntu for example) in stead of nmake, use: make clean all
+
 
 ## HWLIB
 **Error compiling using `pin_out.set()`, `pin_in.get()`**
