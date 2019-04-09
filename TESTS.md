@@ -8,7 +8,7 @@ Catch being a native application only functions/classes with the possibility to 
 
 This results in tests that will mostly contain conversion/calculation functions etc. Classes or functions that depend heavily on hardware should be tested with a hardware test. 
 
-**Note:** If you have a function that requires sensor data for example you can simulate this in catch by giving your own value.
+**Note:** If you have a function that requires sensor data for example you can simulate this in catch by giving your own value. Also hwlib now offers hwlib::pin_in_test or hwlib::pin_out_test these can be used to test functions that expect pins. More information on the example page.
 
 For examples and a more detailed explanation on the technical aspect of writing a test visit this [page](https://github.com/R2D2-2019/R2D2-2019/wiki/Writing-a-catch-test).
 
