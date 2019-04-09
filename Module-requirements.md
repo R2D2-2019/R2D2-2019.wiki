@@ -154,4 +154,4 @@ Currently all requirements are directed at the CLI not the GUI:
 
 
 ## [Module cohesion diagram](#module-cohesion-diagram)
-![module_cohesion_overview](https://cdn.discordapp.com/attachments/555469528843288626/565203292796354560/module_cohesion_overview_2.png)
+[![module_cohesion_overview](https://cdn.discordapp.com/attachments/555469528843288626/565203292796354560/module_cohesion_overview_2.png)](https://cdn.discordapp.com/attachments/555469528843288626/565203292796354560/module_cohesion_overview_2.png)
