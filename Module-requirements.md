@@ -27,6 +27,7 @@
    - [Swarm Simulation](#swarm-simulation)
    - [Swarm UI](#swarm-ui)
    - [Voice Interaction](#voice-interaction)
+- [Module cohesion diagram](#module-cohesion-diagram)
 
 ***
 
@@ -150,3 +151,7 @@ Currently all requirements are directed at the CLI not the GUI:
  - Able to access and operate the module without physical contact of operator.
  - Has to be speaker independent.
  - Has to function without a internet connection.
+
+
+## [Module cohesion diagram](#module-cohesion-diagram)
+![module_cohesion_overview](https://cdn.discordapp.com/attachments/555469528843288626/565203292796354560/module_cohesion_overview_2.png)
