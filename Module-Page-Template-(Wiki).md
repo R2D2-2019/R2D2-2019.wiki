@@ -70,3 +70,11 @@ graph TD;
     B-->D;
     C-->D;
 ```
+## 5. Development Log
+A quick summary of the work done to the specific module during the most recent sprint.
+Every summary has a header with the week/sprint, the most recent sprint needs to be above the older ones.
+Example:
+### week 9
+this week we have researched X and programmed Y. The current state of the module is Z.
+### week 8
+his week we have researched X and programmed Y. The current state of the module is Z.
