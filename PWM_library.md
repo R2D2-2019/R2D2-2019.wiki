@@ -5,6 +5,7 @@ This library uses the hardware PWM interface of the atmel sam3x8e chip used on t
 
 ## PIN layout
 The table below specifies the pins used for each PWM channel.
+
 |PWM ch|Arduino board pin  |
 |--|--|
 | 0 | d34 |
