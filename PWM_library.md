@@ -5,7 +5,6 @@ This library uses the hardware PWM interface of the atmel sam3x8e chip used on t
 
 ## PIN layout
 The table below specifies the pins used for each PWM channel.
-
 |PWM ch|Arduino board pin  |
 |--|--|
 | 0 | d34 |
@@ -18,8 +17,7 @@ The table below specifies the pins used for each PWM channel.
 | 7 | d6 | 
 
 ## Important functionality 
-### Enabling PWM
-The chip needs to be told to activate the PWM controller, this can be done by calling the `enable_pwm()` function, this function needs to be called once before using any of the functionality of the library. 
+### Default frequencies
 This function also sets CLOCKA to 200hz and CLOCK to 50hz since these are common frequencies used in servo control.
  
 ### Constructing a PWM channel
@@ -41,8 +39,7 @@ he image below shows a basic PWM signal with varying duty cycles.
 ``` C++
 #include <pwm.hpp>
 int main(){
-	R2D2::PWM_lib::enable_pwm(); //enable the pwm
-	auto pwm_0 = PWM_c(0); //construct a pwm channel
+	auto pwm_0 = R2D2::pwm_lib::pwm_c(0); //construct a pwm channel
 	pwm_0.change_duty_cycle(127); //change duty cycle of pwm_0 to 50%
 }
 ```
@@ -74,8 +71,6 @@ Each channel can use a variety of frequencies the table below specifies the freq
 ``` C++
 #include <pwm.hpp>
 int main(){
-	R2D2::PWM_lib::enable_pwn();
-	R2D2::PWM_lib::set_clock(250, clocks::CLOCKA) //set CLOCKB to 250hz
 	auto pwm_0 = PWM_c(0); //construct a pwm channel
 	auto pwm_1 = PWM_c(1); 
 	pwm_0.select_frequency(frequencies::CLOCKB) //set pwm_0 to use CLOCKB
@@ -85,14 +80,14 @@ int main(){
 
 ### Set clocks
 Both CLOCKA and CLOCKB can be set to any user defined frequency, since the frequency selector is based on division some frequencies can't be precisely calculated. The code will implement the closest possible frequency. 
-Setting the frequency is for the whole PWM controller and is done by calling the `set_clock(frequency, clock). Also see the code example below.
+Setting the frequency is for the whole PWM controller and is done by calling the `set_global_pwm_clock(frequency, clock)`. Also see the code example below. **IMPORTANT:** as the name already implies this is global so all pwm channels using one of these clocks is affected by the change. it does not matter on what ch you call the function. it is in all cases applicable for all ch's using CLOCKA or CLOCKB
+
 
 ``` C++
 #include <pwm.hpp>
 int main(){
-	R2D2::PWM_lib::enable_pwn();
-	R2D2::PWM_lib::set_clock(250, clocks::CLOCKA) //set CLOCKA to 250hz
-	R2D2::PWM_lib::set_clock(1200, clocks::CLOCKB) //set CLOCKB to 1200hz
+	auto pwm_0 = R2D2::pwm_lib::pwm_c(0);
+	pwm_0.set_global_pwm_clock(1200, clocks::CLOCKB) //set CLOCKB to 1200hz
 }
 ```
 
