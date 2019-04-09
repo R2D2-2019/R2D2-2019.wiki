@@ -2,6 +2,17 @@
 ## General
 This library uses the hardware PWM interface of the atmel sam3x8e chip used on the arduino due. The chip gives the flexibility to reroute PWM channels to several different pins. In this library we decided to chose 1 board pin for each channel. At this moment the library uses 8-bit PWM this means the dutycycle is dived in 255 steps. In the future more precise might be possible but the more bits used for precision the lower the frequency possible. This library uses left-aligned PWM instead of center aligned PWM. 
 
+## Including it
+
+include this library by adding the following lines to the makefile.due in your module.
+```Makefile
+#add I2C_library
+PWM		              ?= ../../../libraries/PWM_library
+include               $(PWM)/Makefile.inc
+```
+
+then include it by adding `#include <pwm.hpp> ` to your files
+
 
 ## PIN layout
 The table below specifies the pins used for each PWM channel.
