@@ -1,1 +1,98 @@
-empty will be filled soon
+# PWM library
+## General
+This library uses the hardware PWM interface of the atmel sam3x8e chip used on the arduino due. The chip gives the flexibility to reroute PWM channels to several different pins. In this library we decided to chose 1 board pin for each channel. At this moment the library uses 8-bit PWM this means the dutycycle is dived in 255 steps. In the future more precise might be possible but the more bits used for precision the lower the frequency possible. This library uses left-aligned PWM instead of center aligned PWM. 
+
+
+## PIN layout
+The table below specifies the pins used for each PWM channel.
+|PWM ch|Arduino board pin  |
+|--|--|
+| 0 | d34 |
+| 1 | d36| 
+| 2 | d38 |
+| 3 | d40 | 
+| 4 | d9 | 
+| 5 | d8 | 
+| 6 | d7 |
+| 7 | d6 | 
+
+## Important functionality 
+### Enabling PWM
+The chip needs to be told to activate the PWM controller, this can be done by calling the `enable_pwm()` function, this function needs to be called once before using any of the functionality of the library. 
+This function also sets CLOCKA to 200hz and CLOCK to 50hz since these are common frequencies used in servo control.
+ 
+### Constructing a PWM channel
+Each channel can easily be constructed by simply giving the ch number as a parameter in the constructor. By default the constructor sets a channel to 50% duty cycle and to use the frequency of CLOCKA.
+
+``` C++
+#include <pwm.hpp> 
+int main(){
+	auto pwm_0 = R2D2::PWM_lib::PWM_c(0) //construct PWM channel
+}
+```
+
+### Chage the duty cycle of a channel
+For each constructed PWM channel you are able to change the duty cycle by calling the `change_duty_cycle(new_duty_cycle)` function this is a member function so used in the following way(see example below). **Note:** the new_duty_cycle is an 8-bit value so ranging from 0-255.
+he image below shows a basic PWM signal with varying duty cycles.
+**Note:** 50% duty cycle means a 8-bit value of 127.
+![enter image description here](http://i67.tinypic.com/s5lpgm.gif)
+
+``` C++
+#include <pwm.hpp>
+int main(){
+	R2D2::PWM_lib::enable_pwm(); //enable the pwm
+	auto pwm_0 = PWM_c(0); //construct a pwm channel
+	pwm_0.change_duty_cycle(127); //change duty cycle of pwm_0 to 50%
+}
+```
+
+### Change frequency of a certain channel
+![
+](http://i64.tinypic.com/9r2l1k.jpg)
+Each channel can use a variety of frequencies the table below specifies the frequencies that can be used. The frequencies are specified in the similarly named enum class this enum is used to set the frequencies using the `select_frequency(new_frequency)` the new frequency uses one of the available frequencies from the enum class.(also see code example below)
+**Note:** If CLOCKA or CLOCKB are selected for the frequency of a channel all channels using CLOCKA have the same frequency, same go's for CLOCKB of course. To set the frequency of CLOCKA and CLOCKB refer tot the set clocks  part. 
+
+
+| frequency | enum name |
+|-------------------|------------------|
+| user defined(default 200hz) | CLOCKA |
+| user defined(default 50hz)  | CLOCKB |
+| 327.680hz(327khz) | f_327680hz |
+| 163.840hz(163khz) | f_163840hz |
+| 81.920hz (81khz)  | f_81920hz  |
+| 40.960hz (40khz)  | f_40960hz  |
+| 20.480hz (20khz)  | f_20480hz  |
+| 10.240hz (10khz)	| f_10240hz  |
+| 5120hz (5khz)		| f_5120hz   |
+| 2560hz (2.56khz)	| f_2560hz   | 
+| 1280hz (1.28khz)	| f_1280hz	 |
+| 640hz				| f_640hz	 |
+| 320hz				| f_320hz	 |
+
+
+``` C++
+#include <pwm.hpp>
+int main(){
+	R2D2::PWM_lib::enable_pwn();
+	R2D2::PWM_lib::set_clock(250, clocks::CLOCKA) //set CLOCKB to 250hz
+	auto pwm_0 = PWM_c(0); //construct a pwm channel
+	auto pwm_1 = PWM_c(1); 
+	pwm_0.select_frequency(frequencies::CLOCKB) //set pwm_0 to use CLOCKB
+	pwm_1.select_frequency(frequencies::f_1280hz)//set pwm_1 to use 1280hz frequency.
+}
+```
+
+### Set clocks
+Both CLOCKA and CLOCKB can be set to any user defined frequency, since the frequency selector is based on division some frequencies can't be precisely calculated. The code will implement the closest possible frequency. 
+Setting the frequency is for the whole PWM controller and is done by calling the `set_clock(frequency, clock). Also see the code example below.
+
+``` C++
+#include <pwm.hpp>
+int main(){
+	R2D2::PWM_lib::enable_pwn();
+	R2D2::PWM_lib::set_clock(250, clocks::CLOCKA) //set CLOCKA to 250hz
+	R2D2::PWM_lib::set_clock(1200, clocks::CLOCKB) //set CLOCKB to 1200hz
+}
+```
+
+> Written with [StackEdit](https://stackedit.io/).
