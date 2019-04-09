@@ -6,7 +6,110 @@ This folder contains only a main.cpp and a Makefile. This Makefile knows where t
 As specified earlier only hardware independent functions etc. can be tested via this method.  
 **Note:** Before building or running the tests a `bmptk-make clean` needs to be performed.
 
-# Example:
+# Example testing with hwlib::pin
+below are 2 classes one for a button and one for a led, both of which require hwlib::pin variants first we will display the class code after that the main.cpp used for testing.
+
+**led.hpp**
+``` c++
+#pragma once
+#include <hwlib.hpp>
+
+namespace R2D2::LED{
+	class led_c {
+		private:
+			hwlib::pin_out & led_pin;
+		public:
+			led_c(hwlib::pin_out & led_pin);
+			void set_led_state(bool on_off);
+	};
+}
+```
+**led.cpp**
+``` c++
+#include <hwlib.hpp>
+#include <led.hpp>
+namespace R2D2::LED{
+	
+	led_c::led_c(hwlib::pin_out & led_pin):
+		led_pin(led_pin)
+		{}
+	
+	void led_c::set_led_state(bool on_off){
+		led_pin.write(on_off);
+	}
+}
+```
+
+**button.hpp**
+```C++
+#pragma once
+#include <hwlib.hpp>
+
+namespace R2D2::button{
+	class button_c {
+		private:
+			hwlib::pin_in & button_pin;
+		public:
+			button_c(hwlib::pin_in & button_pin);
+			bool is_pressed();
+	};
+}
+```
+**button.cpp**
+``` C++
+#include <hwlib.hpp>
+#include <button.hpp>
+namespace R2D2::button{
+	
+	button_c::button_c(hwlib::pin_in & button_pin):
+		button_pin(button_pin)
+		{}
+	
+	bool button_c::is_pressed(){
+		return button_pin.read();
+	}
+}
+```
+**main.cpp used to test**
+``` C++
+#include <ostream>
+
+#define CATCH_CONFIG_MAIN
+#include <catch.hpp>
+
+#include <led.hpp>
+#include <button.hpp>
+#include <hwlib.hpp>
+
+TEST_CASE("led on","[led]"){
+	hwlib::pin_out_test test_led;
+	auto test_led_class = R2D2::LED::led_c(test_led);
+	test_led_class.set_led_state(1);
+	REQUIRE(test_led.get_value() == 1);
+}
+
+TEST_CASE("led off", "[led]"){
+	hwlib::pin_out_test test_led;
+	auto test_led_class = R2D2::LED::led_c(test_led);
+	test_led_class.set_led_state(0);
+	REQUIRE(test_led.get_value() == 0);
+}
+
+TEST_CASE("button_pressed", "[button]"){
+	hwlib::pin_in_test test_button;
+	auto test_button_class = R2D2::button::button_c(test_button);
+	test_button.set_value(1);
+	REQUIRE(test_button_class.is_pressed() == 1);
+}
+
+TEST_CASE("button_not_pressed", "[button]"){
+	hwlib::pin_in_test test_button;
+	auto test_button_class = R2D2::button::button_c(test_button);
+	test_button.set_value(0);
+	REQUIRE(test_button_class.is_pressed() == 0);
+}
+```
+# Example native functions:
  Below an example of testcases for a vector class that can store a x and y coordinate and perform calculations with it. 
  **main.cpp**
  ```cpp
@@ -76,5 +179,6 @@ TEST_CASE("Multiply int into vector") {
 ```
 
 **Note:** each TEST_CASE has a name in the brackets, make sure this name is representative of the test, in case it failed you can easily track down which test failed.
+
 
 > Written with [StackEdit](https://stackedit.io/).
