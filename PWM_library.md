@@ -22,6 +22,7 @@ then include it by adding `#include <pwm.hpp> ` to your files
 
 ## PIN layout
 The table below specifies the pins used for each PWM channel.
+
 |PWM ch|Arduino board pin  |
 |--|--|
 | 0 | d34 |
