@@ -1,4 +1,7 @@
 # Description module
+
+**FOR NOW THE POSITION AND FUNCTION IS NOT COMPLETELY CLEAR, WILL BE UPDATED SOON **
+
 A swarm simulator is an application that lets developers and engineers to test if robots that are supposed to work together in a swarm. This software can be useful because not every robot has to be flashed and booted. Furthermore there is no physical danger to the environment and surroundings. Also situations that are hard to test in the real world, can be simulated with relative ease.
 
 ***
