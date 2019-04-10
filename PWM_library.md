@@ -36,7 +36,7 @@ The table below specifies the pins used for each PWM channel.
 
 ## Important functionality 
 ### Default frequencies
-This function also sets CLOCKA to 200hz and CLOCK to 50hz since these are common frequencies used in servo control.
+This function also sets CLOCKA to 50hz and CLOCKB to 200hz since these are common frequencies used in servo control.
  
 ### Constructing a PWM channel
 Each channel can easily be constructed by simply giving the ch number as a parameter in the constructor. By default the constructor sets a channel to 50% duty cycle and to use the frequency of CLOCKA.
