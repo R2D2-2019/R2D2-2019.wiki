@@ -24,7 +24,8 @@ As a robot operator I want to be able to record audio in order to make (if possi
 ## Input
 Analog sound
 ## Output
-Digital audio stream based on a pre-existing standard (E.g MP3, AAC or MPEG). 
+Depending on test result either WAV or OGG
+[motivation](https://docs.google.com/document/d/1IkTElqWdGjDohNwmGlqydMxy6M96In7snoBHfE4DPjw/edit#heading=h.9mk5fme161cj)
 
 ## Why is this module relevant?
 Being able to record audio and convert it to a digital stream is a requisite for usage in the field when it comes to 
