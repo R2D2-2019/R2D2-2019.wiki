@@ -24,7 +24,7 @@ As a robot operator I want to be able to record audio in order to make (if possi
 ## Input
 Analog sound
 ## Output
-Depending on test result either WAV or OGG
+Depending on test result either WAV or OGG  
 [motivation](https://docs.google.com/document/d/1IkTElqWdGjDohNwmGlqydMxy6M96In7snoBHfE4DPjw/edit#heading=h.9mk5fme161cj)
 
 ## Why is this module relevant?
