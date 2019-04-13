@@ -26,25 +26,26 @@
 3. [[Display]]
 4. [[End Effectors]]
 5. [[Fire Extinguisher]]
-6. [[Hazard Detection]]
-7. [[Health Monitor]]
-8. [[Load Sensor]]
-9. [[Location Detector]]
-10. [[Mapping]]
-11. [[Measuring distance|Measuring-distance]]
-12. [[Microphone]]
-13. [[Moving Platform]]
-14. [[Navigation]]
-15. [[Power]]
-16. [[Remote Control]]
-17. [[Robot-Arm]]
-18. [[Sound]]
-19. [[Swarm Controller]]
-20. [[Swarm Simulation]]
-21. [[Voice Interaction]]
-22. [Swarm UI](https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-UI)
-22. [Swarm Server](https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-Server)
-22. [Swarm Logic](https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-Logic)
+6. [[Gas Detection]]
+7. [[Hazard Detection]]
+8. [[Health Monitor]]
+9. [[Load Sensor]]
+10. [[Location Detector]]
+11. [[Mapping]]
+12. [[Measuring distance|Measuring-distance]]
+13. [[Microphone]]
+14. [[Moving Platform]]
+15. [[Navigation]]
+16. [[Power]]
+17. [[Remote Control]]
+18. [[Robot-Arm]]
+19. [[Sound]]
+20. [[Swarm Controller]]
+21. [[Swarm Simulation]]
+22. [[Voice Interaction]]
+23. [Swarm UI](https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-UI)
+24. [Swarm Server](https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-Server)
+25. [Swarm Logic](https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-Logic)
 
 ## LIBRARIES:
 1. [[I2C_library]]
