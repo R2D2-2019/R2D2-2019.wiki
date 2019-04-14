@@ -12,7 +12,10 @@ The goal of this style guide is two-fold:
 
 Every coding rule is annotated with "**Rule:**". In the rule description is described whether the rule is always applied or conditionally applied. It's also possible for a rule to describe a general guideline or rule of thumb. Rules are often accompanied with code examples for clarification.
 
-## Rules and guidelines
+## Rules and guidelines (Python)
+For Python, the PEP-8 styleguide is the norm: [https://www.python.org/dev/peps/pep-0008/](https://www.python.org/dev/peps/pep-0008/)
+
+## Rules and guidelines (C++)
 
 ### Files
 
@@ -24,9 +27,6 @@ Every coding rule is annotated with "**Rule:**". In the rule description is desc
     
 -   .cpp for source
     
--   .py voor Python files
-    
-
   
 
 ### Indentation
