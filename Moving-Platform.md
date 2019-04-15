@@ -14,8 +14,11 @@ The current interface of the struct(s) that will be used to send the data to the
 
 ### output:
 
-- On request, the platform can send its current speed.
-- On request, the platform can send its current steering.
+- The platform moves forward/backward
+- The platform moves forward/backward and steers
+- The platform turns
+- The platform can send its current speed.
+- The platform can send its current steering.
 
 # 3.Research
 
