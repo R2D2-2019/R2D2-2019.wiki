@@ -8,6 +8,7 @@
 |3.1|[how can the available gas sensors be implemented?]()|
 | 3.1| [Research Carbon Monoxide Sensor MQ7](https://github.com/R2D2-2019/R2D2-2019/wiki/Research-Carbon-Monoxide-Sensor---MQ7)
 | 4 |UML Diagrams  |
+| 5 | Development Log |
 
 ## 1. Description
 The gas detection module collects all the data from the connected gas sensors. This module will then calculate the PPM values of the relevant gasses with the collected data. Those PPM (particles per meter) values give a clear indication about how much of a certain gas is present. 
@@ -21,3 +22,17 @@ This module will return the PPM values of the requested gasses.
 ## 3. Research
 
 ## 4. UML diagrams
+
+## 5. Development Log
+
+### Sprint 6
+Wiki for Gas detection has been made
+
+### Sprint 5 
+New Trello for Gas detection module has been made. 
+Progress on the sensors:
+| | Research about sensor | Sensor in our possession| Test sensor if hardware is working|Implement sensor with hwlib| Testplan for sensors|Write testcode for sensor|Testing sensor in test environment|Process test results| 
+|--|--|--|--|--|--|--|--|--| 
+|  MQ-2| **✔** |**✔** | **✔** | **✔**| | | | | 
+|  MQ-3| **✔** |**✔** | **✔** |**✔** | | | | | 
+| DSM501A | **✔**| **✔** | **✔**| |  | | | 
