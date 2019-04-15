@@ -26,7 +26,7 @@ This module will return the PPM values of the requested gasses.
 ## 5. Development Log
 
 ### Sprint 6
-Wiki for Gas detection has been made
+New Githubpage for Gas detection has been made. dsm501a has been implemented with hwlib. 
 
 ### Sprint 5 
 New Trello for Gas detection module has been made. 
