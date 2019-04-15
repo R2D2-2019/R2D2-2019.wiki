@@ -8,7 +8,7 @@
 |3.1|[how can the available gas sensors be implemented?]()|
 | 3.1| [Research Carbon Monoxide Sensor MQ7](https://github.com/R2D2-2019/R2D2-2019/wiki/Research-Carbon-Monoxide-Sensor---MQ7)
 | 4 |UML Diagrams  |
-| 5 | Development Log |
+| 5 | [Development Log](https://github.com/R2D2-2019/R2D2-2019/wiki/Gas-Detection#5-development-log) |
 
 ## 1. Description
 The gas detection module collects all the data from the connected gas sensors. This module will then calculate the PPM values of the relevant gasses with the collected data. Those PPM (particles per meter) values give a clear indication about how much of a certain gas is present. 
