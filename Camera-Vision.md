@@ -48,10 +48,10 @@
 
 ### Week 7
 * Set up of modules: 
-1. Load sensor 
-1. Vein camera 
-1. Thermal vision
-1. RGB camera
+  * Load sensor 
+  * Vein camera 
+  * Thermal vision
+  * RGB camera
 * Translating documents to set it up on wiki page
 * Vein detection prototype(NIRS)
 
