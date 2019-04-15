@@ -52,7 +52,7 @@
   * Vein camera 
   * Thermal vision
   * RGB camera
-* Translating documents to set it up on wiki page
+* Translating documents to set it up on the wiki page
 * Vein detection prototype(NIRS)
 
 ### Week 6
