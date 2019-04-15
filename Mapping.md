@@ -39,6 +39,8 @@ Bart<br>
 Research subpage(s) mapping:
 1. [Map saving](https://github.com/R2D2-2019/R2D2-2019/wiki/Map-saving)
 2. [Map Platform](https://github.com/R2D2-2019/R2D2-2019/wiki/Map-Platform)
+3. [Mapping IO](https://github.com/R2D2-2019/R2D2-2019/wiki/Mapping-IO)
+
 ## Description module
 -----
 This module create a map using incoming data. This map is stored and is easily readable by humans. 2D mapping visualisation handles the visual representation of this map.
