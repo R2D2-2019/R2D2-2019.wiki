@@ -69,7 +69,7 @@ Nothing has been done for Hazard Detection
 Wiki has been updated this sprint.  We created a new module "Gas Detection". Class structure gasdetection has been made. Test code MQ-2 is done. A new research about dsm501a is started. GP2Y1014AU0F is no longer an option for a dustsensor, since this one is not available in the TI-lab-shop
 
 ### Sprint3
-This sprint we started our research about the sensors MQ-2, MQ-8,  GP2Y1014AU0F. 
+This sprint we started our research about the sensors MQ-2, MQ-3, MQ-7 MQ-8 and GP2Y1014AU0F. 
 
 ### Sprint2
 This sprint we looked into depth about which hazards are the most useful to go with our robot. This research contained what the most occuring disasters where and the most deadly. Also research is done about which disasters have which hazards and hich module does the robot need to cover which hazards. 
