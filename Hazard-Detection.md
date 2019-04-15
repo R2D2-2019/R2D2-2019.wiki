@@ -59,14 +59,25 @@ We must add an oxygen gas sensor for specific operations. (cave, fire, mines)
 
 ## 5. Development Log
 
-###Sprint6
+### Sprint6
+New Githubpage for Gas detection has been made. dsm501a has been implemented with hwlib. Checked if other modules need gasdetection, this is not the case.
 
-###Sprint5
+### Sprint5
+Nothing has been done for Hazard Detection
 
-###Sprint4
+### Sprint4
+Wiki has been updated this sprint.  We created a new module "Gas Detection". Class structure gasdetection has been made. Test code MQ-2 is done. A new research about dsm501a is started. GP2Y1014AU0F is no longer an option for a dustsensor, since this one is not available in the TI-lab-shop
 
-###Sprint3
+### Sprint3
+This sprint we started our research about the sensors MQ-2, MQ-8,  GP2Y1014AU0F. 
 
-###Sprint2
+### Sprint2
+This sprint we looked into depth about which hazards are the most useful to go with our robot. This research contained what the most occuring disasters where and the most deadly. Also research is done about which disasters have which hazards and hich module does the robot need to cover which hazards. 
+[https://github.com/R2D2-2019/R2D2-2019/wiki/Which-dangers,-that-can-occur-in-commonly-occuring-disasters-in-the-future,-need-to-be-detected#which-dangers-that-can-occur-in-commonly-occurring-disasters-in-the-future-need-to-be-detected](https://github.com/R2D2-2019/R2D2-2019/wiki/Which-dangers,-that-can-occur-in-commonly-occuring-disasters-in-the-future,-need-to-be-detected#which-dangers-that-can-occur-in-commonly-occurring-disasters-in-the-future-need-to-be-detected)
 
-###Sprint1
+Also is researched what the best way is to detect vertical depth and which sensors are needed to detect hazardous gasses. 
+[https://github.com/R2D2-2019/R2D2-2019/wiki/What-is-the-best-method-for-detecting-holes-in-the-surface%3F#what-is-the-best-method-to-use-for-detecting-sinkholes](https://github.com/R2D2-2019/R2D2-2019/wiki/What-is-the-best-method-for-detecting-holes-in-the-surface%3F#what-is-the-best-method-to-use-for-detecting-sinkholes) 
+[https://github.com/R2D2-2019/R2D2-2019/wiki/Which-kind-of-toxic-relevant-gasses-are-the-most-common-by-our-top-5-chosen-natural-disasters%3F](https://github.com/R2D2-2019/R2D2-2019/wiki/Which-kind-of-toxic-relevant-gasses-are-the-most-common-by-our-top-5-chosen-natural-disasters%3F)
+
+### Sprint1
+The first sprint we looked into different hazards and how to detect these. Our results where that maybe we should detect gas, radiation, heat, fire and vertical depth. These modules depended on the desision of the PO, about which disasters he wants to use the robot in. 
