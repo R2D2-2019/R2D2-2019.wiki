@@ -21,9 +21,9 @@ It is necessary to know how the gas-sensors work before we're able to program th
 
 | index | question |
 |--|--|
-|1| [How can the MQ-2 be implemented?]() |
-|2| [How can the MQ-9 be implemented?]() |
-|3| [How can the MQ-8 be implemented?]()|
+|1| [How can the MQ-2 be implemented?](https://github.com/R2D2-2019/R2D2-2019/wiki/how-can-the-available-gas-sensors-be-implemented%3F#how-can-the-mq-2-be-implemented) |
+|2| [How can the MQ-9 be implemented?](https://github.com/R2D2-2019/R2D2-2019/wiki/how-can-the-available-gas-sensors-be-implemented%3F#how-can-the-mq-9-be-implemented) |
+|3| [How can the MQ-8 be implemented?](https://github.com/R2D2-2019/R2D2-2019/wiki/how-can-the-available-gas-sensors-be-implemented%3F#how-can-the-mq-8-be-implemented)|
 |4| []()|
 
 ---
