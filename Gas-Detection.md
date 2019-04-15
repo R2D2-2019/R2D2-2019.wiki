@@ -31,8 +31,12 @@ Wiki for Gas detection has been made
 ### Sprint 5 
 New Trello for Gas detection module has been made. 
 Progress on the sensors:
+New Trello for Gas detection module has been made. 
+Progress on the sensors:
+
 | | Research about sensor | Sensor in our possession| Test sensor if hardware is working|Implement sensor with hwlib| Testplan for sensors|Write testcode for sensor|Testing sensor in test environment|Process test results| 
 |--|--|--|--|--|--|--|--|--| 
 |  MQ-2| **✔** |**✔** | **✔** | **✔**| | | | | 
 |  MQ-3| **✔** |**✔** | **✔** |**✔** | | | | | 
+| DSM501A | **✔**| **✔** | **✔**| |  | | | 
 | DSM501A | **✔**| **✔** | **✔**| |  | | | 
