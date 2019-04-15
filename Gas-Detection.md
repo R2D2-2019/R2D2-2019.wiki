@@ -9,13 +9,13 @@
 | 4 |UML Diagrams  |
 
 ## 1. Description
-
+The gas detection module collects all the data from the connected gas sensors. This module will then calculate the PPM values of the relevant gasses with the collected data. Those PPM (particles per meter) values give a clear indication about how much of a certain gas is present. 
 
 ## 2. Interface description
 #### Input
-
+The input of this module consists of values that are received from various gas sensors.These values will be converted to PPM(particles per meter) values.  
 #### Output
-
+This module will return the PPM values of the requested gasses. 
 
 ## 3. Research
 
