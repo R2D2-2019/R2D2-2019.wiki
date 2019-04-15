@@ -3,11 +3,19 @@
 The modules sole responsibility is to be a platform that is able to move different modules from point 'A' to point 'B'. This module could be aerial, ground-based or a nautical vehicle. For ease of testing and chance of realization of the product the CEO has chosen that the 'Moving Platform' module has to be a ground based vehicle for now. In the next few weeks team 4 will be testing several different ground based vehicles that are available from the 'Turing-lab'.
 
 # 2.Interface description
+The current interface of the struct(s) that will be used to send the data to the Moving Platform is not known yet, but what input the Moving Platform will be able to process is.
+
 ### input:
-Signal to motor to reach a certain amount of wheel rotation.
+
+- An 8-bit integer to set the speed of the platform.
+- An 8-bit integer to set the steering of the platform.
+- An 16-bit integer to turn the platform on the current location.
+- The platform will also be able to receive requests to its current speed and steering.
 
 ### output:
-Signal from motor that gives a rotational value (depends on chosen motor).
+
+- On request, the platform can send its current speed.
+- On request, the platform can send its current steering.
 
 # 3.Research
 
