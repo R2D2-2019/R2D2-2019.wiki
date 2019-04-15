@@ -24,8 +24,7 @@
 
 <br>
 
-
-> ‘‘In which of the following calamities: (forest) fires, gas leaks and earthquakes, is there a robot arm that can operate in most of these calamities, in order to help people and other robots so that it positively influences the life expectancy of people and other robots?’’
+> ‘‘Based on which characteristics of a robot arm - which will operate in the following calamities: (forest) fires, gas leaks and earthquakes - is there an arm that you can select that can help victims in disasterous situations by, for example, removing obstacles or administering devices?’’
 
 <br><br><br><br>
 
@@ -52,12 +51,12 @@ When we keep the weight, budget, lifting capacity and size of the arm in mind, w
 1. [References](#References)
 
 # 1. Introduction
-Nowadays, a lot of processes becomes automated. From gigantic factories to small parts such as lighting in our houses, but also, rescue operations. A major advantage of automated rescue operations is that the risk of casualties is reduced because there are simply fewer people present. Automated rescue operations can be accomplished by swarm robots. Swarm robots are numerous, autonomous, small robots to accomplish a task. They coordinate the behaviors of a large number of relatively simple robots in a decentralized manner [[18]](#references). [A robot arm is advantageous here because...]
+Nowadays, a lot of processes becomes automated. From gigantic factories to small parts such as lighting in our houses. This also applies in rescue operations. A major advantage of automated rescue operations is that the risk of casualties is reduced because there are simply fewer people present. Automated rescue operations can be accomplished by swarm robots. Swarm robots are numerous, autonomous, small robots that accomplish a task. They coordinate the behaviors of a large number of relatively simple robots in a decentralized manner [[18]](#references). A robot arm is advantageous here because it can be used for many different tasks. The reason for this is, is because a robot arm can move in multiple directions [[4]](#references) and its end effectors can be replaced depending on which tasks it must perform. The reason this research is done, is because robotic arms can be expensive [[6]](#references) and a proper selection must be made because of this.
 
 ## 1.i Purpose & main question
-The purpose of this research is to determine what a robot arm can do in the event of (forest) fires, earthquakes and gas leaks, and find a suitable robot arm that can fulfill these needs. In order to determine what a robotic arm can do, we must first describe what the dangers are of these calamities and what to take into account when dealing in these environments. The main question therefore is:
+The purpose of this research is to determine what a robot arm can do in the event of (forest) fires, earthquakes and gas leaks and find a suitable robot arm that can fulfill these needs. In order to determine what a robotic arm can do, we must first describe what the dangers are of these calamities and what to take into account when dealing in these environments. The main question therefore is:
 <br>
-> ‘‘In which of the following calamities: (forest) fires, gas leaks and earthquakes, is there a robot arm that can operate in most of these calamities, in order to help people and other robots so that it positively influences the life expectancy of people and other robots?’’
+> ‘‘Based on which characteristics of a robot arm - which will operate in the following calamities: (forest) fires, gas leaks and earthquakes - is there an arm that you can select that can help victims in disasterous situations by, for example, removing obstacles or administering devices?’’
 
 ## 1.ii Theoretical framework
 In the following few sections, we will describe the theoretical framework of this research. We will discuss the dangers of the calamities and what a robot arm must be able to do and withstand, in order to have a positive impact in these situations.
