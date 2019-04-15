@@ -26,6 +26,7 @@
 # Tabel of contentes
 * [Research and advice documents ](#Research-and-advice-documents)
 * Recommendations
+* [Development log ](#Development-log)
 
 ## Research and advice documents 
 * Vision
