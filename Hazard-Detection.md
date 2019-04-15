@@ -60,7 +60,7 @@ We must add an oxygen gas sensor for specific operations. (cave, fire, mines)
 ## 5. Development Log
 
 ### Sprint6
-New Githubpage for Gas detection has been made. dsm501a has been implemented with hwlib. Checked if other modules need gasdetection, this is not the case.
+
 
 ### Sprint5
 Nothing has been done for Hazard Detection
