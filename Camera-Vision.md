@@ -1,5 +1,7 @@
 <p align="center">Hogeschool Utrecht</p>
-<p align="center">
+<p align="center
+***
+">
   <img src="http://www.hu.nl/static/images/share.png" width="30%" height="30%">
 </p>
 <br>
@@ -39,19 +41,36 @@
 
 ## Development log
 ### Week 8
+* Ordered hardware
+* Took apart the weight scale in the TI lab for the load sensors
+* Solder CAN bus
+* Updating wiki page
 
 ### Week 7
+* Set up of modules: 
+1. Load sensor 
+1. Vein camera 
+1. Thermal vision
+1. RGB camera
+* Translating documents to set it up on wiki page
+* Vein detection prototype(NIRS)
 
 ### Week 6
+* Finalized hardware advice Load sensor, camera's and hardware platform
+* Defined more modules to split Camera/Vision 
+* continuation of research Vision
 
 ### Week 5
+Set up Microsoft Teams within scrum team.
+* Research Vision
+* Research Codec's
+* Research Hardware platforms(Raspberry Pi, Orange Pi, Nvidia Jetson)
+* Research Thermal camera
+* Research Time of Flight camera
+* Research Load sensor
 
-### Week 4
-
-### Week 3
-
-### Week 2
-
-### Week 1
+### Week 1 - Week 4
+Preparation work R2D2 project(classes about research, scrum, making project cards on Trello, module idea's, scrum Workshop) etc
 
 ## References
+
