@@ -40,6 +40,8 @@
 ## Recommendations
 
 ## Development log
+### Week 9
+* Busy
 ### Week 8
 * Ordered hardware
 * Took apart the weight scale in the TI lab for the load sensors
