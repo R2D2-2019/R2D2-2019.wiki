@@ -12,7 +12,7 @@
 | 3.4 | [Which kind of toxic relevant gasses are the most common by our top 5 chosen natural disasters?](https://github.com/R2D2-2019/R2D2-2019/wiki/Which-kind-of-toxic-relevant-gasses-are-the-most-common-by-our-top-5-chosen-natural-disasters%3F) |
 | 3.5 | [Which sensors are necessary to detect the chosen gasses?](https://github.com/R2D2-2019/R2D2-2019/wiki/Which-sensors-are-necessary-to-detect-the-chosen-gasses%3F) |
 | 4 |UML Diagrams  |
-| 5 | Development Log | 
+| 5 | [Development Log](#Development Log) | 
 
 ## 1. Description
 The hazard detection module collects all the data from relevant modules to check for hazards. The types of hazards the module can detect depends on the given data, for example, detecting dangerous gasses, detecting fire or detecting radiation. When dealing with disasters there are certain hazards the swarm needs to deal with. The module hazard detection is meant to detect and identify these hazards and then send data to relevant modules to deal with those hazards or to mark them on a map so that these hazards are known to humans.
