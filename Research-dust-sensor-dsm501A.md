@@ -4,10 +4,6 @@ Vera (Write page about research documentation)
 
 Bas E (Reviewed research)
 
-# Research
-
-Research dust sensor DSM501A
-
 ## Introduction
 
 This research will be about how to use this dustsensor. We will look into the datasheet, wiring scheme and its communication type.
