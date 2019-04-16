@@ -31,7 +31,7 @@
 8. [[Health Monitor]]
 9. [[Load Sensor]]
 10. [[Location Detector]]
-11. [[Mapping]]
+11. [[Mapping 2D]]
 12. [[Measuring distance|Measuring-distance]]
 13. [[Microphone]]
 14. [[Moving Platform]]
