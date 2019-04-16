@@ -8,7 +8,7 @@
 | 3 |Research  |
 |3.1| [Which dangers, that can occur in commonly occuring disasters in the future, need to be detected?](https://github.com/R2D2-2019/R2D2-2019/wiki/Which-dangers,-that-can-occur-in-commonly-occuring-disasters-in-the-future,-need-to-be-detected#which-dangers-that-can-occur-in-commonly-occurring-disasters-in-the-future-need-to-be-detected)|
 | 3.2| [What is the best method for detecting holes in the surface?](https://github.com/R2D2-2019/R2D2-2019/wiki/What-is-the-best-method-for-detecting-holes-in-the-surface%3F#what-is-the-best-method-to-use-for-detecting-sinkholes)
-| 3.3 | [Is CO a relevant gas to detect hazards in an area with collapsing buildings?](https://github.com/R2D2-2019/R2D2-2019/wiki/Check-if-CO-is-relevant-to-collapsing-buildings) |
+| 3.3 | [Is CO a relevant gas to detect hazards in an area with collapsing buildings?](https://github.com/R2D2-2019/R2D2-2019/wiki/Is-CO-a-relevant-gas-to-detect-hazards-in-an-area-with-collapsing-buildings%3F) |
 | 3.4 | [Which kind of toxic relevant gasses are the most common by our top 5 chosen natural disasters?](https://github.com/R2D2-2019/R2D2-2019/wiki/Which-kind-of-toxic-relevant-gasses-are-the-most-common-by-our-top-5-chosen-natural-disasters%3F) |
 | 3.5 | [Which sensors are necessary to detect the chosen gasses?](https://github.com/R2D2-2019/R2D2-2019/wiki/Which-sensors-are-necessary-to-detect-the-chosen-gasses%3F) |
 | 4 |UML Diagrams  |
