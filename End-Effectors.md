@@ -43,10 +43,10 @@ To make the system independent of variable end effector hardware.
 The following end effectors are in company possession and available for use:
 - uArm Metallic Universal Holder
 - uArm Metallic Gripper
-- uArm Suction 
+- uArm Suction Cup
 
 ### 3d printed end effectors
 Multiple end effector designs are available. By default they aren't designed with the uArm in mind. To be able to use them a connecting unit is designed.
-
+To proof the possibility of printing own end effectors for the uArm, a claw has been printed (https://www.thingiverse.com/thing:2538588). The claw is powered by a servo motor (SG90 http://www.ee.ic.ac.uk/pcheung/teaching/DE1_EE/stores/sg90_datasheet.pdf). 
 
 
