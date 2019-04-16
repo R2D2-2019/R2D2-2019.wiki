@@ -23,7 +23,7 @@
    - [Sonar](#sonar)
    - [Swarm Controller](#swarm-controller)
    - [Swarm Logic](#swarm-logic)
-   - [Swarm Server](#swarm-server)
+   - [Swarm Activity](#swarm-activity)
    - [Swarm Simulation](#swarm-simulation)
    - [Swarm UI](#swarm-ui)
    - [Voice Interaction](#voice-interaction)
@@ -125,7 +125,7 @@ low priority, no requirements given.
 - Able to automate very simple and frequent processes
 - Able to communicate with other server side tasks
 
-### [Swarm Server](#swarm-server)
+### [Swarm Activity](#swarm-activity)
 - Must be written in Python
 - Must have a database set-up for storing incoming robot data
 - Should have a back-end made using Django
