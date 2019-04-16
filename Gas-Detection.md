@@ -7,6 +7,7 @@
 | 3 |Research  |
 |3.1|[how can the available gas sensors be implemented?]()|
 | 3.1| [Research Carbon Monoxide Sensor MQ7](https://github.com/R2D2-2019/R2D2-2019/wiki/Research-Carbon-Monoxide-Sensor---MQ7)
+|3.2 | [Research dust sensor dsm501A](https://github.com/R2D2-2019/R2D2-2019/wiki/Research-dust-sensor-dsm501A)
 | 4 |UML Diagrams  |
 | 5 | [Development Log](https://github.com/R2D2-2019/R2D2-2019/wiki/Gas-Detection#5-development-log) |
 
