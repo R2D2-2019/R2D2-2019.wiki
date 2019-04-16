@@ -184,7 +184,7 @@ I would recommend not using the library like it is now. We can use this library 
 Original .doc file: 
 https://docs.google.com/document/d/11-C_Oo0dINKAQr-dFJl7cYksmcmM-oQtC15KxfClw_Q/edit?usp=sharing
 
-If we write the library ourselves we can make it precisely as we want. We will have complete control of the development and the updates. There won�t be any unforeseen patches that may break anything. 
+If we write the library ourselves we can make it precisely as we want. We will have complete control of the development and the updates. There will not be any unforeseen patches that may break anything. 
 
 However, if we make the library ourselves it will cost a lot of development time and the library will probably have a lot of first use issues that we may only find by using it. However we can not always afford any mistakes while it is in use.
 
