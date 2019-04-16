@@ -1,3 +1,54 @@
+# Module Voice interaction
+
+A module that does interact with a human voice, by voice reconition.
+
+THIS PAGE IS STILL A W.I.P.
+Todo:
+inventarize the subjects needed
+
+Find out how to create anchor links
+
+find out how to enable mermaid
+
+|index| subject |
+|--|--|
+| 1 |Description  |
+| 2 |Interface description  |
+| 3 |Research  |
+| 4 |UML Diagrams  |
+
+## 1. Description
+The [voice interaction]( https://trello.com/c/apoLrHkh/6-defenitions) module is aimed to make operating a robot / robots less dependent on physical interaction with controller interface. The operator will be able to give the robot instructions using their voice which the robot will then execute giving more freedom to operators and people working with the robot.
+
+## 2. Interface description
+Interfaces must be described via the black box principle. Only the operations on a module and the results of these may be described. The implementation may not be described in this section. The interface is divided in two parts:
+
+#### Input
+- Audio stream (needs research)
+
+#### Output
+- Robot interpretable commands (needs research)
+
+
+
+## 3. Research
+
+All the sub questions will have their own card on the [voice Interaction board](https://trello.com/b/v6a0wT3m/voice-interaction) 
+
+
+## 4. UML diagrams
+
+## 5. Development Log
+A quick summary of the work done to the specific module during the most recent sprint.
+Every summary has a header with the week/sprint, the most recent sprint needs to be above the older ones.
+Example:
+### week 9
+this week we have researched X and programmed Y. The current state of the module is Z.
+### week 8
+his week we have researched X and programmed Y. The current state of the module is Z.
+
+
+
 # Voice interaction
 
 # Responsible persons
