@@ -1,17 +1,33 @@
 # Description module
 A module that can output the load it receives in newton. 
 # User stories
-As a drone pilot i want to know how much tress a tire is experiencing.
-As a rescuer, i need to know how much force my robot arm is outputting.
-As a rescuer I want to know how much the things i am carrying the the platform weigh.
+As a drone pilot I want to know how much tress a tire is experiencing.
+As a rescuer I need to know how much force my robot arm is outputting.
+As a rescuer I want to know the weight of the things on the platform I am carrying.
 
 # Input
-force.
+Force.
 
 # Output
-the current load in newton meters, which can be used to calculate weight and strain.
+The current load in Newton meters, which can be used to calculate weight and strain.
 
 # Why is this module relevant?
-In order to monitor force that is being applied to various parts of the drone, being able to weigh what you are carrying which you can use for monitoring as wel as calculating strain on the robot.
+In order to monitor force that is being applied to various parts of the drone, being able to weigh what you are carrying which you can use for monitoring as well as calculating strain on the robot.
 
 # Research
+## Load Cell – 3kg up to 10kg, Straight Bar (TAL220)
+![](https://image.prntscr.com/image/waDDPedKTy_GYgkiIb9ynQ.png)
+
+[Datasheet](https://cdn.sparkfun.com/datasheets/Sensors/ForceFlex/TAL220M4M5Update.pdf)
+
+Possible suppliers: [Antratek](https://www.antratek.nl/load-cell-10kg-straight-bar-tal220) [Kiwi Electronics](https://www.kiwi-electronics.nl/load-cell-10kg-straight-bar-tal220)
+
+## Mini Load Cell - 100g up to 1500g, Straight Bar (TAL221)
+![](https://image.prntscr.com/image/k6VgAvaKSWyYIklnUe7snw.png)
+
+[Datasheet](https://cdn.sparkfun.com/assets/9/9/a/f/3/TAL221.pdf)
+
+Possible suppliers: [Antratek](https://www.antratek.nl/load-cell-100g-straight-bar-tal221) [Sparkfun](https://www.sparkfun.com/products/14727)
+
+## Requirements
+A [Load cell amplifier](https://cdn.sparkfun.com/datasheets/Sensors/ForceFlex/hx711_english.pdf) is required in order to use these load sensors.
