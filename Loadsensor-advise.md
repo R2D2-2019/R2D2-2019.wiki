@@ -64,6 +64,5 @@ The reason we do not recommend this is because its maximum capacity is overkill 
 
  
 
-#### 200KG Electronic Platform Scale Load Cell Pressure Balanced Cantilever Load Weight Sensor	200kg	0.02% 	0.02% F.S	€17.95 EUR
-
+#### 200KG Electronic Platform Scale Load Cell Pressure Balanced Cantilever Load Weight Sensor
 A high max capacity, indeed so high that we would not make use of it. However this model aslo breaks easily according to the producer and it can not withstand shocks of force and or sudden impacts. When we look at the type of actions the robots are going to be performing and the environment in which they will be in it is ill advisable to how such a fragile load sensor with a robot. This type of load sensor is more commonly used within a kitchen scale or the like. 
