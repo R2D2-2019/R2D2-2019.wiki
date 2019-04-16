@@ -9,9 +9,7 @@ to the normal visible RGB light. The camera detects heat by reacting to the
 infrared spectrum of 14000nm.  
 
 
-![Thermal Radiation On The Electromagnetic Spectrum](media/5e304df991bc2ab4cb02559294cb2075.jpg)
-
-![Thermal Radiation On The Electromagnetic Spectrum](media/5e304df991bc2ab4cb02559294cb2075.jpg)
+![Thermal Radiation On The Electromagnetic Spectrum](http://uavonline.ru/wp-content/uploads/2019/03/01-10.jpg)
 
 Wat will the camera be used for?
 --------------------------------
