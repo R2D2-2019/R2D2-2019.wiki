@@ -126,11 +126,12 @@ low priority, no requirements given.
 - Able to communicate with other server side tasks
 
 ### [Swarm Activity](#swarm-activity)
-- Must be written in Python
-- Must have a database set-up for storing incoming robot data
-- Should have a back-end made using Django
-- Could be dockerized and/or hosted in the cloud
-- Must be able to send robot commands
+- Must use Python
+- Must have a (mySQL) database for persistent data
+- Must provide an interface for modules to log to
+- Must use the Python implementation of the CAN bus
+- Should be running on a Raspberry Pi
+- Don't use SQlite
 
 
 ### [Swarm Simulation](#swarm-simulation)
