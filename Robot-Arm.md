@@ -24,7 +24,7 @@
 
 <br>
 
-> ‘‘Based on which characteristics of a robot arm - which will operate in the following calamities: (forest) fires, gas leaks and earthquakes - is there an arm that you can select that can help victims in disasterous situations by, for example, removing obstacles or administering devices?’’
+> ‘‘Based on its characteristics of a robot arm - which will operate in the following calamities: (forest) fires, gas leaks and earthquakes - is there an arm that you can select that can help victims in disastrous situations by, for example, removing obstacles or administering devices?’’
 
 <br><br><br><br>
 
@@ -39,9 +39,9 @@ When we keep the weight, budget, lifting capacity and size of the arm in mind, w
 1. [Introduction](#1-Introduction)
     1. [Purpose & main question](#1i-purpose--main-question)
     1. [Theoretical framework](#1ii-theoretical-framework)
-        1. [Fire](#1ia-fire)
-        1. [Gasleak](#1ib-gasleak)
-        1. [Earthquake](#1ic-earthquake)
+        1. [Fire](#1iia-fire)
+        1. [Gasleak](#1iib-gasleak)
+        1. [Earthquake](#1iic-earthquake)
 1. [Introduction to robot arms](#2-introduction-to-robot-arms)
     1. [Available arms](#2ii-available-arms)
     1. [Properties](#2iii-properties)
@@ -51,21 +51,22 @@ When we keep the weight, budget, lifting capacity and size of the arm in mind, w
 1. [References](#References)
 
 # 1. Introduction
-Nowadays, a lot of processes becomes automated. From gigantic factories to small parts such as lighting in our houses. This also applies in rescue operations. A major advantage of automated rescue operations is that the risk of casualties is reduced because there are simply fewer people present. Automated rescue operations can be accomplished by swarm robots. Swarm robots are numerous, autonomous, small robots that accomplish a task. They coordinate the behaviors of a large number of relatively simple robots in a decentralized manner [[18]](#references). A robot arm is advantageous here because it can be used for many different tasks. The reason for this is, is because a robot arm can move in multiple directions [[4]](#references) and its end effectors can be replaced depending on which tasks it must perform. The reason this research is done, is because robotic arms can be expensive [[6]](#references) and a proper selection must be made because of this.
+Nowadays, a lot of processes becomes automated. From gigantic factories to small parts such as lighting in our houses. This also applies to rescue operations. A major advantage of automated rescue operations is that the risk of casualties is reduced because there are simply fewer people present. Automated rescue operations can be accomplished by swarm robots. Swarm robots are numerous, autonomous, small robots that accomplish a task. They coordinate the behaviors of a large number of relatively simple robots in a decentralized manner [[18]](#references). A robot arm is advantageous here because it can be used for many different tasks. The reason for this is, is because a robot arm can move in multiple directions [[4]](#references) and its end-effectors can be replaced depending on which tasks it must perform. The reason for this research, is because robotic arms can be expensive [[6]](#references) and a proper selection must be made because of this.
 
 ## 1.i Purpose & main question
-The purpose of this research is to determine what a robot arm can do in the event of (forest) fires, earthquakes and gas leaks and find a suitable robot arm that can fulfill these needs. In order to determine what a robotic arm can do, we must first describe what the dangers are of these calamities and what to take into account when dealing in these environments. The main question therefore is:
+The purpose of this research is to determine what a robot arm can do, based on their characteristics, in the event of (forest) fires, earthquakes and gas leaks and find a suitable robot arm that can fulfill these needs. In order to determine what a robotic arm can do, we must first describe what the dangers are of these calamities and what to take into account when dealing in these environments. The main question therefore is:
 <br>
-> ‘‘Based on which characteristics of a robot arm - which will operate in the following calamities: (forest) fires, gas leaks and earthquakes - is there an arm that you can select that can help victims in disasterous situations by, for example, removing obstacles or administering devices?’’
+> ‘‘Based on its characteristics of a robot arm - which will operate in the following calamities: (forest) fires, gas leaks and earthquakes - is there an arm that you can select that can help victims in disastrous situations by, for example, removing obstacles or administering devices?’’
 
 ## 1.ii Theoretical framework
-In the following few sections, we will describe the theoretical framework of this research. We will discuss the dangers of the calamities and what a robot arm must be able to do and withstand, in order to have a positive impact in these situations.
+In the following few sections, we will describe the theoretical framework of this research. We will discuss the dangers of the calamities and what a robot arm must be able to do and withstand, in order to have a positive impact in these situations. No conclusions and / or recommendations will be made in these sections yet.
 
-### 1.i.a Fire
-The following sub-question applies to this heading:
-> In event of a fire, how can a robot arm assist (a person/victim) without harming the victims and itself?
+### 1.ii.a Fire
+In this section we will look at the dangers of (forest) fires that apply for robot arms. The following sub-question thus applies to this heading:
 
-Let's kick off this section by looking at the types of fires there are and when the material most robot arms are made off, will melt. [[1]](#references), [[2]](#references).
+> ‘‘What are the dangers of (forest) fires that apply for robotic arms?’’
+
+The main threat for robotic arms in catastrophic situations as these, is the heat of the fire that arises when a fire burns. So let us look at the types of fires there are and when the material most robot arms are made off, will melt. This table is based on the following two sources [[1]](#references), [[2]](#references).
 
 |Type                 |Temperature  |
 |---------------------|:-----------:|
@@ -74,7 +75,7 @@ Let's kick off this section by looking at the types of fires there are and when 
 |Bonfire flames       |    ~1.100 °C|
 |Bunsen burner flames |    ~1.100 °C|
 
-Note that the temperatures listed above, are the temperatures of the core of the fire. Our robot arm will not work in the core of the fire, but just next to it or near it. The temperature will thus vary considerably. Think about keeping your hands over a fire. The temperature on your hands will not be 600 °C obviously.
+Note that the temperatures listed above, are the temperatures measured in the core of the fire. Our robot arm will not work in the core of the fire, but just next to it or near it. The temperature will thus vary considerably. Think about keeping your hands over a fire. The temperature on your hands will not be 600 °C.
 
 And, as discussed, the table of certain materials.
 
@@ -110,7 +111,7 @@ Now allow us to return to the sub-question of this section. Depending on what ki
 
 Furthermore, fire can release toxic gasses, and proper gas masks needs to be worn to prevent inhaling these toxic gasses. A robot arm attached to a vehicle can pick up and bring a gas mask to the victim. The disadvantage is however, that the victim needs to be in a state that he/she is still able to apply this gas mask to him-/herself. The weight of the gas mask will be discussed in section [2.i.b Gasleak](#2ib-gasleak).
 
-### 1.i.b Gasleak
+### 1.ii.b Gasleak
 The following sub-question applies to this heading:
 > In event of a gasleak, how can a robot arm assist (a person/victim) without harming the victims and itself?
 
@@ -132,7 +133,7 @@ So, COGs and gas masks. That is how a robot arm can assist in gas leaks. The rob
 <br><br>
 Another way a robotic arm can help in such areas, is by searching and locating victims. Once a victim has been found, the robot will send location information to notify the rescue workers. In order to recognize a victim, a camera can be placed in the robot end effector. This way, a robot arm with >= 4 DOF (Degrees Of Freedom) can perform a detailed inspection on the victim, a lot of body parts of the victim can be checked. With such a camera arm the robot would also be able to move through small holes in walls to check for victims on the other side.
  
-### 1.i.c Earthquake
+### 1.ii.c Earthquake
 The following sub-question applies to this heading:
 > In event of an earthquake, how can a robot arm assist (a person/victim) without harming the victims and itself?
 
