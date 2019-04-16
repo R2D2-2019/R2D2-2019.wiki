@@ -1,7 +1,9 @@
 ## Responsible Persons
 
 Vera (Write page about research documentation)
+
 Bas E (Reviewed research)
+
 # Research
 
 Research dust sensor DSM501A
