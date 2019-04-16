@@ -34,7 +34,7 @@ This sensor can weight up to 20kg, this could be used depending on how big the r
  
 #### TAS606
 This type can measure from 5kg up to 500kg, note that it is not a standard load sensor but one with a rounded membrane, this makes it useful for different scenarios, you can for instance easily measure how much force the robot arm is exerting with one of these. The price goes up along with the maximal force. 
-### Niet nuttige loadcellen
+### Non-useful-loadsensors
 
 |Type  |Capacity|Precision|Creep (30 min)|Price (estimates)|
 |------|--------|---------|--------------|-----------------|
