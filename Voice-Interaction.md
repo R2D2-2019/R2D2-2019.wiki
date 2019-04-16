@@ -35,6 +35,11 @@ Interfaces must be described via the black box principle. Only the operations on
 
 All the sub questions will have their own card on the [voice Interaction board](https://trello.com/b/v6a0wT3m/voice-interaction) 
 
+- [[Research voice interaction]] 
+- [[Tests voice interaction]]
+- [[Implementation voice interaction]]
+
+
 
 ## 4. UML diagrams
 
