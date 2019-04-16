@@ -53,15 +53,6 @@ this week we have researched X and programmed Y. The current state of the module
 his week we have researched X and programmed Y. The current state of the module is Z.
 
 
-
-# Voice interaction
-
-# Responsible persons
-
-# Management summary
-
-# Context
-
 ## User Stories
 - As a user I want to able to control a robot with speech commands, So I can  use my hands for other things.
 - As a user I want to be able to have an alternative method (speech control) of controlling a robot in addition to a remote control, so I always have a backup.
