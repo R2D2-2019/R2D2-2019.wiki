@@ -1,4 +1,4 @@
-# Which dangers, that can occur in commonly occurring disasters in the future, need to be detected
+# how can the available gas sensors be implemented?
 
 ## Responsible Persons
 
