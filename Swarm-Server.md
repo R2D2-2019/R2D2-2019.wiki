@@ -26,7 +26,7 @@ For a Django application:
 
 
 ## Context
-“As a operator I want a central communication sever for the swarm so I can control the swarm and apply automation in decision making”
+“As an operator I want a central communication sever for the swarm so I can control the swarm and apply automation in decision making”
 The Swarm Server is a branch of the swarm controller. The swarm controller allows the operator to control the swarm. The Swarm Server functions as a network access terminal which can take input from the the swarm and the operator.
 
 ## Hypothesis
