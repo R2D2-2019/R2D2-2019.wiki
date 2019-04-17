@@ -1,6 +1,9 @@
 ## Responsible Persons
 > Patrick D (write page and do research)
 
+## Management summary 
+The outcome of this research is that GPGGA and GPRMC are our prefered formats. 
+
 ## Context 
 The outcome of this research is that GPGGA and GPRMC are our prefered formats. 
 
