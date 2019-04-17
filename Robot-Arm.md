@@ -36,7 +36,7 @@ When we keep the weight, budget, lifting capacity and size of the arm in mind, w
 ## 4. UML diagrams
 The `gcode_generator_c` is an interface. The reason this is an interface is because every robot arm may have different gcode commands. The interface has a protected `char buffer[Size]`, because the size of every arm may differ aswell. The `uarm_gcode_generator_c` inherits from `gcode_generator_c` and is responsible for creating a gcode command for the uArm Swift Pro.
 <p align="center">
-  <img src="https://i.imgur.com/9LU2qo7.png" width="80%" height="80%">
+  <img src="https://i.imgur.com/MDT6TfH.png" width="80%" height="80%">
 </p>
 
 ## 5. Development Log
