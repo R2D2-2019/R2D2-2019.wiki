@@ -71,6 +71,7 @@ Cons:
 - Requires a permanent internet connection
 
 ###Tested library's: 
+
 **Voce library test.**
 
 After some testing we come to the conclusion that the voce library does not meet the specified requirments of the product owner. We did choose this library because  it has a simple C++ interface and seems easy to use. The disadvantage of the library are the following: 
