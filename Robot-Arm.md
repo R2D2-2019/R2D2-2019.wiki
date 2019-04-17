@@ -33,7 +33,7 @@ This research paper is about which robotic arm is suitable in rescue operations.
 TODO  - Description/creation
 
 
-### "4DOF DIY"
+### "Servo Controlled 4DOF DIY"
 
 TODO - Description/creation
 
