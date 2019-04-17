@@ -20,14 +20,14 @@ In order to monitor force that is being applied to various parts of the drone, b
 
 [Datasheet](https://cdn.sparkfun.com/datasheets/Sensors/ForceFlex/TAL220M4M5Update.pdf)
 
-Possible suppliers: [Antratek](https://www.antratek.nl/load-cell-10kg-straight-bar-tal220) [Kiwi Electronics](https://www.kiwi-electronics.nl/load-cell-10kg-straight-bar-tal220)
+Possible suppliers: [Antratek](https://www.antratek.nl/load-cell-10kg-straight-bar-tal220), [Kiwi Electronics](https://www.kiwi-electronics.nl/load-cell-10kg-straight-bar-tal220)
 
 ## Mini Load Cell - 100g up to 1500g, Straight Bar (TAL221)
 ![](https://image.prntscr.com/image/k6VgAvaKSWyYIklnUe7snw.png)
 
 [Datasheet](https://cdn.sparkfun.com/assets/9/9/a/f/3/TAL221.pdf)
 
-Possible suppliers: [Antratek](https://www.antratek.nl/load-cell-100g-straight-bar-tal221) [Sparkfun](https://www.sparkfun.com/products/14727)
+Possible suppliers: [Antratek](https://www.antratek.nl/load-cell-100g-straight-bar-tal221), [Sparkfun](https://www.sparkfun.com/products/14727)
 
 ## Requirements
 A [Load cell amplifier](https://cdn.sparkfun.com/datasheets/Sensors/ForceFlex/hx711_english.pdf) is required in order to use these load sensors.
