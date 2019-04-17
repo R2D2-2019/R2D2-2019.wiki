@@ -123,7 +123,7 @@ First of all, let us take a look at the following table [[8]](#references). The 
 | 2 | Arsine | - Destroys red blood cells | - Severe headaches <br> - Haemolytic anaemia <br> - nephropathy <br> |
 | 3 | Chlorine |  - Irritates the respiratory system <br> - Lung damage |  - Coughing <br> - Vomiting <br> |
 
-Humans are not capable of keeping alive long in these environments as you understand. Either a gas mask will be required or external oxygen. So, that's why our robot arm will transport a gas mask or external oxygen. A gas mask is not very heavy and external oxygen doesn't have to be either. In planes for example, they use a Chemical Oxygen Generator (COG) because a plane has to be light as possible so you can't just bring a huge metal oxygen tank. The COG will generate oxygen based on chemical reactions [[9]](#references)(Skybrary, 2016a). Example of a COG:
+Humans are not capable of keeping alive long in these environments as you understand. Either a gas mask will be required or external oxygen. So, that's why our robot arm will transport a gas mask or external oxygen. A gas mask is not very heavy and external oxygen doesn't have to be either. In planes for example, they use a Chemical Oxygen Generator (COG) because a plane has to be light as possible so you can't just bring a huge metal oxygen tank. The COG will generate oxygen based on chemical reactions [[9]](#references). Example of a COG:
 
 <p align="center">
   <img src="https://2.bp.blogspot.com/-ly5oKKHYRPs/WRRfSzwrBnI/AAAAAAAAFYQ/dhQRDiIOdRYY7d_oL_m93RLrRSPRQDH-QCLcB/s1600/7.png" width="40%" height="40%">
