@@ -40,8 +40,17 @@ https://hogeschoolutrecht-my.sharepoint.com/:f:/g/personal/jens_bouman_student_h
 
 ## Development Log
 
+### Sprint 7
+Made sure the module (wiki and trello board) are transferable to another group.
+
+### Sprint 6
+After a talk with the PO this module is no longer needed in it's current form. Swarm server has been revamped to Swarm Activity and had its requirements redefined. It will now just be a database that provides a Python based interface for module logging. Trello board has been slightly altered to no longer contain server stuff (research is still there obviously).
+
+### Sprint 5
+Finished up research by processing the interal peer review feedback. PO put both Swarm Server and Swarm Logic on hold and asked us to pick up a new module for the time being.
+
 ### Sprint 4
-Halfway through the sprint came up that the lead programmers were considering different options for external module communication, causing us to postpone a first implementation until further notice and continue research. Going off of a comment made by the PO we researched what type of database best fits the recommendations that came out of previous research.
+Continued the research and added a database topic to explore.
 
 ### Sprint 3
 During this first sprint we researched a bunch of different topics/possibilities that we want to explore regarding the web technologies behind the swarm server:
