@@ -56,5 +56,15 @@ The `gcode_generator_c` is an interface. The reason this is an interface is beca
 - arduino due
 - 4DOF DIY robot arm
 
+### Sprint 5
+- Implemented movement of the uArm swift pro
+- Created `vector3_c` class
+  - Including adjacent tests with `Catch2`
+- Created `uarm_gcode_generator_c` and `gcode_generator_c`
+  - Including adjacent tests with `Catch2`
+
 ### Sprint 6
-The week we have implemented movement of the uArm swift pro, vector3 object creation, 
+- We've integrated `uarm_gcode_generator_c` with `uarm_swift_c`
+  - This way, `uarm_swift_c` can call functions from `uarm_gcode_generator_c`
+- Pull requests from `features` to `release`
+- Pull requests from `release` to `master`
