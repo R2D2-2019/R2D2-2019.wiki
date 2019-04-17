@@ -8,7 +8,7 @@
 | 5 |Development log |
 
 ## 1. Description
-The robot arm is a way to move a end effector to its destination in location and orientation. There must be a way to attach the base-plate for the End effectors. This module is relevant because the way the robot arm is controlled needs to be specified. 
+The robot arm is a way to move an end effector to its destination in location and orientation. There must be a way to attach the base-plate for the End effectors. This module is relevant because the way the robot arm is controlled needs to be specified. 
 
 ## 2. Interface description
 
@@ -19,9 +19,6 @@ Also the speed at with the robot arm moves must be specified.
 #### Output
 T.B.D. Maybe the current position of the robot arm.
 
-
-
-
 ## 3. Research
 
 For the Robot Arm Research Document, see [this](https://github.com/R2D2-2019/R2D2-2019/wiki/Robot-Arm-Research-Document) link.
@@ -30,12 +27,10 @@ For the Robot Arm Research Document, see [this](https://github.com/R2D2-2019/R2D
 This research paper is about which robotic arm is suitable in rescue operations. This research is necessary because a robot arm not only becomes more expensive if it can lift more, but also becomes heavier. The weight of the arm should be taken into account as this research is in the context of Robo Rescue and these robotic vehicles are powered by batteries. Thus draining faster as they become heavier. A small robot arm is recommended as the size of the [moving platform](https://github.com/R2D2-2019/R2D2-2019/wiki/Moving-Platform) is limited. The budget that the University of Applied Sciences Utrecht can use is also limited.
 <br><br>
 When we keep the weight, budget, lifting capacity and size of the arm in mind, we can draw the following conclusion [we will draw conclusion when the desired information is known].
-
 [[This link is for development of the paper only]](http://libguides.usc.edu/writingguide/abstract)
-
 <br><br>
-[Documentation of uArm]()
-
+[Installation of the uArm](https://github.com/R2D2-2019/R2D2-2019/wiki/uArm-Swift-Pro-installation-guide)
+<br>
 [Documentation of Servo Controlled 4DOF DIY]()
 
 ## 4. UML diagrams
