@@ -36,6 +36,17 @@ Interfaces must be described via the black box principle. Only the operations on
 All the sub questions will have their own card on the [voice Interaction board](https://trello.com/b/v6a0wT3m/voice-interaction) 
 
 - [[Research voice interaction]] 
+**Voce library test.**
+
+After some testing we come to the conclusion that the voce library does not meet the specified requirments of the product owner. We did choose this library because  it has a simple C++ interface and seems easy to use. The disadvantage of the library are the following: 
+
+ - Works only with microsoft visual studio or gcc compiler (in our project we use mingw). 
+ - The application is very slow even on a windows machine.
+	 Our robot is based on arduino due's or in some cases a raspberry pi this hardware has lower specification then the windows machine we tested on this will result in ever lower performence.
+ - The library uses java  under the hood. 
+	 In our case we don't  have a java programmer in our team so changing the library is a time consuming job.  The library uses java virtual machine to run the library in C++ this solution is inefficient. 
+
+Eventually we found out that the voce library is a layer on top of the Sphinx toolkit. The sphinx toolkit exists of a java based library called shinx4 and a lightweight C library called pocketsphinx. We want to test/reasearch if pocketsphinx fits our requirments. 
 - [[Tests voice interaction]]
 - [[Implementation voice interaction]]
 
