@@ -1,5 +1,10 @@
 # Location Detector
-
+|Index|subject|
+|--|--|
+|1|Description|
+|2|Interface description|
+|3|Research|
+|4|UML Diagrams|
 
 ## 1. Description 
 A module that retrieves the current position of the robot it is attached to from a GNSS. It then proceeds to modify this signal to the agreed format. And finally sends this to the central module. 
