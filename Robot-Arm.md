@@ -35,7 +35,7 @@ When we keep the weight, budget, lifting capacity and size of the arm in mind, w
 
 ## 4. UML diagrams
 
-TODO
+[](https://i.imgur.com/9LU2qo7.png)
 
 ## 5. Development Log
 
