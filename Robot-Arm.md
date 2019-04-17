@@ -31,7 +31,7 @@ When we keep the weight, budget, lifting capacity and size of the arm in mind, w
 <br><br>
 [Installation of the uArm](https://github.com/R2D2-2019/R2D2-2019/wiki/uArm-Swift-Pro-installation-guide)
 <br>
-[Documentation of Servo Controlled 4DOF DIY]()
+[Installation of Servo Controlled 4DOF DIY](https://github.com/R2D2-2019/R2D2-2019/wiki/Servo-Controlled-4DOF-DIY)
 
 ## 4. UML diagrams
 
