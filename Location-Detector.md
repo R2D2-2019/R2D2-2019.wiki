@@ -23,8 +23,11 @@ This module only input for now is a request for location. In later iterations we
 The output will be most likely at least a longitude and latitude position. This is enough for ground based vehicles but areal require also a altitude position. 
 
 ## 3. Research
-### [How does gps work?](https://docs.google.com/document/d/1W9s4B678PHo3NiWmAu9BbL52W16JpuAuHeHCn0eWNuI/edit)
+### [How does gps work?](https://github.com/R2D2-2019/R2D2-2019/wiki/How-does-GPS-work%3F)
+GPS is a network of 27 satellites orbiting earth. By the use of trilateration a GPS-receiver can determine what it's location is on the earth.
 ### [Which GNSS is best suited for rescue operations?](https://github.com/R2D2-2019/R2D2-2019/wiki/Which-GNSS-is-best-suited-for-rescue-operations%3F)
 We can conclude that Galileo is the most suited GNSS for rescue operations when money is not taken in consideration. GPS is the most accurate free GNSS and for this project it is recommended we use it.
-### [What is the best NMEA sentence format for our project?](https://docs.google.com/document/d/1MJnU0VIl27_yZjVd8knz7H6J6tDVe_De9yM7yQ6JnyQ/edit#heading=h.1hyojxrx2svo)
+### [How reliable is GPS?](https://github.com/R2D2-2019/R2D2-2019/wiki/How-reliable-is-GPS%3F) 
+Reliable is an abstract word, however as discussed with the CEO, "The most accurate you can get, is accurate enough". Without researching multiple GPS receivers, we cannot say what is best. 
+### [What is the best NMEA sentence format for our project?](https://github.com/R2D2-2019/R2D2-2019/wiki/What-is-the-best-NMEA-sentence-format-is-for-our-project%3F) 
 
