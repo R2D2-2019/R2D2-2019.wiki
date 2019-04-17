@@ -24,7 +24,7 @@ The output will be most likely at least a longitude and latitude position. This 
 
 ## 3. Research
 ### [How does gps work?](https://docs.google.com/document/d/1W9s4B678PHo3NiWmAu9BbL52W16JpuAuHeHCn0eWNuI/edit)
-### [Which GNSS is best suited for rescue operations?](https://docs.google.com/document/d/19UbRufB5-9SYMER20FaemDQJprBHGI_SxRWi9Jy9AGU/edit#)
+### [Which GNSS is best suited for rescue operations?](https://github.com/R2D2-2019/R2D2-2019/wiki/Which-GNSS-is-best-suited-for-rescue-operations%3F)
 We can conclude that Galileo is the most suited GNSS for rescue operations when money is not taken in consideration. GPS is the most accurate free GNSS and for this project it is recommended we use it.
 ### [What is the best NMEA sentence format for our project?](https://docs.google.com/document/d/1MJnU0VIl27_yZjVd8knz7H6J6tDVe_De9yM7yQ6JnyQ/edit#heading=h.1hyojxrx2svo)
 
