@@ -46,7 +46,7 @@
 23. [[Vein Detection]]
 24. [[Voice Interaction]]
 25. [Swarm UI](https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-UI)
-26. [Swarm Server](https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-Server)
+26. [Swarm Activity](https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-Activity)
 27. [Swarm Logic](https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-Logic)
 
 ## LIBRARIES:
