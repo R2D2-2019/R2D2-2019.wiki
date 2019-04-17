@@ -34,6 +34,7 @@ When we keep the weight, budget, lifting capacity and size of the arm in mind, w
 [Installation of Servo Controlled 4DOF DIY](https://github.com/R2D2-2019/R2D2-2019/wiki/Servo-Controlled-4DOF-DIY)
 
 ## 4. UML diagrams
+The `gcode_generator_c` is an interface. The reason this is an interface is because every robot arm may have different gcode commands. The interface has a protected `char buffer[Size]`, because the size of every arm may differ aswell. The `uarm_gcode_generator_c` inherits from `gcode_generator_c` and is responsible for creating a gcode command for the uArm Swift Pro.
 <p align="center">
   <img src="https://i.imgur.com/9LU2qo7.png" width="80%" height="80%">
 </p>
