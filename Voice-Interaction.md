@@ -24,10 +24,10 @@ The [voice interaction]( https://trello.com/c/apoLrHkh/6-defenitions) module is 
 Interfaces must be described via the black box principle. Only the operations on a module and the results of these may be described. The implementation may not be described in this section. The interface is divided in two parts:
 
 #### Input
-- Audio stream (needs research)
+- Audio stream: needs to be further researched which kind of audio stream is needed this differs depending on the library or hardware used. 
 
 #### Output
-- Robot interpretable commands (needs research)
+- Robot interpretable commands, these commands are shared between this module and the RMM(robot management module)and maybe even the swarm management module. The basic idea is a enum class with commands and the packet for the can bus only contains an variable from the type commands. More about this can be found [here](https://docs.google.com/document/d/1sY_fgovZxItJYEgZ9unOefylNj5e4uo-Ay2g0Jt5aOs/edit?usp=sharing)
 
 
 
