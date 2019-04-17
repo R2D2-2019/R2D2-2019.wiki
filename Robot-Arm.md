@@ -34,8 +34,9 @@ When we keep the weight, budget, lifting capacity and size of the arm in mind, w
 [Installation of Servo Controlled 4DOF DIY](https://github.com/R2D2-2019/R2D2-2019/wiki/Servo-Controlled-4DOF-DIY)
 
 ## 4. UML diagrams
-
-[](https://i.imgur.com/9LU2qo7.png)
+<p align="center">
+  <img src="https://i.imgur.com/9LU2qo7.png" width="80%" height="80%">
+</p>
 
 ## 5. Development Log
 
