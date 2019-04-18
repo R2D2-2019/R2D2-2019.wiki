@@ -132,7 +132,8 @@ PO chose we use PS2 controller and a Trust Formula gaming wheel and pedals.
 Research what input is of PS2 controller and Trust Formula
 
 ## Sprint 2
-Made a recomendation list 
+Made a recomendation list.
+Added a USB-controller library for reading controller inputs. This library uses the [libusb](https://github.com/libusb/libusb) library.
 
 ## Sprint 1
 Checked for USB controllers.
