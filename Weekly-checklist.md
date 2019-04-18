@@ -1,3 +1,5 @@
+Weekly things todo for a engineer:
+
 -   devlog
     
 -   trello kaart inleveren
@@ -7,5 +9,3 @@
 -   pr naar master
     
 -   retrospective (individueel & team)
-    
--   meetings etc.
