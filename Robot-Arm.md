@@ -64,6 +64,7 @@ The `gcode_generator_c` is an interface. The reason this is an interface is beca
   - Including adjacent tests with `Catch2`
 
 ### Sprint 6
+- Created UML diagrams for `gcode_generator_c` and its derived classes
 - We've integrated `uarm_gcode_generator_c` with `uarm_swift_c`
   - This way, `uarm_swift_c` can call functions from `uarm_gcode_generator_c`
 - Pull requests from `features` to `release`
