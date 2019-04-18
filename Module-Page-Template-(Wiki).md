@@ -15,6 +15,7 @@ find out how to enable mermaid
 | 2 |Interface description  |
 | 3 |Research  |
 | 4 |UML Diagrams  |
+| 5 |Development log |
 
 ## 1. Description
 Modules must be briefly described. The description must tell something about its applications and what it can and can't do.
@@ -78,3 +79,7 @@ Example:
 this week we have researched X and programmed Y. The current state of the module is Z.
 ### week 8
 his week we have researched X and programmed Y. The current state of the module is Z.
+
+## 5. Development log
+
+The development log show what every sprint has been done.
