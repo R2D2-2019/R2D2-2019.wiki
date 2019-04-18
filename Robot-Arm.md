@@ -68,3 +68,5 @@ The `gcode_generator_c` is an interface. The reason this is an interface is beca
   - This way, `uarm_swift_c` can call functions from `uarm_gcode_generator_c`
 - Pull requests from `features` to `release`
 - Pull requests from `release` to `master`
+- Troubleshooting uarm
+  - When sending a command to the uarm, it does not work, however it has worked before.
