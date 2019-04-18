@@ -18,6 +18,7 @@
 | 2 |[Interface description](#2-Interface-description)  |
 | 3 |[Research](#3-Research)  |
 | 4 |[Recommendation](#4-Recommendation)  |
+| 5 |[Development log](#5-Development-Log)  |
 
 ## 1. Description
 The external communication module is responsible for the following communication types:
@@ -83,3 +84,24 @@ The maximum range of the NRF24L01 is around 80 meters. Increasing the range furt
 ## 4. Recommendation
 
 Considering the different protocols and test results, we recommend that the 802.11 b/g/n protocol is used during the project for intrasystem communication.
+
+## 5. Development Log
+
+#### Target functionality
+- Communication between Arduino Due and an ESP8266 module
+
+
+#### Current functionality
+[SPISlave](https://github.com/esp8266/Arduino/tree/master/libraries/SPISlave) can recieve messages, but there seems to be an issue where all the 4 byte messages we tried to send got buffered into an array of 32 bytes. Even though the functionality states that if a message is recieved smaller than 32 bytes the rest should be filled with 0's which it does not. We can recieve but the functionality right now is not practical and does not meet the requirements for this module.
+
+#### Required Hardware
+- Arduino Due
+- ESP8266
+
+### Sprint 6
+- Tried using the [SPISlave](https://github.com/esp8266/Arduino/tree/master/libraries/SPISlave) library for ESP8266. Has some issues with receiving the data. Used a logic analyzer to check if the data has been send correctly which it does.
+
+### Sprint 7
+- 2 members continue trying to get the library working.
+- Looking into Espressif SDK and I2C.
+
