@@ -1,11 +1,14 @@
 Weekly things todo for a engineer:
 
--   devlog
+-   devlog (before Wednesday 8:30)
     
--   trello kaart inleveren
+-   hand in  trello card (before thursday 23:59)
     
--   peer reviews
+-   peer reviews (before thursday 23:59)
     
--   pr naar master
+-   pr to master (before Wednesday 8:30)
     
--   retrospective (individueel & team)
+-   retrospective individually (before thursday 23:59)
+
+-   retrospective team
+
