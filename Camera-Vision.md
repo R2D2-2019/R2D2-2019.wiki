@@ -40,36 +40,32 @@
 ## Recommendations
 
 ## Development log
-### Week 9
+### Sprint 5 / Week 9
 * Ongoing
-### Week 8
+### Sprint 4 / Week 8
 * Ordered hardware
-* Took apart the weight scale in the TI lab for the load sensors
-* Solder CAN bus
 * Updating wiki page
 
-### Week 7
+### Sprint 3 / Week 7
 * Set up of modules: 
-  * Load sensor 
   * Vein camera 
   * Thermal vision
   * RGB camera
 * Translating documents to set it up on the wiki page
 * Vein detection prototype(NIRS)
 
-### Week 6
+### Sprint 2 / Week 6
 * Finalized hardware advice Load sensor, camera's and hardware platform
 * Defined more modules to split Camera/Vision 
 * continuation of research Vision
 
-### Week 5
+### Sprint 1 / Week 5
 Set up Microsoft Teams within scrum team.
 * Research Vision
 * Research Codec's
 * Research Hardware platforms(Raspberry Pi, Orange Pi, Nvidia Jetson)
 * Research Thermal camera
 * Research Time of Flight camera
-* Research Load sensor
 
 ### Week 1 - Week 4
 Preparation work R2D2 project(classes about research, scrum, making project cards on Trello, module idea's, scrum Workshop) etc
