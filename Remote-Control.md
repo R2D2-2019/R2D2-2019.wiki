@@ -115,6 +115,8 @@ The first thing that was tried is connecting the game port following the scheme 
 # Development log
 ## Sprint 7
 Entered development log in this wiki page.
+Added additional methods for the serial communication.
+
 ## Sprint 6
 
 ## Sprint 5
@@ -122,7 +124,8 @@ Solder a connector for a PS2 controller to Arduino.
 
 ## Sprint 4
 Entered research in wiki.
-Made a way to read information of a PS2 controller
+Made a way to read information of a PS2 controller.
+Added a layer on top of [this](https://github.com/manashmndl/SerialPort) library for easy serial communication between the Arduino and the PC.
 
 ## Sprint 3
 PO chose we use PS2 controller and a Trust Formula gaming wheel and pedals.
