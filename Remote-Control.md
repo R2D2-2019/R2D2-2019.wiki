@@ -1,28 +1,14 @@
-# Description module
-A module that reads what type of button is pressed from a PS2 controller and which direction the analog sticks are pushed. The module also read from a "Trust Formula race master" wheel which direction its pulled, which of its pedals is pressed and from a PC keyboard.
+# Module remote control
 
----
+All robots need a type of controller to be given instructions. But we don't want to build a unique controller for every robot. So we are going to make a universal remote control so that it works on every robot.
 
-## Table of content
-- [User stories](#user-stories)
-- [Why is this module relevant?](#why-is-this-module-relevant)
-- [Research](#research)
-    + [Why do we need to make an own controller?](#why-do-we-need-to-make-an-own-controller)
-    + [PS2 Controller](#ps2-controller)
-        - [Input](#input)
-        - [Output](#output)
-        - [Wiring](#wiring)
-        - [Low level](#low-level)
-        - [High level](#high-level)
-            + [Command byte](#1-command-byte)
-            + [Data byte](#2-data-byte)
-        - [How does a PS2 controller work?](#how-does-a-ps2-controller-work)
-        - [What does a PS2 controller send?](#what-does-a-ps2-controller-send)
-    + [Trust Formula 1](#trust-formula-1)
-        - [How are the buttons and steering wheel of the Trust Formula 1 steering wheel connected to the game port?](#How-are-the-buttons-and-steering-wheel-of-the-Trust-Formula-1-steering-wheel-connected-to-the-game-port)
-    + [How do we make the data packages the same?](#how-do-we-make-the-data-packages-the-same)
-    + [Does libusb work with an Arduino Due?](#does-libusb-work-with-an-arduino-due)
-- [Sources](#sources)
+| Index | Subject |
+| -- | -- |
+| 1 | [Description](#description) |
+| 2 | [Interface](#interface) |
+| 3 | [Research](#research) |
+| 4 | [UML diagrams](#uml-diagrams) |
+| 5 | [Development log](#development-log) |
 
 ---
 
@@ -35,6 +21,9 @@ A module that reads what type of button is pressed from a PS2 controller and whi
 
 ---
 
+# Description
+A module that reads what type of button is pressed from a PS2 controller and which direction the analog sticks are pushed. The module also read from a "Trust Formula race master" wheel which direction its pulled, which of its pedals is pressed and from a PC keyboard.
+
 ## User stories
 As an operator I want to control the robot on the computer and on a controller.
 
@@ -46,27 +35,15 @@ As an operator I want an easy to use controls for the robot.
 
 As an operator I want to use different kinds of controllers.
 
---- 
-
-# Why is this module relevant?
-All robots need a type of controller to be given instructions. But we don't want to build a unique controller for every robot. So we are going to make a universal remote control so that it works on every robot.
-
 ---
-# Research
-### Why do we need to make an own controller?
-The project owner told us to not make an controller, but to use an existing controller to connect with a
-pc. More research and time are required for designing, creating and testing a custom-made
-controller. With an existing controller you only need to research what the format of the output is and
-decode the data on the pc. While you can make a controller with cheap components, you can buy
-USB-controllers at web shops for a low prize.
+
+# Interface
 ## PS2 controller
-### How does a PS2 controller work?
-For a handheld game controller all buttons have a tiny curved disk that is very conductive. It pushes against a strip which than raises the level of conductivity of the strip. With this technology it has a small sense of pressure-sensitivity. The input of a 2-axis joystick is how much the potentiometer resistance is measured with a 5k ohm as center. [1] 
-## Low level
+### Low level
 A PS2 controller sends and receives bytes at the same time(full duplex).
 The clock is held high until a byte is to be sent. It then drops low (active low) to start 8 cylces during which data is simultaneously sent and received. When the clock edge drops low, the values on the line start to change. When the clock goes from low to high, value are actually read. Bytes are transferred LSB (least significant bit) first, so the bits on the left (earlier in time) are less significant.
 
-## High level
+### High level
 Packets exist out of 3 header bytes and then 2, 6 or 18 bytes for commands and controller.
 
 #### 1. Command byte:
@@ -83,7 +60,7 @@ if the packet is 5 bytesthe post header bytes are only the buttons per bit.
 if the packet is 9 bytesthe post header bytes are used for settings and info.
 if the packet is 21 bytes the post header are first 2 bytes for vibration then 4 bytes for analog sticks then per byte one button.
 
-## Wiring
+### Wiring
 
 Wiring | Usage
 ------ | --------------------------
@@ -97,11 +74,7 @@ Blue   | Clock 100-500 kH/z
 White  | Unknown                  
 Green  | Acknowledge                    
 
-## Trust Formula 1
-### How are the buttons and steering wheel of the Trust Formula 1 steering wheel connected to the game port?
-On internet is no information about the connection between the buttons and the controller, so we have to find out our self.
-The first thing that was tried is connecting the game port following the scheme found on wikipedia [5]. This didn't work, the Arduino couldn't read the buttons and potentiometers properly. The next thing tried was opening the wheel and pedals, this dit work. With help of reverse engineering a table is constucted with all the connections.
-
+## Trust Formula
 Color inside connector | Game port pin | Button / Joystick                       | Gameport name
 ---------------------- | ------------- | --------------------------------------- | -------------- 
 Black                  | 2             | Left upper button <br> Gear shift up    | Button 1   
@@ -115,10 +88,52 @@ Purple                 | 6             | Pedals                                 
 Gray                   | 1             | VCC                                     | VCC           
 White                  | 4             | Ground                                  | Ground        
 
-### How do we make the data packages the same?
+
+# Research
+## Why do we need to make an own controller?
+The project owner told us to not make an controller, but to use an existing controller to connect with a
+pc. More research and time are required for designing, creating and testing a custom-made
+controller. With an existing controller you only need to research what the format of the output is and
+decode the data on the pc. While you can make a controller with cheap components, you can buy
+USB-controllers at web shops for a low prize.
+## How do we make the data packages the same?
 # TO DO
-### Does libusb work with an Arduino Due?
+
+## Does libusb work with an Arduino Due?
 We can't communicate with the Arduino Due using libusb. When you print the list of connected devices, you can find the Arduino Due However, Windows sees the Arduino Due as a COM-port. A solution for this is using a library for serial communication.
+## PS2 controller
+### How does a PS2 controller work?
+For a handheld game controller all buttons have a tiny curved disk that is very conductive. It pushes against a strip which than raises the level of conductivity of the strip. With this technology it has a small sense of pressure-sensitivity. The input of a 2-axis joystick is how much the potentiometer resistance is measured with a 5k ohm as center. [1] 
+## Trust Formula 1
+### How are the buttons and steering wheel of the Trust Formula 1 steering wheel connected to the game port?
+On internet is no information about the connection between the buttons and the controller, so we have to find out our self.
+The first thing that was tried is connecting the game port following the scheme found on wikipedia [5]. This didn't work, the Arduino couldn't read the buttons and potentiometers properly. The next thing tried was opening the wheel and pedals, this dit work. With help of reverse engineering a table is constucted with all the connections.
+
+
+# UML diagrams
+
+# Development log
+## Sprint 7
+Entered development log in this wiki page.
+## Sprint 6
+
+## Sprint 5
+Solder a connector for a PS2 controller to Arduino.
+
+## Sprint 4
+Entered research in wiki.
+Made a way to read information of a PS2 controller
+
+## Sprint 3
+PO chose we use PS2 controller and a Trust Formula gaming wheel and pedals.
+Research what input is of PS2 controller and Trust Formula
+
+## Sprint 2
+Made a recomendation list 
+
+## Sprint 1
+Checked for USB controllers.
+Made designs for self made controllers
 
 ---
 ## Sources
