@@ -115,7 +115,7 @@ The first thing that was tried is connecting the game port following the scheme 
 # Development log
 ## Sprint 7
 Entered development log in this wiki page.
-Added additional methods for the serial communication.
+Added additional methods for the serial communication class.
 
 ## Sprint 6
 
