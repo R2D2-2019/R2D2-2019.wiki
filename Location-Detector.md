@@ -38,3 +38,11 @@ Reliable is an abstract word, however as discussed with the CEO, "The most accur
 The outcome of this research is that GPGGA and GPRMC are our prefered formats. 
 ### [What GNSS modules are best to use?](https://github.com/R2D2-2019/R2D2-2019/wiki/GNSS-Comparison-Page) 
 
+## 4. UML diagrams
+
+![class diagram](https://cdn1.imggmi.com/uploads/2019/4/18/98e500a6896f6bd92ceb2a6b1ebccd2c-full.png)
+
+![activity diagram](https://cdn1.imggmi.com/uploads/2019/4/18/999aad06be39c64556da61dcac9a4261-full.png)
+
+## 5. 
+
