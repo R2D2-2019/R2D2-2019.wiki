@@ -5,7 +5,7 @@ In order to use the uArm Swift Pro we connect it through hardware UART with the 
  ![](https://i.imgur.com/CNz3aS3.png)
 
 # Programming the uArm
-As seen in the previous chapter, the uArm works with UART. So first, create a UART bus connection. Then pass the bus into the uArm constructor. It is always necessairy to call the `.init()` function in order to move the uArm. For an example, see the code below.
+As seen in the previous chapter, the uArm works with UART. So first, create an UART bus connection. Then pass the bus into the uArm constructor. It is always necessairy to call the `.init()` function in order to move the uArm. For an example, see the code below.
 ```cpp
 #include <uarm_swift_pro.hpp>
 #include <hwlib.hpp>
