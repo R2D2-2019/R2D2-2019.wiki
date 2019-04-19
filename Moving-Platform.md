@@ -48,3 +48,7 @@ In these tests the Turtle platform was tested on the following:
 ## Sprint 1
 
 The first sprint we divided the different modules within the group. The module was a moving platform module that we broke down into three different categories, air, land and water drones/rovers. We split these three moving platform modules into groups of two within our own group.
+
+## Sprint 2
+
+This second sprint the team explored the three categories of moving platform deeper, because the team had to make an advisory report to the CEO. We kept the subgroups that we used the week before, so that every member of the team would not have to become familiar again with the material.
