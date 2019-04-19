@@ -74,12 +74,12 @@ Cons:
 
 **Voce library test.**
 
-After some testing we come to the conclusion that the voce library does not meet the specified requirments of the product owner. We did choose this library because  it has a simple C++ interface and seems easy to use. The disadvantage of the library are the following: 
+After some testing we came to the conclusion that the voce library does not meet the requirments of the product owner. We chose this library because it had a simple C++ interface and seemed easy to use. But the disadvantages of the library are as follows: 
 
  - Works only with microsoft visual studio or gcc compiler (in our project we use mingw). 
  - The application is very slow even on a windows machine.
-	 Our robot is based on arduino due's or in some cases a raspberry pi this hardware has lower specification then the windows machine we tested on this will result in ever lower performence.
- - The library uses java  under the hood. 
-	 In our case we don't  have a java programmer in our team so changing the library is a time consuming job.  The library uses java virtual machine to run the library in C++ this solution is inefficient. 
+	 Our robot is based on arduino due's or in some cases a raspberry pi, this hardware has lower specification                 than the windows machine we tested on. This will result in even lower performence. 
+ - The library uses java under the hood. 
+	 In our case we don't have a java programmer in our team so changing the library is a time consuming job. The library uses java virtual machine to run the library in C++, this solution however is inefficient. 
 
 Eventually we found out that the voce library is a layer on top of the Sphinx toolkit. The sphinx toolkit exists of a java based library called shinx4 and a lightweight C library called pocketsphinx. We want to test/reasearch if pocketsphinx fits our requirments. 
