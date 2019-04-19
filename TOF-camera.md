@@ -61,10 +61,10 @@ A 3D image
 
 ## Microsoft Kinect v2
 * Range: 0.4m – 4.5m
-* Resolution: Depth: 
-* 512x424 at30fps
+* Resolution: 
+  * Depth: 512x424 at 30fps
   * RGB : 1920x1080 at 30fps
-  * Field of View: 70° horizontal, 60° vertical
+* Field of View: 70° horizontal, 60° vertical
 * Interface: USB 3.0
 * Dimension: 250x66x67mm
 * Weight: 970g
