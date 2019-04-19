@@ -45,4 +45,6 @@ In these tests the Turtle platform was tested on the following:
 
 # 5. Development log
 
-## Sprint Week 1
+## Sprint 1
+
+The first sprint we divided the different modules within the group. One module consisted of researching a health monitor system for the drone/rover. The other module was a moving platform module that we broke down into three different categories, air, land and water drones/rovers. We split these three moving platform modules into groups of two within our own group.
