@@ -43,6 +43,7 @@ In these tests the Turtle platform was tested on the following:
 
 # 4. UML-Diagram
 
+![](https://drive.google.com/open?id=1r10BnrpAsvbw_Mtv2ChNa_bmUEXJElEI)
 # 5. Development log
 
 ## Sprint 1
