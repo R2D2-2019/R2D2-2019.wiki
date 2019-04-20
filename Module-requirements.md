@@ -8,6 +8,7 @@
    - [Display](#display)
    - [End Effectors](#endeffectors)
    - [Fire Extinguisher](#fire-extinguisher)
+   - [Gas Detection](#gas-detection)
    - [Hazard Detection](#hazard-detection)
    - [Health Monitor](#health-monitor)
    - [Load Sensor](#load-sensor)
@@ -61,6 +62,11 @@
 - Must be able to resist water
 - Should be able to perform in high temperatures
 
+### [Gas Detection](#gas-detection)
+- Use (at first) the sensors from TI-lab
+  - MQ-2
+  - MQ-3
+  - DSM501A
 
 ### [Hazard Detection](#hazard-detection)
 - The first disaster area the robot should help, is in an area with collapsed buildings. Specifically: these buildings are houses.
