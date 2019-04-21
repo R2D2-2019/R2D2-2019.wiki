@@ -41,7 +41,7 @@ The `gcode_generator_c` is an interface. The reason this is an interface is beca
 </p>
 
 ### `robot_arm_interface_c`
-The `robot_arm_interface_c` is responsible for creating an all purpose class. Every robot arm has the following functionality:
+The `robot_arm_interface_c` is responsible for creating an all-purpose class. Every robot arm has the following functionality:
 - Ability to move its head to a coordinate
 - Ability to move its head to a coordinate, given a certain speed
 - Ability to rotate its head
