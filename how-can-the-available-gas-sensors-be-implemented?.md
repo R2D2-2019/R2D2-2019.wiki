@@ -2,7 +2,9 @@
 
 ## Responsible Persons
 
-> Bas E (Writing this page)
+> Bas E (Writing this page & MQ-2 research)
+> Dylan E (MQ-8 research)
+> Jasper O (MQ-9 research)
 
 ## Management summary
 >To Do
