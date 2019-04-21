@@ -41,9 +41,22 @@ The `gcode_generator_c` is an interface. The reason this is an interface is beca
 </p>
 
 ### `robot_arm_interface_c`
+The `robot_arm_interface_c` is responsible for creating an all purpose class. Every robot arm has the following functionality:
+- Ability to move its head to a coordinate
+- Ability to move its head to a coordinate, given a certain speed
+- Ability to rotate its head
+
 <p align="center">
-  <img src="https://i.imgur.com/kphmbrH.png" width="100%" height="100%">
+  <img src="https://i.imgur.com/RjvTPbe.png" width="80%" height="80%">
 </p>
+
+### Overview
+Currently, this is the overview of the class diagram. So far, only `uarm_swift_pro_c` has been implemented.
+
+<p align="center">
+  <img src="https://i.imgur.com/AvY5YdP.png" width="80%" height="80%">
+</p>
+
 ## 5. Development Log
 
 #### Target functionality
