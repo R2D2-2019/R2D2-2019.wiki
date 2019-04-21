@@ -26,6 +26,8 @@ This module will return the PPM values of the requested gasses.
 
 ## 4. UML diagrams
 
+![Class Diagram](https://cdn.discordapp.com/attachments/555768357773901834/569495056998858782/Class_diagram_gas_detection.png)
+
 ## 5. Development Log
 
 ### Sprint 6
