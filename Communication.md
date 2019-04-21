@@ -102,6 +102,9 @@ Considering the different protocols and test results, we recommend that the 802.
 - Tried using the [SPISlave](https://github.com/esp8266/Arduino/tree/master/libraries/SPISlave) library for ESP8266. Has some issues with receiving the data. Used a logic analyzer to check if the data has been send correctly which it does.
 
 ### Sprint 7
-- 2 members continue trying to get the library working.
+- 2 members continue trying to get the [SPISlave](https://github.com/esp8266/Arduino/tree/master/libraries/SPISlave) library working.
 - Looking into Espressif SDK and I2C.
+
+### Sprint 8
+- Looking into using the ESP-01 with AT-commands over a serial connection.
 
