@@ -39,7 +39,7 @@
 16. [[Power]]
 17. [[Remote Control]]
 18. [[Robot-Arm]]
-19. [[Sound]]
+19. [[Sound playback]]
 20. [[Swarm Controller]]
 21. [[Swarm Simulation]]
 22. [[TOF camera]]
