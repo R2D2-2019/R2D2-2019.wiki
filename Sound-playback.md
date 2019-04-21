@@ -1,13 +1,4 @@
-# Module X
-A module that does something, somehow.
-
-THIS PAGE IS STILL A W.I.P.
-Todo:
-inventarize the subjects needed
-
-Find out how to create anchor links
-
-find out how to enable mermaid
+# Sound Playback
 
 |index| subject |
 |--|--|
@@ -19,7 +10,7 @@ find out how to enable mermaid
 | 6 |Unit tests |
 
 ## 1. Description
-Modules must be briefly described. The description must tell something about its applications and what it can and can't do.
+This module is responsible for making sound.
 
 ## 2. Interface description
 Interfaces must be described via the black box principle. Only the operations on a module and the results of these may be described. The implementation may not be described in this section. The interface is divided in two parts:
@@ -69,3 +60,4 @@ his week we have researched X and programmed Y. The current state of the module 
 ## 6. Unit tests
 
 This needs to be determined how the documentation exactly needs to be done. 
+
