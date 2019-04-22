@@ -40,9 +40,17 @@ The outcome of this research is that GPGGA and GPRMC are our prefered formats.
 
 ## 4. UML diagrams
 
-![](https://cdn1.imggmi.com/uploads/2019/4/18/98e500a6896f6bd92ceb2a6b1ebccd2c-full.png)
-
 ![](https://cdn1.imggmi.com/uploads/2019/4/18/999aad06be39c64556da61dcac9a4261-full.png)
 
-## 5. 
+![](https://imggmi.com/full/2019/4/18/98e500a6896f6bd92ceb2a6b1ebccd2c-full.png)
+
+## 5. Development Log 
+
+### week 10
+Code was added to the gy-neo library and research on nmea sentences was completed. Adding GNSS modules to the decision list. 
+
+### week 9
+Activity and class diagrams were made, started on nmea research, started on research on which GNNS modules to buy. 
+
+### week 8 
 
