@@ -30,7 +30,7 @@ Text:
 
 ## Product owner decision
 
-After a conversation with the product owner, he has decided we will proceed using the "oled SPI display 80x160 full color" display as well as the "128x64 OLED". The latter will be tested/implemented with both I2C and SPI.
+After a conversation with the product owner, he has decided we will proceed using the "oled SPI display 80x160 (IPS) full color" display as well as the "128x64 OLED". The latter will be tested/implemented with both I2C and SPI.
 
 ## What screens are available?
 The product owner wanted us to look up different screens. These screens have to meet the following criteria:
@@ -61,7 +61,7 @@ e-ink 2.13 inch | 18.00€ | [link](http://technische-informatica.nl/ti-lab-shop
 1.44 inch 128 x 128 | 4.00€ | [link](http://technische-informatica.nl/ti-lab-shop/lcd%206.html)
 touch 176x220 LCD | 3.50€ | [link](http://technische-informatica.nl/ti-lab-shop/lcd%205.html)
 32 x 128 oled screen | 2.00€ | [link](http://technische-informatica.nl/ti-lab-shop/oled%203.html)
-80 x 160 oled screen color (ips) | 3.50€ | [link](http://technische-informatica.nl/ti-lab-shop/oled%202.html)
+80 x 160 oled screen color (IPS) | 3.50€ | [link](http://technische-informatica.nl/ti-lab-shop/oled%202.html)
 64 x 128 oled screen | 3.00€ | [link](http://technische-informatica.nl/ti-lab-shop/oled%201.html)
 64 x 48 oled for nodemcu | 3.00€ | [link](http://technische-informatica.nl/ti-lab-shop/OLED%2064x48%20for%20nodemcu.html)
 
@@ -101,7 +101,7 @@ ___
 At this moment it looks like "one size fits all" is the most convenient solution. A relative small color display should be enough for all the applications that have to be made on the robot.
 
 The product owner has instructed us to implement a few displays to be able to make a better decision based on lab tests that we can only execute with an implementation. 
-For now the PO has chose to have us implement two OLED displays.
+For now the PO has chose to have us implement one OLED display and one LCD (IPS) display.
 
 ___
 
@@ -120,7 +120,7 @@ ___
 
 ## Display we recommend
 
-At this moment we recommend the "oled SPI display 80x160 (ips) full color" from the TI lab. 
+At this moment we recommend the "oled SPI display 80x160 (IPS) full color" from the TI lab. 
 
 If a module needs touch then we recommend the "176x220 color LCD LGPD4524 + touch" display. 
 
