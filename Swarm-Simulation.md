@@ -7,9 +7,6 @@ A swarm simulator is an application that lets developers and engineers to test i
 ***
 # 2. Interface description
 
-***
-
-# 3. Research
 As a developer I want to be able to test if the software to control the robots is correct without flashing and booting every robot.
 
 
@@ -27,6 +24,8 @@ For the input of the simulation, it is not yet definable what exactly will be in
 The output of the simulation is hard to determine. There is no clear picture yet of all the modules and types of robots that will be simulated. This way it is hard to predict what data will be useful for the developers to get back from the simulator. What existing software mainly does is presenting a 2D or 3D rendering of the environment with all robots inside. This way a developer can visually confirm the code is working as expected. But the project is pretty complex, so more objective data will be needed to confirm if everything is working as expected.
 
 ***
+
+# 3. Research
 
 ### Why is this module relevant?
 A simulator in general for robotics is making an application for physicial robot without depending on the actual machine, so it saves alot of cost and time, this way you can built the robot without modifications
