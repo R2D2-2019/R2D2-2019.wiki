@@ -1,11 +1,11 @@
-# 1.Description
+# 1. Description
 
 **FOR NOW THE POSITION AND FUNCTION IS NOT COMPLETELY CLEAR, WILL BE UPDATED SOON**
 
 A swarm simulator is an application that lets developers and engineers to test if robots that are supposed to work together in a swarm. This software can be useful because not every robot has to be flashed and booted. Furthermore there is no physical danger to the environment and surroundings. Also situations that are hard to test in the real world, can be simulated with relative ease.
 
 ***
-# 2.Interface description
+# 2. Interface description
 
 ***
 
@@ -42,7 +42,7 @@ Another simulator that was found on the internet was Kilombo. This piece of soft
 
 ***
 
-# 4.Sources
+# 4. Sources
 Pinciroli, C., Trianni, V., O'Grady, R., Pini, G., Brutschy, A., Brambilla, M., ... & Stirling, T. (2011, September). ARGoS: a modular, multi-engine simulator for heterogeneous swarm robotics. In 2011 IEEE/RSJ International Conference on Intelligent Robots and Systems (pp. 5027-5034). IEEE.
 Staranowicz, A., & Mariottini, G. L. (2011, May). A survey and comparison of commercial and open-source robotic simulator software. In Proceedings of the 4th International Conference on PErvasive Technologies Related to Assistive Environments (p. 56). ACM.
 Website of Argos3: https://www.argos-sim.info/index.php
