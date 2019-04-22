@@ -20,6 +20,12 @@ Circle:
 * radius of circle
 * color
 
+Text:
+* location x and y
+* color
+* length
+* text
+
 ## Hardware
 
 ## Product owner decision
