@@ -55,7 +55,7 @@ e-ink 2.13 inch | 18.00€ | [link](http://technische-informatica.nl/ti-lab-shop
 1.44 inch 128 x 128 | 4.00€ | [link](http://technische-informatica.nl/ti-lab-shop/lcd%206.html)
 touch 176x220 LCD | 3.50€ | [link](http://technische-informatica.nl/ti-lab-shop/lcd%205.html)
 32 x 128 oled screen | 2.00€ | [link](http://technische-informatica.nl/ti-lab-shop/oled%203.html)
-80 x 160 oled screen color | 3.50€ | [link](http://technische-informatica.nl/ti-lab-shop/oled%202.html)
+80 x 160 oled screen color (ips) | 3.50€ | [link](http://technische-informatica.nl/ti-lab-shop/oled%202.html)
 64 x 128 oled screen | 3.00€ | [link](http://technische-informatica.nl/ti-lab-shop/oled%201.html)
 64 x 48 oled for nodemcu | 3.00€ | [link](http://technische-informatica.nl/ti-lab-shop/OLED%2064x48%20for%20nodemcu.html)
 
@@ -114,7 +114,7 @@ ___
 
 ## Display we recommend
 
-At this moment we recommend the "oled SPI display 80x160 full color" from the TI lab. 
+At this moment we recommend the "oled SPI display 80x160 (ips) full color" from the TI lab. 
 
 If a module needs touch then we recommend the "176x220 color LCD LGPD4524 + touch" display. 
 
