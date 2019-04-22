@@ -33,6 +33,9 @@ Imagine having a swarm of 40 robots and you want to execute a rescue operation. 
 - ["Can we use Robotic Process Automation (RPA) to automate more operator processes in the R2D2 Swarm Controller logic base?"](https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-Logic:-RPA-Research)
 
 ## Development Log
+### Sprint 5
+During this sprint we got peer reviews for the RPA research and processed this. Towards the middle of this sprint we met with Brian and decided this module would go on hold for now.
+
 ### Sprint 4
 During the second sprint we’ve mostly peer reviewed other documents and done inventory. A small portion of time was spent on setting up the wiki. We also refined the RPA research a bit and set it up to be peer reviewed.
 
