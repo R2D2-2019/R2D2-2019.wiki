@@ -28,10 +28,6 @@ The output of the simulation is hard to determine. There is no clear picture yet
 
 ***
 
-### What is the function of a swarm simulation?
-
-***
-
 ### Why is this module relevant?
 A simulator in general for robotics is making an application for physicial robot without depending on the actual machine, so it saves alot of cost and time, this way you can built the robot without modifications
 The simulator allows for robotics programs to be conveniently written and debugged off-line with the final version of the program tested on an actual robot. This primarily holds for industrial robotic applications only, since the success of off-line programming depends on how similar the real environment of the robot is to the simulated environment.
