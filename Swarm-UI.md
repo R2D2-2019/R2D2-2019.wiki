@@ -39,7 +39,7 @@ The swarm needs to be able to communicate with the operator and vice versa, this
 
 ## Development Log
 ### Sprint 7
-We have been focussing on making the module ready to be carried over by another team. We have taken the research, the code, and the wiki into consideration while doing so. The code is not yet ready to be pulled into release. At the end of the sprint, there was a suggestion to make the CommandNode like a python dictionary.
+We have been focussing on making the module ready to be carried over by another team. We have taken the research, the code, and the wiki into consideration while doing so. The code is not yet ready to be pulled into release. At the end of the sprint, there was a suggestion to make the CommandNode like a python dictionary as can be seen in [this pull request](https://github.com/R2D2-2019/swarm_controller/pull/5#discussion_r276751135).
 
 ### Sprint 6
 Due to increased transparency with the python communication bus, we have started restructuring the code to better accommodate a server-less environment. This meant that some code had to be redone. The new code has also incorporated the answers of the first year students to our questionnaire.
