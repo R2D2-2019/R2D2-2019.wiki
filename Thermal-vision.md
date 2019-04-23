@@ -1,4 +1,4 @@
-thermal vision camera
+Thermal vision camera
 ================================
 
 What is thermal vision?
