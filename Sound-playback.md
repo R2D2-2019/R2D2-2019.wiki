@@ -6,7 +6,7 @@
 | 2 |Interface description  |
 | 3 |Research  |
 | 4 |UML Diagrams  |
-| 5 |connection diagrams |
+| 5 |Connection diagrams |
 | 6 |Development log |
 | 7 |Unit tests |
 
