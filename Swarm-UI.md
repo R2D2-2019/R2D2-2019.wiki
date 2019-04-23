@@ -38,8 +38,11 @@ The swarm needs to be able to communicate with the operator and vice versa, this
 - ["What would be the ideal command line interface for the Swarm Controller of R2D2?"](https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-UI:-CLI-Research)
 
 ## Development Log
+### Sprint 7
+We have been focussing on making the module ready to be carried over by another team. We have taken the research, the code, and the wiki into consideration while doing so. The code is not yet ready to be pulled into release. At the end of the sprint, there was a suggestion to make the CommandNode like a python dictionary.
+
 ### Sprint 6
-Due to increased transparancy with the python communication bus, we have started a restructure of the code to better accomodate a server-less environment. This meant that some code had to be redone. The new code has also incorporated the answers of the first year students to our questionnaire.
+Due to increased transparency with the python communication bus, we have started restructuring the code to better accommodate a server-less environment. This meant that some code had to be redone. The new code has also incorporated the answers of the first year students to our questionnaire.
 
 ### Sprint 5
 The tests have been conducted in the form of a survey. The results can be found [here](https://hogeschoolutrecht-my.sharepoint.com/:w:/g/personal/jens_bouman_student_hu_nl/EetCaBgOFT1OkUA9QRSNIjcBAWfEXY25ybtK7w6JUKOEWw?e=wRXUIa).
