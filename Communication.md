@@ -107,4 +107,5 @@ Considering the different protocols and test results, we recommend that the 802.
 
 ### Sprint 8
 - Looking into using the ESP-01 with AT-commands over a serial connection.
+- Created test code using the USART library [test code](https://drive.google.com/file/d/1etyeK6Q0kw0uJIdIoeO5FKgUmQ-B6cYP/view?usp=sharing). **NOTE:** code doesn't work yet. There is a problem in the USART library, problem has been submitted.
 
