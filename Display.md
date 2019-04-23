@@ -38,6 +38,9 @@ Text:
 
 After a conversation with the product owner, he has decided we will proceed using the "oled SPI display 80x160 (IPS) full color" display as well as the "128x64 OLED". The latter will be tested/implemented with both I2C and SPI.
 
+#### Wiring of the SSD1306:
+![SSD1306 Wiring](http://prntscr.com/nfxv6l)
+
 ### What screens are available?
 The product owner wanted us to look up different screens. These screens have to meet the following criteria:
 
