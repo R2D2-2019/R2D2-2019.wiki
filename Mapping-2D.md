@@ -10,8 +10,6 @@
 | 6 |Development log |
 
 ## 1. Description
-Modules must be briefly described. The description must tell something about its applications and what it can and can't do.
-
 This module generates a map based on data it receives. It does not generate the data by itself.
 
 It can create, update, expand and combine maps. It will not visualize the map. That is for another module.
@@ -31,13 +29,9 @@ The output is not yet determent but will most likely be a 2D grid.
 
 ## 3. Research
 
-### "Are there IP66 'watertight' Steppermotors suited for prolonged use in a floating boat?" (make this a link to this research's page)
-
 Put the Management summary for the research here.
 
-### "What type of microcontroller do we need for module X?" (make this a link to this research's page)
-
-Put the Management summary for the research here.
+https://docs.google.com/document/d/1rxoiyMBKo3GNFPLtWF2g9fUiaDnJI-fZ-crDEBiu7DQ/edit?usp=sharing
 
 
 ## 4. UML diagrams
@@ -50,7 +44,7 @@ Example:
 
 There has been a lot of research done on this module. We tested a lot of open source libraries. 
 
-The PO made the decision to make our own library. We are now testing different kind of implementations.
+The PO made the decision to make our own library. We are now testing different kinds of implementations.
 
 ### sprint 7
 We are researching different kind of implementations.
