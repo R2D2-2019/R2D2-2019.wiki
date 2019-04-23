@@ -42,7 +42,7 @@
 19. [[Sound playback]]
 20. [[Swarm Controller]]
 21. [[Swarm Simulation]]
-22  [[Thermal Vision]]
+22. [[Thermal Vision]]
 23. [[TOF camera]]
 24. [[Vein Detection]]
 25. [[Voice Interaction]]
