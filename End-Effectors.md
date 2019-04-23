@@ -51,13 +51,11 @@ The claw is powered by a servo motor (SG90 http://www.ee.ic.ac.uk/pcheung/teachi
 
 
 ## 5. Development Log
-A quick summary of the work done to the specific module during the most recent sprint.
-Every summary has a header with the week/sprint, the most recent sprint needs to be above the older ones.
-Example:
+
 ### Sprint 7
-This sprint we have researched X and programmed Y. The current state of the module is Z.
+This week we prepared the documentation for the transfer.
 ### Sprint 6
-This sprint we have researched X and programmed Y. The current state of the module is Z.
+This week we made a claw for Uarm. a PWM library has also been created.
 
 ## 5. Unit tests
 
