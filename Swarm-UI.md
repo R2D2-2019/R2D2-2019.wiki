@@ -17,7 +17,7 @@ The current state of the Swarm UI merely contains the CLI interface. GUI might b
 The Swarm UI doesn’t need to be on an embedded system.
 
 ## User story
-As a swarm operator I want to be able to control the swarm with ease with a user interface.
+As a swarm operator, I want to be able to control the swarm with ease with a user interface.
 
 ## Input
 User input 
@@ -38,6 +38,9 @@ The swarm needs to be able to communicate with the operator and vice versa, this
 - ["What would be the ideal command line interface for the Swarm Controller of R2D2?"](https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-UI:-CLI-Research)
 
 ## Development Log
+###Sprint 5
+The tests have been conducted in the form of a survey. The results can be found [here](https://hogeschoolutrecht-my.sharepoint.com/:w:/g/personal/jens_bouman_student_hu_nl/EetCaBgOFT1OkUA9QRSNIjcBAWfEXY25ybtK7w6JUKOEWw?e=wRXUIa).
+
 ### Sprint 4
 This sprint the code of the command line interface was changed to make adding commands easier, the addressing of separate robots has been added, and we have created a small test that first-year students can fill out to give us feedback. The tests will be conducted in sprint 5.
 
