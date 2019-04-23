@@ -14,19 +14,19 @@ Modules must be briefly described. The description must tell something about its
 
 This module generates a map based on data it receives. It does not generate the data by itself.
 
-It can create, update, expand and combine maps. It will not visualise the map. That is for another module.
+It can create, update, expand and combine maps. It will not visualize the map. That is for another module.
 
 ## 2. Interface description
 There is no interface yet
 
 #### Input
-datatypes for the input are yet to be determend but wil represent the following information.
+datatypes for the input are yet to be determent but wil represent the following information.
 direction,
 distance,
-location(GPS coordinats)
+location(GPS coordinates)
 
 #### Output
-The output is not yet determend but will most likely be a 2D grid.
+The output is not yet determent but will most likely be a 2D grid.
 
 
 ## 3. Research
@@ -50,12 +50,12 @@ Example:
 
 There has been a lot of research done on this module. We tested a lot of open source libraries. 
 
-The PO made the descission to make our own library. We are now testing diffrent kind of implementations.
+The PO made the decision to make our own library. We are now testing different kind of implementations.
 
-### week 10
+### sprint 7
 We are researching different kind of implementations.
 
-### week 9
+### sprint 6
 Researching different libraries.
 
 ## 5. Unit tests
