@@ -44,13 +44,12 @@ All the sub questions will have their own card on the [voice Interaction board](
 ## 4. UML diagrams
 
 ## 5. Development Log
-A quick summary of the work done to the specific module during the most recent sprint.
-Every summary has a header with the week/sprint, the most recent sprint needs to be above the older ones.
-Example:
-### week 9
-this week we have researched X and programmed Y. The current state of the module is Z.
-### week 8
-his week we have researched X and programmed Y. The current state of the module is Z.
+### Sprint 7
+This week we prepared the documentation for the transfer.
+### Sprint 6
+This week we have made pocketsphinx working on a raspberry pi. The module is not yet ready.
+
+
 
 
 ## User Stories
