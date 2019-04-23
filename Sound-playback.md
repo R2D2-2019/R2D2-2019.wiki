@@ -6,8 +6,9 @@
 | 2 |Interface description  |
 | 3 |Research  |
 | 4 |UML Diagrams  |
-| 5 |Development log |
-| 6 |Unit tests |
+| 5 |connection diagrams |
+| 6 |Development log |
+| 7 |Unit tests |
 
 ## 1. Description
 This module is responsible for making sound.
@@ -43,12 +44,13 @@ https://docs.google.com/document/d/1zf2iicbWecizvPGcugnClvZ_wDfnwuI-xrCz2HAlR6E/
 
 ## 4. UML diagrams
 
+## 5. Connection diagrams
 ![r2d2_mp3_wires](https://user-images.githubusercontent.com/22635990/55038904-9460e900-5022-11e9-8714-5d2dc7ac1d7f.PNG)
 
 
 ![dfplayer_bb](https://user-images.githubusercontent.com/22635990/55036438-ee5db080-501a-11e9-9a63-d185d2a3f7fc.png)
 
-## 5. Development Log
+## 6. Development Log
 A quick summary of the work done to the specific module during the most recent sprint.
 Every summary has a header with the week/sprint, the most recent sprint needs to be above the older ones.
 Example:
@@ -57,7 +59,7 @@ this week we have researched X and programmed Y. The current state of the module
 ### sprint 6
 his week we have researched X and programmed Y. The current state of the module is Z.
 
-## 6. Unit tests
+## 7. Unit tests
 
 This needs to be determined how the documentation exactly needs to be done. 
 
