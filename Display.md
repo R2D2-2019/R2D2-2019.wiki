@@ -15,7 +15,7 @@ The display module is responsible for handling the input of the other modules an
 
 ## Class diagram
 
-The class diagram. This link is not editable. Ask @itzandroidtab for more info
+The class diagram. This diagram is not editable atm. Ask @itzandroidtab to move this to the shared drive when that is available.
 https://drive.google.com/file/d/1Y68K6fpov504ULvlTvlm3sOJ64VCGiur/view?usp=sharing
 
 ## Interface description
