@@ -33,6 +33,7 @@ TODO
 For more information visit the trello board where you can find a link to working with Python and mySQL.
 
 _old research for Swarm Server, not much use for Activity_
+
 Due to HU policy this URL will be deactivated after thirty minutes. If this is the case, please leave a comment or send a message internally and the URL will be updated again.
 
 https://hogeschoolutrecht-my.sharepoint.com/:f:/g/personal/jens_bouman_student_hu_nl/Eny5qg6NUUtLpGlGe3WNIF4BoR-RPcjFunl6fXTfi929lw?e=TCJnDr
