@@ -38,7 +38,7 @@ The swarm needs to be able to communicate with the operator and vice versa, this
 - ["What would be the ideal command line interface for the Swarm Controller of R2D2?"](https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-UI:-CLI-Research)
 
 ## Development Log
-###Sprint 5
+### Sprint 5
 The tests have been conducted in the form of a survey. The results can be found [here](https://hogeschoolutrecht-my.sharepoint.com/:w:/g/personal/jens_bouman_student_hu_nl/EetCaBgOFT1OkUA9QRSNIjcBAWfEXY25ybtK7w6JUKOEWw?e=wRXUIa).
 
 ### Sprint 4
