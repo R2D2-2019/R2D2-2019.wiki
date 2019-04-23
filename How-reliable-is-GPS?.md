@@ -1,3 +1,4 @@
+
 ## Responsible persons
 > Twan (write page about research documentation)
 
@@ -11,7 +12,7 @@ As an engineer I want to know how reliable GPS is based on up time and precision
 GPS is the oldest GNSS out there so it will probably be reliable enough for use in a rescue robot. 
 
 ## Research
-You’ll need 4 channels to determine your position, this is including elevation. While there are 24 satellites online , does it make sense to use a ‘66’ channel module? 
+You’ll need 4 channels to determine your position, this is including elevation. While there are 24 satellites online , does it make sense to use a ‘72’ channel module? 
 
 You can only search for one satellite per correlator, so the primary reason to increase correlators past twelve is to improve the time to first fix, and the main reason to improve that is for power consumption. While only 4 satellites are needed to get a 3D fix, good receivers use more satellites in its position algorithm to get a more accurate fix. So only a 4 channel receiver is required, but a 12 channel receiver can get more accuracy.
 
@@ -26,44 +27,64 @@ Due to the code shifting it can therefore take 30+ seconds to search each satell
 
 However, if you have two correlators, you've just halved that time because you can search for two satellites at once. Get 12 correlators on the job and it takes less than a few seconds.
 
-## Comparison Table for Modules
-
-| Module        | Chipset    | Supported GNSS               | Correlators | Price   | Advise |
-|---------------|------------|------------------------------|-------------|---------|--------|
-| GG-1802[1]    | M8030[5]   | GPS, GLONASS, BEIDOU GALILEO | 72          | ~6 euro | Yes    |
-| BN-180        | M8030[5]   | GPS, GLONASS, BEIDOU GALILEO | 72          | ~6 euro | Yes    |
-| GN-2630G      | M8030[5]   | GPS, GLONASS, BEIDOU GALILEO | 72          | ~6 euro | Yes    |
-| BN-220[2]     | M8030[5]   | GPS, GLONASS, BEIDOU GALILEO | 72          | ~9 euro | Yes    |
-| BN-250        | M8030[5]   | GPS, GLONASS, BEIDOU GALILEO | 72          | ~9 euro | Yes    |
-| BS-280        | G7020[6]   | GPS, SBAS, QZSS              | 56          | ~6 euro | No     |
-| GN-701[4]     | G7020[6]   | GPS, SBAS, QZSS              | 56          | ~6 euro | No     |
-| GN-1801[3]    | G7020[6]   | GPS, SBAS, QZSS              | 56          | ~7 euro | No     |
-| GY-NEO6MV2    | NEO-6      | GPS                          | Unknown     | ~4 euro | Yes    |
-
-Reasons for the not advisable modules is because of the chipset, it's outdated, not supported anymore and most importantly, replaced with the better M8030 chipset. Instead of 56 Channels you get 72. After reading this wiki, I hope you understand why that can make a big difference.
-
 ## Conclusion
-Conclusion can only be taken after a few of the receivers have been tested, from now on using the NEO-6M, the conclusion would be that the it's pretty reliable at low cost. It has been tested inside of buildings and it's accurate to around 10 meters. Since it's inside of a building this is pretty good. Using this method outside of the building we are going to be getting more accurate readings.
+Conclusion can only be taken after a few of the receivers have been tested. From now on using the NEO-6M, the conclusion would be that the it's pretty reliable at low cost. It has been tested inside of buildings and it's accurate to around 10 meters. Since it's inside of a building this is pretty good. Using this method outside of the building we are going to be getting more accurate readings.
 
+Other than the module we use, we can say that GPS is fairly reliable, it's easy to detect a position with an accuracy of a few meters, or with a good module, a few inches. There's a lot of literature in the internet, so we could find a lot of information about GPS. We might even give Galileo a shot since it's 'owned' by the EU. Might it be more reliable?
+
+NOTE: 
 We asked the CEO what 'Reliable' is, and the answer to the question was:
 
 > The most accurate you can do, is accurate enough.
 
--- Up time will be tested in future research
+-- Up time will be tested in future research when the receivers are in.
 
 ## Sources
-• 1. GG-1802 technical specifications for comparison table. Retrieved 03-04-2019 from http://www.stotoncn.com/gnssmodule/showproduct.php?lang=en&id=63
+• 1. How does GPS work? Retrieved 03-03-2019 from [Physics.org](http://www.physics.org/article-questions.asp?id=55)
 
-• 2. BN-220 technical specifications for comparison table. Retrieved 03-04-2019 from https://droneshop.nl/beitian-bn-220-gps-module
+• 2. How does GPS work?  Retrieved 03-03-2019 from [spaceplace.nasa.gov](https://spaceplace.nasa.gov/gps/en/)
 
-• 3. GM-1801 technical specifications for comparison table. Retrieved 03-04-2019 from http://www.stotoncn.com/gnssmodule/showproduct.php?lang=en&id=61
+• 3. How GPS receivers work. Retrieved 03-03-2019 from [electronics.howstuffworks.com](https://electronics.howstuffworks.com/gadgets/travel/gps.htm)
 
-• 4. GN-701 technical specifications for comparison table. Retrieved 03-04-2019 from http://www.stotoncn.com/gnssmodule/showproduct.php?lang=en&id=25
+• 4. Six things you didn't know about GPS. Retrieved 04-03-2019 from [iotforall.com](https://www.iotforall.com/how-does-gps-work-6-things-you-didnt-know/)
 
-• 5. UBX-M8030 series technical specifications for comparison table. Retrieved 03-04-2019 from https://www.u-blox.com/en/product/ubx-m8030-series
+• 5. What is satellite navigation? Retrieved 04-03-2019 from [www.explainthatstuff.com](https://www.explainthatstuff.com/howgpsworks.html)
 
-• 6. UBX-G7020 series technical specifications for comparison table. Retrieved 03-04-2019 from https://www.u-blox.com/en/product/ubx-g7020-series
+• 6. How does GPS work? Retrieved 04-03-2019 from [timeandnavigation.si.edu](https://timeandnavigation.si.edu/multimedia-asset/how-does-gps-work)
 
+• 7. How does GPS work? Retrieved 04-03-2019 from [quora.com](https://www.quora.com/How-do-GPS-systems-work)
 
+• 8. How does GPS work? Retrieved 05-03-2019 from [quickanddirtytips.com](https://www.quickanddirtytips.com/tech/mobile/how-does-gps-work)
 
+• 9. How GPS works. Retrieved 05-03-2019 from [maptoaster.com](https://www.maptoaster.com/maptoaster-topo-nz/articles/how-gps-works/how-gps-works.html)
+
+• 10. How does GPS work? Retrieved 10-03-2019 from [youtube.com](https://www.youtube.com/watch?v=FU_pY2sTwTA)
+
+• 11. How does GPS work? Retrieved 10-03-2019 from [businessinsider.com](https://www.businessinsider.com/how-does-gps-work-2014-7?international=true&r=US&IR=T)
+
+• 12. How does GPS work? Retrieved 11-03-2019 from [elprocus.com](https://www.elprocus.com/how-gps-system-works/)
+
+• 13. How does a GPS tracking system work? Retrieved 11-03-2019 from [eetimes.com](https://www.eetimes.com/document.asp?doc_id=1278363)
+
+• 14. How GNSS works? Retrieved 14-03-2019 from [geospatialworld.net](https://www.geospatialworld.net/blogs/how-gnss-works/)
+
+• 15. How GNSS works. Retrieved 14-03-2019 from [gnss.be](http://gnss.be/how_tutorial.php)
+
+• 16. GPS/GNSS. Retrieved 15-03-2019 from [home.csis.u-tokyo.ac.jp](https://home.csis.u-tokyo.ac.jp/~dinesh/David_T_files/GPS_Introduction.pdf)
+
+• 17. An introduction to GNSS. Retrieved 15-03-2019 from [oxts.com](https://www.oxts.com/what-is-gnss/)
+
+• 18. What are GNSS receivers? Retrieved 15-03-2019 from [terrisgps.com](http://www.terrisgps.com/how-gnss-receivers-work/)
+
+• 19. How does GNSS work? Retrieved 17-03-2019 from [help.veripos.com](https://help.veripos.com/hc/en-gb/articles/360002882512-How-does-GNSS-work-)
+
+• 20. What is GNSS? Retrieved 17-03-2019 from [gsa.europa.eu](https://www.gsa.europa.eu/european-gnss/what-gnss)
+
+• 21. GNSS Receivers General Introduction. Retrieved 18-03-2019 from [gssc.esa.int](https://gssc.esa.int/navipedia/index.php/GNSS_Receivers_General_Introduction)
+
+• 22. What is GNSS and how does it work? Retrieved 24-03-2019 from [youtube.com](https://www.youtube.com/watch?v=CCKisghkcA4)
+
+• 23. GNSS positioning calculation. Retrieved 24-03-2019 from [wikipedia.org](https://en.wikipedia.org/wiki/GNSS_positioning_calculation)
+
+• 24. NAVSTAR GLOBAL POSITIONING SYSTEM. Retrieved 30-03-2019 from [navcen.uscg.gov](https://www.navcen.uscg.gov/pdf/IS-GPS-200D.pdf)
 
