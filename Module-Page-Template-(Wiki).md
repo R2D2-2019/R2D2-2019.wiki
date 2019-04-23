@@ -76,6 +76,9 @@ graph TD;
     B-->D;
     C-->D;
 ```
+
+There is a shared drive, this can be used to link to Draw.io for drawing diagrams.
+
 ## 5. Development Log
 A quick summary of the work done to the specific module during the most recent sprint.
 Every summary has a header with the week/sprint, the most recent sprint needs to be above the older ones.
