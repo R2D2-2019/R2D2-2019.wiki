@@ -52,9 +52,9 @@ https://docs.google.com/document/d/1zf2iicbWecizvPGcugnClvZ_wDfnwuI-xrCz2HAlR6E/
 A quick summary of the work done to the specific module during the most recent sprint.
 Every summary has a header with the week/sprint, the most recent sprint needs to be above the older ones.
 Example:
-### week 9
+### sprint 7
 this week we have researched X and programmed Y. The current state of the module is Z.
-### week 8
+### sprint 6
 his week we have researched X and programmed Y. The current state of the module is Z.
 
 ## 6. Unit tests
