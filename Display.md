@@ -32,11 +32,6 @@ Text:
 * length
 * text
 
-## Class diagram
-
-The class diagram. This diagram is not editable atm. Ask @itzandroidtab to move this to the shared drive when that is available.
-https://drive.google.com/file/d/1Y68K6fpov504ULvlTvlm3sOJ64VCGiur/view?usp=sharing
-
 ## Research  
 ### Hardware
 
@@ -151,6 +146,9 @@ Since this is a module we can always start with a single display and add other d
 
 
 ## UML Diagrams
+
+The class diagram. This diagram is not editable atm. Ask @itzandroidtab to move this to the shared drive when that is available.
+https://drive.google.com/file/d/1Y68K6fpov504ULvlTvlm3sOJ64VCGiur/view?usp=sharing
 
 ## Development Log
 - ### Sprint 7
