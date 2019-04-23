@@ -114,7 +114,7 @@ Tim
 |[[Camera/Vision]]     | 5           | 5 | 5 | 5 | … |
 |[[Webcam]]     | 5           | 5 | 5 | 2 | … |
 |[[Thermal Camera]]     | 5           | 5 | 5 | 5 | … |
-|[[Vein Camera]]     | 5           | 5 | 5 | 5 | … |
+|[[Vein Detection]]     | 5           | 5 | 5 | 5 | … |
 |[[TOF Camera]]     | 5           | 5 | 5 | 5 | … |
 |[[Communication]]     | 7           | 7 | 7 | 7 | … |
 |[[Display]]           | 9           | 9 | 9 | 9 | … |
