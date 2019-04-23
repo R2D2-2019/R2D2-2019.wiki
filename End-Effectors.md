@@ -1,43 +1,34 @@
-## Description module
-A module to generalize a collection of end effectors so the main system can operate without direct knowledge of the type of end effector.
-And the specified list of the end effectors used within R2D2.
 
------
-## Context
-“In robotics, end effectors are the end robotic parts that attach to robotic arms or appendages. End effectors are instrumental in robot design and engineering, because so much of what robots do involves the manipulation of objects, or other key tasks for which the robot needs some form of a hand, grip or grasping device at the end of a limb.” (https://www.techopedia.com/definition/15220/end-effector)
-In R2D2 the boundary objects that can be found at the end of a robot arm are defined as end effectors. 
+# Module End Effector
+
+|index| subject |
+|--|--|
+| 1 |Description  |
+| 2 |Interface description  |
+| 3 |Research  |
+| 4 |UML Diagrams  |
+| 5 |Unit tests |
+| 6 |Development log |
+
+## 1. Description
+“In robotics, end effectors are the end robotic parts that attach to robotic arms or appendages. End effectors are instrumental in robot design and engineering, because so much of what robots do involves the manipulation of objects, or other key tasks for which the robot needs some form of a hand, grip or grasping device at the end of a limb.” ([https://www.techopedia.com/definition/15220/end-effector](https://www.techopedia.com/definition/15220/end-effector)) In R2D2 the boundary objects that can be found at the end of a robot arm are defined as end effectors.
 
 ### User stories
 The following user stories have been specified:
 - As a system I want to have access to the end effectors module so the system can issue commands to an end effectors.
 - As a robot arm module I want to be able to get the physical length of an end effectors so I’m able to calculate and end position.
 
-### System requirements
-The following system requirements have been specified by the product owner:
-- Must be able to pick up a small object with the size 3 cm³.
-- Must be able to move small object with the size 5 cm³.
-
-The following system requirements are derived from talks with stakeholders:
-- The CEO of R2D2 specified the use of the uArm swift pro. To accommodate the uArm, end effectors must be able to fit.
-- End effectors can be used without the uArm. requiring them to be control independent with the uArm.
+## 2. Interface description
+Interfaces must be described via the black box principle. Only the operations on a module and the results of these may be described. The implementation may not be described in this section. The interface is divided in two parts:
 
 
------
 ## Input
 - Function call per type of end effector.
 
 ## Output
 - Movement
 
------
-
-## Why is this module relevant?
-
-To make the system independent of variable end effector hardware.
-
------
-
-## Research
+## 3. Research
 
 ### Available end effectors
 The following end effectors are in company possession and available for use:
@@ -56,4 +47,22 @@ The claw is powered by a servo motor (SG90 http://www.ee.ic.ac.uk/pcheung/teachi
 
 
 
+## 4. UML diagrams
 
+
+## 5. Development Log
+A quick summary of the work done to the specific module during the most recent sprint.
+Every summary has a header with the week/sprint, the most recent sprint needs to be above the older ones.
+Example:
+### Sprint 7
+This sprint we have researched X and programmed Y. The current state of the module is Z.
+### Sprint 6
+This sprint we have researched X and programmed Y. The current state of the module is Z.
+
+## 5. Unit tests
+
+This needs to be determined how the documentation exactly needs to be done. 
+
+## 6. Development log
+
+The development log show what every sprint has been done.
