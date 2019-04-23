@@ -83,9 +83,9 @@ There is a shared drive, this can be used to link to Draw.io for drawing diagram
 A quick summary of the work done to the specific module during the most recent sprint.
 Every summary has a header with the week/sprint, the most recent sprint needs to be above the older ones.
 Example:
-### Sprint 9
+### Sprint 7
 This sprint we have researched X and programmed Y. The current state of the module is Z.
-### Sprint 8
+### Sprint 6
 This sprint we have researched X and programmed Y. The current state of the module is Z.
 
 ## 5. Unit tests
