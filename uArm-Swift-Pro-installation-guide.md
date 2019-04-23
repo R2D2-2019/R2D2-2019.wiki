@@ -15,7 +15,7 @@ int main() {
     WDIT->WDT_MR = WDT_MR_WDDIS;
     hwlib::wait_ms(1'000);
     r2d2::uart_ports_c uart_port = r2d2::uart_ports_c::uart1;
-    r2d2::hardware_usart_c usart_bus(9'600, uart_port);
+    r2d2::hardware_usart_c usart_bus(112500, uart_port);
     r2d2::robot_arm::uarm_swift_pro_c uarm(usart_bus);
     
     // driver code
