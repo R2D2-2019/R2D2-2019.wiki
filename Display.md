@@ -13,6 +13,11 @@ The display module is responsible for handling the input of the other modules an
 * Input from other modules
 * Display drivers
 
+## Class diagram
+
+The class diagram. This link is not editable. Ask @itzandroidtab for more info
+https://drive.google.com/file/d/1Y68K6fpov504ULvlTvlm3sOJ64VCGiur/view?usp=sharing
+
 ## Interface description
 
 **Input:**  
