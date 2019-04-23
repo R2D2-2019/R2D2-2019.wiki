@@ -26,6 +26,15 @@ Text:
 * length
 * text
 
+## Development Log
+- ### Sprint 7
+    - WIP - Text interface for the displays
+    - WIP - Transferability of the module
+    - Made a release of the buffered and unbuffered drivers of the ST7735
+- ### Sprint 6
+    - Made a release of the buffered and unbuffered drivers of the SSD1306
+    - Made a few examples in the `examples/` folder to run the displays locally
+
 ## Hardware
 
 ## Product owner decision
@@ -101,13 +110,13 @@ ___
 At this moment it looks like "one size fits all" is the most convenient solution. A relative small color display should be enough for all the applications that have to be made on the robot.
 
 The product owner has instructed us to implement a few displays to be able to make a better decision based on lab tests that we can only execute with an implementation. 
-For now the PO has chose to have us implement one OLED display and one LCD (IPS) display.
+For now the PO has chosen to have us implement one OLED display and one LCD (IPS) display.
 
 ___
 
 ## Are there displays that have an advantage over the other displays?
 
-Except the size of some displays, resolution and the hardware interface, makes it little sense to buy new screens at the moment.
+Except the size of some displays, resolution and the hardware interface, it makes little sense to buy new screens at the moment.
 
 The main difference would be display technology, OLED versus LCD. The advantages will be made clear once we conclude our testing fase.
 
