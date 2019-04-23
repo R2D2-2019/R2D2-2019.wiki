@@ -96,7 +96,7 @@ Considering the different protocols and test results, we recommend that the 802.
 
 #### Required Hardware
 - Arduino Due
-- ESP8266
+- ESP8266 (ESP-01)
 
 ### Sprint 6
 - Tried using the [SPISlave](https://github.com/esp8266/Arduino/tree/master/libraries/SPISlave) library for ESP8266. Has some issues with receiving the data. Used a logic analyzer to check if the data has been send correctly which it does.
