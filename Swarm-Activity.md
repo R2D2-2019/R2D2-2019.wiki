@@ -22,6 +22,7 @@ The module would have to do the following:
 
 ## Context
 “As a swarm operator I want individual modules/robots log to a central place.”
+
 Every module will/can send a frame type specifically for logging over the CAN-bus that this module will pick up and store its data in a database. An operator can print specific logs from the database using a Python application.
 
 ## Research
