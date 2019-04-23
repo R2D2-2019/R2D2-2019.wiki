@@ -29,6 +29,7 @@ Interfaces must be described via the black box principle. Only the operations on
 - Movement
 
 ## 3. Research
+When the swarm is operational in the field, they operate as the third arm of a rescue worker. This means they need to be able to assist the rescue effort in ways unforeseen forehand. To fully equip the robots to deal with every situation that comes their way, end effectors offer a solution. Yet end effectors are a broad concept, and some may fit the use of the R2D2 project more than others.
 
 ### Available end effectors
 The following end effectors are in company possession and available for use:
@@ -49,18 +50,13 @@ The claw is powered by a servo motor (SG90 http://www.ee.ic.ac.uk/pcheung/teachi
 
 ## 4. UML diagrams
 
+<img src="http://i65.tinypic.com/and9nt.png" border="0" alt="Class diagram end effectors"></a>
 
-## 5. Development Log
+## 5. Unit tests
+\-
+## 6. Development log
 
 ### Sprint 7
 This week we prepared the documentation for the transfer.
 ### Sprint 6
 This week we made a claw for Uarm. a PWM library has also been created.
-
-## 5. Unit tests
-
-This needs to be determined how the documentation exactly needs to be done. 
-
-## 6. Development log
-
-The development log show what every sprint has been done.
