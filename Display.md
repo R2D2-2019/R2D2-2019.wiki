@@ -43,7 +43,7 @@ After a conversation with the product owner, he has decided we will proceed usin
 
 #### Wiring of the ST7735:
 ![ST7735 Wiring](https://i.imgur.com/avhDtdD.png)
-**Warning: We weren't able to get the correct part, so the display in the picture has 2 unconnected wires. On the actual ST7735 ONLY `BLK` should remain unconnected**
+**Warning: We weren't able to get the correct part, so the display in the picture has 2 unconnected wires. On the actual ST7735 ONLY `BLK` should remain unconnected. The ST7735 has different naming for the mosi and sck. They are called sda for mosi and scl for sck**
 
 ### What screens are available?
 The product owner wanted us to look up different screens. These screens have to meet the following criteria:
