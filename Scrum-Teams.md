@@ -112,6 +112,10 @@ Tim
 |Module                | Sprint #1   | 2 | 3 | 4 | 5 |
 |----------------------|:-----------:|:-:|:-:|:-:|:-:|
 |[[Camera/Vision]]     | 5           | 5 | 5 | 5 | … |
+|[[Webcam]]     | 5           | 5 | 5 | 2 | … |
+|[[Thermal Camera]]     | 5           | 5 | 5 | 5 | … |
+|[[Vein Camera]]     | 5           | 5 | 5 | 5 | … |
+|[[TOF Camera]]     | 5           | 5 | 5 | 5 | … |
 |[[Communication]]     | 7           | 7 | 7 | 7 | … |
 |[[Display]]           | 9           | 9 | 9 | 9 | … |
 |[[End Effectors]]     | 8           | 8 | 8 | 8 | … |
