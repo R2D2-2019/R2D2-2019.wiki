@@ -17,7 +17,7 @@ Waiting for review of progress.
 The module would have to do the following:
 * Use Python to interface with a locally hosted mySQL database.
 * Provide an application that uses the Python CAN-bus to listen for frame types for logging.
-* The application saves the frame data to the database using the built interface.
+* The application saves the frame data to the database using the interface.
 * The application provides the user a way to intuitively get/see/print specific logs.
 
 ## Context
