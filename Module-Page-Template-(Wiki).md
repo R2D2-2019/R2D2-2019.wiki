@@ -37,13 +37,17 @@ The output description contains all data or actions that the module outputs. Thi
 
 ## 3. Research
 
-### "Are there IP66 'watertight' Steppermotors suited for prolonged use in a floating boat?" (make this a link to this research's page)
+### "Are there IP66 'watertight' Steppermotors suited for prolonged use in a floating boat?"
 
 Put the Management summary for the research here.
 
-### "What type of microcontroller do we need for module X?" (make this a link to this research's page)
+Link to drive document
+
+### "What type of microcontroller do we need for module X?" 
 
 Put the Management summary for the research here.
+
+Link to drive document
 
 
 ## 4. UML diagrams
