@@ -41,6 +41,10 @@ After a conversation with the product owner, he has decided we will proceed usin
 #### Wiring of the SSD1306:
 ![SSD1306 Wiring](https://i.imgur.com/LsShQQd.png)
 
+#### Wiring of the ST7735:
+![ST7735 Wiring](https://i.imgur.com/avhDtdD.png)
+**Warning: We weren't able to get the correct part, so the display in the picture has 2 unconnected wires. On the actual ST7735 ONLY `BLK` should remain unconnected **
+
 ### What screens are available?
 The product owner wanted us to look up different screens. These screens have to meet the following criteria:
 
