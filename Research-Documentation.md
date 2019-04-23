@@ -9,6 +9,6 @@ On the module wiki page there will be a chapter named ‘research’. In this ch
 
 
 # Document description
-Every different research will have its own document where the whole research will be written in. To write a document you can follow [this template](https://docs.google.com/document/d/1jfiaGbrul_BwA8ppl56Z5IhrWuMHRN92IqxMVAZY90k/edit#heading=h.w81nffgbwyah). The title of the document is the main question asked. This makes searching research in the drive much more easy to do. The document is placed in the R2D2 google drive in the directory of the module it is connected to.
+Every different research will have its own document where the whole research will be written in. To write a document you can follow [this template](https://drive.google.com/open?id=1yhvh8X1w_ODTpx3ww9YPyjVJ-c6gAEYlznVxXBlcGIg). The title of the document is the main question asked. This makes searching research in the drive much more easy to do. The document is placed in the R2D2 google drive in the directory of the module it is connected to.
 
 Try to keep as much research in as little documents as possible. This can be done by formulating one main question that connects multiple sub questions. This makes the search for related research much more easy.
