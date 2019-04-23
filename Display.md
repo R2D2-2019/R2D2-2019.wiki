@@ -1,7 +1,13 @@
 ## Display
-
+|index| subject |
+|--|--|
+| 1 |Description  |
+| 2 |Interface description  |
+| 3 |Research  |
+| 4 |UML Diagrams  |
+| 5 |Development log |
 ---
-## Short description
+## Description
 The display module is responsible for handling the input of the other modules and displaying it on a display.
 
 * Input from other modules
@@ -25,23 +31,14 @@ Text:
 * color
 * length
 * text
+## Research  
+### Hardware
 
-## Development Log
-- ### Sprint 7
-    - WIP - Text interface for the displays
-    - WIP - Transferability of the module
-    - Made a release of the buffered and unbuffered drivers of the ST7735
-- ### Sprint 6
-    - Made a release of the buffered and unbuffered drivers of the SSD1306
-    - Made a few examples in the `examples/` folder to run the displays locally
-
-## Hardware
-
-## Product owner decision
+### Product owner decision
 
 After a conversation with the product owner, he has decided we will proceed using the "oled SPI display 80x160 (IPS) full color" display as well as the "128x64 OLED". The latter will be tested/implemented with both I2C and SPI.
 
-## What screens are available?
+### What screens are available?
 The product owner wanted us to look up different screens. These screens have to meet the following criteria:
 
 * controllable by an arduino due
@@ -89,7 +86,7 @@ DFRobot 7" 1024 x 600 IPS (FPS cable) | 26.27€ | [link](https://www.aliexpress
 </details>
 
 ___
-## What kind of interface are we using?
+### What kind of interface are we using?
 
 This depends on what screen we are using. Of all the screens we have available most screens use one of the next two interfaces:
 - I2C
@@ -105,7 +102,7 @@ Trade-off between the two:
 
 ___
 
-## Are we using one display for each application or one size fits all?
+### Are we using one display for each application or one size fits all?
 
 At this moment it looks like "one size fits all" is the most convenient solution. A relative small color display should be enough for all the applications that have to be made on the robot.
 
@@ -114,7 +111,7 @@ For now the PO has chosen to have us implement one OLED display and one LCD (IPS
 
 ___
 
-## Are there displays that have an advantage over the other displays?
+### Are there displays that have an advantage over the other displays?
 
 Except the size of some displays, resolution and the hardware interface, it makes little sense to buy new screens at the moment.
 
@@ -122,12 +119,12 @@ The main difference would be display technology, OLED versus LCD. The advantages
 
 ___
 
-## Price comparison of the displays
+### Price comparison of the displays
 
 see list of hardware
 ___
 
-## Display we recommend
+### Display we recommend
 
 At this moment we recommend the "oled SPI display 80x160 (IPS) full color" from the TI lab. 
 
@@ -138,3 +135,17 @@ If the module doesnt need touch support but needs a higher resolution we recomme
 If the module doesn't need any color but needs a high refresh rate then we recommend the ssd1306.
 
 Since this is a module we can always start with a single display and add other displays later on down the road.
+
+
+## UML Diagrams
+
+## Development Log
+- ### Sprint 7
+    - WIP - Text interface for the displays
+    - WIP - Transferability of the module
+    - Made a release of the buffered and unbuffered drivers of the ST7735
+- ### Sprint 6
+    - Made a release of the buffered and unbuffered drivers of the SSD1306
+    - Made a few examples in the `examples/` folder to run the displays locally
+
+
