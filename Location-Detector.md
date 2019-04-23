@@ -34,7 +34,7 @@ GPS is a network of 27 satellites orbiting earth. By the use of trilateration a 
 We can conclude that Galileo is the most suited GNSS for rescue operations when money is not taken in consideration. GPS is the most accurate free GNSS and for this project it is recommended we use it.
 ### [How reliable is GPS?](https://github.com/R2D2-2019/R2D2-2019/wiki/How-reliable-is-GPS%3F) 
 Reliable is an abstract word, however as discussed with the CEO, "The most accurate you can get, is accurate enough". Without researching multiple GPS receivers, we cannot say what is best. 
-### [What is the best NMEA sentence format for our project?](https://github.com/R2D2-2019/R2D2-2019/wiki/What-is-the-best-NMEA-sentence-format-is-for-our-project%3F) 
+### [What is the best NMEA sentence format for our project?](https://github.com/R2D2-2019/R2D2-2019/wiki/What-is-the-best-NMEA-sentence-format-for-our-project%3F) 
 The outcome of this research is that GPGGA and GPRMC are our prefered formats. 
 ### [What GNSS modules are best to use?](https://github.com/R2D2-2019/R2D2-2019/wiki/GNSS-Comparison-Page) 
 
