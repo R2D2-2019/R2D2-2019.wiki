@@ -148,7 +148,7 @@ Since this is a module we can always start with a single display and add other d
 ## UML Diagrams
 
 The class diagram. This diagram is not editable atm. Ask @itzandroidtab to move this to the shared drive when that is available.
-![Class diagram](https://i.imgur.com/lNN1Y24.png)
+![Class diagram](https://i.imgur.com/H4FHfFg.png)
 
 ## Development Log
 - ### Sprint 7
