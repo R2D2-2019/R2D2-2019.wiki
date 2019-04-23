@@ -21,7 +21,7 @@ The module would have to do the following:
 * The application provides the user a way to intuitively get/see/print specific logs.
 
 ## Context
-“As a robot operator I want individual modules to be able to log to a central place.”
+“As a swarm operator I want individual modules/robots log to a central place.”
 Every module will be able to send a frame type specifically for logging over the CAN-bus that this module will pick up and store its data in a database. An operator will be able to print specific logs from the database using a Python application.
 
 ## Hypothesis
