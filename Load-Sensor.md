@@ -31,3 +31,24 @@ Possible suppliers: [Antratek](https://www.antratek.nl/load-cell-100g-straight-b
 
 ## Requirements
 A [Load cell amplifier](https://cdn.sparkfun.com/datasheets/Sensors/ForceFlex/hx711_english.pdf) is required in order to use these load sensors.
+
+## Development log
+### Sprint 5 / Week 9
+* Ongoing
+### Sprint 4 / Week 8
+* Ordered and received hardware
+* Updating wiki page
+
+### Sprint 3 / Week 7
+* Ordered hardware
+
+### Sprint 2 / Week 6
+* Finalized hardware advice Load sensor
+* continuation of research load sensor
+
+### Sprint 1 / Week 5
+Set up Microsoft Teams within scrum team.
+* Research load sensors
+
+### Week 1 - Week 4
+Preparation work R2D2 project(classes about research, scrum, making project cards on Trello, module idea's, scrum Workshop)
