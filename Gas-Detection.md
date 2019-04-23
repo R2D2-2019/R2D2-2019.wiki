@@ -27,7 +27,7 @@ This module will return the PPM values of the requested gasses.
 
 ## 4. UML diagrams
 
-![Class Diagram](https://cdn.discordapp.com/attachments/555768357773901834/569499239546093571/Class_diagram_gas_detection_1.png)
+![Class Diagram](https://cdn.discordapp.com/attachments/555768357773901834/570364793526157342/Class_diagram_gas_detection_2.png)
 
 The gas_container_c will contain all the gas values. In the process function from gas_sensors_c, the gas_container_c will constantly be updated. Then when the gas_sensors_c class gets a request for a certain gas from the CAN bus, it will consult the gas_container_c the value of that gas and send that back on the CAN bus. 
 
