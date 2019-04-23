@@ -24,16 +24,13 @@ The module would have to do the following:
 “As a swarm operator I want individual modules/robots log to a central place.”
 Every module will/can send a frame type specifically for logging over the CAN-bus that this module will pick up and store its data in a database. An operator can print specific logs from the database using a Python application.
 
-## Hypothesis
-TODO
-
-
 ## Research
 
 For more information visit the trello board where you can find a link to working with Python and mySQL.
 
 ### _old research for Swarm Server_
-- https://hogeschoolutrecht-my.sharepoint.com/:f:/g/personal/jens_bouman_student_hu_nl/Eny5qg6NUUtLpGlGe3WNIF4BoR-RPcjFunl6fXTfi929lw?e=TCJnDr
+
+[Server Environment](https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-Server:-Server-Environment-Research)
 
 ## Development Log
 
