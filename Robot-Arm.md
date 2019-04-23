@@ -66,8 +66,8 @@ Currently, this is the overview of the class diagram. So far, only `uarm_swift_p
 
 
 #### Current functionality
-
-
+- Universal interface for all implemented robot arms.
+- Basic implementaiton uarm swift pro
 
 #### Required Hardware
 - uArm swift pro
