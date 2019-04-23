@@ -15,6 +15,11 @@ Every coding rule is annotated with "**Rule:**". In the rule description is desc
 ## Rules and guidelines (Python)
 For Python, the PEP-8 styleguide is the norm: [https://www.python.org/dev/peps/pep-0008/](https://www.python.org/dev/peps/pep-0008/)
 
+### Error handling (`None` vs `KeyError`)
+Generally, the error handling methods of the `dict` type is used:
+ - A `get` function will return `None` when the key is not found (or another specified default if applicable). The signature of the `dict.get` function is `dict.get(key, default = None))`
+ - The `[]` operator will raise a `KeyError` when the key couldn't be found.
+
 ## Rules and guidelines (C++)
 
 ### Files
