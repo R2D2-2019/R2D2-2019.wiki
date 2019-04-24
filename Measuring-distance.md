@@ -60,3 +60,9 @@ Because we tested the lidar and the ToF sensor we know for sure that the lidar i
 The ultrasone sensor also has a shorter range than the lidar and detects objects in a wider angle than the lidar so it can be handy in some circumstances.<br>
 <br>
 By reviewing all the measurements and the datasheets of the modules we came to the conclusion that we would recomend the lidar module to use as main distance detecting module and if needed we can add ultrasone sensor(s) to detecht objects like glass (objects with less than 80% light reflectiness).
+
+
+## 5. Lidar to Due
+The lidar can easily be connected to the Due directly by connecting the coloured wires in the following way: 
+[image](https://drive.google.com/open?id=14ORy4wMWJpftKK3eaOBQhd1qLoyh-Nmi) <br>
+We the code for the lidar is avaiable at [this github repo](https://github.com/R2D2-2019/distance_sensor/tree/master). [This class diagram](https://drive.google.com/open?id=1SAZsS9E8BlrQT6lEdh0u1627N4UHmaj7) matches the code.
