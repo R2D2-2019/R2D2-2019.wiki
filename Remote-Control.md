@@ -89,7 +89,7 @@ Purple                 | 6             | Pedals                                 
 Gray                   | 1             | VCC                                     | VCC           
 White                  | 4             | Ground                                  | Ground        
 
-### Connection of cables inside the gameport-plug
+### Connection of cables inside the game port connector
 |    | Steering wheel |                | Pedals       |             |
 |----|----------------|----------------|--------------|-------------|
 |    | Color Cable    | Actuator       | Color Cable  | Actuator    |
@@ -156,11 +156,15 @@ The first thing that was tried is connecting the game port following the scheme 
 Entered development log in this wiki page.
 Added additional methods for the serial communication class.
 Wrote code for a SPI bus for the PS2 controller and wrote code for knowing what button is pressed.
+Soldering new connector to pedals so steer can be connected.
 
 ## Sprint 6
+Shield for Trust Formula (game port) constructed.
+Soldering grounds to pot-meters and soldering game port connector.
 
 ## Sprint 5
 Solder a connector for a PS2 controller to Arduino.
+Research about connection of Trust Formula and game port.
 
 ## Sprint 4
 Entered research in wiki.
@@ -169,11 +173,12 @@ Added a layer on top of [this](https://github.com/manashmndl/SerialPort) library
 
 ## Sprint 3
 PO chose we use PS2 controller and a Trust Formula gaming wheel and pedals.
-Research what input is of PS2 controller and Trust Formula
+Research what input is of PS2 controller and Trust Formula.
 
 ## Sprint 2
 Made a recomendation list.
 Added a USB-controller library for reading controller inputs. This library uses the [libusb](https://github.com/libusb/libusb) library.
+Researching polling/pushing of button press.
 
 ## Sprint 1
 Checked for USB controllers.
