@@ -10,7 +10,7 @@
 |3.2 | [Research dust sensor dsm501A](https://github.com/R2D2-2019/R2D2-2019/wiki/Research-dust-sensor-dsm501A) |
 |3.3 | [Research dust sensor GP2Y1014AU0F](https://github.com/R2D2-2019/R2D2-2019/wiki/Research-sensor-dust-GP2Y1014AU0F)|
 |3.4 | [Is the given formula for calculating the mg/m3 for the dustsensor dsm501a correct?](https://github.com/R2D2-2019/R2D2-2019/wiki/Is-the-given-formula-for-calculating-the-mg-m3-for-the-dust-sensor-dsm501a-correct%3F)
-|3.5 | [[research measurement of gasses](https://github.com/R2D2-2019/R2D2-2019/wiki/Research-measurement-of-gasses)]
+|3.5 | [research measurement of gasses](https://github.com/R2D2-2019/R2D2-2019/wiki/Research-measurement-of-gasses)
 | 4 |[UML Diagrams](https://github.com/R2D2-2019/R2D2-2019/wiki/Gas-Detection#4-uml-diagrams)  |
 | 5 | [Development Log](https://github.com/R2D2-2019/R2D2-2019/wiki/Gas-Detection#5-development-log) |
 
