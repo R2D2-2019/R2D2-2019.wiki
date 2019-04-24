@@ -1,11 +1,11 @@
 # Robot Arm
 |index| subject |
 |--|--|
-| 1 |Description  |
-| 2 |Interface description  |
-| 3 |Research  |
-| 4 |UML Diagrams  |
-| 5 |Development log |
+| 1 |[Description](https://github.com/R2D2-2019/R2D2-2019/wiki/Robot-Arm#1-description)  |
+| 2 |[Interface description](https://github.com/R2D2-2019/R2D2-2019/wiki/Robot-Arm#2-interface-description)  |
+| 3 |[Research](https://github.com/R2D2-2019/R2D2-2019/wiki/Robot-Arm#3-research)  |
+| 4 |[UML Diagrams](https://github.com/R2D2-2019/R2D2-2019/wiki/Robot-Arm#4-uml-diagrams)  |
+| 5 |[Development log](https://github.com/R2D2-2019/R2D2-2019/wiki/Robot-Arm#5-development-log) |
 
 ## 1. Description
 The robot arm is a way to move an end effector to its destination in location and orientation. There must be a way to attach the base-plate for the End effectors. This module is relevant because the way the robot arm is controlled needs to be specified. 
