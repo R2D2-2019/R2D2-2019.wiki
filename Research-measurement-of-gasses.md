@@ -27,9 +27,14 @@ The easiest way is to test the sensor is to use the measure with the balloon met
 
 ### sources
 Leeuwen, J. v. (2019, 4 17). Interview over labotorium Linde. (Ruben, Interviewer)
+
 Measure-Gas. (2019, 4). Opgehaald van wikihow: https://www.wikihow.com/Measure-Gas
+
 measurement gas volumes laboratories. (2019, 4). Opgehaald van la training: http://lab-training.com/2017/07/20/measurement-gas-volumes-laboratories/
+
 Storm, I., Hellwing, A., Nielsen, N., & Madsen, J. M. (2012). Methods for Measuring and Estimating Methane Emission from Ruminant. Animals, 160-183.
+
+
 
 
 
