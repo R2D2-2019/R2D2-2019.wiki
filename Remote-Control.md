@@ -75,6 +75,7 @@ White  | Unknown
 Green  | Acknowledge                    
 
 ## Trust Formula
+### Connection of cables inside the steering wheel
 Color inside connector | Game port pin | Button / Joystick                       | Gameport name
 ---------------------- | ------------- | --------------------------------------- | -------------- 
 Black                  | 2             | Left upper button <br> Gear shift up    | Button 1   
@@ -88,6 +89,44 @@ Purple                 | 6             | Pedals                                 
 Gray                   | 1             | VCC                                     | VCC           
 White                  | 4             | Ground                                  | Ground        
 
+### Connection of cables inside the gameport-plug
+|    | Steering wheel |                | Pedals       |             |
+|----|----------------|----------------|--------------|-------------|
+|    | Color Cable    | Actuator       |              | Actuator    |
+| 1  | Black          | VCC            |              |             |
+| 2  | Brown          | Button 1       |              |             |
+| 3  | Red            | Steering wheel |              |             |
+| 4  | Orange         | Ground         |              |             |
+| 5  |                |                | Brown        | Ground      |
+| 6  |                |                | Yellow/Green | Data Pedals |
+| 7  | Yellow         | Button 2       |              |             |
+| 8  |                |                | Blue         | VCC         |
+| 9  |                |                |              |             |
+| 10 | Green          | Button 3       |              |             |
+| 11 | Blue           | Not connected  |              |             |
+| 12 |                |                |              |             |
+| 13 | Purple         | Not connected  |              |             |
+| 14 | Gray           | Button 4       |              |             |
+| 15 |                |                |              |             |
+
+### Connection of pins on Arduino
+| Gameport pin | Arduino pin |
+|--------------|-------------|
+| 1            | 3.3V        |
+| 2            | 2           |
+| 3            | A0          |
+| 4            | Ground      |
+| 5            | Ground      |
+| 6            | A1          |
+| 7            | 3           |
+| 8            | 3.3V        |
+| 9            | 3.3V        |
+| 10           | 4           |
+| 11           | A2          |
+| 12           | Ground      |
+| 13           | A3          |
+| 14           | 5           |
+| 15           | 3.3V        |
 
 # Research
 ## Why do we need to make an own controller?
