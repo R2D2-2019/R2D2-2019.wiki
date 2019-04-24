@@ -138,7 +138,7 @@ Recommendations:
 ### Power - sprint 3
 # Main question
 
-Witch solutions are available so that independent on what battery type the has been chosen for the roving robot’s system it will get power.
+Witch solutions are available so that the roving robot’s system will get power independent on what battery type the has been chosen for the system. 
 
 The Arduino due has been chosen as the main microcontroller for the roving robot project. The Arduino due has an usb port which required 5 voltage and has a protection when the current is too high at 500mAh (Arduino Due store, 2019). Because the Arduino due requires a 5-voltage input and some sensor requires 3.3 voltage input the research will be focused on how to get a 5-voltage input. To get a 3.3 voltage will also be researched for secondary components like sensors.  
 
@@ -193,6 +193,8 @@ figure 7. The same measurement circuit as in figure 5 but the l7805CV has been r
 
 Conclusion  
 The solutions that are available for types of batteries that have a lower voltage input voltage than 5 volt the 5v Dc-DC booster ce3801 is the cheapest option and the MT3608 is an option if the engineer want to configure the output voltage.
+If the voltage is above 5v the available solutions is a stepdown regulator like the LM1117T-3.3 NOPB or L7805CV.  
+
 
 Recommendation  
 The engineer can use a step-up converter when the battery voltage is lower than 5 voltage but the performance won\`t be well with low voltage. A battery with a voltage above 3.5 volt is recommend. The step down voltage regulators works really well and the L7805CV is a cheap option but there can be also chosen for a configure voltage regulator for 15.03 euro\`s which give the engineer more flexibility.  
