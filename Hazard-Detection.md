@@ -60,9 +60,10 @@ We must add an oxygen gas sensor for specific operations. (cave, fire, mines)
 ## 5. Development Log
 
 ### Sprint 7
+Documentation about what to do for the next team with hazard detection
 
 ### Sprint 6
-
+This sprint hazard detection had no activity
 
 ### Sprint 5
 Nothing has been done for Hazard Detection
