@@ -45,7 +45,8 @@ Being able to record audio and convert it to a digital stream is a requisite for
 ##Installing Pyaudio
 This module needs Pyaudio to make usb mics work. The installation process is not that difficult. To install it you need to do the following within your Raspberry Pi terminal:
 
-```sudo apt-get install libportaudio0 libportaudio2 libportaudiocpp0 portaudio19-dev
+```
+sudo apt-get install libportaudio0 libportaudio2 libportaudiocpp0 portaudio19-dev
 sudo pip3 install pyaudio
 ```
 
