@@ -116,6 +116,7 @@ The first thing that was tried is connecting the game port following the scheme 
 ## Sprint 7
 Entered development log in this wiki page.
 Added additional methods for the serial communication class.
+Wrote code for a SPI bus for the PS2 controller and wrote code for knowing what button is pressed.
 
 ## Sprint 6
 
