@@ -33,8 +33,14 @@ Possible suppliers: [Antratek](https://www.antratek.nl/load-cell-100g-straight-b
 A [Load cell amplifier](https://cdn.sparkfun.com/datasheets/Sensors/ForceFlex/hx711_english.pdf) is required in order to use these load sensors.
 
 ## Development log
+### Sprint 8 / Week 12
+* To fill in
+### Sprint 7 / Week 11
+* To fill in
+### Sprint 6 / Week 10
+* To fill in
 ### Sprint 5 / Week 9
-* Ongoing
+* To fill in
 ### Sprint 4 / Week 8
 * Ordered and received hardware
 * Updating wiki page
