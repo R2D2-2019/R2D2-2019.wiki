@@ -83,8 +83,8 @@ Brown                  | 7             | Right upper button <br> Gear shift down
 Red                    | 10            | Left down button                        | Button 3      
 Orange                 | 14            | Right down button                       | Button 4      
 Yellow                 | 3             | Wheel                                   | Joystick 1 X  
-Green                  | NC            | NC                                      | NC            
-Blue                   | 11            | NC                                      | NC            
+Green                  | Not connected | Not connected                           | Not connected            
+Blue                   | 11            | Not connected                           | Not connected            
 Purple                 | 6             | Pedals                                  | Joystick 1 Y  
 Gray                   | 1             | VCC                                     | VCC           
 White                  | 4             | Ground                                  | Ground        
@@ -92,7 +92,7 @@ White                  | 4             | Ground                                 
 ### Connection of cables inside the gameport-plug
 |    | Steering wheel |                | Pedals       |             |
 |----|----------------|----------------|--------------|-------------|
-|    | Color Cable    | Actuator       |              | Actuator    |
+|    | Color Cable    | Actuator       | Color Cable  | Actuator    |
 | 1  | Black          | VCC            |              |             |
 | 2  | Brown          | Button 1       |              |             |
 | 3  | Red            | Steering wheel |              |             |
