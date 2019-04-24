@@ -50,6 +50,7 @@
 27. [Swarm Activity](https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-Activity)
 28. [Swarm Logic](https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-Logic)
 29. [Webcam](https://github.com/R2D2-2019/R2D2-2019/wiki/Webcam)
+30. [DHCP](https://github.com/R2D2-2019/R2D2-2019/wiki/DHCP)
 ## LIBRARIES:
 1. [[I2C_library]]
 2. [[USART_library]]
