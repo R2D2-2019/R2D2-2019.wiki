@@ -4,6 +4,7 @@
   
 A way to measure gas is the Displacement of water. For this measurement method you need a cylinder in a container with water. The cylinder is filled with water and some fresh air. At the top in the dry era there will the sensors placed. The gasses will come through a tube in the cylinder. With this method it`s easy to measure the concentration of the gasses in the air.
 
+![](https://imgur.com/mrfwevA)
 
 ### Measure with a balloon.  
 A balloon can be filled with gas and released in front in the sensor. The volume of the balloon can be measured by measuring the amount of water that is displaced in a container with water. With this method the density of the gas couldn`t be measured.
@@ -18,6 +19,7 @@ Another possibility is to go to a lab and use the Their controlled environments 
 
 ### Means of chamber
 A measurement method which is used to measure methane produced from cows is means of chamber. The method works with a chamber where the methane will be produced and for the measurement there will be used a Flow meter and a Sensors for air composition.
+![](https://imgur.com/Y0bK0ex)
 
 ### Conclusion  
 The easiest way is to test the sensor is to use the method with the balloon. The controlled environment will be the most precise method.
