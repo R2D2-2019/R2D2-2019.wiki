@@ -199,6 +199,30 @@ If the voltage is above 5v the available solutions is a stepdown regulator like 
 Recommendation  
 The engineer can use a step-up converter when the battery voltage is lower than 5 voltage but the performance won\`t be well with low voltage. A battery with a voltage above 3.5 volt is recommend. The step down voltage regulators works really well and the L7805CV is a cheap option but there can be also chosen for a configure voltage regulator for 15.03 euro\`s which give the engineer more flexibility.  
   
+----------
+
+# Development log:
+
+### Sprint 7
+> TODO
+
+### Sprint 6
+> TODO
+
+### Sprint 5
+> TODO
+
+### Sprint 4
+> TODO
+
+### Sprint 3
+> TODO
+
+### Sprint 2
+> TODO
+
+### Sprint 1
+> TODO
 
 ----------
 
