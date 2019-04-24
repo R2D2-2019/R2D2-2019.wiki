@@ -43,6 +43,8 @@ https://docs.google.com/document/d/1zf2iicbWecizvPGcugnClvZ_wDfnwuI-xrCz2HAlR6E/
 
 
 ## 4. UML diagrams
+Pull request still open to master.
+As of writing master is still clean.
 
 ## 5. Connection diagrams
 ![r2d2_mp3_wires](https://user-images.githubusercontent.com/22635990/55038904-9460e900-5022-11e9-8714-5d2dc7ac1d7f.PNG)
@@ -51,13 +53,21 @@ https://docs.google.com/document/d/1zf2iicbWecizvPGcugnClvZ_wDfnwuI-xrCz2HAlR6E/
 ![dfplayer_bb](https://user-images.githubusercontent.com/22635990/55036438-ee5db080-501a-11e9-9a63-d185d2a3f7fc.png)
 
 ## 6. Development Log
-A quick summary of the work done to the specific module during the most recent sprint.
-Every summary has a header with the week/sprint, the most recent sprint needs to be above the older ones.
-Example:
+
+### sprint 9
+getting things to the master and documenting code
+
+### sprint 8
+this week we have started working on the USART lib to be used for the DFPlayer
+
 ### sprint 7
-this week we have researched X and programmed Y. The current state of the module is Z.
+this week we have researched for a beeping device and the use of a PWM and received the DFPlayer hardware
+
 ### sprint 6
-his week we have researched X and programmed Y. The current state of the module is Z.
+this week we have researched for better hardware and checked what the board wanted
+
+### sprint 5
+his week we have researched Sound and programmed a prototype since the board wanted quick results. 
 
 ## 7. Unit tests
 
