@@ -32,7 +32,7 @@
 9. [[Load Sensor]]
 10. [[Location Detector]]
 11. [[Mapping 2D]]
-12. [[Measuring distance|Measuring-distance]]
+12. [[Distance sensor|Distance-sensor]]
 13. [[Microphone]]
 14. [[Moving Platform]]
 15. [[Navigation]]
