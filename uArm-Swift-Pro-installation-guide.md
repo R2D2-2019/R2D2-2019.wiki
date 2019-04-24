@@ -1,8 +1,11 @@
 # Installation
 In order to use the uArm Swift Pro we connect it through hardware UART with the Arduino Due. Shown in the image is how to connect the wires. The RX1 from the Due is connected with the TX from the Arm, and the Due TX1 with the arm RX. 
 
+To instantly use the 2nd UART port on the uArm swift pro and not have to change the UART port via usb every time u restart the uArm. The arduino in the uArm needs to be flashed. Instructions on how to do this u can find [here](http://download.ufactory.cc/docs/en/uArm-Swift-Pro-Develper-Guide-171013.pdf) on page 18.
+
 **Important note: the 30-pin port needs an adapter as seen in the image. Without it you'll need a new Due.**
  ![](https://i.imgur.com/CNz3aS3.png)
+
 
 # Programming the uArm
 As seen in the previous chapter, the uArm works with UART. So first, create an UART bus connection. Then pass the bus into the uArm constructor. It is always necessairy to call the `.init()` function in order to move the uArm. For an example, see the code below.
