@@ -6,7 +6,8 @@
 5. [Why is this module relevant?](#why-is-this-module-relevant)
 6. [Definition of Ready](#definition-of-ready)
 6. [Definition of Done](#definition-of-done)
-7. [Development Log](#development-log) 
+7. [Installing Pyaudio]
+8. [Development Log](#development-log) 
 
 ## Description module
 
@@ -40,6 +41,14 @@ Being able to record audio and convert it to a digital stream is a requisite for
 - Tested by developers
 - Peer Reviewed
 - Merge approval by leads
+
+##Installing Pyaudio
+This module needs Pyaudio to make usb mics work. The installation process is not that difficult. To install it you need to do the following within your Raspberry Pi terminal:
+
+''''
+sudo apt-get install libportaudio0 libportaudio2 libportaudiocpp0 portaudio19-dev
+sudo pip3 install pyaudio
+''''
 
 ## Development Log
 ### sprint 7 [week 16 - 17]
