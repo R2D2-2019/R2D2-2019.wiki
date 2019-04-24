@@ -204,25 +204,25 @@ The engineer can use a step-up converter when the battery voltage is lower than 
 # Development log:
 
 ### Sprint 7
-> TODO
+Clarifying existing documents for the next team. 
 
 ### Sprint 6
-> TODO
+Improved code to estimate the remaining power percentage.
 
 ### Sprint 5
-> TODO
+Created class diagram for final Module
 
 ### Sprint 4
-> TODO
+Finished Power POC 
 
 ### Sprint 3
-> TODO
+Started on Power POC
 
 ### Sprint 2
-> TODO
+Research a list of possible batteries
 
 ### Sprint 1
-> TODO
+Research possibilities for Charging and Powersupply
 
 ----------
 
