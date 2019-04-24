@@ -40,8 +40,14 @@
 ## Recommendations
 
 ## Development log
+### Sprint 8 / Week 12
+* To fill in
+### Sprint 7 / Week 11
+* To fill in
+### Sprint 6 / Week 10
+* To fill in
 ### Sprint 5 / Week 9
-* Ongoing
+* To fill in
 ### Sprint 4 / Week 8
 * Ordered hardware
 * Updating wiki page
