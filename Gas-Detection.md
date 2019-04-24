@@ -37,6 +37,7 @@ gas_sensor_interface_c is an template'd interface class for all the gas sensors.
 
 ### Sprint 7
 Base gas-class is made. 
+
 | | Research about sensor | Sensor in our possession| Test sensor if hardware is working|Implement sensor with hwlib| Testplan for sensors|Write testcode for sensor|Testing sensor in test environment|Process test results| 
 |--|--|--|--|--|--|--|--|--| 
 |  MQ-2| **✔** |**✔** | **✔** | **✔**| | | | | 
