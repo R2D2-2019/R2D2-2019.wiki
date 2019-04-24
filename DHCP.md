@@ -13,8 +13,14 @@ This module is responsible for maintaining and interfacing with a DHCP deamon or
 # 2.Interface description
 
 
-### input:
+### Input:
+Queries about the state of the DHCP state 
 
+### Output:
+Responses to aforementioned queries.
+
+### Side effects:
+A DHCP server for the network layer of the system.
 
 
 # 4. UML-Diagram
