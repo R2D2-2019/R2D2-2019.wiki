@@ -32,8 +32,9 @@ As an rescue worker I want to see how much battery is remaining in a percentage 
 Data from the battery
 
 ## Output
-how much battery there is remaining in percentage and a predication how long the system will last
-
+ - Remaining battery in percentage
+ - Voltage currently supplied by the battery
+ - Low battery warning
 -----
 
 ## Why is this module relevant?
