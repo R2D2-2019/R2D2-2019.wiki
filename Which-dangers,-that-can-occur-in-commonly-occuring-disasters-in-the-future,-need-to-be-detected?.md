@@ -12,7 +12,7 @@ If the board wants to focus on the most occurring disasters, since the robot can
 - Extreme weather 
 - Extreme temperatures
 
-When it is determine which disaster to help in, we should focus on which hazards are involved. This can be determined by the following table: 
+When it is determined which disaster to help in, we should focus on which hazards are involved. This can be determined by the following table: 
 ![Figure 1](https://cdn.discordapp.com/attachments/555469528843288626/561140280435146752/dangers_per_hazard.JPG)
 
 
