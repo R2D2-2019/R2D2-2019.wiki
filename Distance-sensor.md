@@ -66,4 +66,4 @@ By reviewing all the measurements and the datasheets of the modules we came to t
 ## 5. Lidar to Due
 The lidar can easily be connected to the Due directly by connecting the coloured wires in the following way: 
 [image](https://drive.google.com/file/d/1p8dHeSFTrzzO2L1gD4lvhTBrvB8Yh3gr/view) <br>
-We the code for the lidar is avaiable at [this github repo](https://github.com/R2D2-2019/distance_sensor/tree/master). [This class diagram](https://drive.google.com/file/d/1dTIUdaE67EWEu5KUVIcLmHjUDIHP2TRj/view) matches the code.
+The code for the lidar is avaiable at [this github repo](https://github.com/R2D2-2019/distance_sensor/tree/master). [This class diagram](https://drive.google.com/file/d/1dTIUdaE67EWEu5KUVIcLmHjUDIHP2TRj/view) matches the code.
