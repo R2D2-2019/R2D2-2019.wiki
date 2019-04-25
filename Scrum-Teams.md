@@ -109,33 +109,33 @@ Tim
 
 # Product owners per sprint
 
-|Module                | Sprint #1   | 2 | 3 | 4 | 5 |
-|----------------------|:-----------:|:-:|:-:|:-:|:-:|
-|[[Camera/Vision]]     | 5           | 5 | 5 | 5 | … |
-|[[Webcam]]     | 5           | 5 | 5 | 2 | … |
-|[[Thermal Camera]]     | 5           | 5 | 5 | 5 | … |
-|[[Vein Detection]]     | 5           | 5 | 5 | 5 | … |
-|[[TOF Camera]]     | 5           | 5 | 5 | 5 | … |
-|[[Communication]]     | 7           | 7 | 7 | 7 | … |
-|[[Display]]           | 9           | 9 | 9 | 9 | … |
-|[[End Effectors]]     | 8           | 8 | 8 | 8 | … |
-|[[Fire Extinguisher]] | 2           | 2 | 2 | 2 | … |
-|[[Hazard Detection]]  | 1           | 1 | 1 | 1 | … |
-|[[Health Monitor]]    | 4           | 4 | 4 | 4 | … |
-|[[Load Sensor]]       | 5           | 5 | 5 | 5 | … |
-|[[Location Detector]] | 6           | 6 | 6 | 6 | … |
-|[[Mapping]]           | 3           | 3 | 3 | 3 | … |
-|[[Microphone]]        | 2           | 2 | 2 | 2 | … |
-|[[Moving Platform]]   | 4           | 4 | 4 | 4 | … |
-|[[Navigation]]        | 9           | 9 | 9 | 9 | … |
-|[[Power]]             | 1           | 1 | 1 | 1 | … |
-|[[Remote Control]]    | 6           | 6 | 6 | 6 | … |
-|[[Robot-Arm]]         | 9           | 9 | 9 | 9 | … |
-|[[Sound]]             | 3           | 3 | 3 | 3 | … |
-|[[Sonar]]             | 7           | 7 | 7 | 7 | … |
+|Module                | Sprint #1   | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+|----------------------|:-----------:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|[[Camera/Vision]]     | 5           | 5 | 5 | 5 | 5 | 5 | 5 | 8 |
+|[[Webcam]]            | 5           | 5 | 5 | 2 | 2 | 2 | 2 | 4 |
+|[[Thermal Camera]]    | 5           | 5 | 5 | 5 | 5 | 5 | 5 | 8 |
+|[[Vein Detection]]    | 5           | 5 | 5 | 5 | 5 | 5 | 5 | 8 |
+|[[TOF Camera]]        | 5           | 5 | 5 | 5 | 5 | 5 | 5 | 8 |
+|[[Communication]]     | 7           | 7 | 7 | 7 | 7 | 7 | 7 | 5 |
+|[[Display]]           | 9           | 9 | 9 | 9 | 9 | 9 | 9 | 2 |
+|[[End Effectors]]     | 8           | 8 | 8 | 8 | 8 | 8 | 8 | 7 |
+|[[Fire Extinguisher]] | 2           | 2 | 2 | 2 | 2 | 2 | 2 | … |
+|[[Hazard Detection]]  | 1           | 1 | 1 | 1 | 1 | 1 | 1 | 9 |
+|[[Health Monitor]]    | 4           | 4 | 4 | 4 | 4 | 4 | 4 | 1 |
+|[[Load Sensor]]       | 5           | 5 | 5 | 5 | 5 | 5 | 5 | 9 |
+|[[Location Detector]] | 6           | 6 | 6 | 6 | 6 | 6 | 6 | 4 |
+|[[Mapping 2D]]        | 3           | 3 | 3 | 3 | 3 | 3 | 3 | 6 | 
+|[[Microphone]]        | 2           | 2 | 2 | 2 | 2 | 2 | 2 | 3 | 
+|[[Moving Platform]]   | 4           | 4 | 4 | 4 | 4 | 4 | 4 | 1 | 
+|[[Navigation]]        | 9           | 9 | 9 | 9 | 9 | 9 | 9 | 2 | 
+|[[Power]]             | 1           | 1 | 1 | 1 | 1 | 1 | 1 | 7 | 
+|[[Remote Control]]    | 6           | 6 | 6 | 6 | 6 | 6 | 6 | 3 | 
+|[[Robot-Arm]]         | 9           | 9 | 9 | 9 | 9 | 9 | 9 | 2 | 
+|[[Sound playback]]    | 3           | 3 | 3 | 3 | 3 | 3 | 3 | 6 |
+|[[Sonar]]             | 7           | 7 | 7 | 7 | 7 | 7 | 7 | 8 | 
 |[[Swarm Controller]]  | 2           | 2 | 2 | X | … |
-|[[Swarm Logic]]       | …           | … | 2 | 2 | … |
-|[[Swarm Server]]      | …           | … | 2 | 2 | … |
-|[[Swarm Simulation]]  | 6           | 6 | 6 | 6 | … |
-|[[Swarm UI]]          | …           | … | 2 | 2 | … |
-|[[Voice Interaction]] | 8           | 8 | 8 | 8 | … |
+|[[Swarm Logic]]       | …           | … | 2 | 2 | 2 | 2 | 2 | 8 | 
+|[[Swarm activity]]    | …           | … | 2 | 2 | 2 | 2 | 2 | 1 | 
+|[[Swarm Simulation]]  | 6           | 6 | 6 | 6 | 6 | 6 | 6 | 5 | 
+|[[Swarm UI]]          | …           | … | 2 | 2 | 2 | 2 | 2 | 9 | 
+|[[Voice Interaction]] | 8           | 8 | 8 | 8 | 8 | 8 | 8 | 3 | 
