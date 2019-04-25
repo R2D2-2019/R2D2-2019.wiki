@@ -16,3 +16,4 @@ The most important links are:
 
 [Kick-off Presentation](http://prezi.com/c88arwgemedl/?utm_campaign=share&utm_medium=copy&rc=ex0share)
 
+[Google Drive](https://drive.google.com/drive/folders/179sPG-4dGKK5qU23tETammcVRy8ai0wm?usp=sharing)
