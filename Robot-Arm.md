@@ -8,7 +8,7 @@
 | 5 |[Development log](https://github.com/R2D2-2019/R2D2-2019/wiki/Robot-Arm#5-development-log) |
 
 ## 1. Description
-The robot arm is a way to move an end effector to its destination in location and orientation. There must be a way to attach the base-plate for the End effectors. This module is relevant because the way the robot arm is controlled needs to be specified. 
+The robot arm is a way to move an [end effector](https://github.com/R2D2-2019/R2D2-2019/wiki/End-Effectors) to its destination in location and orientation. There must be a way to attach the base-plate for the End effectors. This module is relevant because the way the robot arm is controlled needs to be specified. 
 
 ## 2. Interface description
 
