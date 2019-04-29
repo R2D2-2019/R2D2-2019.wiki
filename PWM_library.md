@@ -21,18 +21,18 @@ then include it by adding `#include <pwm.hpp> ` to your files
 
 
 ## PIN layout
-The table below specifies the pins used for each PWM channel.
+The table below specifies the pins used for each PWM channel. Each channel has a inverse and an 'normal' channel pins are in the table below. Enabling the inverse pin can be done in the constructor or by calling `set_inverse(inverse_enable_disable)`
 
-|PWM ch|Arduino board pin  |
-|--|--|
-| 0 | d34 |
-| 1 | d36| 
-| 2 | d38 |
-| 3 | d40 | 
-| 4 | d9 | 
-| 5 | d8 | 
-| 6 | d7 |
-| 7 | d6 | 
+|PWM ch|Arduino board pin  | inverse pin|
+|--|--|--|
+| 0 | d34 | d35 | 
+| 1 | d36| d37 |
+| 2 | d38 | d39 | 
+| 3 | d40 | d41 |
+| 4 | d9 | N.A. |
+| 5 | d8 | d44 |
+| 6 | d7 | d45 |
+| 7 | d6 | N.A.|
 
 ## Important functionality 
 ### Default frequencies
@@ -63,8 +63,7 @@ int main(){
 ```
 
 ### Change frequency of a certain channel
-![
-](http://i64.tinypic.com/9r2l1k.jpg)
+![](http://i64.tinypic.com/9r2l1k.jpg)
 Each channel can use a variety of frequencies the table below specifies the frequencies that can be used. The frequencies are specified in the similarly named enum class this enum is used to set the frequencies using the `select_frequency(new_frequency)` the new frequency uses one of the available frequencies from the enum class.(also see code example below)
 **Note:** If CLOCKA or CLOCKB are selected for the frequency of a channel all channels using CLOCKA have the same frequency, same goes for CLOCKB of course. To set the frequency of CLOCKA and CLOCKB refer tot the set clocks part. 
 
@@ -95,6 +94,10 @@ int main(){
 	pwm_1.select_frequency(frequencies::f_1280hz)//set pwm_1 to use 1280hz frequency.
 }
 ```
+
+### Change polarity
+By default the polarity is set to positive this means if duty cycle is 70% the channel will be 70% of the period time high and 30% low. Changing the polarity to negative will result in 70% being low and 30% high. This can be achieved by using the following function.
+`pwm.set_polarity(new_polarity)`
 
 ### Set clocks
 Both CLOCKA and CLOCKB can be set to any user defined frequency, since the frequency selector is based on division some frequencies can't be precisely calculated. The code will implement the closest possible frequency. 
