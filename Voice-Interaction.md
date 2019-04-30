@@ -44,6 +44,11 @@ All the sub questions will have their own card on the [voice Interaction board](
 ## 4. UML diagrams
 
 ## 5. Development Log
+
+### Sprint 8
+Reconstruct Trello board for more clarity
+Stopped Bitvoicer library research definitively
+
 ### Sprint 7
 This week we prepared the documentation for the transfer.
 ### Sprint 6
