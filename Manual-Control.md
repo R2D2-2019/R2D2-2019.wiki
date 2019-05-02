@@ -1,6 +1,6 @@
-# Module remote control
+# Module Manual Control
 
-All robots need a type of controller to be given instructions. But we don't want to build a unique controller for every robot. So we are going to make a universal remote control so that it works on every robot.
+All robots need a type of controller to be given instructions. But we don't want to build a unique controller for every robot. So we are going to make universal controllers to manually control the robots.
 
 | Index | Subject |
 | -- | -- |
