@@ -1,6 +1,6 @@
 # Module Voice interaction
 
-A module that does interact with a human voice, by voice reconition.
+A module that does interact with a human voice, by voice recognition.
 
 |index| subject |
 |--|--|
