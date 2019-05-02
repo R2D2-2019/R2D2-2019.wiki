@@ -73,6 +73,8 @@
 	- Source: [Decisions sprint 3](https://docs.google.com/document/d/1QQUhlcxuAnmmwvAK1XzLYEoASVg9IGZqZEXUE82li2c/view)
 - Extinguishing fire, is \***not**\* a priority
 	- Source: [Decisions sprint 3](https://docs.google.com/document/d/1QQUhlcxuAnmmwvAK1XzLYEoASVg9IGZqZEXUE82li2c/view)
+- Focus on hazardous situations for the robot itself.
+- Dont focus on new hazards but on the threshold where hazards occur.
 
 ### [Health Monitor](#health-monitor)
 low priority, no requirements given.
