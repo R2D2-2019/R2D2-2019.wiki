@@ -16,7 +16,7 @@ The gas detection module collects all the data from the connected gas sensors. T
 
 ## 2. Interface description
 #### Input
-The input of this module consists of values that are received from various gas sensors. These values will be converted to PPM(particles per meter) values.  
+The input of this module consists of values that are received from various gas sensors. These values will be converted to PPM(particles per million) values.  
 #### Output
 This module will return the PPM values of the requested gasses. 
 
