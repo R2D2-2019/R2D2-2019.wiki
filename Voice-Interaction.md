@@ -2,14 +2,6 @@
 
 A module that does interact with a human voice, by voice reconition.
 
-THIS PAGE IS STILL A W.I.P.
-Todo:
-inventarize the subjects needed
-
-Find out how to create anchor links
-
-find out how to enable mermaid
-
 |index| subject |
 |--|--|
 | 1 |Description  |
