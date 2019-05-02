@@ -38,7 +38,7 @@
 14. [[Moving Platform]]
 15. [[Navigation]]
 16. [[Power]]
-17. [[Remote Control]]
+17. [[Manual Control]]
 18. [[Robot-Arm]]
 19. [[Sound playback]]
 20. [[Swarm Controller]]
