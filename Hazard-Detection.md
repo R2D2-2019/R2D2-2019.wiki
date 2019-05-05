@@ -60,6 +60,12 @@ We must add an oxygen gas sensor for specific operations. (cave, fire, mines)
 
 ## 5. Development Log
 
+### Sprint 8
+- Created new modules:
+  - Temperature sensor
+  - ...
+- Started a new research about what temperatures are dangerous to swarm robotics components
+
 ### Sprint 7
 Documentation about what to do for the next team with hazard detection
 
