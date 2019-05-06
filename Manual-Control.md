@@ -64,15 +64,18 @@ if the packet is 21 bytes the post header are first 2 bytes for vibration then 4
 
 Wiring | Usage
 ------ | --------------------------
-Brown  | MOSI                      
-Orange | MISO                      
+Brown  | MOSI  data                     
+Orange | MISO  command                   
 Grey   | Vibration Motors 7-9 Volt 
 Black  | Ground                    
 Red    | Power 3.3- 5 Volt         
 Yellow | Slave select             
 Blue   | Clock 100-500 kH/z       
 White  | Unknown                  
-Green  | Acknowledge                    
+Green  | Acknowledge  
+
+<a href="https://drive.google.com/uc?export=view&id=1zuizMFDYRnDjn3CvmrUFqzdCADH7h1-C"><img src="https://drive.google.com/uc?export=view&id=1zuizMFDYRnDjn3CvmrUFqzdCADH7h1-C" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
+![Circuit diagram PS2 controller]()                 
 
 ## Trust Formula
 ### Connection of cables inside the steering wheel
