@@ -62,6 +62,11 @@ if the packet is 21 bytes the post header are first 2 bytes for vibration then 4
 
 ### Wiring
 
+https://www.instructables.com/id/PS2-Wire-Controller-and-Arduino-control-LEDs/ 
+<a href="https://drive.google.com/uc?export=view&id=1OuE0sthQBkQcobmYOk6S39BYwn89IczX"><img src="https://drive.google.com/uc?export=view&id=1OuE0sthQBkQcobmYOk6S39BYwn89IczX" style="width: 500px; max-width: 100%; height: auto" title="https://www.instructables.com/id/PS2-Wire-Controller-and-Arduino-control-LEDs/" /></a> 
+
+<a href="https://drive.google.com/uc?export=view&id=1zuizMFDYRnDjn3CvmrUFqzdCADH7h1-C"><img src="https://drive.google.com/uc?export=view&id=1zuizMFDYRnDjn3CvmrUFqzdCADH7h1-C" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>  
+
 Wiring | Usage
 ------ | --------------------------
 Brown  | MOSI  data                     
@@ -72,10 +77,7 @@ Red    | Power 3.3- 5 Volt
 Yellow | Slave select             
 Blue   | Clock 100-500 kH/z       
 White  | Unknown                  
-Green  | Acknowledge  
-
-<a href="https://drive.google.com/uc?export=view&id=1zuizMFDYRnDjn3CvmrUFqzdCADH7h1-C"><img src="https://drive.google.com/uc?export=view&id=1zuizMFDYRnDjn3CvmrUFqzdCADH7h1-C" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
-![Circuit diagram PS2 controller]()                 
+Green  | Acknowledge        
 
 ## Trust Formula
 ### Connection of cables inside the steering wheel
