@@ -55,28 +55,37 @@ In these tests the Turtle platform was tested on the following:
 
 # 5. Development log
 
-## Sprint 1
 
-The first sprint we divided the different modules within the group. The module was a moving platform module that we broke down into three different categories, air, land and water drones/rovers. We split these three moving platform modules into groups of two within our own group.
+## Sprint 7 
 
-## Sprint 2
+Code of qik_2s12v10_c has been adjusted. Many functions were made, but with no content. It was not written anywhere why this code should be implemented. For example a function called break_m0. It was empty and I did not see the benefit of this function. In my opinion you could break with the function to adjust your speed to 0. This is why I have deleted these 3 functions. I did add a break function, which calls the motor function with an speed set to 0. It is for the user logical to have a function "break". Further I have tested the functionallity of the hardware. This was all fine.
 
-This second sprint the team explored the three categories of moving platform deeper, because the team had to make an advisory report to the CEO. We kept the subgroups that we used the week before, so that every member of the team would not have to become familiar again with the material.
+## Sprint 6
 
+During the final sprint of this period we finished the uniformal tests and are working on transitioning the entire module to a new group. This means that every piece of documentation has be accounted for and that the next team that will receive the ‘moving platform’ module can start their work easily by reading our improved documentation.
 
-## Sprint 3
-
-This week the team were looking into and were researching different sort of motors and tires. 
-
-## Sprint 4
-
-This week the team started working on making a prototype of the Turtle. The team performed different kinds of tests to see how well the ‘Turtle’ would perform in the field. A test report of this was made to show the product owner how well this small rover would be useable.
 
 ## Sprint 5
 
 This week the team started working on a new ground moving platform, the so called ‘Beetle’. The beetle is a somewhat bigger rover than the turtle. We started to test the Beetle with Arduino code to see how well it performed and what we could expect from this rover.
 Also due to feedback from the group and product owner a start on uniform testing was made. 
 
-## Sprint 6
 
-During the final sprint of this period we finished the uniformal tests and are working on transitioning the entire module to a new group. This means that every piece of documentation has be accounted for and that the next team that will receive the ‘moving platform’ module can start their work easily by reading our improved documentation.
+## Sprint 4
+
+This week the team started working on making a prototype of the Turtle. The team performed different kinds of tests to see how well the ‘Turtle’ would perform in the field. A test report of this was made to show the product owner how well this small rover would be useable.
+
+
+## Sprint 3
+
+This week the team were looking into and were researching different sort of motors and tires. 
+
+
+## Sprint 2
+
+This second sprint the team explored the three categories of moving platform deeper, because the team had to make an advisory report to the CEO. We kept the subgroups that we used the week before, so that every member of the team would not have to become familiar again with the material.
+
+## Sprint 1
+
+The first sprint we divided the different modules within the group. The module was a moving platform module that we broke down into three different categories, air, land and water drones/rovers. We split these three moving platform modules into groups of two within our own group.
+
