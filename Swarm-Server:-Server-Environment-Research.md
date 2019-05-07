@@ -26,6 +26,6 @@ We assume that the programming language will become a language that we've alread
 ## Research
 The research and the sub questions can be found in the document listed below. Due to HU policy this URL will be deactivated after thirty minutes. If this is the case, please leave a comment or send a message internally and the URL will be updated again.
 
-https://hogeschoolutrecht-my.sharepoint.com/:f:/g/personal/jens_bouman_student_hu_nl/Eny5qg6NUUtLpGlGe3WNIF4BoR-RPcjFunl6fXTfi929lw?e=TCJnDr
+https://hogeschoolutrecht-my.sharepoint.com/:w:/g/personal/jens_bouman_student_hu_nl/EYpMmRj-kl1GoMrRoh_ADNcBA-Fb_51G89SFEsHD7JWM1w?e=0UkdIa
 
 
