@@ -39,7 +39,8 @@ https://docs.google.com/document/d/1x27E6JAK-OA5bhdmcTUOKEaUJjHqDIMffYL0wbp3vFM/
 
 Pocket sphinx raspberry pi compatibility research: (https://trello.com/c/Vp18LWkI/59-check-whether-pocket-sphinx-is-compatible-with-the-raspberry-pi)
 
-Voice interaction research: (https://github.com/R2D2-2019/R2D2-2019/wiki/What-hardware-and-sofware(api's-libraries)-possibility's-are-available-for-voice-recognition%3F#tested-librarys)
+Voice interaction libraries research: (https://github.com/R2D2-2019/R2D2-2019/wiki/What-hardware-and-sofware(api's-libraries)-possibility's-are-available-for-voice-recognition%3F#tested-librarys)
+https://github.com/R2D2-2019/R2D2-2019/wiki/What-hardware-and-sofware(api's-libraries)-possibility's-are-available-for-voice-recognition%3F#tested-librarys
 
 ## 4. UML diagrams
 
