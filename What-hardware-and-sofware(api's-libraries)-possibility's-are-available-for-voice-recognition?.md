@@ -86,11 +86,11 @@ Eventually we found out that the voce library is a layer on top of the Sphinx to
 
 **PocketSphinx library test.**
 
-This library runs on Unix and Windows. It is able to get input from a mic and also able to get input from a audio file. This file needs to be a 16-bit PCM sampled headerless 16000 hz wav file, saved with a .raw extension. 
+This library runs on Unix and Windows. It is able to get input from a mic and also able to get input from an audio file. This file needs to be a 16-bit PCM sampled headerless 16000 hz wav file, saved with a .raw extension. 
 
 For the purpose of this project the capability to use audio file input could be useful since the microphone module might not be on the same device or even robot. Using a file as data carrier is handy although it adds latency, because the file first needs to be recorded, then send to the decoder and finally decoded.
 
-After All this library could be a viable option but is quite slow to respond since the file first needs to be recorded and then processed. Also the library is written in C and needs some kind of a python shell around it since it needs to be python on native. The other option is creating a C++ shell around it and using this but then the internal communication layer needs to be implemented on a pi of some sort.
+After all this library could be a viable option but is quite slow to respond since the file first needs to be recorded and then processed. Also the library is written in C and needs some kind of a Python shell around it since it needs to be  in Python on native. The other option is creating a C++ shell around it and using this but then the internal communication layer needs to be implemented on a Pi of some sort.
 
 For now we will leave option open while researching other libraries.
 
