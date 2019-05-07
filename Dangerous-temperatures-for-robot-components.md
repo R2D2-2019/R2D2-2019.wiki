@@ -1,4 +1,4 @@
-> What are dangerous temperatures for the robot components?
+> “Which temperature is the lowest, that can cause damage to the swarm robot component(s)?”
 
 ### Abstract
 
