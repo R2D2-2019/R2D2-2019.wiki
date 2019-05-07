@@ -11,6 +11,7 @@ A module that does interact with a human voice, by voice recognition.
 
 ## 1. Description
 The [voice interaction]( https://trello.com/c/apoLrHkh/6-defenitions) module is aimed to make operating a robot / robots less dependent on physical interaction with controller interface. The operator will be able to give the robot instructions using their voice which the robot will then execute giving more freedom to operators and people working with the robot.
+Voice interaction can take place both locally, meaning the module itself is embedded on the robot on location, or on a remote server whereby the robot functions only as a throughput for the audio stream, with the server handling the interaction. This module has been split into these two different approaches as such, with EMBEDDED and SERVER marking their respective module approach. Server has low priority, Embedded high.
 
 ## 2. Interface description
 The interface is divided in two parts:
@@ -27,11 +28,18 @@ The interface is divided in two parts:
 
 All the sub questions will have their own card on the [voice Interaction board](https://trello.com/b/v6a0wT3m/voice-interaction) 
 
-- [[Research voice interaction]] 
-- [[Tests voice interaction]]
-- [[Implementation voice interaction]]
+Word Extraction reserearch: (https://trello.com/c/cPUgKAxH/17-what-ways-are-there-to-recognize-a-spoken-word-13-p)
+https://docs.google.com/document/d/1bu1xSBANk6y15Tq1egFJk19OXBGGR70rEpUsuIXEg8M/edit
 
+Noise reduction research:
+https://docs.google.com/document/d/1WsDCWw9B68meZsEt64IMMSRw-RpAiijOUf4nDj38Gmg/edit#
 
+Pocket Sphinx microphone input research: (https://trello.com/c/pel8Q6mX/63-check-if-its-possibile-to-change-the-microphone-input-on-pocket-sphinx-to-another-microphone-or-audio-file)
+https://docs.google.com/document/d/1x27E6JAK-OA5bhdmcTUOKEaUJjHqDIMffYL0wbp3vFM/edit#heading=h.98jiv6hv4yzh
+
+Pocket sphinx raspberry pi compatibility research: (https://trello.com/c/Vp18LWkI/59-check-whether-pocket-sphinx-is-compatible-with-the-raspberry-pi)
+
+Voice interaction research: (https://github.com/R2D2-2019/R2D2-2019/wiki/What-hardware-and-sofware(api's-libraries)-possibility's-are-available-for-voice-recognition%3F#tested-librarys)
 
 ## 4. UML diagrams
 
@@ -40,9 +48,11 @@ All the sub questions will have their own card on the [voice Interaction board](
 ### Sprint 8
 Reconstruct Trello board for more clarity
 Stopped Bitvoicer library research definitively
+Updated the wiki.
 
 ### Sprint 7
 This week we prepared the documentation for the transfer.
+
 ### Sprint 6
 This week we have made pocketsphinx working on a raspberry pi. The module is not yet ready.
 
@@ -65,6 +75,3 @@ The requirements derived from the user stories, further defined through intervie
 
 
 # Index:
-- [[Research voice interaction]] 
-- [[Tests voice interaction]]
-- [[Implementation voice interaction]]
