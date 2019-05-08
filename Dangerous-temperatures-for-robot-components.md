@@ -1,4 +1,4 @@
-> “Which temperature is the lowest, that can cause damage to the swarm robot component(s)?”
+> “Which temperature above 0 ℃ is the lowest, that can cause damage to the swarm robot component(s)?”
 
 ### Abstract
 
