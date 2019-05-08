@@ -60,6 +60,8 @@ In these tests the Turtle platform was tested on the following:
 
 Code of qik_2s12v10_c has been adjusted. Many functions were made, but with no content. It was not written anywhere why this code should be implemented. For example a function called break_m0. It was empty and I did not see the benefit of this function. In my opinion you could break with the function to adjust your speed to 0. This is why I have deleted these 3 functions. I did add a break function, which calls the motor function with an speed set to 0. It is for the user logical to have a function "break". Further I have tested the functionallity of the hardware. This was all fine.
 
+The PR to master had a lot of problems. Some of those problems have been fixed, but there is decided that the code is not ready to go to master. 
+
 ## Sprint 6
 
 During the final sprint of this period we finished the uniformal tests and are working on transitioning the entire module to a new group. This means that every piece of documentation has be accounted for and that the next team that will receive the ‘moving platform’ module can start their work easily by reading our improved documentation.
