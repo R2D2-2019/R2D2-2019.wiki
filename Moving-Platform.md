@@ -49,6 +49,15 @@ In these tests the Turtle platform was tested on the following:
 
 [Is the Turtle platform viable as a platform for this project?](https://docs.google.com/document/d/1Wl8Jc8dQhgmvReSVAW0TXWP8dQDaPD5YwkMXFR2-Qu0/edit?usp=sharing)
 
+## positioning
+On a moving platform you want to know at what degree you are. So you could command the moving platform to turn so many degrees. This research will tell you about all the methods and their pros and cons
+
+
+
+
+## acceleration
+On a moving platform you want to know at which speed you are. So you could command the moving platform to move at a curtained speed. This research will tell you about all the methods and their pros and cons
+
 # 4. UML-Diagram
 
 ![Moving_platform](https://user-images.githubusercontent.com/31769646/56419669-55c5f380-629b-11e9-8912-a033c72b2478.jpg)
