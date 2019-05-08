@@ -67,6 +67,7 @@ We must add an oxygen gas sensor for specific operations. (cave, fire, mines)
   - Flame sensor
   - Tilt sensor / gyro sensor
 - Started a new research about what temperatures are dangerous to swarm robotics components
+- Created a class `hazard_detection_c`
 
 ### Sprint 7
 Documentation about what to do for the next team with hazard detection
