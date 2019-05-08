@@ -20,7 +20,7 @@ Generally, the error handling methods of the `dict` type is used:
  - A `get` function will return `None` when the key is not found (or another specified default if applicable). The signature of the `dict.get` function is `dict.get(key, default = None))`
  - The `[]` operator will raise a `KeyError` when the key couldn't be found.
 
-## Line length
+### Line length
 The lenght of a Python line must be shorter than 100 characters
 
 ## Rules and guidelines (C++)
