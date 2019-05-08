@@ -1,11 +1,11 @@
 ## Display
 |index| subject |
 |--|--|
-| 1 |Description  |
-| 2 |Interface description  |
-| 3 |Research  |
-| 4 |UML Diagrams  |
-| 5 |Development log |
+| 1 |[Description](#Description)  |
+| 2 |[Interface Description](#Interface-Description)  |
+| 3 |[Research](#Research)  |
+| 4 |[UML Diagrams](#UML-Diagrams)  |
+| 5 |[Development log](#Development-Log) |
 ---
 ## Description
 The display module is responsible for handling the input of the other modules and displaying it on a display.
@@ -38,11 +38,17 @@ Text:
 ### Product owner decision
 
 After a conversation with the product owner, he has decided we will proceed using the "oled SPI display 80x160 (IPS) full color" display as well as the "128x64 OLED". The latter will be tested/implemented with both I2C and SPI.
+#### SSD1306 oled
+##### Maximum writing speed
+On the [datasheet](https://drive.google.com/open?id=1glSM3ANWPg4TSE0tGYDeylv-LMIhN6eE), page 52 the minimum clock cycle time is set at 100ns. When we calculate this back to mhz we get a theoretical speed of 10Mhz
 
-#### Wiring of the SSD1306:
+##### Wiring of the SSD1306:
 ![SSD1306 Wiring](https://i.imgur.com/LsShQQd.png)
 
-#### Wiring of the ST7735:
+#### ST7735 
+##### Maximum writing speed
+On the [Datasheet](https://drive.google.com/open?id=15CX9dVvp_CWnMEFkyJ9yooRxt77y5hI4) on page 25 tells us the minimum time for a TSCYCW(Serial clock cycle) is 66ns. When we calculate this back to mhz we get a theoretical speed of 15.15Mhz
+##### Wiring of the ST7735:
 ![ST7735 Wiring](https://i.imgur.com/avhDtdD.png)
 **Warning: We weren't able to get the correct part, so the display in the picture has 2 unconnected wires. On the actual ST7735 ONLY `BLK` should remain unconnected. The ST7735 has different naming for the mosi and sck. They are called sda for mosi and scl for sck**
 
@@ -158,5 +164,4 @@ The class diagram. This diagram is not editable atm. Ask @itzandroidtab to move 
 - ### Sprint 6
     - Made a release of the buffered and unbuffered drivers of the SSD1306
     - Made a few examples in the `examples/` folder to run the displays locally
-
 
