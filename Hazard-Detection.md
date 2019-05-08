@@ -63,7 +63,9 @@ We must add an oxygen gas sensor for specific operations. (cave, fire, mines)
 ### Sprint 8
 - Created new modules:
   - Temperature sensor
-  - ...
+  - Humidity sensor
+  - Flame sensor
+  - Tilt sensor / gyro sensor
 - Started a new research about what temperatures are dangerous to swarm robotics components
 
 ### Sprint 7
