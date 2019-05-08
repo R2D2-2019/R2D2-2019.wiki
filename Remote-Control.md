@@ -1,1 +1,1 @@
-ok
+This is a old page used only for proof, new page is [[Manual-Control]]
