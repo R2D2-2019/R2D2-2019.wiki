@@ -134,6 +134,11 @@ White                  | 4             | Ground                                 
 | 14           | 5           |
 | 15           | 3.3V        |
 
+### Arduino shield diagram
+![](https://drive.google.com/uc?export=view&id=1stWTiiJCIlS5UOg8LQmbriK_DiE7emu9)
+
+Fritzing bestand: https://drive.google.com/file/d/1xDFCwHwfHwnv5H3i32u6ML6j-KRMsCbn/view
+
 # Research
 ## Why do we need to make an own controller?
 The project owner told us to not make an controller, but to use an existing controller to connect with a
