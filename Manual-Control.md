@@ -158,36 +158,42 @@ The first thing that was tried is connecting the game port following the scheme 
 # UML diagrams
 
 # Development log
+## Sprint 8
+Checked the current wiring of the PS2 controller and adjusted where needed. <br>
+Added a circuit diagram and additional connection information to this wiki page. <br>
+Tested the PS2 controller circuit using the following library: https://github.com/madsci1016/Arduino-PS2X <br>
+Tried using hwspi, but with **no** succes!
+
 ## Sprint 7
-Entered development log in this wiki page.
-Added additional methods for the serial communication class.
-Wrote code for a SPI bus for the PS2 controller and wrote code for knowing what button is pressed.
+Entered development log in this wiki page. <br>
+Added additional methods for the serial communication class. <br>
+Wrote code for a SPI bus for the PS2 controller and wrote code for knowing what button is pressed. <br>
 Soldering new connector to pedals so steer can be connected.
 
 ## Sprint 6
-Shield for Trust Formula (game port) constructed.
+Shield for Trust Formula (game port) constructed. <br>
 Soldering grounds to pot-meters and soldering game port connector.
 
 ## Sprint 5
-Solder a connector for a PS2 controller to Arduino.
+Solder a connector for a PS2 controller to Arduino. <br>
 Research about connection of Trust Formula and game port.
 
 ## Sprint 4
-Entered research in wiki.
-Made a way to read information of a PS2 controller.
+Entered research in wiki. <br>
+Made a way to read information of a PS2 controller.  <br>
 Added a layer on top of [this](https://github.com/manashmndl/SerialPort) library for easy serial communication between the Arduino and the PC.
 
 ## Sprint 3
-PO chose we use PS2 controller and a Trust Formula gaming wheel and pedals.
+PO chose we use PS2 controller and a Trust Formula gaming wheel and pedals. <br>
 Research what input is of PS2 controller and Trust Formula.
 
 ## Sprint 2
-Made a recomendation list.
-Added a USB-controller library for reading controller inputs. This library uses the [libusb](https://github.com/libusb/libusb) library.
+Made a recomendation list. <br>
+Added a USB-controller library for reading controller inputs. This library uses the [libusb](https://github.com/libusb/libusb) library. <br>
 Researching polling/pushing of button press.
 
 ## Sprint 1
-Checked for USB controllers.
+Checked for USB controllers. <br>
 Made designs for self made controllers
 
 ---
