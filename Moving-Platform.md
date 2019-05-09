@@ -8,7 +8,7 @@
 
 # 1.Description
 
-The modules sole responsibility is to be a platform that is able to move different modules from point 'A' to point 'B'. This module could be aerial, ground-based or a nautical vehicle. For ease of testing and chance of realization of the product the CEO has chosen that the 'Moving Platform' module has to be a ground based vehicle for now. In the next few weeks team 4 will be testing several different ground based vehicles that are available from the 'Turing-lab'.
+The modules sole responsibility is to be a platform that is able to move different modules from point 'A' to point 'B'. This module could be aerial, ground-based or a nautical vehicle. For ease of testing and chance of realization of the product, the CEO has chosen that the 'Moving Platform' module has to be a ground-based vehicle for now. In the next few weeks team 4 will be testing several different ground-based vehicles that are available from the 'Turing-lab'.
 
 # 2.Interface description
 The current interface of the struct(s) that will be used to send the data to the Moving Platform is not known yet, but what input the Moving Platform will be able to process is.
@@ -17,7 +17,7 @@ The current interface of the struct(s) that will be used to send the data to the
 
 - An 8-bit integer to set the speed of the platform.
 - An 8-bit integer to set the steering of the platform.
-- An 16-bit integer to turn the platform on the current location.
+- A 16-bit integer to turn the platform on the current location.
 - The platform will also be able to receive requests to its current speed and steering.
 
 ### output:
@@ -32,7 +32,7 @@ The current interface of the struct(s) that will be used to send the data to the
 
 ## Comparison of different platforms
 
-In this research a comparison between different ground, marine and aerial platforms was done. The platforms where compared on different factors like speed, cost and deployability.
+In this research, a comparison between different ground, marine and aerial platforms were done. The platforms were compared on different factors like speed, cost and deployability.
 
 [Which type of platform is best for this project?](https://docs.google.com/document/d/1jOD8jfJ6-IHCHjUIqICIlPAuc4VlQVTYyELq6_njSkI/edit?usp=sharing)
 
@@ -50,13 +50,13 @@ In these tests the Turtle platform was tested on the following:
 [Is the Turtle platform viable as a platform for this project?](https://docs.google.com/document/d/1Wl8Jc8dQhgmvReSVAW0TXWP8dQDaPD5YwkMXFR2-Qu0/edit?usp=sharing)
 
 ## positioning
-On a moving platform you want to know at what degree you are. So you could command the moving platform to turn so many degrees. This research will tell you about all the methods and their pros and cons
+On a moving platform, you want to know at what degree you are. So you could command the moving platform to turn so many degrees. This research will tell you about all the methods and their pros and cons
 
 
 
 
 ## acceleration
-On a moving platform you want to know at which speed you are. So you could command the moving platform to move at a curtained speed. This research will tell you about all the methods and their pros and cons
+On a moving platform, you want to know at which speed you are. So you could command the moving platform to move at a curtained speed. This research will tell you about all the methods and their pros and cons
 
 # 4. UML-Diagram
 
@@ -67,19 +67,21 @@ On a moving platform you want to know at which speed you are. So you could comma
 
 ## Sprint 7 
 
-Code of qik_2s12v10_c has been adjusted. Many functions were made, but with no content. It was not written anywhere why this code should be implemented. For example a function called break_m0. It was empty and I did not see the benefit of this function. In my opinion you could break with the function to adjust your speed to 0. This is why I have deleted these 3 functions. I did add a break function, which calls the motor function with an speed set to 0. It is for the user logical to have a function "break". Further I have tested the functionallity of the hardware. This was all fine.
+Code of qik_2s12v10_c has been adjusted. Many functions were made, but with no content. It was not written anywhere why this code should be implemented. For example, a function called brake_m0. It was empty and I did not see the benefit of this function. In my opinion, you could break with the function to adjust your speed to 0. This is why I have deleted these 3 functions. I did add a brake function, which calls the motor function with a speed set to 0. It is for the user logical to have a function "brake". Further, I have tested the functionality of the hardware. This was all fine.
 
-The PR to master had a lot of problems. Some of those problems have been fixed, but there is decided that the code is not ready to go to master. 
+The PR to master had a lot of problems. Some of those problems have been fixed, but there is decided that the code is not ready to go to the master branch. 
+
+The Turtle could only move forward or backwards using the maximum speed, this, however, can be fixed by using a PWM signal. We have done research for the h-bridge and made sure the PWM library was capable of running the h-bridge the intended way.
 
 ## Sprint 6
 
-During the final sprint of this period we finished the uniformal tests and are working on transitioning the entire module to a new group. This means that every piece of documentation has be accounted for and that the next team that will receive the ‘moving platform’ module can start their work easily by reading our improved documentation.
+During the final sprint of this period, we finished the uniform tests and are working on transitioning the entire module to a new group. This means that every piece of documentation has been accounted for and that the next team that will receive the ‘moving platform’ module can start their work easily by reading our improved documentation.
 
 
 ## Sprint 5
 
-This week the team started working on a new ground moving platform, the so called ‘Beetle’. The beetle is a somewhat bigger rover than the turtle. We started to test the Beetle with Arduino code to see how well it performed and what we could expect from this rover.
-Also due to feedback from the group and product owner a start on uniform testing was made. 
+This week the team started working on a new ground moving platform, the so-called ‘Beetle’. The beetle is a somewhat bigger rover than the turtle. We started to test the Beetle with the Arduino code to see how well it performed and what we could expect from this rover.
+Also due to feedback from the group and product owner, a start on uniform testing was made. 
 
 
 ## Sprint 4
@@ -94,7 +96,7 @@ This week the team were looking into and were researching different sort of moto
 
 ## Sprint 2
 
-This second sprint the team explored the three categories of moving platform deeper, because the team had to make an advisory report to the CEO. We kept the subgroups that we used the week before, so that every member of the team would not have to become familiar again with the material.
+This second sprint the team explored the three categories of moving platform deeper because the team had to make an advisory report to the CEO. We kept the subgroups that we used the week before so that every member of the team would not have to become familiar again with the material.
 
 ## Sprint 1
 
