@@ -58,6 +58,12 @@ lsusb -t
 You will see a list of connected usb devices, the one that contains “Class=Audio, Driver=snd-usb-audio”, is the microphone and thus has the index that you will need to use.
 
 ## Development Log
+### sprint 9
+We decided to rewrite the research since there are no conclusions or connections made. 
+
+### sprint 8 new team
+The received research was not sufficient enough to make decision what hardware and code should be used. We are working out what to do with it all 
+
 ### sprint 7 [week 16 - 17]
 This sprint we prepared the module to be moved from team 2 to another team. We finished some researched and tested our code that uses Pi audio.
 
