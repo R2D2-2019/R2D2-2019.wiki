@@ -39,19 +39,20 @@
 15. [[Navigation]]
 16. [[Power]]
 17. [[Manual Control]]
-18. [[Robot-Arm]]
-19. [[Sound playback]]
-20. [[Swarm Controller]]
-21. [[Swarm Simulation]]
-22. [[Thermal Vision]]
-23. [[TOF camera]]
-24. [[Vein Detection]]
-25. [[Voice Interaction]]
-26. [Swarm UI](https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-UI)
-27. [Swarm Activity](https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-Activity)
-28. [Swarm Logic](https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-Logic)
-29. [Webcam](https://github.com/R2D2-2019/R2D2-2019/wiki/Webcam)
-30. [DHCP](https://github.com/R2D2-2019/R2D2-2019/wiki/DHCP)
+18. [[RobOS]]
+19. [[Robot-Arm]]
+20. [[Sound playback]]
+21. [[Swarm Controller]]
+22. [[Swarm Simulation]]
+23. [[Thermal Vision]]
+24. [[TOF camera]]
+25. [[Vein Detection]]
+26. [[Voice Interaction]]
+27. [Swarm UI](https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-UI)
+28. [Swarm Activity](https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-Activity)
+29. [Swarm Logic](https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-Logic)
+30. [Webcam](https://github.com/R2D2-2019/R2D2-2019/wiki/Webcam)
+31. [DHCP](https://github.com/R2D2-2019/R2D2-2019/wiki/DHCP)
 ## LIBRARIES:
 1. [[I2C_library]]
 2. [[USART_library]]
