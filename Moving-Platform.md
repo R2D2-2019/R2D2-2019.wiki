@@ -60,7 +60,7 @@ On a moving platform, you want to know at which speed you are. So you could comm
 
 # 4. UML-Diagram
 
-![Moving_platform](https://user-images.githubusercontent.com/31769646/56419669-55c5f380-629b-11e9-8912-a033c72b2478.jpg)
+[![Moving_platform](https://user-images.githubusercontent.com/31769646/56419669-55c5f380-629b-11e9-8912-a033c72b2478.jpg)](https://user-images.githubusercontent.com/31769646/56419669-55c5f380-629b-11e9-8912-a033c72b2478.jpg)
 
 # 5. Development log
 
