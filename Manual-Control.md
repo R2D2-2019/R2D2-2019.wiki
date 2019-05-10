@@ -175,7 +175,7 @@ Tried using hwspi, but with **no** succes!
 Entered development log in this wiki page. <br>
 Added additional methods for the serial communication class. <br>
 Wrote code for a SPI bus for the PS2 controller and wrote code for knowing what button is pressed. <br>
-Soldering new connector to pedals so steer can be connected.
+Soldering new connector to pedals so steer can be connected. <br>
 Wrote code for the data of the steering wheel controller.
 
 ## Sprint 6
