@@ -1,38 +1,87 @@
-# Table of Contents
-1. [Description module](#description-module)
-2. [User story](#user-story)
-3. [Input](#input)
-4. [Output](#output)
-5. [Why is this module relevant?](#why-is-this-module-relevant)
-6. [Definition of Done](#definition-of-done)
-7. [Research](#Research) 
-8. [Development Log](#Development-Log) 
+# Navigation
+A module that generates a path for our robots.
 
- ## Responsible Persons
-10-05-2019: Nico & en Brandon(SC) (#2)
+THIS PAGE IS STILL A W.I.P.
 
-## Management summary
-Waiting for review of progress.
+|index| subject |
+|--|--|
+| 1 |Description  |
+| 2 |Interface description  |
+| 3 |Research  |
+| 4 |UML Diagrams  |
+| 5 |Unit tests |
+| 6 |Development log |
 
-The module would have to do the following:
-* Provide an interface that performs the A-star algorithm to generate a path.
-* Provide a way to convert the path to movement instructions for RobOS.
-* A way to visualize the generated path.
-* Perform pathfinding on the map provided by the Mapping module.
+## 1. Description
+Modules must be briefly described. The description must tell something about its applications and what it can and can't do.
 
-## Context
-As a swarm operator I want to be able to plot a route for my robot and generate movement instructions based on the generated path.
+## 2. Interface description
+Interfaces must be described via the black box principle. Only the operations on a module and the results of these may be described. The implementation may not be described in this section. The interface is divided in two parts:
 
-## Research
+#### Input
+The input description contains all data or actions that is necessary for the module to react to and work with.
+This includes the input it can get from other modules, e.g. The turn speed the motor controller should use.
+But it also includes input like timers or temperature.
 
-## Path finding
-There are different path finding algorithms, most fast algorithms are based on A*. A few examples can be found on this trello card: [What path finding algorithms exist](https://trello.com/c/Xbk1O1Js/10-what-pathfinding-algoritmes-exist5)
+#### Output
+The output description contains all data or actions that the module outputs. This includes the data a camera outputs, the LEDs that turn on, the input on the screens, etc.
 
-## Development Log
+<sup>All interfaces must have inputs _and_ outputs</sup>
+
+## 3. Research
+
+### "Are there IP66 'watertight' Steppermotors suited for prolonged use in a floating boat?"
+
+Put the Management summary for the research here.
+
+Link to drive document
+
+### "What type of microcontroller do we need for module X?" 
+
+Put the Management summary for the research here.
+
+Link to drive document
+
+## 4. UML diagrams
+
+this tutorial is directly copied from [StackEdit](https://stackedit.io/app)
+You can render UML diagrams using [Mermaid](https://mermaidjs.github.io/). For example, this will produce a sequence diagram:
+
+```mermaid
+sequenceDiagram
+Alice ->> Bob: Hello Bob, how are you?
+Bob-->>John: How about you John?
+Bob--x Alice: I am good thanks!
+Bob-x John: I am good thanks!
+Note right of John: Bob thinks a long<br/>long time, so long<br/>that the text does<br/>not fit on a row.
+
+Bob-->Alice: Checking with John...
+Alice->John: Yes... John, how are you?
+```
+
+And this will produce a flow chart:
+
+```mermaid
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
+```
+
+There is a shared drive, this can be used to link to Draw.io for drawing diagrams.
+
+## 5. Development Log
+A quick summary of the work done to the specific module during the most recent sprint.
 
 ### Sprint 9
-
+This sprint we have researched X and programmed Y. The current state of the module is Z.
 ### Sprint 8
+This sprint we have researched X and programmed Y. The current state of the module is Z.
+
+## 5. Unit tests
+
+This needs to be determined how the documentation exactly needs to be done. 
 
 
 # old stuff below (do we need permission to remove this?)
