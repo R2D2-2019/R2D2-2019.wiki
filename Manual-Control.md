@@ -139,6 +139,8 @@ White                  | 4             | Ground                                 
 
 Fritzing bestand: https://drive.google.com/file/d/1xDFCwHwfHwnv5H3i32u6ML6j-KRMsCbn/view
 
+<img src="https://drive.google.com/uc?export=view&id=1KZ5Px8nDHRbHnWduMcPK6sxSMA5RnQTi" width="400" height="300" />
+
 # Research
 ## Why do we need to make an own controller?
 The project owner told us to not make an controller, but to use an existing controller to connect with a
@@ -174,6 +176,7 @@ Entered development log in this wiki page. <br>
 Added additional methods for the serial communication class. <br>
 Wrote code for a SPI bus for the PS2 controller and wrote code for knowing what button is pressed. <br>
 Soldering new connector to pedals so steer can be connected.
+Wrote code for the data of the steering wheel controller.
 
 ## Sprint 6
 Shield for Trust Formula (game port) constructed. <br>
