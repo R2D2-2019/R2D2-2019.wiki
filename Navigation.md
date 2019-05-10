@@ -34,9 +34,7 @@ There are different path finding algorithms, most fast algorithms are based on A
 
 ### Sprint 8
 
----
-
-# Navigation Module
+# Old Stuff (do we need permission to remove this?)
 ## Communication with other module's
 GPS module will support accurate coordinates of the current position. These will be used, in combination with a map made by mapping, to provide paths to given locations(probably in the form of a list with coordinates). 
 
