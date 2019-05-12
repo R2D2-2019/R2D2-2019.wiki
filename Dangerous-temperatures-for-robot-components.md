@@ -9,4 +9,4 @@ to these components.
 
 ---
 
-[Research](https://docs.google.com/document/d/10AxHBxH9jz-mwBwrTQwnhE2RibO08SQJj6ok9yd8ygA/edit)
+[Research](https://drive.google.com/file/d/1oETufEnVSH98lbQelz_ay-3AYTAe7khQ/view)
