@@ -11,8 +11,7 @@
 | 3.3 | [Is CO a relevant gas to detect hazards in an area with collapsing buildings?](https://github.com/R2D2-2019/R2D2-2019/wiki/Is-CO-a-relevant-gas-to-detect-hazards-in-an-area-with-collapsing-buildings%3F) |
 | 3.4 | [Which kind of toxic relevant gasses are the most common by our top 5 chosen natural disasters?](https://github.com/R2D2-2019/R2D2-2019/wiki/Which-kind-of-toxic-relevant-gasses-are-the-most-common-by-our-top-5-chosen-natural-disasters%3F) |
 | 3.5 | [Which sensors are necessary to detect the chosen gasses?](https://github.com/R2D2-2019/R2D2-2019/wiki/Which-sensors-are-necessary-to-detect-the-chosen-gasses%3F) |
-| 3.6 | [Which temperature above room temperature is the lowest, that can cause damage to the
-swarm robot component(s)?](https://github.com/R2D2-2019/R2D2-2019/wiki/Dangerous-temperatures-for-robot-components)
+| 3.6 | [“Which temperature above room temperature is the lowest, that can cause damage to the swarm robot component(s)?](https://github.com/R2D2-2019/R2D2-2019/wiki/Dangerous-temperatures-for-robot-components)
 | 4 |UML Diagrams  |
 | 5 | [Development Log](https://github.com/R2D2-2019/R2D2-2019/wiki/Hazard-Detection#5-development-log)| 
 
@@ -60,6 +59,8 @@ We must add an oxygen gas sensor for specific operations. (cave, fire, mines)
 
 
 ## 5. Development Log
+### Spring 9
+- Finished [research](https://github.com/R2D2-2019/R2D2-2019/wiki/Dangerous-temperatures-for-robot-components) about dangerous temperatures for robot components
 
 ### Sprint 8
 - Created new modules:
