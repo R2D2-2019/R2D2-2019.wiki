@@ -27,32 +27,41 @@
 3. [[Display]]
 4. [[End Effectors]]
 5. [[Fire Extinguisher]]
-6. [[Gas Detection]]
-7. [[Hazard Detection]]
-8. [[Health Monitor]]
-9. [[Load Sensor]]
-10. [[Location Detector]]
-11. [[Mapping 2D]]
-12. [[Distance sensor|Distance-sensor]]
-13. [[Microphone]]
-14. [[Moving Platform]]
-15. [[Navigation]]
-16. [[Power]]
-17. [[Manual Control]]
-18. [[RobOS]]
-19. [[Robot-Arm]]
-20. [[Sound playback]]
-21. [[Swarm Controller]]
-22. [[Swarm Simulation]]
-23. [[Thermal Vision]]
-24. [[TOF camera]]
-25. [[Vein Detection]]
-26. [[Voice Interaction]]
-27. [Swarm UI](https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-UI)
-28. [Swarm Activity](https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-Activity)
-29. [Swarm Logic](https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-Logic)
-30. [Webcam](https://github.com/R2D2-2019/R2D2-2019/wiki/Webcam)
-31. [DHCP](https://github.com/R2D2-2019/R2D2-2019/wiki/DHCP)
+6. [[Flame sensor]]
+7. [[Gas Detection]]
+8. [[Gyroscope sensor]]
+9. [[Hazard Detection]]
+10. [[Health Monitor]]
+11. [[Humidity sensor]]
+12. [[Load Sensor]]
+13. [[Location Detector]]
+14. [[Mapping 2D]]
+15. [[Distance sensor|Distance-sensor]]
+16. [[Microphone]]
+17. [[Moving Platform]]
+18. [[Navigation]]
+19. [[Power]]
+20. [[Manual Control]]
+21. [[RobOS]]
+22. [[Robot-Arm]]
+23. [[Sound playback]]
+24. [[Swarm Controller]]
+25. [[Swarm Simulation]]
+26. [[Temperature sensor]]
+27. [[Thermal Vision]]
+28. [[TOF camera]]
+29. [[Vein Detection]]
+30. [[Voice Interaction]]
+31. [Swarm UI](https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-UI)
+32. [Swarm Activity](https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-Activity)
+33. [Swarm Logic](https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-Logic)
+34. [Webcam](https://github.com/R2D2-2019/R2D2-2019/wiki/Webcam)
+35. [DHCP](https://github.com/R2D2-2019/R2D2-2019/wiki/DHCP)
+
+
+
+
+
 ## LIBRARIES:
 1. [[I2C_library]]
 2. [[USART_library]]
