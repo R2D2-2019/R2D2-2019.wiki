@@ -22,7 +22,20 @@ The interface is divided in two parts:
 #### Output
 - **Robot interpretable commands:** These commands are shared between this module and the RMM(robot management module)and maybe even the swarm management module. The basic idea is a enum class with commands and the packet for the can bus only contains an variable from the type commands. More about this can be found [here](https://docs.google.com/document/d/1sY_fgovZxItJYEgZ9unOefylNj5e4uo-Ay2g0Jt5aOs/edit?usp=sharing)
 
+#### Interface
+##### SimpleVR
+##### Device
+The device recommended in the SimpleVR user guide manual is the Arduino Uno. The reason behind it we don't know yet, as we haven’t received this chip yet to test it with an Arduino Due or other devices. 
+##### Wiring
+This wiring schematic is based on the standard simpleVR library for the Arduino Uno, if other type of Arduino is used, the wiring might be different.
+![SimpleVR Wiring](https://drive.google.com/open?id=1EEF-9-X3LGMhEwhf1QIGP-9o-l018T69 "SimpleVR to Uno")
 
+Arduino Uno | SimpleVR 
+--- | --- 
+Pin 3 | RXD
+Pin 2 | TXD
+Ground | Ground
+5 Volt | VCC
 
 ## 3. Research
 
