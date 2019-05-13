@@ -28,7 +28,7 @@ The interface is divided in two parts:
 The device recommended in the SimpleVR user guide manual is the Arduino Uno. The reason behind it we don't know yet, as we haven’t received this chip yet to test it with an Arduino Due or other devices. 
 ##### Wiring
 This wiring schematic is based on the standard simpleVR library for the Arduino Uno, if other type of Arduino is used, the wiring might be different.
-![SimpleVR Wiring](https://drive.google.com/open?id=1EEF-9-X3LGMhEwhf1QIGP-9o-l018T69 "SimpleVR to Uno")
+![SimpleVR](https://user-images.githubusercontent.com/31691920/57607989-7caad900-756c-11e9-9f03-1c31e01af3ab.jpg "Uno to SimpleVR")
 
 Arduino Uno | SimpleVR 
 --- | --- 
@@ -36,6 +36,8 @@ Pin 3 | RXD
 Pin 2 | TXD
 Ground | Ground
 5 Volt | VCC
+
+[Google drive files](https://drive.google.com/open?id=1eBgl4LAZx_xMfnJCZZ2fWwW22D-Njkir)
 
 ## 3. Research
 
