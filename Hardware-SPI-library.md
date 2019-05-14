@@ -36,6 +36,12 @@ auto spi_bus = hwlib::target::hwspi(cs_pin_id, spi_mode, clock_divider);
 
 ```
 
+If you want to have a different chip select pin you can use 0...3 in the field. Chip select id 2 and 3 are not connected to a hardware pin so you can use them in combination with a software pin in the transaction. Id 0 is connected to d10 and id 1 is connected to d4. 
+
+The hardware spi MOSI, MISO and SCK are on the SPI header in the middle of the arduino due
+
+![due pinmap](http://www.robgray.com/temp/Due-pinout-WEB.png)
+
 ### Using the library.
 
 Once you have a instantiation you can use the hardware spi bus like the bitbanged implementation.
