@@ -65,9 +65,13 @@ On a moving platform, you want to know at which speed you are. So you could comm
 # 5. Development log
 
 ## Sprint 9
-This sprint, a new moving platform is introduced: [the RHINO](https://trello-attachments.s3.amazonaws.com/5c7923040d2e22250f3ea138/5cd4320c456f5d6ed10d2687/b3e93092e0c8ea43f9896ca64e6bb85f/IMG_20190508_115010.jpg). This is a platform that's using tracks. This platform is tested but needs some more testing. 
+This sprint, a new moving platform is introduced: [the RHINO](https://trello-attachments.s3.amazonaws.com/5c7923040d2e22250f3ea138/5cd4320c456f5d6ed10d2687/b3e93092e0c8ea43f9896ca64e6bb85f/IMG_20190508_115010.jpg). This is a platform that's using tracks. This platform is tested but needs some more testing. Luckily it also is using the qik_2s12v10 board, so not much research is necessary.
 
-This sprint we also made code for the BEETLE to communicate with the module "manual control". 
+This sprint we also made code for the BEETLE to communicate with the module "manual control". The BEETLE is now functioning with orders from manual control via the canbus and is driving around! The BEETLE has its first implemented turn function. It is not 100% accurate, but good enough to demo. More research is needed about this.
+
+My arduino board has been fried during testing the qik_2s12v10. We are still not sure where this went wrong. We assume the wires on the qik_2s12v10 made a connection, so we soldered this again and put some hotglue on it so no connection can be made anymore.
+
+Classdiagram was inaccurate (we faced some errors while programming), so we updated this. The substantiation and changes can be found here: https://docs.google.com/document/d/1jMpDIjQ81UkTE6w5JAHvLxOJS5qQrAVf7eO3rfy9-WM/edit?usp=sharing
 
 ## Sprint 7 
 
