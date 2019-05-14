@@ -35,6 +35,12 @@ For more information visit the trello board where you can find a link to working
 
 ## Development Log
 
+### Sprint 9
+This sprint we contacted one of the other swarm modules, swarm management, to talk about what they expected from swarm analytics. This has given us an insight into what is expected from swarm analytics.
+
+### Sprint 8
+There was some disagreement about what the swarm modules should be this had to be discussed by the PO and the leads. This made it so that we could do little for the module.
+
 ### Sprint 7
 Made sure the module (wiki and trello board) are transferable to another group. Removed/changed everything from "Server" to the new "Activity" approach.
 
