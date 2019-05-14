@@ -19,21 +19,21 @@ As a rescuer I want a location to be sent with distress signals.
 ## 2. Interface description 
 **Input**
 - request for location
-This module only input for now is a request for location. In later iterations we could take more input such as reference points to achieve better accuracy. 
+This modules only input for now is a request for location. In later iterations we could take more input such as reference points to achieve a better accuracy. 
 
 **Output**
 - Longitude position
 - Latitude position
 - altitude position 
-The output will be most likely at least a longitude and latitude position. This is enough for ground based vehicles but areal require also a altitude position. 
+The output will most likely be at least a longitude and latitude position. This is enough for ground based vehicles but aerial drones also require an altitude position. 
 
 ## 3. Research
 ### [How does gps work?](https://github.com/R2D2-2019/R2D2-2019/wiki/How-does-GPS-work%3F)
 GPS is a network of 27 satellites orbiting earth. By the use of trilateration a GPS-receiver can determine what it's location is on the earth.
 ### [Which GNSS is best suited for rescue operations?](https://github.com/R2D2-2019/R2D2-2019/wiki/Which-GNSS-is-best-suited-for-rescue-operations%3F)
-We can conclude that Galileo is the most suited GNSS for rescue operations when money is not taken in consideration. GPS is the most accurate free GNSS and for this project it is recommended we use it.
+We can conclude that Galileo is the most suited GNSS for rescue operations when money is not taken into consideration. GPS is the most accurate free GNSS and for this project, it is therefore recommended we use it.
 ### [How reliable is GPS?](https://github.com/R2D2-2019/R2D2-2019/wiki/How-reliable-is-GPS%3F) 
-Reliable is an abstract word, however as discussed with the CEO, "The most accurate you can get, is accurate enough". Without researching multiple GPS receivers, we cannot say what is best. 
+Reliable is an abstract word, however as discussed with the CEO, "The most accurate you can get, is accurate enough". Without researching multiple GPS receivers, we cannot say what is the best one. 
 ### [What is the best NMEA sentence format for our project?](https://github.com/R2D2-2019/R2D2-2019/wiki/What-is-the-best-NMEA-sentence-format-for-our-project%3F) 
 The outcome of this research is that GPGGA and GPRMC are our prefered formats. 
 ### [What GNSS modules are best to use?](https://github.com/R2D2-2019/R2D2-2019/wiki/GNSS-Comparison-Page)
