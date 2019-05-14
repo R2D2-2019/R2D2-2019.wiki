@@ -64,6 +64,10 @@ On a moving platform, you want to know at which speed you are. So you could comm
 
 # 5. Development log
 
+## Sprint 9
+This sprint, a new moving platform is introduced: [the RHINO](https://trello-attachments.s3.amazonaws.com/5c7923040d2e22250f3ea138/5cd4320c456f5d6ed10d2687/b3e93092e0c8ea43f9896ca64e6bb85f/IMG_20190508_115010.jpg). This is a platform that's using tracks. This platform is tested but needs some more testing. 
+
+This sprint we also made code for the BEETLE to communicate with the module "manual control". 
 
 ## Sprint 7 
 
