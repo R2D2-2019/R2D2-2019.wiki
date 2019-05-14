@@ -50,7 +50,7 @@ auto size = 10;
 uint8_t data[10] = {};
 
 for (;;) {
-    auto transaction = bus.transaction(dummy);
+    auto transaction = spi_bus.transaction(dummy);
     
     transaction.write(size, data);
 
@@ -69,7 +69,7 @@ auto size = 10;
 uint8_t data[10] = {};
 
 for (;;) {
-    auto transaction = bus.transaction(dummy);
+    auto transaction = spi_bus.transaction(dummy);
     
     transaction.read(size, data);
 
@@ -89,7 +89,7 @@ uint8_t data_out[10] = {};
 uint8_t data_in[10] = {};
 
 for (;;) {
-    auto transaction = bus.transaction(dummy);
+    auto transaction = spi_bus.transaction(dummy);
     
     transaction.write_and_read(size, data_out, data_in);
 
