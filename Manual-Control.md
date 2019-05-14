@@ -80,7 +80,7 @@ Blue   | Clock 100-500 kH/z
 White  | Unknown                  
 Green  | Acknowledge
 
-The wirining must be done correctly to get working PS2 controller output. The wiring given in the above diagrams are tested using the following library: https://github.com/madsci1016/Arduino-PS2X <br>
+The wiring must be done correctly to get working PS2 controller output. The wiring given in the above diagrams are tested using the following library: https://github.com/madsci1016/Arduino-PS2X <br>
 [Download](https://drive.google.com/open?id=15HHlkwqIRM-1d5hh5VP6HDxy72f2vBoG) <br>
 [Details](https://drive.google.com/open?id=1P_l-oY6SCnlBr6sXZydwzD24ZXC0zEvttKsjgb7_pp8)
 
