@@ -51,6 +51,18 @@ BN-880 <br>
 
 ## 5. Development Log 
 
+### week 14
+GPS modules are function relatively well, some functionality has been added, abstract class is made. Converting some Arduino code to C++.
+
+### week 13
+Received 'Location Detection' as a module and read the old research. Started reading up on NMEA protocols.
+
+### week 12
+Slow week due to Easter and not having classes. 
+
+### week 11
+Last week of Moving Platform Module. Finished some code and polished the documentation.
+
 ### week 10
 Code was added to the gy-neo library and research on nmea sentences was completed. Adding GNSS modules to the decision list. 
 
@@ -58,4 +70,5 @@ Code was added to the gy-neo library and research on nmea sentences was complete
 Activity and class diagrams were made, started on nmea research, started on research on which GNNS modules to buy. 
 
 ### week 8 
+Worked on uniform testing with the 'Moving Platform'.
 
