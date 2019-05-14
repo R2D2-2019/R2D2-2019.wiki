@@ -4,7 +4,7 @@
 
 When including the library you need to include hwlib
 
-```
+```cpp
 #include <hwlib>
 
 ```
@@ -16,7 +16,7 @@ TARGET = arduino_due
 
 ```
 
-### Using the library.
+### Instantiate the library.
 
 Instantiate the library like so:
 
@@ -28,10 +28,72 @@ auto cs_pin_id = 0;
 // use spi mode 0
 auto spi_mode = hwlib::target::hwspi::SPI_MODE::SPI_MODE0;
 
-// set the clock divider to 21 for a 4Mhz spi bus 
-// (84Mhz / clock_divider == spi bus speed)
+// set the clock divider to 21 for a 4 Mhz spi bus 
+// (84 Mhz / clock_divider == spi bus speed)
 auto clock_divider = 21;
 
 auto spi_bus = hwlib::target::hwspi(cs_pin_id, spi_mode, clock_divider);
+
 ```
 
+### Using the library.
+
+Once you have a instantiation you can use the hardware spi bus like the bitbanged implementation.
+
+for writing:
+
+```cpp
+
+auto dummy = hwlib::pin_out_dummy;
+
+auto size = 10;
+uint8_t data[10] = {};
+
+for (;;) {
+    auto transaction = bus.transaction(dummy);
+    
+    transaction.write(size, data);
+
+    hwlib::wait_ms(100);
+}
+
+```
+
+for reading:
+
+```cpp
+
+auto dummy = hwlib::pin_out_dummy;
+
+auto size = 10;
+uint8_t data[10] = {};
+
+for (;;) {
+    auto transaction = bus.transaction(dummy);
+    
+    transaction.read(size, data);
+
+    hwlib::wait_ms(100);
+}
+
+```
+
+for reading and writing:
+
+```cpp
+
+auto dummy = hwlib::pin_out_dummy;
+
+auto size = 10;
+uint8_t data_out[10] = {};
+uint8_t data_in[10] = {};
+
+for (;;) {
+    auto transaction = bus.transaction(dummy);
+    
+    transaction.write_and_read(size, data_out, data_in);
+
+    hwlib::wait_ms(100);
+}
+
+```
