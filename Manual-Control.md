@@ -175,6 +175,10 @@ Added a circuit diagram and additional connection information to this wiki page.
 Tested the PS2 controller circuit using the following library: https://github.com/madsci1016/Arduino-PS2X <br>
 Tried using hwspi, but with **no** succes!
 
+Added frame type: Movement_control. The frame type is not really specific for manual control but more something between moving platforms,manual control and for potential modules that need to control moving platform. If needed the struct could be expanded with some extra items.
+Demo between moving platform and manual control has been made and works.
+Steering Wheel is done, Some changes are probably needed when the universal interface of manual control has been done.
+
 ## Sprint 7
 Entered development log in this wiki page. <br>
 Added additional methods for the serial communication class. <br>
