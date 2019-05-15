@@ -56,6 +56,10 @@ The claw is powered by a servo motor (SG90 http://www.ee.ic.ac.uk/pcheung/teachi
 \-
 ## 6. Development log
 
+### Sprint 9
+We tested the claw with a different servo motor and made a new class diagram.
+### Sprint 8
+This week we tested the claw that the previous team made. 
 ### Sprint 7
 This week we prepared the documentation for the transfer.
 ### Sprint 6
