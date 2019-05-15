@@ -58,6 +58,31 @@ On a moving platform, you want to know at what degree you are. So you could comm
 ## acceleration
 On a moving platform, you want to know at which speed you are. So you could command the moving platform to move at a curtained speed. This research will tell you about all the methods and their pros and cons
 
+## Universal way to keep track of position and orientation
+
+**preface:**
+
+As an engineer, I want to know the acceleration and orientation of the turtle robot so that I can track it's position, know what way it is facing and know it's speed.
+ 
+I have looked which are method are necessary for locating a robot indoors so he could drive a straight line, turn and change his position status. My perception is that we have to use the most simple method, maybe it has a little fault 
+percentage but we have not to be the most accurate measurements to complete our tasks.
+
+**Recommendation:**
+
+After analyzing all the results, the recommendation is to use the odometry-sensors with heading sensors. 
+It offers these advantages:
+- It’s not complicated 
+- the most mobile method of them all
+- The moving platforms we uses have some odometry sensors
+- Some of the sensors are at the ti-lab
+And these disadvantages:
+- It’s not that accurate as the others
+- It needs a period absolute positioning update/reset.
+- It could have a periodic margin of error
+
+full research:
+[Universal way to keep track of position and orientation](https://docs.google.com/document/d/1xfk4-lTBnbuziD8VGj2zYOtC2N1bZzzvF_q2NZpv1zs/edit?usp=sharing)
+
 # 4. UML-Diagram
 
 [![Moving_platform](https://user-images.githubusercontent.com/31769646/56419669-55c5f380-629b-11e9-8912-a033c72b2478.jpg)](https://user-images.githubusercontent.com/31769646/56419669-55c5f380-629b-11e9-8912-a033c72b2478.jpg)
