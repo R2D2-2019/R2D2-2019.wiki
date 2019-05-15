@@ -64,8 +64,7 @@ On a moving platform, you want to know at which speed you are. So you could comm
 
 As an engineer, I want to know the acceleration and orientation of the turtle robot so that I can track it's position, know what way it is facing and know it's speed.
  
-I have looked which are method are necessary for locating a robot indoors so he could drive a straight line, turn and change his position status. My perception is that we have to use the most simple method, maybe it has a little fault 
-percentage but we have not to be the most accurate measurements to complete our tasks.
+I have researched methods to locate a robot indoors. The robot needs to drive in a straight line. My perception is that we have to use the simplest method. The simplest method might have a small fault percentage, but we do not need the most accurate measurements to complete our tasks
 
 **Recommendation:**
 
@@ -79,6 +78,7 @@ And these disadvantages:
 - It’s not that accurate as the others
 - It needs a period absolute positioning update/reset.
 - It could have a periodic margin of error
+
 
 full research:
 [Universal way to keep track of position and orientation](https://docs.google.com/document/d/1xfk4-lTBnbuziD8VGj2zYOtC2N1bZzzvF_q2NZpv1zs/edit?usp=sharing)
