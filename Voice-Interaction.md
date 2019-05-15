@@ -61,6 +61,11 @@ https://github.com/R2D2-2019/R2D2-2019/wiki/What-hardware-and-sofware(api's-libr
 
 ## 5. Development Log
 
+### Sprint 9
+Made wiring schematic for simpleVR module and added it to the wiki.
+Improved research using feedback from peer reviews.
+We decided that we are going to work more on the server version(Due to the lack of tasks on the embedded version).
+
 ### Sprint 8
 Reconstruct Trello board for more clarity
 Stopped Bitvoicer library research definitively
