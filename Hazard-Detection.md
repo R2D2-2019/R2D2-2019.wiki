@@ -59,7 +59,10 @@ We must add an oxygen gas sensor for specific operations. (cave, fire, mines)
 
 
 ## 5. Development Log
-### Spring 9
+### Sprint 10
+- Started with implementation of MLX90516
+
+### Sprint 9
 - Finished [research](https://github.com/R2D2-2019/R2D2-2019/wiki/Dangerous-temperatures-for-robot-components) about dangerous temperatures for robot components
 
 ### Sprint 8
