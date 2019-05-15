@@ -39,6 +39,12 @@ The swarm needs to be able to communicate with the operator and vice versa, this
 - ["Interview results"](https://hogeschoolutrecht-my.sharepoint.com/:w:/r/personal/jens_bouman_student_hu_nl/_layouts/15/Doc.aspx?sourcedoc=%7B186842eb-150e-4e3d-9140-3d41148d2237%7D&action=default&cid=4c16147b-b717-4a4b-9eda-831d20bd7bb4)
 
 ## Development Log
+### Sprint 9
+We made a lot of internal changes to the code. Mostly how the commands are saved, and increased the performance a lot by using the python dictionary searching functionality. We also discussed how swarm UI and swarm server are going to communicate.(can be found in [this](https://docs.google.com/document/d/1Os19hqnqh1QjiJVSL9kkHsbZJmAHYGIJk4a--wRPf0E/edit?usp=sharing) document)
+
+### Sprint 8
+We have mostly been reading up on the code and documentation. There were still some open issues like the feedback from [this](https://github.com/R2D2-2019/swarm_controller/pull/5) pull request, so we fixed that. We also started working on parsing the documentation of [these](https://github.com/R2D2-2019/internal_communication/blob/master/code/headers/frame_types.hpp) frames.
+
 ### Sprint 7
 We have been focussing on making the module ready to be carried over by another team. We have taken the research, the code, and the wiki into consideration while doing so. The code is not yet ready to be pulled into release. At the end of the sprint, there was a suggestion to make the CommandNode like a python dictionary as can be seen in [this pull request](https://github.com/R2D2-2019/swarm_controller/pull/5#discussion_r276751135).
 
