@@ -68,4 +68,5 @@
 3. [[Internal communication library]]
 4. [[Datastructures]]
 5. [[PWM_library]]
-5. [[Hardware_SPI_library]]
+6. [[Hardware_SPI_library]]
+7. [[Hardware_TRNG_library]]
