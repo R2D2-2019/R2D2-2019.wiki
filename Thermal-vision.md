@@ -62,3 +62,7 @@ comes with a development board which has a direct I2C interface. As budget
 alternative we advise the MLX90640 with the 55° field of view. We recommend this
 over the SparkFun IR Array breakout because it uses the same chip but is 30 euro
 cheaper.
+
+UML Diagrams
+-------------
+<img src= "https://trello-attachments.s3.amazonaws.com/5cd2a821401984562819fc8a/778x643/4ae911e6c449e0e159ca129be5596f61/Thermal_Vision_Class_Diagram.png" border="0" alt="Class diagram Thermal Vision"></a>
