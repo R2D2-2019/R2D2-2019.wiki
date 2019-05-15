@@ -38,6 +38,9 @@ As an operator I want to use different kinds of controllers.
 ---
 
 # Interface
+
+## **Input**
+
 ## PS2 controller
 ### Low level
 A PS2 controller sends and receives bytes at the same time(full duplex).
@@ -144,6 +147,58 @@ White                  | 4             | Ground                                 
 Fritzing bestand: https://drive.google.com/file/d/1xDFCwHwfHwnv5H3i32u6ML6j-KRMsCbn/view
 
 <img src="https://drive.google.com/uc?export=view&id=1KZ5Px8nDHRbHnWduMcPK6sxSMA5RnQTi" width="400" height="300" />
+
+## **Output**
+
+## Can bus packet
+
+The current packet of the manual control contains every movement the moving platform can do, so this packet could/should be used by other modules to move the robot/moving platform.
+
+The frame_id of the packet is:
+```C++
+MOVEMENT_CONTROL,
+```
+
+And the struct looks like this:
+```C++
+    struct frame_movement_control_s {
+        // A value between -100% & 100% 
+        int8_t speed;
+
+        // A value between -90 & 90 (degrees)
+        int8_t rotation;
+
+        // state of the brake button
+        bool brake;
+    };
+```
+Currently the struct contains 3 attributes. If needed the struct could be extended with more attributes. <br>
+**Attributes:**
++ **speed**
+   + Should get data from a Axis/potmeter/slider. 
+   + Is how fast the robot will move forward or backward. 
+   + How fast a certain percentage is, will be decided by moving platform.
+   + Negative values are for moving backwards and positive values for moving forward.
+   + The values should be between -90 & 90.
++ **rotation**
+   + Should get data from a Axis/potmeter/slider.    
+   + Turn radius of the robot.
+   + Negative values are for turning left and positive values for turning right.
+   + The values should be between -100 & 100.
++ **brake**
+   + Should get data from a button.
+   + If pressed returns true.
+
+**Formula**
+The incoming data of the steering wheel can be converted with the following formula: <br>
+
+value = ((current_value - lowest_value) * 200 / (highest_value - lowest_value) - 110) <br>
+
++ current_value = incoming data of controller <br>
++ highest_value = highest value, when axis is moved to one side. <br>
++ lowest_value = lowest value, when axis is moved to the other side <br>
++ value = value between -100 & 100 (To ger value between -90 & 90, the value 200 & 110 should be changed) <br>
+
 
 # Research
 ## Why do we need to make an own controller?
