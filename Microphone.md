@@ -14,8 +14,9 @@
 The microphone module is used to record audio and convert it to a digital stream.
 The module should also manage to some degree or incorporate a chosen audio standard. The common consensus dictates that it would be best to make use of a widely used standard. Due to the nature of modularity that has been chosen within the R2D2 project, communication regarding the usage of the recorded audio is of vital importance. In large this has to do with the following few points:
 
-- The Techleads have (at this time) expressed their intention to make use of the embedded development board [Arduino Due](http://www.geeetech.com/wiki/index.php/Arduino_DUE). For the purpose of storage and processing we need to be able to keep the processing time low, the file size small yet still be able to receive adequate results. **TL;DR** We aren't able to use large (data size) and processing intensive files
-- Preliminary [research](https://www.researchgate.net/profile/Dominique_Vaufreydaz/publication/3922251_The_effect_of_speech_and_audio_compression_on_speech_recognition_performance/links/09e4150d06b6186de3000000/The-effect-of-speech-and-audio-compression-on-speech-recognition-performance.pdf?origin=publication_detail) has shown that the relation between the audio quality (bit rate & sampling size) needs to be of adequate quality in order to distinct words. The criteria of adequate quality increases (higher bit rate and higher sampling size) by the amount of words and the amount phonetic matches that a word has. **TL;DR** Voice detection: More words requires better quality to differentiate. 
+- The audio should be clear enough to understand spoken word
+- The audio can be exported (server side) to a format that can be used by the voice recognition module.
+- Research can be found [Here](https://docs.google.com/document/d/1h88VErjuzaRWg_SYTYdKHk5XrEwxishMVMQHdxZkZyY/edit#)
  
 
 ## User story
@@ -25,8 +26,7 @@ As a robot operator I want to be able to record audio in order to make (if possi
 ## Input
 Analog sound
 ## Output
-Depending on test result either WAV or OGG  
-[motivation](https://docs.google.com/document/d/1IkTElqWdGjDohNwmGlqydMxy6M96In7snoBHfE4DPjw/edit#heading=h.9mk5fme161cj)
+Depending on the need in the Voice recognition. This will most likely be WAV
 
 ## Why is this module relevant?
 Being able to record audio and convert it to a digital stream is a requisite for usage in the field when it comes to 
@@ -58,6 +58,9 @@ lsusb -t
 You will see a list of connected usb devices, the one that contains “Class=Audio, Driver=snd-usb-audio”, is the microphone and thus has the index that you will need to use.
 
 ## Development Log
+### sprint 10
+We continued the research and made a prototype of the microphone working with just an arduino. The file read by the data can be stored in a WAV format
+
 ### sprint 9
 We decided to rewrite the research since there are no conclusions or connections made. 
 
