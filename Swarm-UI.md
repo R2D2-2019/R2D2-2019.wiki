@@ -33,10 +33,18 @@ The swarm needs to be able to communicate with the operator and vice versa, this
 - Peer Reviewed
 - Merge approval by leads
 
+## Commands
+### module specific commands
+Swarm UI will use a [cpp parser](https://github.com/R2D2-2019/r2d2-python-build/blob/master/tooling/frame_generator.py) that converts frames that are used on the CAN-bus to python classes. Not all those classes can be used to control modules, but some can. And that is why we are adding a a special flag(@cond CLI COMMAND @endcond) to the documentation of the ones that can be controlled. This allows us to filter out the classes that we are going to generate commands for. These commands can be used for very low level control of the modules, as these commands are directly put on the CAN-bus and executed by the according module.
+### Advanced commands
+There will also be more advanced commands. These commands are located in a json file and are not direct conversions of frames. Instead, these commands will need more work within swarm management. And often require multiple smaller functions to be executed(e.g. moving a robot might require swarm management to get a map from mapping, use pathfinding from navigation and then create frames for moving platform).
+
+
 ## Research
 - ["Command line interface Github page"](https://github.com/r2d2-2019/swarm_controller)
 - ["What would be the ideal command line interface for the Swarm Controller of R2D2?"](https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-UI:-CLI-Research)
 - ["Interview results"](https://hogeschoolutrecht-my.sharepoint.com/:w:/r/personal/jens_bouman_student_hu_nl/_layouts/15/Doc.aspx?sourcedoc=%7B186842eb-150e-4e3d-9140-3d41148d2237%7D&action=default&cid=4c16147b-b717-4a4b-9eda-831d20bd7bb4)
+- ["Discussing the future of swarm UI"](https://docs.google.com/document/d/1Os19hqnqh1QjiJVSL9kkHsbZJmAHYGIJk4a--wRPf0E/edit?usp=sharing)
 
 ## Development Log
 ### Sprint 9
