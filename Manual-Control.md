@@ -169,22 +169,26 @@ The first thing that was tried is connecting the game port following the scheme 
 # UML diagrams
 
 # Development log
+## Sprint 9
+Added frame type: Movement_control. The frame type is not really specific for manual control but more something between moving platforms,manual control and for potential modules that need to control moving platform. If needed the struct could be expanded with some extra items.
+Demo between moving platform and manual control has been made and works.
+Steering Wheel is done, Some changes are probably needed when the universal interface of manual control has been done.
+
+
 ## Sprint 8
 Checked the current wiring of the PS2 controller and adjusted where needed. <br>
 Added a circuit diagram and additional connection information to this wiki page. <br>
 Tested the PS2 controller circuit using the following library: https://github.com/madsci1016/Arduino-PS2X <br>
 Tried using hwspi, but with **no** succes!
 
-Added frame type: Movement_control. The frame type is not really specific for manual control but more something between moving platforms,manual control and for potential modules that need to control moving platform. If needed the struct could be expanded with some extra items.
-Demo between moving platform and manual control has been made and works.
-Steering Wheel is done, Some changes are probably needed when the universal interface of manual control has been done.
+Wrote code for the data of the steering wheel controller.
 
 ## Sprint 7
 Entered development log in this wiki page. <br>
 Added additional methods for the serial communication class. <br>
 Wrote code for a SPI bus for the PS2 controller and wrote code for knowing what button is pressed. <br>
 Soldering new connector to pedals so steer can be connected. <br>
-Wrote code for the data of the steering wheel controller.
+Analyzing code previous team.
 
 ## Sprint 6
 Shield for Trust Formula (game port) constructed. <br>
