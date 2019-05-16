@@ -6,10 +6,10 @@
 4. [Output](#output)
 5. [Why is this module relevant?](#why-is-this-module-relevant)
 6. [Definition of Ready](#definition-of-ready)
-6. [Definition of Done](#definition-of-done)
-7. [Development Log](#development-log) 
+7. [Definition of Done](#definition-of-done)
+8. [Development Log](#development-log) 
 
-## Description module
+## 1. Description module
 
 The Webcam module consists out of two main parts
 
@@ -19,34 +19,34 @@ Pretty straightforward, you want to be able to use the camera to capture light a
 - Network implementation
 A big part of the usage of the camera is to allow the operator to see what is happening around the robot and make decisions based on it.
 
-## User story
+## 2. User story
 
 As a robot operator I want to be able to record video or images in order to assist my decision making.
 
-## Input
+## 3. Input
 Light
 
-## Output
+## 4. Output
 All of the output is returned as a path (local or external)
 - Image Format, when a single image has been taken
 - URL, when stored elsewhere and only a link
 - Video Format, when a video has been recorded
 
-## Why is this module relevant?
+## 5. Why is this module relevant?
 Being able to see is a requisite for usage in the field when it comes to 
 - Operator involvement, the operator can only get so much information from other sensors before it becomes too abstract for the operator.
 - Object recognition
 
-## Definition of Ready
+## 6. Definition of Ready
 - Assigned to a team
 
-## Definition of Done
+## 7. Definition of Done
 - Approval from the executive board based on the presented usage (does it do what it should?)
 - Tested by developers
 - Peer Reviewed
 - Merge approval by leads
 
-## Development Log
+## 8. Development Log
 ### Sprint / Week 15
 * Started with testing the camera
   * Wrote [test script](https://github.com/R2D2-2019/rgb_camera/commit/c175fbd5d0ba25d7c9e15b5dfcaff447634d94dc)
