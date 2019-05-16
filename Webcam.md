@@ -1,17 +1,18 @@
+# Webcam
 
-# Table of Contents
-1. [Description module](#description-module)
-2. [User story](#user-story)
-3. [Input](#input)
-4. [Output](#output)
-5. [Why is this module relevant?](#why-is-this-module-relevant)
-6. [Definition of Ready](#definition-of-ready)
-7. [Definition of Done](#definition-of-done)
-8. [Development Log](#development-log) 
+|index| subject |
+|--|--|
+| 1 |Description  |
+| 2 |Interface description  |
+| 3 |Research  |
+| 4 |UML Diagrams  |
+| 5 |Unit tests |
+| 6 |Development log |
 
-## 1. Description module
+## 1. Description
+As a robot operator I want to be able to record video or images in order to assist my decision making.
 
-The Webcam module consists out of two main parts
+The Webcam module consists out of two main parts:
 
 -  Camera 
 Pretty straightforward, you want to be able to use the camera to capture light and convert it to a images or video.
@@ -19,40 +20,36 @@ Pretty straightforward, you want to be able to use the camera to capture light a
 - Network implementation
 A big part of the usage of the camera is to allow the operator to see what is happening around the robot and make decisions based on it.
 
-## 2. User story
+## 2. Interface description
 
-As a robot operator I want to be able to record video or images in order to assist my decision making.
-
-## 3. Input
+#### Input
 Light
-
-## 4. Output
+#### Output
 All of the output is returned as a path (local or external)
 - Image Format, when a single image has been taken
 - URL, when stored elsewhere and only a link
 - Video Format, when a video has been recorded
 
-## 5. Why is this module relevant?
-Being able to see is a requisite for usage in the field when it comes to 
-- Operator involvement, the operator can only get so much information from other sensors before it becomes too abstract for the operator.
-- Object recognition
 
-## 6. Definition of Ready
-- Assigned to a team
+## 3. Research
+No research has been done for this module as it is not needed yet.
 
-## 7. Definition of Done
-- Approval from the executive board based on the presented usage (does it do what it should?)
-- Tested by developers
-- Peer Reviewed
-- Merge approval by leads
 
-## 8. Development Log
-### Sprint / Week 15
+## 4. UML diagrams
+![Webcam](https://i.imgur.com/4jdZPSX.png)
+
+
+## 5. Unit tests
+
+
+
+## 6. Development Log
+### Sprint 10
 * Started with testing the camera
   * Wrote [test script](https://github.com/R2D2-2019/rgb_camera/commit/c175fbd5d0ba25d7c9e15b5dfcaff447634d94dc)
   * Ran first test
 
-### Sprint / Week 14
+### Sprint 9
 * Begin writing the base (abstract) class for RGB camera
 
 ### Sprint 6
@@ -69,5 +66,3 @@ We've received the module, in cooperation with Sjoerd (Scrum master Team #5). On
 - Basic functionality should be implemented in 3 sprints.
 - Usage of PiCamera or OpenCV is allowed.
 - The Raspberry Pi will be used not the Arduino (for now).
-
- 
