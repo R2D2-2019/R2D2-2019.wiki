@@ -53,7 +53,7 @@
 29. [[Vein Detection]]
 30. [[Voice Interaction]]
 31. [Swarm UI](https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-UI)
-32. [Swarm Activity](https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-Activity)
+32. [Swarm Analytics](https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-Analytics)
 33. [Swarm Logic](https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-Logic)
 34. [Webcam](https://github.com/R2D2-2019/R2D2-2019/wiki/Webcam)
 35. [DHCP](https://github.com/R2D2-2019/R2D2-2019/wiki/DHCP)
