@@ -160,6 +160,12 @@ The class diagram. This diagram is not editable atm. Ask @itzandroidtab to move 
 ![Class diagram](https://i.imgur.com/H4FHfFg.png)
 
 ## Development Log
+- ### Sprint 9
+    - Made an UML of the display module (WIP)
+    - Worked on being able to display characters
+- ### Sprint 8 New Team
+    - Assessed the situation and figured out what to do before finishing up this module
+    - Fixing some issues with the display code not being able to run directly
 - ### Sprint 7
     - WIP - Text interface for the displays
     - WIP - Transferability of the module
