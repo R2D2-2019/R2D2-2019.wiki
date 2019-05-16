@@ -40,6 +40,11 @@
 ## Recommendations
 
 ## Development log
+### Sprint / Week 15
+* Begin writing the base (abstract) class for RGB camera
+* Started with testing the camera
+  * Wrote [test script](https://github.com/R2D2-2019/rgb_camera/commit/c175fbd5d0ba25d7c9e15b5dfcaff447634d94dc)
+  * Ran first test
 ### Sprint 8 / Week 12
 * To fill in
 ### Sprint 7 / Week 11
