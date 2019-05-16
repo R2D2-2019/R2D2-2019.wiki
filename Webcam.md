@@ -47,7 +47,13 @@ Being able to see is a requisite for usage in the field when it comes to
 - Merge approval by leads
 
 ## Development Log
+### Sprint / Week 15
+* Started with testing the camera
+  * Wrote [test script](https://github.com/R2D2-2019/rgb_camera/commit/c175fbd5d0ba25d7c9e15b5dfcaff447634d94dc)
+  * Ran first test
 
+### Sprint / Week 14
+* Begin writing the base (abstract) class for RGB camera
 
 ### Sprint 6
 We wanted to start development on the camera, however we needed to create the interface in collaboration with the other vision teams. Given the fact that we are supposed to switch modules in sprint 7 and we were not allowed to start up new modules, we did not get a chance to do so. During this sprint we have only managed to clean the trello board, create the wiki page and made the minutes for the requirements meeting. 
