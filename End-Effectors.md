@@ -44,13 +44,15 @@ To proof the possibility of printing own end effectors for the uArm, a claw has 
 <img src="https://i.ibb.co/Xth1qPg/IMG-20190416-135940.jpg" alt="RobotClaw"
 	title="The printed prototype" width="300" height="200" align="right" />
 <br>
-The claw is powered by a servo motor (SG90 http://www.ee.ic.ac.uk/pcheung/teaching/DE1_EE/stores/sg90_datasheet.pdf). To read the value of the potentiometer inside the servo, a wire has been attached to the servo. This method has not yet been tested. One should first test the voltage of this wire before attaching it to an Arduino.
+The claw is powered by a servo motor (SG90 http://www.ee.ic.ac.uk/pcheung/teaching/DE1_EE/stores/sg90_datasheet.pdf). To read the value of the potentiometer inside the servo, a wire has been attached to the servo. This has been tested and is accurate enough to work with. We made a formula to calculate the value the potentiometer should read for a given claw_step:
 
+desired_pot_value = 132 * claw_step + 1250
 
+If the potentiometer reads a value that is too far off then that means that an object is blocking the claw from closing further.
 
 ## 4. UML diagrams
 
-<img src="http://i65.tinypic.com/and9nt.png" border="0" alt="Class diagram end effectors"></a>
+<img src="https://imgur.com/xjjT1Vr" border="0" alt="Class diagram end effectors"></a>
 
 ## 5. Unit tests
 \-
