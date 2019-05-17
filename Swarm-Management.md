@@ -31,7 +31,8 @@ Commands for the swarm server
 
 ### Command handling
  descriptive text will be added later
-![](https://ibb.co/nL6qZ09)
+The diagram is to big to show as a image on this page directly for this reason please follow link below
+[image link to diagram](https://ibb.co/nL6qZ09)
 [link to diagram](https://drive.google.com/file/d/1TLQlitLC-EVKAzzdmJHE6KmWkDiFai35/view?usp=sharing)
 
 ## Development Log
