@@ -56,6 +56,35 @@ On the [Datasheet](https://drive.google.com/open?id=15CX9dVvp_CWnMEFkyJ9yooRxt77
 ## Getting started
 To get this module up and running you need to first wire up the according display as shown above in the diagrams. Beware of the warning above to make sure you connect the display correctly. Once that is done, you need to git pull this module as you would with every module. **Ensure that truly have the display that you think you do, we've come across multiple ST7735 screens considering the name is of the controller**.
 
+### Code example
+To use the code to display something you would like you first have to include the file that matches the display, afterwards we have different functions to display different things, here is an example with the st7735 display:
+
+`
+#include <hwlib.hpp>
+#include <st7735_unbuffered.hpp>
+
+int main(void) {
+    // kill the watchdog
+    WDT->WDT_MR = WDT_MR_WDDIS;
+    // this starts the sysclock
+    hwlib::wait_ms(0);
+
+    // hardware spi
+    auto spi_bus = due::hwspi(0, due::hwspi::SPI_MODE::SPI_MODE0, 3);
+    auto pin_dummy = hwlib::pin_out_dummy;
+    auto dc = hwlib::target::pin_out(hwlib::target::pins::d9);
+    auto rst = hwlib::target::pin_out(hwlib::target::pins::d8);
+
+    // use pin_dummy becouse chip select(cs) is controlled by the hardware spi
+    r2d2::display::st7735_unbuffered_c display(spi_bus, pin_dummy, dc, rst);
+
+    // set_pixels can set the desired pixels a certain color the parameters are (x, y, width, height)
+    display.set_pixels(0, 0, 80, 160, uint16_t(0xFFFF)); // white
+
+    // set_character can set the desired characters, it can set multiple at once using an array.
+    display.set_character(uint16_t x, uint16_t y, char character, uint16_t pixel_color)
+`
+
 ## What screens are available?
 The product owner wanted us to look up different screens. These screens have to meet the following criteria:
 
