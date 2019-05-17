@@ -16,6 +16,5 @@ The Swarm Logic is a branch of the swarm controller. The swarm controller allows
 We assume there are a lot of caveats in automation or else everyone would have done it
 
 ## Research
-The research and the sub questions can be found in the document listed below. Due to HU policy this URL will be deactivated after the 30th of April. If this is the case, please leave a comment or send a message internally and the URL will be updated again.
-
-https://hogeschoolutrecht-my.sharepoint.com/:w:/g/personal/jens_bouman_student_hu_nl/EcT77WJ-KRFDm062dM9nE9IBuJrnLCVV0iyXqlYjuJ61mA?e=cIKwAU
+The research and the sub questions can be found in the document listed below. 
+[link to document](https://drive.google.com/open?id=1skYiKicepEKjDPVO__FKPzcwrq0iG6Co)
