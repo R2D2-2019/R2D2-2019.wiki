@@ -52,7 +52,7 @@ If the potentiometer reads a value that is too far off then that means that an o
 
 ## 4. UML diagrams
 
-<img src="https://imgur.com/xjjT1Vr" border="0" alt="Class diagram end effectors"></a>
+<img src="https://i.imgur.com/xjjT1Vr.png" border="0" alt="Class diagram end effectors"></a>
 
 ## 5. Unit tests
 \-
