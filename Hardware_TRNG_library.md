@@ -1,6 +1,6 @@
 ### Why do I need this library?
 
-
+Why do I need to use this library and not std::rand or another pseudo-random library? First as the name implies this is a "True Random Number Generator" so that means it uses some "physical phenomenon" to generate a random number instead of a "computational algorithms". That way there is no need for a "seed/key" and will reliably generate a new random number every 84 clock cycles.
 
 ### Including the library
 
@@ -21,7 +21,7 @@ include $(trng)/Makefile.inc
 
 ### Using the library
 
-The trng needs to be started to do this we can call the trng_c::init function.
+The trng needs to be started to do this we can call the trng_c::init function. This is done in the internal_communication library as well so if you use that library there is no need to call the trng_c::init function
 
 ```cpp
 // init the trng
