@@ -62,7 +62,8 @@ Currently, this is the overview of the class diagram. So far, only `uarm_swift_p
 #### Target functionality
 - Universal interface for all implemented robot arms.
 - Implementation for uArm swift pro
-- Implementation for 4DOF DIY robot arm
+- Implementation for MeArm
+- Implementation for SNAM arm
 
 
 #### Current functionality
@@ -72,14 +73,18 @@ Currently, this is the overview of the class diagram. So far, only `uarm_swift_p
 #### Required Hardware
 - uArm swift pro
 - arduino due
-- 4DOF DIY robot arm
+- MeArm
+- SNAM arm
 
-### Sprint 5
-- Implemented movement of the uArm swift pro
-- Created `vector3_c` class
-  - Including adjacent tests with `Catch2`
-- Created `uarm_gcode_generator_c` and `gcode_generator_c`
-  - Including adjacent tests with `Catch2`
+### Sprint 9
+We build the MeArm and started reading up on how to implement it. Started small testing's outside the R2D2 environment to figure out how it works
+
+### Sprint 8
+We (team 2) took over the module from this point on, sprint 7 dev log was not present. 
+- Worked on reading up on everything
+
+### Sprint 7
+- 
 
 ### Sprint 6
 - Created UML diagrams for `gcode_generator_c` and its derived classes
@@ -89,3 +94,10 @@ Currently, this is the overview of the class diagram. So far, only `uarm_swift_p
 - Pull requests from `release` to `master`
 - Troubleshooting uarm
   - When sending a command to the uarm, it does not work, however it has worked before.
+
+### Sprint 5
+- Implemented movement of the uArm swift pro
+- Created `vector3_c` class
+  - Including adjacent tests with `Catch2`
+- Created `uarm_gcode_generator_c` and `gcode_generator_c`
+  - Including adjacent tests with `Catch2`
