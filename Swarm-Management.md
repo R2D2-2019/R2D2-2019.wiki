@@ -31,7 +31,7 @@ Commands for the swarm server
 
 ### Command handling
  descriptive text will be added later
-
+![](https://imgur.com/a/YUO7YZi)
 [link to diagram](https://drive.google.com/file/d/1TLQlitLC-EVKAzzdmJHE6KmWkDiFai35/view?usp=sharing)
 ##
 ## Development Log
