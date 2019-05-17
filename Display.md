@@ -59,8 +59,7 @@ To get this module up and running you need to first wire up the according displa
 ### Code example
 To use the code to display something you would like you first have to include the file that matches the display, afterwards we have different functions to display different things, here is an example with the st7735 display:
 
-`
-#include <hwlib.hpp>
+`#include <hwlib.hpp>
 #include <st7735_unbuffered.hpp>
 
 int main(void) {
