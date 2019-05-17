@@ -1,3 +1,7 @@
+### Why do I need this library?
+
+
+
 ### Including the library
 
 When including the library you need to include the trng library
@@ -7,6 +11,7 @@ When including the library you need to include the trng library
 
 ```
 
+And you need to add this to the makefile. Where PATH the location to the library is.
 
 ```
 trng = PATH
@@ -14,3 +19,30 @@ include $(trng)/Makefile.inc
 
 ```
 
+### Using the library
+
+The trng needs to be started to do this we can call the trng_c::init function.
+
+```cpp
+// init the trng
+r2d2::trng_c::init();
+
+```
+
+This will start the generation of new random numbers. To get a random number you can call the trng_c::get function.
+
+```cpp
+// get a random number
+uint32_t random_number = r2d2::trng_c::get();
+
+```
+
+If you want to be sure that the random number is not the same as the previous requested number you can wait until a new value is generated using.
+
+```
+// wait until we have a new random number
+while(!r2d2::trng_c::value_available()){}
+
+```
+
+This value is cleared when it is read. So you need to add this before all the trng_c::get calls. 
