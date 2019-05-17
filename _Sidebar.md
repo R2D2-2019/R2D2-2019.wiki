@@ -54,7 +54,7 @@
 30. [[Voice Interaction]]
 31. [Swarm UI](https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-UI)
 32. [Swarm Analytics](https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-Analytics)
-33. [Swarm Logic](https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-Logic)
+33. [[Swarm Management]]
 34. [Webcam](https://github.com/R2D2-2019/R2D2-2019/wiki/Webcam)
 35. [DHCP](https://github.com/R2D2-2019/R2D2-2019/wiki/DHCP)
 
