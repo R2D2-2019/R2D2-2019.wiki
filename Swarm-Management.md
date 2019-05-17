@@ -24,16 +24,10 @@ Swarm status packages
 ### Output
 Commands for the swarm server
 
-## Definition of Done
-- Approval from the executive board based on the presented usage (does it do what it should?)
-- Tested by developers
-- Peer Reviewed
-- Merge approval by leads
-
 ## Research
 - ["Can we use Robotic Process Automation (RPA) to automate more operator processes in the R2D2 Swarm Controller logic base?"](https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-Logic:-RPA-Research)
 
-## Diagrams:
+## Diagrams
 
 ## Development Log
 ### Sprint 5
