@@ -29,6 +29,10 @@ Commands for the swarm server
 
 ## Diagrams
 
+<div class="mxgraph" style="max-width:100%;border:1px solid transparent;" data-mxgraph="{&quot;highlight&quot;:&quot;#000000&quot;,&quot;nav&quot;:true,&quot;resize&quot;:true,&quot;toolbar&quot;:&quot;zoom layers lightbox&quot;,&quot;edit&quot;:&quot;_blank&quot;,&quot;url&quot;:&quot;https://drive.google.com/uc?id=1TLQlitLC-EVKAzzdmJHE6KmWkDiFai35&amp;export=download&quot;}"></div>
+<script type="text/javascript" src="https://www.draw.io/embed2.js?&fetch=https%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1TLQlitLC-EVKAzzdmJHE6KmWkDiFai35%26export%3Ddownload"></script>
+
+##
 ## Development Log
 ### Sprint 5
 During this sprint we got peer reviews for the RPA research and processed this. Towards the middle of this sprint we met with Brian and decided this module would go on hold for now.
