@@ -39,13 +39,13 @@ After logging we distinguish between a intelligent or a frame based command  bot
 A frame based command is the most simple path during the execution we encode the received data and send it to the robOs module of the specified robot. Alse we update the status to “send to robot” and this is basically the end for a frame based command since no intelligence is needed.
 
 **Intelligent commands:**
-This path is slightly more complicated since we actually need to process some data before sending commands to robOs. First we gather the necessary data from swam analytics, this can be different for each command. Based on the gathered data and the input data from the command decisions will be made. After the decisions the generated commands will be send to the involved robOs modules. The first part is now done.
+This path is slightly more complicated since we actually need to process some data before sending commands to robOs. First we gather the necessary data from swarm analytics, this can be different for each command. Based on the gathered data and the input data from the command decisions will be made. After the decisions the generated commands will be send to the involved robOs modules. The first part is now done.
 
 After the commands have been send there is a constant loop of gathering new data and checking if the command is fully executed. Each time the status of the command changes swarm analytics will be informed about this. When the command is fully executed the status will once again be updated and the loop ends.
 
 The diagram is to big to show as a image on this page directly for this reason please follow link below.<br>
 [image link to diagram](https://ibb.co/nL6qZ09)<br>
-[link to diagram](https://drive.google.com/file/d/1TLQlitLC-EVKAzzdmJHE6KmWkDiFai35/view?usp=sharing)
+The diagram could also be found in the shared drive folder.
 
 ## Development Log
 ### Sprint 5
