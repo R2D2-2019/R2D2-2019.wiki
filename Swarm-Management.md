@@ -4,7 +4,7 @@
 | 1 | [Description module](#description-module) |
 | 2 | [Interface description](#Interface-description) | 
 | 3 | [Research](#research) | 
-| 4 | [Diagrams] (#Diagrams) |
+| 4 | [Diagrams](#Diagrams) |
 | 5 | [Development Log](#development-log) | 
 
 ## Description module
