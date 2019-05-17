@@ -31,9 +31,9 @@ Commands for the swarm server
 
 ### Command handling
  descriptive text will be added later
-<a href="https://imggmi.com" target="_blank"><img src="https://cdn1.imggmi.com/uploads/2019/5/17/ea90e607ce4eef1be8170255d6803d44-full.jpg" border="0"/></a>
+![](https://ibb.co/nL6qZ09)
 [link to diagram](https://drive.google.com/file/d/1TLQlitLC-EVKAzzdmJHE6KmWkDiFai35/view?usp=sharing)
-##
+
 ## Development Log
 ### Sprint 5
 During this sprint we got peer reviews for the RPA research and processed this. Towards the middle of this sprint we met with Brian and decided this module would go on hold for now.
