@@ -186,7 +186,7 @@ Since this is a module we can always start with a single display and add other d
 ## UML Diagrams
 
 The class diagram. This diagram is available on the drive.
-![Class diagram](https://lh3.google.com/u/0/d/1rYY5a4WHpyh4JIDmatQyCH0hz38zHJ5L=w1920-h888-iv1)
+![Class diagram](https://drive.google.com/uc?export=view&id=1rYY5a4WHpyh4JIDmatQyCH0hz38zHJ5L)
 
 ## Development Log
 - ### Sprint 9
