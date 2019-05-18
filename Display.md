@@ -24,7 +24,7 @@ Rectangle:
 
 Circle:
 * location x and y of center
-* radius of circle
+* radius of a circle
 * color
 
 Text:
@@ -54,10 +54,10 @@ On the [Datasheet](https://drive.google.com/open?id=15CX9dVvp_CWnMEFkyJ9yooRxt77
 **Warning: We weren't able to get the correct part, so the display in the picture has 2 unconnected wires. On the actual ST7735 ONLY `BLK` should remain unconnected. The ST7735 has different naming for the mosi and sck. They are called sda for mosi and scl for sck. Also for the ST7735, the D/C pin is the same as the A0 pin, so if you don't have a D/C pin on your display chip, try the A0 pin instead.**
 
 ## Getting started
-To get this module up and running you need to first wire up the according display as shown above in the diagrams. Beware of the warning above to make sure you connect the display correctly. Once that is done, you need to git pull this module as you would with every module. **Ensure that truly have the display that you think you do, we've come across multiple ST7735 screens considering the name is of the controller**.
+To get this module up and running you need to first wire up the according to display as shown above in the diagrams. Beware of the warning above to make sure you connect the display correctly. Once that is done, you need to git pull this module as you would with every module. **Ensure that truly have the display that you think you do, we've come across multiple ST7735 screens considering the name is of the controller**.
 
 ### Code example
-To use the code to display something you would like you first have to include the file that matches the display, afterwards we have different functions to display different things, here is an example with the st7735 display:
+To use the code to display something you first have to include the file that matches the display, afterward, we have different functions to display different things, here is an example with the st7735 display:
 
 `#include <hwlib.hpp>
 #include <st7735_unbuffered.hpp>
@@ -87,7 +87,7 @@ int main(void) {
 ## What screens are available?
 The product owner wanted us to look up different screens. These screens have to meet the following criteria:
 
-* Controllable by an Arduino due
+* Controllable by an Arduino Due
 * Small
 * Generally applicable
 
@@ -138,13 +138,13 @@ This depends on what screen we are using. Of all the screens we have available m
 - I2C
 - SPI
 
-Trade-off between the two:
+The trade-off between the two:
 
 
 | Type | Wires| Speed | Other limitations
 | :---: | :---: | :---: | :---:
-| SPI| 3 + 1 per slave| 10 Mbps+|you can only have as much devices as chip select pins
-| I2C | 2 |1Mbps (Fast Mode+) OR 3.4 Mbps (High Speed Mode)| a maximum of 126 devices if on 7 bit mode
+| SPI| 3 + 1 per slave| 10 Mbps+|you can only have as many devices as chip select pins
+| I2C | 2 |1Mbps (Fast Mode+) OR 3.4 Mbps (High-Speed Mode)| a maximum of 126 devices if on 7-bit mode
 
 ___
 
@@ -153,15 +153,15 @@ ___
 At this moment it looks like "one size fits all" is the most convenient solution. A relative small color display should be enough for all the applications that have to be made on the robot.
 
 The product owner has instructed us to implement a few displays to be able to make a better decision based on lab tests that we can only execute with an implementation. 
-For now the PO has chosen to have us implement one OLED display and one LCD (IPS) display.
+For now, the PO has chosen to have us implement one OLED display and one LCD (IPS) display.
 
 ___
 
 ### Are there displays that have an advantage over the other displays?
 
-Except the size of some displays, resolution and the hardware interface, it makes little sense to buy new screens at the moment.
+Except for the size of some displays, resolution and the hardware interface, it makes little sense to buy new screens at the moment.
 
-The main difference would be display technology, OLED versus LCD. The advantages will be made clear once we conclude our testing fase.
+The main difference would be display technology, OLED versus LCD. The advantages will be made clear once we conclude our testing phase.
 
 ___
 
@@ -176,7 +176,7 @@ At this moment we recommend the "oled SPI display 80x160 (IPS) full color" from 
 
 If a module needs touch then we recommend the "176x220 color LCD LGPD4524 + touch" display. 
 
-If the module doesnt need touch support but needs a higher resolution we recommend the "160 x 128 RGB LCD" or the "LCD ST7735 128x160".
+If the module doesn't need touch support but needs a higher resolution we recommend the "160 x 128 RGB LCD" or the "LCD ST7735 128x160".
 
 If the module doesn't need any color but needs a high refresh rate then we recommend the ssd1306.
 
@@ -185,12 +185,12 @@ Since this is a module we can always start with a single display and add other d
 
 ## UML Diagrams
 
-The class diagram. This diagram is not editable atm. Ask @itzandroidtab to move this to the shared drive when that is available.
-![Class diagram](https://i.imgur.com/H4FHfFg.png)
+The class diagram. This diagram is available on the drive.
+![Class diagram](https://drive.google.com/open?id=1rYY5a4WHpyh4JIDmatQyCH0hz38zHJ5L)
 
 ## Development Log
 - ### Sprint 9
-    - Made an UML of the display module (WIP)
+    - Made a UML of the display module (WIP)
     - Worked on being able to display characters
 - ### Sprint 8 New Team
     - Assessed the situation and figured out what to do before finishing up this module
@@ -202,4 +202,3 @@ The class diagram. This diagram is not editable atm. Ask @itzandroidtab to move 
 - ### Sprint 6
     - Made a release of the buffered and unbuffered drivers of the SSD1306
     - Made a few examples in the `examples/` folder to run the displays locally
-
