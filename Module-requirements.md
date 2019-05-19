@@ -167,5 +167,5 @@ Currently all requirements are directed at the CLI not the GUI:
 
 
 ## [Module cohesion diagram](#module-cohesion-diagram)
-In the figure below is our cohesion diagram. For a better resolution, you can [click](https://lh6.googleusercontent.com/Docmb-8CgBojiRDMJSbt6wfAEFIyafFTSkSmTZuuwW0FFc5ZB8rELEIwsXNzcauMMQ4v0T7PnSW7RlXRYmHc=w1920-h842-rw) on the image
-![](https://lh6.googleusercontent.com/Docmb-8CgBojiRDMJSbt6wfAEFIyafFTSkSmTZuuwW0FFc5ZB8rELEIwsXNzcauMMQ4v0T7PnSW7RlXRYmHc=w1920-h842-rw)
+In the figure below is our cohesion diagram. For a better resolution, you can [click](https://i.ibb.co/s1wQRC2/module-cohesion-overview.png) on the image
+![](https://i.ibb.co/s1wQRC2/module-cohesion-overview.png)
