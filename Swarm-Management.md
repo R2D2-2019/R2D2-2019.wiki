@@ -48,6 +48,11 @@ The diagram is to big to show as a image on this page directly for this reason p
 The diagram could also be found in the shared drive folder.
 
 ## Development Log
+
+### Sprint 9
+During this sprint we had discussions with Swarm ui and swarm analytics. created a message diagram. 
+
+
 ### Sprint 5
 During this sprint we got peer reviews for the RPA research and processed this. Towards the middle of this sprint we met with Brian and decided this module would go on hold for now.
 
