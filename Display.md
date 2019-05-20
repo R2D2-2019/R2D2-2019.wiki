@@ -52,7 +52,7 @@ text
 cursor target
 text
 ```
-For more information about character cursors, [click here]().
+For more information about character cursors, [click here](#cursor-usage).
 
 
 _Not yet implemented_
