@@ -27,7 +27,7 @@ auto bus = r2d2::i2c::i2c_bus_c(r2d2::i2c::i2c_bus_c::interface::interface_0, 50
 
 You can replace `r2d2::i2c::i2c_bus_c::interface::interface_0` with `r2d2::i2c::i2c_bus_c::interface::interface_1` if you need to use the secondary interface.
 
-**_IMPORTANT: _** while it might seem confusing, the I2C library uses the names as used in the datasheet. This means that if you want to use the `scl` and `sda` pins as printed on the DUE, you have to use `i2c_bus_c::interface::interface_1` and if you wish to use `scl1` and `sda1` as printed on the DUE, you have to use `i2c_bus_c::interface::interface_0`.
+**_IMPORTANT:_** while it might seem confusing, the I2C library uses the names as used in the datasheet. This means that if you want to use the `scl` and `sda` pins as printed on the DUE, you have to use `i2c_bus_c::interface::interface_1` and if you wish to use `scl1` and `sda1` as printed on the DUE, you have to use `i2c_bus_c::interface::interface_0`.
 
 Once instantiated you can use the read or the write function like so:
 
