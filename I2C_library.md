@@ -39,3 +39,13 @@ bus.read(address, data, n);
 Where `data` is your data array and `address` is your 7-bit device address (i.e. `0x3C` for an OLED display)
 
 In the `read` example, data is your buffer and `n` is the amount of bytes you want to read.
+
+### Using `Repeated Start` or `Internal Address`
+
+Should you have a device that uses `repeated start` or an `internal address`, you need to modify your read/write calls.
+
+To use it, you just have to add the internal address and the size **in bytes** to the read/write calls, like so:
+
+`bus.read(address, data, n, internal_address, 2);`
+
+where internal_address is the address (maximum size is 3 bytes) and `2` means that the value of `internal_address` takes up two bytes.
