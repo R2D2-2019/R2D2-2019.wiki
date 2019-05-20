@@ -1,3 +1,4 @@
+
 ## Display
 |index| subject |
 |--|--|
@@ -6,7 +7,8 @@
 | 3 |[Research](#Research)  |
 | 4 |[Getting Started](#Getting-Started)  |
 | 5 |[UML Diagrams](#UML-Diagrams)  |
-| 6 |[Development log](#Development-Log) |
+| 6 |[Notes](#Notes) |
+| 7 |[Development log](#Development-Log) |
 ---
 ## Description
 The display module is responsible for handling the input of the other modules and displaying it on a display.
@@ -18,21 +20,48 @@ The display module is responsible for handling the input of the other modules an
 
 **Input:**  
 Rectangle:
-* location x and y
-* width and height 
-* color
+```
+location x and y
+width and height 
+color
+```
 
-Circle:
-* location x and y of center
-* radius of a circle
-* color
+Set cursor color:
+```
+cursor target
+red
+green
+blue
+```
+
+Set cursor position:
+```
+cursor target
+x and y
+```
 
 Text:
-* location x and y
-* color
-* length
-* text
+```
+location x and y
+color
+length
+text
+```
+**or**
+```
+cursor target
+text
+```
+For more information about character cursors, [click here]().
 
+
+_Not yet implemented_
+Circle:
+```
+location x and y of center
+radius of a circle
+color
+```
 ## Research  
 ### Hardware
 
@@ -48,18 +77,19 @@ On the [datasheet](https://drive.google.com/open?id=1glSM3ANWPg4TSE0tGYDeylv-LMI
 
 #### ST7735 
 ##### Maximum writing speed
-On the [Datasheet](https://drive.google.com/open?id=15CX9dVvp_CWnMEFkyJ9yooRxt77y5hI4) on page 25 tells us the minimum time for a TSCYCW(Serial clock cycle) is 66ns. When we calculate this back to mhz we get a theoretical speed of 15.15Mhz
+The [Datasheet](https://drive.google.com/open?id=15CX9dVvp_CWnMEFkyJ9yooRxt77y5hI4) on page 25 tells us the minimum time for a TSCYCW(Serial clock cycle) is 66ns. When we calculate this back to mhz we get a theoretical speed of 15.15Mhz
 ##### Wiring of the ST7735:
 ![ST7735 Wiring](https://i.imgur.com/avhDtdD.png)
 **Warning: We weren't able to get the correct part, so the display in the picture has 2 unconnected wires. On the actual ST7735 ONLY `BLK` should remain unconnected. The ST7735 has different naming for the mosi and sck. They are called sda for mosi and scl for sck. Also for the ST7735, the D/C pin is the same as the A0 pin, so if you don't have a D/C pin on your display chip, try the A0 pin instead.**
 
 ## Getting started
-To get this module up and running you need to first wire up the according to display as shown above in the diagrams. Beware of the warning above to make sure you connect the display correctly. Once that is done, you need to git pull this module as you would with every module. **Ensure that truly have the display that you think you do, we've come across multiple ST7735 screens considering the name is of the controller**.
+To get this module up and running you need to first wire up the according to display as shown above in the diagrams. Beware of the warning above to make sure you connect the display correctly. Once that is done, you need to git pull this module as you would with every module. **Ensure that you truly have the display that you think you do, we've come across multiple ST7735 screens considering the name is of the controller**.
 
 ### Code example
 To use the code to display something you first have to include the file that matches the display, afterward, we have different functions to display different things, here is an example with the st7735 display:
 
-`#include <hwlib.hpp>
+```
+#include <hwlib.hpp>
 #include <st7735_unbuffered.hpp>
 
 int main(void) {
@@ -81,8 +111,22 @@ int main(void) {
     display.set_pixels(0, 0, 80, 160, uint16_t(0xFFFF)); // white
 
     // set_character can set the desired characters, it can set multiple at once using an array.
-    display.set_character(uint16_t x, uint16_t y, char character, uint16_t pixel_color)
-`
+    display.set_character(0, 0, 'H', display.color_to_pixel(hwlib::red));
+	
+	// Set position of a claimed cursor
+	display.set_cursor_position(claimed_display_cursor::YOUR_CURSOR, 15, 50);
+
+	// Set color of a claimed cursor
+	display.set_cursor_color(claimed_display_cursor::YOUR_CURSOR, hwlib::red);
+
+	// Write characters to the display through a cursor
+	display.set_character(claimed_display_cursor::YOUR_CURSOR, "R2D2");
+```
+
+### Cursor usage
+If you have looked at the frametypes, or the interface, you will notice the term cursor being used. What we mean with a cursor is a way to store information. When you want to work with display, you have to claim your own cursor (related to a module) in the internal communication library. Specifically in the "_claimed_display_cursor_" enum. Then, you can use that value as your cursor target (or cursor id, the terms are interchangeable).
+
+This way, once you set your own cursor, you can keep writing to it and you can assume that your module is the only one that can modify its content. For now, cursors are only used with characters.
 
 ## What screens are available?
 The product owner wanted us to look up different screens. These screens have to meet the following criteria:
@@ -187,6 +231,10 @@ Since this is a module we can always start with a single display and add other d
 
 The class diagram. This diagram is available on the drive.
 ![Class diagram](https://drive.google.com/uc?export=view&id=1rYY5a4WHpyh4JIDmatQyCH0hz38zHJ5L)
+
+## Notes
+- When drawing multiple characters, the cursor automatically moves 8 pixels per character written in the x-axis.
+- Before a cursor is about to go beyond the width of the screen, it will stop drawing characters. This means that it currently does not continue on the next line.
 
 ## Development Log
 - ### Sprint 9
