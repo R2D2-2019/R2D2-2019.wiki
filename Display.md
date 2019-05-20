@@ -113,14 +113,16 @@ int main(void) {
     // set_character can set the desired characters, it can set multiple at once using an array.
     display.set_character(0, 0, 'H', display.color_to_pixel(hwlib::red));
 	
-	// Set position of a claimed cursor
-	display.set_cursor_position(claimed_display_cursor::YOUR_CURSOR, 15, 50);
+    // Set position of a claimed cursor
+    display.set_cursor_position(claimed_display_cursor::YOUR_CURSOR, 15, 50);
 
-	// Set color of a claimed cursor
-	display.set_cursor_color(claimed_display_cursor::YOUR_CURSOR, hwlib::red);
+    // Set color of a claimed cursor
+    display.set_cursor_color(claimed_display_cursor::YOUR_CURSOR, hwlib::red);
 
-	// Write characters to the display through a cursor
-	display.set_character(claimed_display_cursor::YOUR_CURSOR, "R2D2");
+    // Write characters to the display through a cursor
+    // This will write "R2D2" starting from x = 15 and y = 50 in the color red.
+    display.set_character(claimed_display_cursor::YOUR_CURSOR, "R2D2");
+}
 ```
 
 ### Cursor usage
