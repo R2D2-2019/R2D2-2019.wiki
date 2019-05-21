@@ -239,6 +239,10 @@ The class diagram. This diagram is available on the drive.
 - Before a cursor is about to go beyond the width of the screen, it will stop drawing characters. This means that it currently does not continue on the next line.
 
 ## Development Log
+- ### Sprint 10
+    - Added frames for the display
+    - The display can display characters from can bus
+    - A cursor system has been implemented
 - ### Sprint 9
     - Made a UML of the display module (WIP)
     - Worked on being able to display characters
