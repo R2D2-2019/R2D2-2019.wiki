@@ -1,34 +1,54 @@
 |index| subject |
 |--|--|
-| 1 |Description  |
-| 2 |Interface description  |
-| 3 |Research  |
-| 4 |UML diagram  |
-| 5 |Development log  |
+| 1 |[Description](#Description)  |
+| 2 |[Interface Description](#Interface-Description)  |
+| 3 |[Research](#Research)  |
+| 4 |[Getting Started](#Getting-Started)  |
+| 5 |[UML Diagrams](#UML-Diagrams)  |
+| 6 |[Notes](#Notes) |
+| 7 |[Development log](#Development-Log) |
 
 # 1.Description
 
 The modules sole responsibility is to be a platform that is able to move different modules from point 'A' to point 'B'. This module could be aerial, ground-based or a nautical vehicle. For ease of testing and chance of realization of the product, the CEO has chosen that the 'Moving Platform' module has to be a ground-based vehicle for now. In the next few weeks team 4 will be testing several different ground-based vehicles that are available from the 'Turing-lab'.
 
 # 2.Interface description
-The current interface of the struct(s) that will be used to send the data to the Moving Platform is not known yet, but what input the Moving Platform will be able to process is.
+The current interface for the canbus has been made. The module will listen to the frame MOVEMENT_CONTROL. This frame contains (currently, can be adjusted if more functions are available) the speed (-100%-100%), the rotation (-90 - 90 degrees) and a break (boolean). The moving platform is not sending any packages.
 
-### input:
+### Input:
+## Frame struct:
+- Speed (int8_t)
+- Rotation (int8_t)
+- Break (boolean)
 
-- An 8-bit integer to set the speed of the platform.
-- An 8-bit integer to set the steering of the platform.
-- A 16-bit integer to turn the platform on the current location.
+## Functions
+The functions that will be made on the end are:
+- Set the speed of the platform.
+- Set the steering of the platform.
+- Turn the platform on the current location.
 - The platform will also be able to receive requests to its current speed and steering.
 
-### output:
+
+
+### Output:
 
 - The platform moves forward/backward
 - The platform moves forward/backward and steers
+Not implemented yet: 
 - The platform turns
 - The platform can send its current speed.
 - The platform can send its current steering.
 
 # 3.Research
+## Hardware
+
+### Qik2s12v10
+For the Beetle and the Rhino are the qik2s12v10 motorcontrollers used. They are communicating via usart to the board.
+See figure below for the wiring scheme.
+![Wiring scheme qik2s12v10](https://cdn.discordapp.com/attachments/555469528843288626/580484478032412682/unknown.png)
+For 2 engines, the other is on the other side on the board, with also the red cable to the top. 
+
+### H-Bridge
 
 ## Comparison of different platforms
 
@@ -36,18 +56,25 @@ In this research, a comparison between different ground, marine and aerial platf
 
 [Which type of platform is best for this project?](https://docs.google.com/document/d/1jOD8jfJ6-IHCHjUIqICIlPAuc4VlQVTYyELq6_njSkI/edit?usp=sharing)
 
-## Motorcontroller 2s12v10: Hardware test
-Functions to test:
-- Both motors full speed forward.
-- Both motors full speed backwards.
-- M0 full speed forward
-- M0 full speed backward
-- M1 full speed forward
-- M1 full speed backward
-- Break
+## Beetle: Hardware test
 
-[Document of testing: Motorcontroller 2s12v10]
-(https://docs.google.com/document/d/1X6yY_nGSQVP-2y89PQnrDox13UDaZom6HZAaJ0LtK8o/edit?usp=sharing)
+
+The available code we are using is code from https://github.com/R2D2-2019/moving_platform/commit/c1c4a8f4459e0a6c390652ab37c064a8ab6439ac#diff-c13367945d5d4c91047b3b50234aa7ab. 
+
+Functions to test:
+
+|Testcase| Result |
+|--|--|
+| Both motors full speed forward.| This does not work correctly. The platform is spinning |
+| Both motors full speed backwards. | This does not work correctly. The platform is spinning backwards |
+| M0 full speed forward | Works |
+| M0 full speed backward | Works |
+| M1 full speed forward | Works |
+| M1 full speed backward | Works |
+| Break | Works |
+
+[Document of testing: Motorcontroller 2s12v10](https://docs.google.com/document/d/1X6yY_nGSQVP-2y89PQnrDox13UDaZom6HZAaJ0LtK8o/edit?usp=sharing)
+
 ## RHINO: Hardware test
 Functions to test:
 - Both motors full speed forward. 
@@ -107,15 +134,18 @@ And these disadvantages:
 full research:
 [Universal way to keep track of position and orientation](https://docs.google.com/document/d/1xfk4-lTBnbuziD8VGj2zYOtC2N1bZzzvF_q2NZpv1zs/edit?usp=sharing)
 
-# 4. UML-Diagram
+# 4 Getting started
 
-[![Moving_platform](https://user-images.githubusercontent.com/31769646/56419669-55c5f380-629b-11e9-8912-a033c72b2478.jpg)](https://user-images.githubusercontent.com/31769646/56419669-55c5f380-629b-11e9-8912-a033c72b2478.jpg)
+# 5. UML-Diagram
 
-# 5. Development log
+[![Moving_platform](https://drive.google.com/file/d/1oto9QuS3w1FUjAXki5eoTk-7V5Msn_Gu/view?usp=sharing)
+
+# 6. Notes
+
+# 7. Development log
 
 ## Sprint 10
 For the qik-motor controller, we changed up how the variables were stored they now are contained within enum classes. We also added a brake function that uses the brake capabilities of the chip.
-
 
 ## Sprint 9
 This sprint, a new moving platform is introduced: [the RHINO](https://trello-attachments.s3.amazonaws.com/5c7923040d2e22250f3ea138/5cd4320c456f5d6ed10d2687/b3e93092e0c8ea43f9896ca64e6bb85f/IMG_20190508_115010.jpg). This is a platform that's using tracks. This platform is tested but needs some more testing. Luckily it also is using the qik_2s12v10 board, so not much research is necessary.
