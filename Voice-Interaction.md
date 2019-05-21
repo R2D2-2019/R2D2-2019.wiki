@@ -61,6 +61,9 @@ https://github.com/R2D2-2019/R2D2-2019/wiki/What-hardware-and-sofware(api's-libr
 
 ## 5. Development Log
 
+### Sprint 10
++ Redefining the requirements for the server side: [mail](https://docs.google.com/document/d/1XpX3uNOz0eyXj8McfHf0ggYn--64d70WDzDcxycEGbY/edit?usp=sharing) **This is still in progress** 
+
 ### Sprint 9
 + Made wiring schematic for simpleVR module and added it to the wiki.
 + Improved research using feedback from peer reviews.
