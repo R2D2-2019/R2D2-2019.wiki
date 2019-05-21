@@ -152,16 +152,15 @@ Fritzing bestand: https://drive.google.com/file/d/1xDFCwHwfHwnv5H3i32u6ML6j-KRMs
 
 ## Can bus packet
 
-The current packet of the manual control contains every movement the moving platform can do, so this packet could/should be used by other modules to move the robot/moving platform.
-
+The current packet of the manual control contains every movement the moving platform can do, so this packet could/should be used by other modules to move the robot/moving platform. Manual Control and Moving Platform have there own frame, because of robOS between the 2 modules. However the frames are the same besides the name and id. <br>
 The frame_id of the packet is:
 ```C++
-MOVEMENT_CONTROL,
+MANUAL_CONTROL,
 ```
 
 And the struct looks like this:
 ```C++
-    struct frame_movement_control_s {
+    struct frame_manual_control_s {
         // A value between -100% & 100% 
         int8_t speed;
 
@@ -190,7 +189,7 @@ Currently the struct contains 3 attributes. If needed the struct could be extend
    + If pressed returns true.
 
 **Formula**
-The incoming data of the steering wheel can be converted with the following formula: <br>
+The incoming data of the steering wheel can be converted to the correct format with the following formula: <br>
 
 value = ((current_value - lowest_value) * 200 / (highest_value - lowest_value) - 110) <br>
 
@@ -199,6 +198,16 @@ value = ((current_value - lowest_value) * 200 / (highest_value - lowest_value) -
 + lowest_value = lowest value, when axis is moved to the other side <br>
 + value = value between -100 & 100 (To ger value between -90 & 90, the value 200 & 110 should be changed) <br>
 
+**Thresholds** <br>
+Some thresholds are added to improve usage of the Trust wheel.
+
+The inaccuracy of the Trust wheel: <br>
+- You will almost never drive exactly straight. <br>
+- Move slightly backward or forward while you are not pressing the pedals. <br>
+- Going slightly above the chosen max or min value. <br>
+
+When steering left or right the value will stay zero when it is between the range of -15 and 15. <br>
+When the pedals are slightly pressed, between -5 and 5 the value will stay zero.
 
 # Research
 ## Why do we need to make an own controller?
