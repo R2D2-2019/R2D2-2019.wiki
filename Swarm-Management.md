@@ -18,6 +18,25 @@ As a swarm operator I want the swarm to make simple decision on its own so I can
 Imagine having a swarm of 40 robots and you want to execute a rescue operation. If all you are doing is solving movement issues past rocks or similar situations you will not be very effective in the field.
 
 ## Interface description:
+In the basis we distinguish 2 types of commands: **frame based** and **intelligent**
+Each command is made up of a few different parts.
+The command name*
+The command name also specifies the type of command for example a frame based command will always start with frame_ followed by the frame_name.
+The command data(parameters)
+This field contains all the necessary parameters for each command this could be only one but also two or even ten depending on the command
+The destination(s)
+The destination speciefies to which robot(s) the command needs to be send.
+
+below we will specify the meaning of both command types.
+
+### Frame based commands
+A frame based command is the most simple command, the user chooses a frame type and gives all the necessary parameters to fill the frame. For example a robot-arm frame could need an (x,y,z) value. Swarm logic only converts the contents of the parameters to a frame ready to send to RobOs. 
+
+### Intelligent commands
+An intelligent command is a bit more sophisticated than a frame based command, this command can contain actions such as goto a certain location. To achieve this we need to gather more information such as navigation and mapping data. So these commands are 
+characterized by needing a bit of processing behind the scenes before being sent to the RobOs modules. Commands for a group of robots will most of the time be intelligent commands, because for example location data is needed.
+
+
 
 ### Input
 Swarm status packages
