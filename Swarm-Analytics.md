@@ -34,6 +34,8 @@ For more information visit the trello board where you can find a link to working
 [Server Environment](https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-Server:-Server-Environment-Research)
 
 ## Development Log
+### Sprint 10
+This sprint we contacted another module RobOS about universal frames and we have contacted the python bus about possibilities surrounding automating the database structure so that if changes occur they can automatically be implemented in the database. The first frame was made for swarm management so that they can request a command id from us, the next step will be to create a python bus interface for sending command ids to swarm management. The first version of the database structure was also made without the frames.
 
 ### Sprint 9
 This sprint we contacted one of the other swarm modules, swarm management, to talk about what they expected from swarm analytics. This has given us an insight into what is expected from swarm analytics.
