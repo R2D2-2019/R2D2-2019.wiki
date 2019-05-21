@@ -15,13 +15,13 @@ The modules sole responsibility is to be a platform that is able to move differe
 # 2. Interface description
 The current interface for the canbus has been made. The module will listen to the frame MOVEMENT_CONTROL. This frame contains (currently, can be adjusted if more functions are available) the speed (-100%-100%), the rotation (-90 - 90 degrees) and a break (boolean). The moving platform is not sending any packages.
 
-### Input:
-## Frame struct:
+## Input:
+### Frame struct:
 - Speed (int8_t)
 - Rotation (int8_t)
 - Break (boolean)
 
-## Functions
+### Functions
 The functions that will be made on the end are:
 - Set the speed of the platform.
 - Set the steering of the platform.
@@ -30,7 +30,7 @@ The functions that will be made on the end are:
 
 
 
-### Output:
+## Output:
 
 - The platform moves forward/backward
 - The platform moves forward/backward and steers
