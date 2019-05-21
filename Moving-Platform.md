@@ -46,7 +46,9 @@ Functions to test:
 - M1 full speed backward
 - Break
 
-## RHINO:Hardware test
+[Document of testing: Motorcontroller 2s12v10]
+(https://docs.google.com/document/d/1X6yY_nGSQVP-2y89PQnrDox13UDaZom6HZAaJ0LtK8o/edit?usp=sharing)
+## RHINO: Hardware test
 Functions to test:
 - Both motors full speed forward. 
 - Both motors full speed backwards.
