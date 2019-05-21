@@ -73,7 +73,7 @@ Functions to test:
 | M1 full speed backward | Works |
 | Break | Works |
 
-[Document of testing: Motorcontroller 2s12v10](https://docs.google.com/document/d/1X6yY_nGSQVP-2y89PQnrDox13UDaZom6HZAaJ0LtK8o/edit?usp=sharing)
+[Document of testing: BEETLE](https://docs.google.com/document/d/1X6yY_nGSQVP-2y89PQnrDox13UDaZom6HZAaJ0LtK8o/edit?usp=sharing)
 
 ## RHINO: Hardware test
 Functions to test:
@@ -138,7 +138,7 @@ full research:
 
 # 5. UML-Diagram
 
-[![Moving_platform](https://drive.google.com/file/d/1oto9QuS3w1FUjAXki5eoTk-7V5Msn_Gu/view?usp=sharing)
+[![https://drive.google.com/file/d/1oto9QuS3w1FUjAXki5eoTk-7V5Msn_Gu/view?usp=sharing]](https://drive.google.com/file/d/1oto9QuS3w1FUjAXki5eoTk-7V5Msn_Gu/view?usp=sharing)
 
 # 6. Notes
 
