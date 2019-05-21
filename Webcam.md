@@ -25,14 +25,21 @@ A big part of the usage of the camera is to allow the operator to see what is ha
 #### Input
 Light
 #### Output
-All of the output is returned as a path (local or external)
-- Image Format, when a single image has been taken
-- URL, when stored elsewhere and only a link
-- Video Format, when a video has been recorded
+What we have:
+  - h264 output file
+  - MP4 output file
+
+What we (still) want:
+  - python in memory stream object (BytesIO)
+  - RTSP server output
+
 
 
 ## 3. Research
-No research has been done for this module as it is not needed yet.
+We researched the workings of the Pi Camera by studying the following source:
+  - [python library documentation](https://picamera.readthedocs.io/en/release-1.13/)
+  - [Pi camera documentation](https://projects.raspberrypi.org/en/projects/getting-started-with-picamera)
+  - [GPAC multimedia](https://gpac.wp.imt.fr/)
 
 
 ## 4. UML diagrams
@@ -44,6 +51,11 @@ No research has been done for this module as it is not needed yet.
 
 
 ## 6. Development Log
+### Sprint 11
+* Continu testing camera
+  * Implement [concrete camera class](https://github.com/R2D2-2019/rgb_camera/commit/cf3040f0cb6af0cf8bdbdf59d3618bc9d6175c6c)
+  *  Continued testing camera output (720p60fps capable)
+
 ### Sprint 10
 * Started with testing the camera
   * Wrote [test script](https://github.com/R2D2-2019/rgb_camera/commit/c175fbd5d0ba25d7c9e15b5dfcaff447634d94dc)
