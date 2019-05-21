@@ -29,7 +29,7 @@ Interfaces must be described via the black box principle. Only the operations on
 - Movement
 
 ### Connection diagram
-<img src="https://i.imgur.com/Bvms0M3.jpg" border="0" alt="Class diagram end effectors"></a>
+<img src="https://i.imgur.com/Bvms0M3.jpg" border="0" alt="Connection diagram" width="400"></a>
 
 | Wire(color) | Pin |
 |--|--|
@@ -69,6 +69,7 @@ If the potentiometer reads a value that is too far off then that means that an o
 ## 6. Development log
 
 ### Sprint 10
+We tested the potentiometer in the servo and made formulas to normalise the servo pwm signal and the potentiometer value.
 We made the code for the claw functionality and the interface.
 ### Sprint 9
 We tested the claw with a different servo motor and made a new class diagram.
