@@ -62,6 +62,9 @@ We must add an oxygen gas sensor for specific operations. (cave, fire, mines)
 
 ### Installation guides:
   - [MLX90615](https://github.com/R2D2-2019/R2D2-2019/wiki/MLX90615-Temperature-Sensor)
+
+---
+
 ### Sprint 10
 - Implementation of MLX90615 is done. Code is available [here](https://github.com/R2D2-2019/temperature_sensor)
 
