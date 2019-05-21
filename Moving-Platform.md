@@ -149,7 +149,7 @@ For the qik-motor controller, we changed up how the variables were stored they n
 
 The qik-motor controller, does have added a break function. and we noticed that the break function stopped much more accurately / faster than setting the power to zero.
 
-We have also a accurate for turning the moving platforms like a real car: how faster how harder it is to make a small turn. The implementations of it is done in the RHINO but we haven't test it because the problem with uart
+We have also a accurate for turning the moving platforms like a real car: the faster it drives, the harder it is to make a big turn. The implementations of it is done in the RHINO but we haven't test it because the problem with uart
 
 We adjusted our usart code to the new standard. When testing the new code, sadly our code for the BEETLE broke down. 2 full days spent to find the error. This sprint we did not find the error. We resetted our code and the usart code to our demo commit, but weirdly enough this did not fix the problem. Hardware tests were done, hardware is fine. This is a mystery that still needs solvement. 
 
