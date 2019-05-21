@@ -29,7 +29,7 @@ Interfaces must be described via the black box principle. Only the operations on
 - Movement
 
 ### Connection diagram
-<img src="https://imgur.com/a/dboC4p5" border="0" alt="Class diagram end effectors"></a>
+<img src="https://i.imgur.com/Bvms0M3.jpg" border="0" alt="Class diagram end effectors"></a>
 
 | Wire(color) | Pin |
 |--|--|
