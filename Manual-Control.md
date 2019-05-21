@@ -235,7 +235,7 @@ The first thing that was tried is connecting the game port following the scheme 
 # Development log
 
 ## Sprint 10
-Updated can bus packet based on some changes, because of robOS
+Updated can bus packet based on some changes, because of robOS. Manual control and Moving Platform now have there own frame and added the thresholds to the steering wheel. Wiki about can bus packet is updated.
 
 ## Sprint 9
 Added frame type: Movement_control. The frame type is not really specific for manual control but more something between moving platforms,manual control and for potential modules that need to control moving platform. If needed the struct could be expanded with some extra items.
