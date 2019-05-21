@@ -60,7 +60,7 @@ We must add an oxygen gas sensor for specific operations. (cave, fire, mines)
 
 ## 5. Development Log
 ### Sprint 10
-- Started with implementation of MLX90615
+- Implementation of MLX90615 is done. Code is available [here](https://github.com/R2D2-2019/temperature_sensor)
 
 ### Sprint 9
 - Finished [research](https://github.com/R2D2-2019/R2D2-2019/wiki/Dangerous-temperatures-for-robot-components) about dangerous temperatures for robot components
