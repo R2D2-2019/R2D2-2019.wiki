@@ -147,6 +147,8 @@ full research:
 ## Sprint 10
 For the qik-motor controller, we changed up how the variables were stored they now are contained within enum classes. We also added a brake function that uses the brake capabilities of the chip.
 
+We adjusted our usart code to the new standard. When testing the new code, sadly our code for the BEETLE broke down. 2 full days spent to find the error. This sprint we did not find the error. We resetted our code and the usart code to our demo commit, but weirdly enough this did not fix the problem. Hardware tests were done, hardware is fine. This is a mystery that still needs solvement. 
+
 ## Sprint 9
 This sprint, a new moving platform is introduced: [the RHINO](https://trello-attachments.s3.amazonaws.com/5c7923040d2e22250f3ea138/5cd4320c456f5d6ed10d2687/b3e93092e0c8ea43f9896ca64e6bb85f/IMG_20190508_115010.jpg). This is a platform that's using tracks. This platform is tested but needs some more testing. Luckily it also is using the qik_2s12v10 board, so not much research is necessary.
 
@@ -156,7 +158,7 @@ My arduino board has been fried during testing the qik_2s12v10. We are still not
 
 Classdiagram was inaccurate (we faced some errors while programming), so we updated this. The substantiation and changes can be found here: https://docs.google.com/document/d/1jMpDIjQ81UkTE6w5JAHvLxOJS5qQrAVf7eO3rfy9-WM/edit?usp=sharing
 
-## Sprint 7 
+## Sprint 8 (team switch) 
 
 Code of qik_2s12v10_c has been adjusted. Many functions were made, but with no content. It was not written anywhere why this code should be implemented. For example, a function called brake_m0. It was empty and I did not see the benefit of this function. In my opinion, you could break with the function to adjust your speed to 0. This is why I have deleted these 3 functions. I did add a brake function, which calls the motor function with a speed set to 0. It is for the user logical to have a function "brake". Further, I have tested the functionality of the hardware. This was all fine.
 
