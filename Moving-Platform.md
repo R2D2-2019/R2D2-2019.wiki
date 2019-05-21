@@ -138,7 +138,7 @@ full research:
 
 # 5. UML-Diagrams
 
-![https://drive.google.com/file/d/1oto9QuS3w1FUjAXki5eoTk-7V5Msn_Gu/view?usp=sharing](https://drive.google.com/file/d/1oto9QuS3w1FUjAXki5eoTk-7V5Msn_Gu/view?usp=sharing)
+![https://cdn.discordapp.com/attachments/555469528843288626/580489194129063947/Classdiagram_Moving_platform.jpg](https://cdn.discordapp.com/attachments/555469528843288626/580489194129063947/Classdiagram_Moving_platform.jpg)
 
 # 6. Notes
 
