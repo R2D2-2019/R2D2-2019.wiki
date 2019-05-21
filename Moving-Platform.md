@@ -1,18 +1,18 @@
 |index| subject |
 |--|--|
-| 1 |[Description](#Description)  |
-| 2 |[Interface Description](#Interface-Description)  |
-| 3 |[Research](#Research)  |
-| 4 |[Getting Started](#Getting-Started)  |
-| 5 |[UML Diagrams](#UML-Diagrams)  |
-| 6 |[Notes](#Notes) |
-| 7 |[Development log](#Development-Log) |
+| 1 |[Description](#1Description)  |
+| 2 |[Interface Description](#2Interface-Description)  |
+| 3 |[Research](#3Research)  |
+| 4 |[Getting Started](#4Getting-Started)  |
+| 5 |[UML Diagrams](#5UML-Diagrams)  |
+| 6 |[Notes](#6Notes) |
+| 7 |[Development log](#7Development-Log) |
 
-# 1.Description
+# 1. Description
 
 The modules sole responsibility is to be a platform that is able to move different modules from point 'A' to point 'B'. This module could be aerial, ground-based or a nautical vehicle. For ease of testing and chance of realization of the product, the CEO has chosen that the 'Moving Platform' module has to be a ground-based vehicle for now. In the next few weeks team 4 will be testing several different ground-based vehicles that are available from the 'Turing-lab'.
 
-# 2.Interface description
+# 2. Interface description
 The current interface for the canbus has been made. The module will listen to the frame MOVEMENT_CONTROL. This frame contains (currently, can be adjusted if more functions are available) the speed (-100%-100%), the rotation (-90 - 90 degrees) and a break (boolean). The moving platform is not sending any packages.
 
 ### Input:
@@ -39,7 +39,7 @@ Not implemented yet:
 - The platform can send its current speed.
 - The platform can send its current steering.
 
-# 3.Research
+# 3. Research
 ## Hardware
 
 ### Qik2s12v10
