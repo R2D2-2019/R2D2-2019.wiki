@@ -83,7 +83,9 @@ Blue   | Clock 100-500 kH/z
 White  | Unknown                  
 Green  | Acknowledge
 
+### Test library
 The wiring must be done correctly to get working PS2 controller output. The wiring given in the above diagrams are tested using the following library: https://github.com/madsci1016/Arduino-PS2X <br>
+Keep in mind that the given library uses <avr/io.h> therefore the library is only usable on AVR chips. The library works using the arduino UNO, other chips/boards might work but are not tested yet. <br> 
 [Download](https://drive.google.com/open?id=15HHlkwqIRM-1d5hh5VP6HDxy72f2vBoG) <br>
 [Details](https://drive.google.com/open?id=1P_l-oY6SCnlBr6sXZydwzD24ZXC0zEvttKsjgb7_pp8)
 
