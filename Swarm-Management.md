@@ -20,11 +20,11 @@ Imagine having a swarm of 40 robots and you want to execute a rescue operation. 
 ## Interface description:
 In the basis we distinguish 2 types of commands: **frame based** and **intelligent**
 Each command is made up of a few different parts.
-* The command name*
+* **The command name:**
 The command name also specifies the type of command for example a frame based command will always start with frame_ followed by the frame_name.
-* The command data(parameters)
+* **The command data(parameters):**
 This field contains all the necessary parameters for each command this could be only one but also two or even ten depending on the command
-* The destination(s)
+* **The destination(s):**
 The destination speciefies to which robot(s) the command needs to be send.
 
 below we will specify the meaning of both command types.
