@@ -43,11 +43,13 @@ https://docs.google.com/document/d/1zf2iicbWecizvPGcugnClvZ_wDfnwuI-xrCz2HAlR6E/
 
 
 ## 4. UML diagrams
-Pull request still open to master.
-As of writing master is still clean.
+
+![activity_diagram](https://i.ibb.co/6w54fFS/activity-diagram-sound.png)
+
+![class_diagram](https://i.ibb.co/tBRYzPk/class-diagram-sound.png)
 
 ## 5. Connection diagrams
-![r2d2_mp3_wires](https://user-images.githubusercontent.com/22635990/55038904-9460e900-5022-11e9-8714-5d2dc7ac1d7f.PNG)
+![r2d2_mp3_wires](https://user-images.githubusercontent.com/22635990)/55038904-9460e900-5022-11e9-8714-5d2dc7ac1d7f.PNG)
 
 
 ![dfplayer_bb](https://user-images.githubusercontent.com/22635990/55036438-ee5db080-501a-11e9-9a63-d185d2a3f7fc.png)
