@@ -22,11 +22,21 @@ The following user stories have been specified:
 Interfaces must be described via the black box principle. Only the operations on a module and the results of these may be described. The implementation may not be described in this section. The interface is divided in two parts:
 
 
-## Input
+### Input
 - Function call per type of end effector.
 
-## Output
+### Output
 - Movement
+
+### Connection diagram
+<img src="https://imgur.com/a/dboC4p5" border="0" alt="Class diagram end effectors"></a>
+
+| Wire(color) | Pin |
+|--|--|
+| Brown | Ground |
+| Red | 5 Volt |
+| Orange | d34 |
+| Yellow | a0 |
 
 ## 3. Research
 When the swarm is operational in the field, they operate as the third arm of a rescue worker. This means they need to be able to assist the rescue effort in ways unforeseen forehand. To fully equip the robots to deal with every situation that comes their way, end effectors offer a solution. Yet end effectors are a broad concept, and some may fit the use of the R2D2 project more than others.
