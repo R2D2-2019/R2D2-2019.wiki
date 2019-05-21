@@ -58,6 +58,8 @@ If the potentiometer reads a value that is too far off then that means that an o
 \-
 ## 6. Development log
 
+### Sprint 10
+We made the code for the claw functionality and the interface.
 ### Sprint 9
 We tested the claw with a different servo motor and made a new class diagram.
 ### Sprint 8
