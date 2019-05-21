@@ -40,6 +40,7 @@ characterized by needing a bit of processing behind the scenes before being sent
 
 ### Input
 * An intelligent or frame based command via the python bus send by swarm_ui module
+* Data from swarm_analytics module depending on command for each command the required data is different.
 ### Output
 * One or more RobOs instruction frame(s) to one or more robot(s)
 
