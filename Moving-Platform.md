@@ -1,12 +1,12 @@
 |index| subject |
 |--|--|
-| 1 |[Description](#1Description)  |
-| 2 |[Interface Description](#2Interface-Description)  |
-| 3 |[Research](#3Research)  |
-| 4 |[Getting Started](#4Getting-Started)  |
-| 5 |[UML Diagrams](#5UML-Diagrams)  |
-| 6 |[Notes](#6Notes) |
-| 7 |[Development log](#7Development-Log) |
+| 1 |[Description](#1-Description)  |
+| 2 |[Interface Description](#2-Interface-Description)  |
+| 3 |[Research](#3-Research)  |
+| 4 |[Getting Started](#4-Getting-Started)  |
+| 5 |[UML Diagrams](#5-UML-Diagrams)  |
+| 6 |[Notes](#6-Notes) |
+| 7 |[Development log](#7-Development-Log) |
 
 # 1. Description
 
