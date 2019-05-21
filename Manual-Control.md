@@ -233,6 +233,10 @@ The first thing that was tried is connecting the game port following the scheme 
 # UML diagrams
 
 # Development log
+
+## Sprint 10
+Updated can bus packet based on some changes, because of robOS
+
 ## Sprint 9
 Added frame type: Movement_control. The frame type is not really specific for manual control but more something between moving platforms,manual control and for potential modules that need to control moving platform. If needed the struct could be expanded with some extra items.
 Demo between moving platform and manual control has been made and works.
