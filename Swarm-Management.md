@@ -39,9 +39,9 @@ characterized by needing a bit of processing behind the scenes before being sent
 
 
 ### Input
-Swarm status packages
+* An intelligent or frame based command via the python bus send by swarm_ui module
 ### Output
-Commands for the swarm server
+* One or more RobOs instruction frame(s) to one or more robot(s)
 
 ## Research
 - ["Can we use Robotic Process Automation (RPA) to automate more operator processes in the R2D2 Swarm Controller logic base?"](https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-Logic:-RPA-Research)
