@@ -50,6 +50,18 @@ The base station support direct remote control of an individual robot. This mean
 #### In code
 The interface of the external communication module is integrated into the interface of the internal communicatino module. This combination provides a more powerful and natural interface. For sending frames to external destinations, please refer to the documentation of the internal communication module.
 
+#### Deploy
+##### ESP 8266
+For deploying the code for the ESP 8266 is the Arduino IDE used. You need to setup some things to get it working.
+1. Install the Arduino IDE [Download link](https://www.arduino.cc/en/Main/Software)
+2. Open the Arduino IDE
+3. Go to preferences (File>Preferences) and paste `https://arduino.esp8266.com/stable/package_esp8266com_index.json` into the field "Aditional Boards Manager URLs".
+4. Open "Boards Manager" (Tools>Board>Boards Manager...) and search for ESP
+5. Install "esp8266 by ESP8266 Community"
+6. Set your board type 
+7. Try to run the blink example from the Arduino IDE to test your configuration
+
+
 ## 3. Research
 
 **3.1. Selected available wireless protocols**
