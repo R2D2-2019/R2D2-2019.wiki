@@ -113,6 +113,10 @@ full research:
 
 # 5. Development log
 
+## Sprint 10
+For the qik-motor controller, we changed up how the variables were stored they now are contained within enum classes. We also added a brake function that uses the brake capabilities of the chip.
+
+
 ## Sprint 9
 This sprint, a new moving platform is introduced: [the RHINO](https://trello-attachments.s3.amazonaws.com/5c7923040d2e22250f3ea138/5cd4320c456f5d6ed10d2687/b3e93092e0c8ea43f9896ca64e6bb85f/IMG_20190508_115010.jpg). This is a platform that's using tracks. This platform is tested but needs some more testing. Luckily it also is using the qik_2s12v10 board, so not much research is necessary.
 
