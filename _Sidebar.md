@@ -57,6 +57,7 @@
 33. [[Swarm Management]]
 34. [Webcam](https://github.com/R2D2-2019/R2D2-2019/wiki/Webcam)
 35. [DHCP](https://github.com/R2D2-2019/R2D2-2019/wiki/DHCP)
+36. [[Module Scheduler]]
 
 
 
