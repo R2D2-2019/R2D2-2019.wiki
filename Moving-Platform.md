@@ -36,6 +36,15 @@ In this research, a comparison between different ground, marine and aerial platf
 
 [Which type of platform is best for this project?](https://docs.google.com/document/d/1jOD8jfJ6-IHCHjUIqICIlPAuc4VlQVTYyELq6_njSkI/edit?usp=sharing)
 
+## Motorcontroller 2s12v10: Hardware test
+Functions to test:
+- Both motors full speed forward.
+- Both motors full speed backwards.
+- M0 full speed forward
+- M0 full speed backward
+- M1 full speed forward
+- M1 full speed backward
+- Break
 
 ## RHINO:Hardware test
 Functions to test:
@@ -47,7 +56,7 @@ Functions to test:
 - M1 full speed backward 
 - Break
 
-[Document of test: RHINO](https://docs.google.com/document/d/1FXH087L04zHBaf8RiTT0AQGMd7JAKw9M_OBxuXGBvag/edit?usp=drivesdk)
+[Document of testing: RHINO](https://docs.google.com/document/d/1FXH087L04zHBaf8RiTT0AQGMd7JAKw9M_OBxuXGBvag/edit?usp=drivesdk)
 
 ## Turtle tests
 
