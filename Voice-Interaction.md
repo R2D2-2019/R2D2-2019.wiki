@@ -43,21 +43,21 @@ Ground | Ground
 
 ## 3. Research
 
-All the sub questions will have their own card on the [voice Interaction board](https://trello.com/b/v6a0wT3m/voice-interaction) 
 
-Word Extraction reserearch: (https://trello.com/c/cPUgKAxH/17-what-ways-are-there-to-recognize-a-spoken-word-13-p)
-https://docs.google.com/document/d/1bu1xSBANk6y15Tq1egFJk19OXBGGR70rEpUsuIXEg8M/edit
+## 3. Research
 
-Noise reduction research:
-https://docs.google.com/document/d/1WsDCWw9B68meZsEt64IMMSRw-RpAiijOUf4nDj38Gmg/edit#
+#### "Hardware/Software Implementation Research"
+>The easiest and most realistic implementation is with using the SimpleVR module chip. It is affordable, able to store a ton of commands and speaker independent.
 
-Pocket Sphinx microphone input research: (https://trello.com/c/pel8Q6mX/63-check-if-its-possibile-to-change-the-microphone-input-on-pocket-sphinx-to-another-microphone-or-audio-file)
-https://docs.google.com/document/d/1x27E6JAK-OA5bhdmcTUOKEaUJjHqDIMffYL0wbp3vFM/edit#heading=h.98jiv6hv4yzh
+>This conclusion was made on 13/05/2019, the simpleVR chip is still not in our hands and we have not tested it yet. So we can’t actually make a real conclusion because this research is still in progress.
 
-Pocket sphinx raspberry pi compatibility research: (https://trello.com/c/Vp18LWkI/59-check-whether-pocket-sphinx-is-compatible-with-the-raspberry-pi)
+[Link to drive document](https://docs.google.com/document/d/1hWYW4_gZrqdf9FIJ3XYUavyMApO1HtGvYI1E9X7V1nU/edit#heading=h.l8im1g7sbpwx)
 
-Voice interaction libraries research: (https://github.com/R2D2-2019/R2D2-2019/wiki/What-hardware-and-sofware(api's-libraries)-possibility's-are-available-for-voice-recognition%3F#tested-librarys)
-https://github.com/R2D2-2019/R2D2-2019/wiki/What-hardware-and-sofware(api's-libraries)-possibility's-are-available-for-voice-recognition%3F#tested-librarys
+#### "Own Implementation Research" 
+
+>Implementing one of these methods will require a lot more research on the individual methods and knowledge in this field and is thereby not realistic to make our own implementation in this project.
+
+[Link to drive document](https://docs.google.com/document/d/1xigSV44gEJlOaNTYxofAQJFH2cWOJdMfm8tMQQQDQhQ/edit)
 
 ## 4. UML Diagrams
 
