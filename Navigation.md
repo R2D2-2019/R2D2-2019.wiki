@@ -75,9 +75,11 @@ There is a shared drive, this can be used to link to Draw.io for drawing diagram
 A quick summary of the work done to the specific module during the most recent sprint.
 
 ### Sprint 9
-This sprint we have researched X and programmed Y. The current state of the module is Z.
+This sprint we implemented the majority of test cases and in_file implementations. The in_file implementation has been created to lower the RAM burden of the navigation module. The in_file implementations do pretty much what you might suggest, every object becomes a .json file that can be read or be written too. We've also made a pull-request for our frame_type that got accepted in internal communication. After we got our frame_type accepted we continued with setting up a small frame of the main.py that does the interaction with the grid.
+
 ### Sprint 8
-This sprint we have researched X and programmed Y. The current state of the module is Z.
+During the 8th sprint we received the module and got the chance to program the POC-version of the Algorithm. This included the basic set-up of Structure.py (Cell & Grid classes) and the Algorithm.py (AStar class). We
+
 
 ## 5. Unit tests
 
