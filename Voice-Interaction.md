@@ -9,13 +9,13 @@ A module that does interact with a human voice, by voice recognition.
 | 3 |[Research](#3-Research)  |
 | 4 |[UML Diagrams](#4-UML-Diagrams)  |
 | 5 |[Development Log](#5-Development-Log)  |
-| 6 |[Requirements](#6-Requirements)  |
+| 6 |[Requirements](#Requirements)  |
 
 ## 1. Description
 The [voice interaction]( https://trello.com/c/apoLrHkh/6-defenitions) module is aimed to make operating a robot / robots less dependent on physical interaction with controller interface. The operator will be able to give the robot instructions using their voice which the robot will then execute giving more freedom to operators and people working with the robot.
 Voice interaction can take place both locally, meaning the module itself is embedded on the robot on location, or on a remote server whereby the robot functions only as a throughput for the audio stream, with the server handling the interaction. This module has been split into these two different approaches as such, with EMBEDDED and SERVER marking their respective module approach. Server has low priority, Embedded high.
 
-## 2. Interface description
+## 2. Interface Description
 The interface is divided in two parts:
 
 #### Input
