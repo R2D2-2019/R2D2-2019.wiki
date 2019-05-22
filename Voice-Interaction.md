@@ -4,10 +4,12 @@ A module that does interact with a human voice, by voice recognition.
 
 |index| subject |
 |--|--|
-| 1 |Description  |
-| 2 |Interface description  |
-| 3 |Research  |
-| 4 |UML Diagrams  |
+| 1 |[Description](#1-Description)  |
+| 2 |[Interface Description](2-Interface-Description)  |
+| 3 |[Research](#3-Research)  |
+| 4 |[UML Diagrams](#4-UML-Diagrams)  |
+| 5 |[Development Log](#5-Development-Log)  |
+| 6 |[Requirements](#6-Requirements)  |
 
 ## 1. Description
 The [voice interaction]( https://trello.com/c/apoLrHkh/6-defenitions) module is aimed to make operating a robot / robots less dependent on physical interaction with controller interface. The operator will be able to give the robot instructions using their voice which the robot will then execute giving more freedom to operators and people working with the robot.
@@ -57,7 +59,7 @@ Pocket sphinx raspberry pi compatibility research: (https://trello.com/c/Vp18LWk
 Voice interaction libraries research: (https://github.com/R2D2-2019/R2D2-2019/wiki/What-hardware-and-sofware(api's-libraries)-possibility's-are-available-for-voice-recognition%3F#tested-librarys)
 https://github.com/R2D2-2019/R2D2-2019/wiki/What-hardware-and-sofware(api's-libraries)-possibility's-are-available-for-voice-recognition%3F#tested-librarys
 
-## 4. UML diagrams
+## 4. UML Diagrams
 
 ## 5. Development Log
 
