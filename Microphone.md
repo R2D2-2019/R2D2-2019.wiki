@@ -58,6 +58,8 @@ lsusb -t
 You will see a list of connected usb devices, the one that contains “Class=Audio, Driver=snd-usb-audio”, is the microphone and thus has the index that you will need to use.
 
 ## Development Log
+### sprint 11
+Continued working on the [reseach](https://docs.google.com/document/d/1h88VErjuzaRWg_SYTYdKHk5XrEwxishMVMQHdxZkZyY/edit#heading=h.w81nffgbwyah) The research sould need a tiny bit of work since the references aren't apa yet
 ### sprint 10
 We continued the research and made a prototype of the microphone working with just an arduino. The file read by the data can be stored in a WAV format
 
