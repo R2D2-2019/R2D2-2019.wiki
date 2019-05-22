@@ -5,6 +5,7 @@
 |2|Interface description|
 |3|Research|
 |4|UML Diagrams|
+|5|Development Log|
 
 ## 1. Description 
 A module that retrieves the current position of the robot it is attached to from a GNSS. It then proceeds to modify this signal to the agreed format. And finally sends this to the central module. 
@@ -37,11 +38,20 @@ Reliable is an abstract word, however as discussed with the CEO, "The most accur
 ### [What is the best NMEA sentence format for our project?](https://github.com/R2D2-2019/R2D2-2019/wiki/What-is-the-best-NMEA-sentence-format-for-our-project%3F) 
 The outcome of this research is that GPGGA and GPRMC are our prefered formats. 
 ### [What GNSS modules are best to use?](https://github.com/R2D2-2019/R2D2-2019/wiki/GNSS-Comparison-Page)
-We made a list of 3 modules so far that would be considered 'the best', but since these are not in yet, we cannot test it. The list is as follows:
+In this research we compared multiple GNSS modules and decided that the following three modules will suit the needs of our project best:
 
 NEO-6M <br>
 BN-280 <br>
 BN-880 <br>
+
+### [How can we interface with the BN-280?](https://docs.google.com/document/d/1Qn69PrHoJaUQpWF-Hxa8Hsk2jVf2ph8F1ggfKAuYGWY/edit?usp=sharing)
+The goal of this research was to find out how to correctly interface with the BN-280. We wanted to know the following:
+
+- The baud rate, this is 9600bps by default
+- What input protocol to use, we believe this to be NMEA-0183
+- What output protocol the BN-280 uses, this is NMEA-0183 with the following sentences being send: GGA, GLL, RMC, VTG, GSA and GSV by default
+
+We found that there is little documentation on the input protocol of the BN-280 and because the BN-280 already sends the sentences we need by default, we have decided to stop the research on the input of the BN-280.
 
 ## 4. UML diagrams
 
@@ -51,8 +61,11 @@ BN-880 <br>
 
 ## 5. Development Log 
 
+### week 15
+Research on the input protocol of the BN-280 was done, a NMEA-0183 GGA sentence parser has been made and the class diagram has been updated.
+
 ### week 14
-GPS modules are function relatively well, some functionality has been added, abstract class is made. Converting some Arduino code to C++.
+Research on the input and output of the BN-280, GN-2630G and NEO-6M GNSS modules, some functionality has been added, abstract class is made. Converting some Arduino code to C++.
 
 ### week 13
 Received 'Location Detection' as a module and read the old research. Started reading up on NMEA protocols.
@@ -71,4 +84,3 @@ Activity and class diagrams were made, started on nmea research, started on rese
 
 ### week 8 
 Worked on uniform testing with the 'Moving Platform'.
-
