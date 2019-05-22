@@ -25,13 +25,8 @@ Interfaces must be described via the black box principle. Only the operations on
 - 
 
 ### Output
-- Thermal Camera Image
+- Thermal image in Thermal image shell
 - Packets/Frames containing temperature data
-
-The main purpose of the camera is detecting temperatures that the human body
-emits. Normally het human body is between 36.8 °C and 37.7°C . Besides this it
-should be accounted for that people are cold or even suffering from hypothermia.
-Mild hypothermia can already appear at a temperature between 36°C and 34°C .
 
 ### Connection Diagram
 - Will be added later
