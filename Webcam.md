@@ -43,7 +43,7 @@ We researched the workings of the Pi Camera by studying the following source:
 
 
 ## 4. UML diagrams
-![Webcam](https://i.imgur.com/4jdZPSX.png)
+![Webcam](http://oi68.tinypic.com/2zxoyo3.jpg)
 
 
 ## 5. Unit tests
