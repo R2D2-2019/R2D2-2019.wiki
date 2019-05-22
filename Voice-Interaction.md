@@ -43,9 +43,6 @@ Ground | Ground
 
 ## 3. Research
 
-
-## 3. Research
-
 #### "Hardware/Software Implementation Research"
 >The easiest and most realistic implementation is with using the SimpleVR module chip. It is affordable, able to store a ton of commands and speaker independent.
 
