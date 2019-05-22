@@ -49,6 +49,7 @@ See figure below for the wiring scheme.
 For 2 engines, the other is on the other side on the board, with also the red cable to the top. 
 
 ### H-Bridge
+The l9110 2-channel motor driver H-bridge witch is available in the ti-lab has been researched and tested. The H-bridge can control 2 dc motors with pulse width modulation. the pulse width modulation is used to control the speed.
 
 ## Comparison of different platforms
 
