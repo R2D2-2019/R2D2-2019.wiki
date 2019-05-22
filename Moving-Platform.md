@@ -154,6 +154,8 @@ We have also a accurate for turning the moving platforms like a real car: the fa
 
 We adjusted our usart code to the new standard. When testing the new code, sadly our code for the BEETLE broke down. 2 full days spent to find the error. This sprint we did not find the error. We resetted our code and the usart code to our demo commit, but weirdly enough this did not fix the problem. Hardware tests were done, hardware is fine. This is a mystery that still needs solvement. 
 
+To control the turtle the l9110 class has been added witch controls the l9110 2-channel motor driver with pulse width modulation. Because dc motors of the same model can be different in speed there is an encoder used to measure the speed of the wheels. The encoder has a while loop with a time length of 100ms to measure. The limit to be in while loop is set at 50ms by the leads. A solution to this problem can be to use rtos but that has to be found out. with measurement of the encoder the turtle class can correct the motors so they have both the same speed. the algorithm to correct the motors is not perfect so for the next sprint there must be used a PID.
+
 ## Sprint 9
 This sprint, a new moving platform is introduced: [the RHINO](https://trello-attachments.s3.amazonaws.com/5c7923040d2e22250f3ea138/5cd4320c456f5d6ed10d2687/b3e93092e0c8ea43f9896ca64e6bb85f/IMG_20190508_115010.jpg). This is a platform that's using tracks. This platform is tested but needs some more testing. Luckily it also is using the qik_2s12v10 board, so not much research is necessary.
 
