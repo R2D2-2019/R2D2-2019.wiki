@@ -69,6 +69,9 @@ The diagram could also be found in the shared drive folder.
 
 ## Development Log
 
+### Sprint 10
+We spent this week on our ideas for the packets that we are going to process as swarm management. coding has also started. We have encountered a number of problems in the python build environment. Issues have been created.
+
 ### Sprint 9
 During this sprint we had discussions with Swarm ui and swarm analytics. created a message diagram. 
 
