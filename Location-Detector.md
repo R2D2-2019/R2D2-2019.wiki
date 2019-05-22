@@ -47,6 +47,7 @@ BN-880 <br>
 ### [How can we interface with the BN-280?](https://docs.google.com/document/d/1Qn69PrHoJaUQpWF-Hxa8Hsk2jVf2ph8F1ggfKAuYGWY/edit?usp=sharing)
 The goal of this research was to find out how to correctly interface with the BN-280. We wanted to know the following:
 
+- The communication protocol that the BN-280 uses, this is uart ttl by default
 - The baud rate, this is 9600bps by default
 - What input protocol to use, we believe this to be NMEA-0183
 - What output protocol the BN-280 uses, this is NMEA-0183 with the following sentences being send: GGA, GLL, RMC, VTG, GSA and GSV by default
