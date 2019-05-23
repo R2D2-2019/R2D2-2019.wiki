@@ -68,7 +68,7 @@ text
 ```
 ```cpp
 // Write characters to the display through a cursor
-// This will write "R2D2" starting from x = 15 and y = 50 in the color red.
+// This will write "R2D2" starting from x = 15 and y = 50 in the color red (assuming that the previous interface examples have been used).
 display.set_character(static_cast<uint8_t>(claimed_display_cursor::YOUR_CURSOR), "R2D2");
 ```
 For more information about character cursors, [click here](#cursor-usage).
