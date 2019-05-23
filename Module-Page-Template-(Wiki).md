@@ -1,14 +1,6 @@
 # Module X
 A module that does something, somehow.
 
-THIS PAGE IS STILL A W.I.P.
-Todo:
-inventarize the subjects needed
-
-Find out how to create anchor links
-
-find out how to enable mermaid
-
 |index| subject |
 |--|--|
 | 1 |Description  |
@@ -36,50 +28,35 @@ The output description contains all data or actions that the module outputs. Thi
 
 
 ## 3. Research
+The research part should be kept to a minimum. 
+It's recommended to paste an URL here to the designated research document. 
+An example of such a piece would be:
 
-### "Are there IP66 'watertight' Steppermotors suited for prolonged use in a floating boat?"
-
-Put the Management summary for the research here.
-
-Link to drive document
-
-### "What type of microcontroller do we need for module X?" 
+### "What type of X do we need for Y?" 
 
 Put the Management summary for the research here.
-
 Link to drive document
 
+Keep in mind that this shouldn't bog the entire screen, if you feel like it's more useful to paste it on the page.
+Place it in a [details](https://gist.github.com/ericclemmons/b146fe5da72ca1f706b2ef72a20ac39d#file-example-md) tag.
 
 ## 4. UML diagrams
-
-this tutorial is directly copied from [StackEdit](https://stackedit.io/app)
-You can render UML diagrams using [Mermaid](https://mermaidjs.github.io/). For example, this will produce a sequence diagram:
-
-```mermaid
-sequenceDiagram
-Alice ->> Bob: Hello Bob, how are you?
-Bob-->>John: How about you John?
-Bob--x Alice: I am good thanks!
-Bob-x John: I am good thanks!
-Note right of John: Bob thinks a long<br/>long time, so long<br/>that the text does<br/>not fit on a row.
-
-Bob-->Alice: Checking with John...
-Alice->John: Yes... John, how are you?
-```
-
-And this will produce a flow chart:
-
-```mermaid
-graph TD;
-    A-->B;
-    A-->C;
-    B-->D;
-    C-->D;
-```
-
 There is a shared drive, this can be used to link to Draw.io for drawing diagrams.
+It is recommended to show the different constructed diagrams here.
 
-## 5. Development Log
+## 5. Getting started
+There needs to be a small introduction of how people can start using your module for development. The following criteria under advisement when setting up your page:
+
+- Code example
+- Wiring tips
+- Advice for acquiring parts (are they in the lab? do you need to place an order?)
+
+Ensure that your user has all the information to actually get started that is specific to this module.
+
+## 6. Unit tests
+This needs to be determined how the documentation exactly needs to be done. 
+
+## 7. Development log
 A quick summary of the work done to the specific module during the most recent sprint.
 Every summary has a header with the week/sprint, the most recent sprint needs to be above the older ones.
 Example:
@@ -88,10 +65,3 @@ This sprint we have researched X and programmed Y. The current state of the modu
 ### Sprint 6
 This sprint we have researched X and programmed Y. The current state of the module is Z.
 
-## 5. Unit tests
-
-This needs to be determined how the documentation exactly needs to be done. 
-
-## 6. Development log
-
-The development log show what every sprint has been done.
