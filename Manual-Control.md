@@ -68,7 +68,7 @@ if the packet is 21 bytes the post header are first 2 bytes for vibration then 4
 https://www.instructables.com/id/PS2-Wire-Controller-and-Arduino-control-LEDs/ 
 <a href="https://drive.google.com/uc?export=view&id=1OuE0sthQBkQcobmYOk6S39BYwn89IczX"><img src="https://drive.google.com/uc?export=view&id=1OuE0sthQBkQcobmYOk6S39BYwn89IczX" style="width: 500px; max-width: 100%; height: auto" title="https://www.instructables.com/id/PS2-Wire-Controller-and-Arduino-control-LEDs/" /></a> 
 
-<a href="https://drive.google.com/uc?export=view&id=1zuizMFDYRnDjn3CvmrUFqzdCADH7h1-C"><img src="https://drive.google.com/uc?export=view&id=1zuizMFDYRnDjn3CvmrUFqzdCADH7h1-C" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a> <br>
+<a href="https://drive.google.com/uc?export=view&id=1yFjbkDBgv5ZVk58ldvXr9xWiDackt7Ro"><img src="https://drive.google.com/uc?export=view&id=1yFjbkDBgv5ZVk58ldvXr9xWiDackt7Ro" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a> <br>
 The resistor in the circuit for the data line is a 1k ohm resistor. This is needed because because the data line is only able to connect to the ground. This way the state of the line is able to be changed to transfer the data.
 
 Wiring | Usage
