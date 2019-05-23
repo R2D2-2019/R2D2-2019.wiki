@@ -7,8 +7,9 @@ A module that does something, somehow.
 | 2 |Interface description  |
 | 3 |Research  |
 | 4 |UML Diagrams  |
-| 5 |Unit tests |
-| 6 |Development log |
+| 5 |Getting Started  |
+| 6 |Unit tests |
+| 7 |Development log |
 
 ## 1. Description
 Modules must be briefly described. The description must tell something about its applications and what it can and can't do.
