@@ -27,6 +27,9 @@ color
 ```cpp
 // Draws a 150x75 filled rectangle starting from 0,0 in the color red
 display.set_pixels(0,0, 150,75, display.color_to_pixel(hwlib::red));
+
+// The frame that is required (x,y, width,height, red,green,blue)
+frame_display_filled_rectangle_s frame{0, 0, 150, 75, 255, 0, 0);
 ```
 
 #### Set cursor color:
@@ -39,6 +42,9 @@ blue
 ```cpp
 // Set color of a claimed cursor to red (255, 0, 0)
 display.set_cursor_color(static_cast<uint8_t>(claimed_display_cursor::YOUR_CURSOR), hwlib::red);
+
+// Set cursor color frame (cursor_id, red,green,blue)
+frame_cursor_color_s frame{claimed_display_cursor::YOUR_CURSOR, 255, 0, 0};
 ```
 #### Set cursor position:
 ```
@@ -48,6 +54,9 @@ x and y
 ```cpp
 // Set position of a claimed cursor to x = 15, y = 50
 display.set_cursor_position(static_cast<uint8_t>(claimed_display_cursor::YOUR_CURSOR), 15, 50);
+
+// Set cursor position frame (cursor_id, x,y);
+frame_cursor_position_s frame{claimed_display_cursor::YOUR_CURSOR, 15, 50);
 ```
 
 #### Text:
@@ -60,6 +69,10 @@ text
 ```cpp
 // set_character can set the desired characters, it can set multiple at once using an array.
 display.set_character(0, 0, 'H', display.color_to_pixel(hwlib::red));
+
+// Write a character to the display (x,y, red,green,blue, text[]) 
+// The text can at most be 243 chars
+frame_display_8x8_character_s frame{0, 0, 255, 0, 0, 'h'};
 ```
 **or**
 ```
@@ -68,8 +81,11 @@ text
 ```
 ```cpp
 // Write characters to the display through a cursor
-// This will write "R2D2" starting from x = 15 and y = 50 in the color red (assuming that the previous interface examples have been used).
+// This will write "R2D2" starting from x = 15 and y = 50 in the color red.
 display.set_character(static_cast<uint8_t>(claimed_display_cursor::YOUR_CURSOR), "R2D2");
+
+// Write cursor characters frame (cursor_id, text)
+frame_display_8x8_character_via_cursor_s frame{claimed_display_cursor::YOUR_CURSOR, "R2D2"};
 ```
 For more information about character cursors, [click here](#cursor-usage).
 
@@ -142,7 +158,7 @@ int main(void) {
 ```
 
 ### Cursor usage
-If you have looked at the frametypes, or the interface, you will notice the term cursor being used. What we mean with a cursor is a way to store information. When you want to work with display, you have to claim your own cursor (related to a module) in the internal communication library. Specifically in the "_claimed_display_cursor_" enum. Then, you can use that value as your cursor target (or cursor id, the terms are interchangeable).
+If you have looked at the frame types, or the interface, you will notice the term cursor being used. What we mean with a cursor is a way to store information. When you want to work with display, you have to claim your own cursor (related to a module) in the internal communication library. Specifically in the "_claimed_display_cursor_" enum. Then, you can use that value as your cursor target (or cursor id, the terms are interchangeable).
 
 This way, once you set your own cursor, you can keep writing to it and you can assume that your module is the only one that can modify its content. For now, cursors are only used with characters.
 
