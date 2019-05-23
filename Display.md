@@ -1,4 +1,3 @@
-
 ## Display
 |index| subject |
 |--|--|
@@ -18,45 +17,65 @@ The display module is responsible for handling the input of the other modules an
 
 ## Interface description
 
-**Input:**  
-Rectangle:
+### **Input:**  
+#### Rectangle:
 ```
 location x and y
 width and height 
 color
 ```
+```cpp
+// Draws a 150x75 filled rectangle starting from 0,0 in the color red
+display.set_pixels(0,0, 150,75, display.color_to_pixel(hwlib::red));
+```
 
-Set cursor color:
+#### Set cursor color:
 ```
 cursor target
 red
 green
 blue
 ```
-
-Set cursor position:
+```cpp
+// Set color of a claimed cursor to red (255, 0, 0)
+display.set_cursor_color(static_cast<uint8_t>(claimed_display_cursor::YOUR_CURSOR), hwlib::red);
+```
+#### Set cursor position:
 ```
 cursor target
 x and y
 ```
+```cpp
+// Set position of a claimed cursor to x = 15, y = 50
+display.set_cursor_position(static_cast<uint8_t>(claimed_display_cursor::YOUR_CURSOR), 15, 50);
+```
 
-Text:
+#### Text:
 ```
 location x and y
 color
 length
 text
 ```
+```cpp
+// set_character can set the desired characters, it can set multiple at once using an array.
+display.set_character(0, 0, 'H', display.color_to_pixel(hwlib::red));
+```
 **or**
 ```
 cursor target
 text
 ```
+```cpp
+// Write characters to the display through a cursor
+// This will write "R2D2" starting from x = 15 and y = 50 in the color red.
+display.set_character(static_cast<uint8_t>(claimed_display_cursor::YOUR_CURSOR), "R2D2");
+```
 For more information about character cursors, [click here](#cursor-usage).
 
 
 _Not yet implemented_
-Circle:
+#### Circle:
 ```
 location x and y of center
 radius of a circle
@@ -88,7 +107,7 @@ To get this module up and running you need to first wire up the according to dis
 ### Code example
 To use the code to display something you first have to include the file that matches the display, afterward, we have different functions to display different things, here is an example with the st7735 display:
 
-```
+```cpp
 #include <hwlib.hpp>
 #include <st7735_unbuffered.hpp>
 
@@ -107,17 +126,14 @@ int main(void) {
     // use pin_dummy becouse chip select(cs) is controlled by the hardware spi
     r2d2::display::st7735_unbuffered_c display(spi_bus, pin_dummy, dc, rst);
 
-    // set_pixels can set the desired pixels a certain color the parameters are (x, y, width, height)
-    display.set_pixels(0, 0, 80, 160, uint16_t(0xFFFF)); // white
+	// Set color of a claimed cursor to red (255, 0, 0)
+	display.set_cursor_color(static_cast<uint8_t>(claimed_display_cursor::YOUR_CURSOR), hwlib::red);
 
+	// Set position of a claimed cursor to x = 15, y = 50
+	display.set_cursor_position(static_cast<uint8_t>(claimed_display_cursor::YOUR_CURSOR), 15, 50);
+	
     // set_character can set the desired characters, it can set multiple at once using an array.
     display.set_character(0, 0, 'H', display.color_to_pixel(hwlib::red));
-	
-    // Set position of a claimed cursor
-    display.set_cursor_position(claimed_display_cursor::YOUR_CURSOR, 15, 50);
-
-    // Set color of a claimed cursor
-    display.set_cursor_color(claimed_display_cursor::YOUR_CURSOR, hwlib::red);
 
     // Write characters to the display through a cursor
     // This will write "R2D2" starting from x = 15 and y = 50 in the color red.
@@ -129,6 +145,8 @@ int main(void) {
 If you have looked at the frametypes, or the interface, you will notice the term cursor being used. What we mean with a cursor is a way to store information. When you want to work with display, you have to claim your own cursor (related to a module) in the internal communication library. Specifically in the "_claimed_display_cursor_" enum. Then, you can use that value as your cursor target (or cursor id, the terms are interchangeable).
 
 This way, once you set your own cursor, you can keep writing to it and you can assume that your module is the only one that can modify its content. For now, cursors are only used with characters.
+
+Due to the fact that claimed cursors are stored in an enum class they can't be converted implicitly, and thus have to be manually cast to uint8_t's
 
 ## What screens are available?
 The product owner wanted us to look up different screens. These screens have to meet the following criteria:
