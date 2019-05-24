@@ -3,32 +3,41 @@
 
 |index| subject |
 |--|--|
-| 1 |Description  |
-| 2 |Interface description  |
-| 3 |Research  |
-| 4 |UML Diagrams  |
-| 5 |Unit tests |
-| 6 |Development log |
+| 1 |[Description](#1-Description)  |
+| 2 |[Interface](#2-Interface) |
+| 3 |[Research](#3-Research) |
+| 4 |[UML Diagrams](#4-UML-Diagrams) |
+| 5 |[Unit tests](#5-Unit tests) |
+| 6 |[Development log](#6-Development log) |
 
-## 1. Description
-“In robotics, end effectors are the end robotic parts that attach to robotic arms or appendages. End effectors are instrumental in robot design and engineering, because so much of what robots do involves the manipulation of objects, or other key tasks for which the robot needs some form of a hand, grip or grasping device at the end of a limb.” ([https://www.techopedia.com/definition/15220/end-effector](https://www.techopedia.com/definition/15220/end-effector)) In R2D2 the boundary objects that can be found at the end of a robot arm are defined as end effectors.
+# 1. Description
+In R2D2 the boundary objects that can be found at the end of a robot arm are defined as end effectors.
+This module has the responsibility to operate the current attached end effector. A universal interface handles all incoming commands and operates the end effector. 
 
-### User stories
-The following user stories have been specified:
-- As a system I want to have access to the end effectors module so the system can issue commands to an end effectors.
-- As a robot arm module I want to be able to get the physical length of an end effectors so I’m able to calculate and end position.
+## List of end effectors:
+### Claw
+The claw can pick up small / light objects.
 
-## 2. Interface description
-Interfaces must be described via the black box principle. Only the operations on a module and the results of these may be described. The implementation may not be described in this section. The interface is divided in two parts:
+# 2. Interface
+The interface for this module is still being worked on. There will be a different frame for different end effectors since they will most likely require different variables and the frames will be of different sizes. At the moment we are working on the Claw end effector. This end effector will listen to the END_EFFECTOR_CLAW frame.
 
+## Claw
+### Frame structs
+END_EFFECTOR_CLAW
+- close (bool)
 
 ### Input
-- Function call per type of end effector.
+A single bool (close).
+- True to close the claw.
+- False to open the claw.
 
 ### Output
-- Movement
+Depending on the input the claw will do as follows:
+- Close: the claw will close in small steps until it either is blocked by an object or reaches its final state. 
+- Open: the claw opens.
 
-### Connection diagram
+
+## Connection diagram
 <img src="https://i.imgur.com/Bvms0M3.jpg" border="0" alt="Connection diagram" width="400"></a>
 
 | Wire(color) | Pin |
@@ -38,7 +47,7 @@ Interfaces must be described via the black box principle. Only the operations on
 | Orange | d34 |
 | Yellow | a0 |
 
-## 3. Research
+# 3. Research
 When the swarm is operational in the field, they operate as the third arm of a rescue worker. This means they need to be able to assist the rescue effort in ways unforeseen forehand. To fully equip the robots to deal with every situation that comes their way, end effectors offer a solution. Yet end effectors are a broad concept, and some may fit the use of the R2D2 project more than others.
 
 ### Available end effectors
@@ -60,13 +69,13 @@ desired_pot_value = 132 * claw_step + 1250
 
 If the potentiometer reads a value that is too far off then that means that an object is blocking the claw from closing further.
 
-## 4. UML diagrams
+# 4. UML-diagrams
 
 <img src="https://i.imgur.com/xjjT1Vr.png" border="0" alt="Class diagram end effectors"></a>
 
-## 5. Unit tests
+# 5. Unit tests
 \-
-## 6. Development log
+# 6. Development log
 
 ### Sprint 10
 We tested the potentiometer in the servo and made formulas to normalise the servo pwm signal and the potentiometer value.
