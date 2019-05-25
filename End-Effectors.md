@@ -67,11 +67,15 @@ The claw is powered by a servo motor (SG90 http://www.ee.ic.ac.uk/pcheung/teachi
 
 desired_pot_value = 132 * claw_step + 1250
 
-If the potentiometer reads a value that is too far off then that means that an object is blocking the claw from closing further.
+and a formula for the PWM signal for that same claw step:
+
+PWM_signal = claw_step + 13
+
+If the potentiometer reads a value that is too far off then that means that an object is blocking the claw from closing further, and the claw can stop closing and stay in the desired state holding the object.
 
 # 4. UML-diagrams
 
-<img src="https://i.imgur.com/xjjT1Vr.png" border="0" alt="Class diagram end effectors"></a>
+<img src="https://i.imgur.com/GDozWzx.png" border="0" alt="Class diagram end effectors"></a>
 
 # 5. Unit tests
 \-
