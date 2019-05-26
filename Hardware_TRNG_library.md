@@ -1,8 +1,10 @@
 ### Why do I need this library?
 
-Why do I need to use this library and not std::rand or another pseudo-random library? First as the name implies this is a "True Random Number Generator" so that means it uses some "physical phenomenon" to generate a random number instead of a "computational algorithms". And as this is a "Hardware True Random Number Generator" there is no need for a "seed/key" and will reliably generate a new random number every 84 clock cycles.
+Why do I need to use this library and not std::rand or another pseudo-random library? First as the name implies this is a "True Random Number Generator" so that means it uses some "physical phenomenon" to generate a random number instead of some "computational algorithms". And as this is a "Hardware True Random Number Generator" there is no need for a "seed/key" and will reliably generate a new random number every 84 clock cycles.
 
 ### Including the library
+
+Currently this only works on the sam3x8e
 
 When including the library you need to include the trng library
 
