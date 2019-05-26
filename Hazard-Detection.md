@@ -56,7 +56,8 @@ We must add an oxygen gas sensor for specific operations. (cave, fire, mines)
 
 
 ## 4. UML diagrams
-
+This is the `module_hazard_detection_c` class so far.
+![](https://i.imgur.com/pIsSGov.png)
 
 ## 5. Development Log
 
