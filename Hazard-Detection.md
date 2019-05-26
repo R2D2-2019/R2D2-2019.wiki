@@ -65,7 +65,8 @@ We must add an oxygen gas sensor for specific operations. (cave, fire, mines)
 
 ---
 ### Sprint 11
-- Started with implementation of `hazard_detection`
+- Started with implementation of `hazard_detection`.
+- Created class diagram.
 
 ### Sprint 10
 - Implementation of MLX90615 is done. Code is available [here](https://github.com/R2D2-2019/temperature_sensor)
