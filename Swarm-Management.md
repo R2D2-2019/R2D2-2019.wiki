@@ -61,12 +61,14 @@ A frame based command is the most simple path during the execution we encode the
 **Intelligent commands:**
 This path is slightly more complicated since we actually need to process some data before sending commands to robOs. First we gather the necessary data from swarm analytics, this can be different for each command. Based on the gathered data and the input data from the command decisions will be made. After the decisions the generated commands will be send to the involved robOs modules. The first part is now done.
 
-### Command class
 After the commands have been send there is a constant loop of gathering new data and checking if the command is fully executed. Each time the status of the command changes swarm analytics will be informed about this. When the command is fully executed the status will once again be updated and the loop ends.
 
 The diagram is to big to show as a image on this page directly for this reason please follow link below.<br>
 [image link to diagram](https://ibb.co/nL6qZ09)<br>
 The diagram could also be found in the shared drive folder.
+
+
+### Command class
 
 The command class will be used to store all relevant information for each command, when a command is received and the command id is retrieved from swarm analytics, a class will be created containing the information for this specific command.
 
