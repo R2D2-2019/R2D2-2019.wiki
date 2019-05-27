@@ -1,9 +1,6 @@
 ## This is the readme for the new version of usart. As this will take some time to update all the old code before everything is updated to the new format.
 
 ## Hardware USART-library
-
-### This library currently only supports the arduino DUE hardware USART interface and a basic test interface for use with catch2
-
 ### Including this library
 
 When including this library, add these lines to your module's Makefile.link:
