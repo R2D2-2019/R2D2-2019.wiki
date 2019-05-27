@@ -61,11 +61,52 @@ A frame based command is the most simple path during the execution we encode the
 **Intelligent commands:**
 This path is slightly more complicated since we actually need to process some data before sending commands to robOs. First we gather the necessary data from swarm analytics, this can be different for each command. Based on the gathered data and the input data from the command decisions will be made. After the decisions the generated commands will be send to the involved robOs modules. The first part is now done.
 
+### Command class
 After the commands have been send there is a constant loop of gathering new data and checking if the command is fully executed. Each time the status of the command changes swarm analytics will be informed about this. When the command is fully executed the status will once again be updated and the loop ends.
 
 The diagram is to big to show as a image on this page directly for this reason please follow link below.<br>
 [image link to diagram](https://ibb.co/nL6qZ09)<br>
 The diagram could also be found in the shared drive folder.
+
+The command class will be used to store all relevant information for each command, when a command is received and the command id is retrieved from swarm analytics, a class will be created containing the information for this specific command.
+
+This is the class diagram for the command class.
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/YDL2MSD/command-class.jpg" alt="command-class" border="0"></a>
+
+Below an explanation for each of the variables and functions:
+
+
+**Variables:**
+
+-   **Original_command:** string containing the command received from swarm_ui
+    
+-   **Parameters:** The parameter list corresponding to the command, for example when a command requires an x and y parameter. the parameters[0] will return x and parameters[1] will return y
+    
+-   **Destinations:** This list contains the destinations for which the command needs to be applied, at this point this list contains strings however the destination may be specified by only an integer.
+    
+-   **Intelligent:** This bool specifies if the command is considered intelligent or not, 1 being an intelligent command and 0 being a frame_based command.
+    
+-   **cmd_id:** This is the cmd_id given by swarm_analytics this is used to refer back to a command without needing to send all information again.
+    
+-   **status:** This integer represents the current status, swarm_analitycs will provide a table to lookup each integer and match it with a explanation: for example received, running, wrong parameters etc. this table will be created in conjunction with swarm_ui, swarm_management and swarm_analytics.
+    
+-   **output_frames:** This list contains all the frames that need to be send to the destinations, in the case of a frame_based command this will only contain one frame at a time. This may vary with intelligent commands.
+    
+
+**Functions:**
+
+-   **command:** The constructor of course constructs a instance of the class the given parameters are the basics received from swarm_ui and the cmd_id received from swarm_analytics
+    
+-   **check_command_type:** This function checks if the command is intelligent or not and sets the intelligent variable. The check is based on the string in the original_command variable since a frame_based command starts with the keyword “frame”
+    
+-   **check_frame_type:** When the command is a frame_based command this function will extract the type of frame based on the name given in the original command.
+    
+-   **update_status:** This function updates the status corresponding to the current status.
+    
+-   **convert_parameters_to_frame:** This function converts the stings in the parameter variable to the correct type for the frame for example int or char.
+    
+-   **log_status:** This function sends the status to the swarm_analytics.
+
 
 ## Development Log
 
