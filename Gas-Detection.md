@@ -33,11 +33,24 @@ In this research, we will look at a select few dust sensors. The primary focus w
 
 ![Class Diagram](https://cdn.discordapp.com/attachments/555768357773901834/570364793526157342/Class_diagram_gas_detection_2.png)
 
-The gas_container_c will contain all the gas values. In the process function from gas_sensors_c, the gas_container_c will constantly be updated. Then when the gas_sensors_c class gets a request for a certain gas from the CAN bus, it will consult the gas_container_c the value of that gas and send that back on the CAN bus. 
+The gas_container_c will contain all the gas values. In the process function from gas_sensors_c, the gas_container_c will constantly be updated. Then when the gas_sensors_c class gets a request for a certain gas from the CAN bus, it will consult the gas_container_c the value of that gas and send that back on the CAN bus. gas_sensor_interface_c is a template'd interface class for all the gas sensors. This class inherits from gas_sensor_interface_base_c so that they can be grouped in an array.  
 
-gas_sensor_interface_c is a template'd interface class for all the gas sensors. This class inherits from gas_sensor_interface_base_c so that they can be grouped in an array.  
+The struct that is send over the CAN bus consists of a gas ID and the value in parts per million.
+The gas ID will always correspond to a specific type of a gas.
+Here is an overview of which gas ID corresponds to which type of gas.
+
+
+| Gas Type | Gas ID |
+| --- | --- |
+| LPG | 0 |
+| CO | 1 |
+| SMOKE | 2 |
+| ALCOHOL | 3 | 
 
 ## 5. Development Log
+### Sprint 10
+Implemented MQ class with interface class. Implemented enumeration for gas types. Process function is working with MQ-sensors.
+
 
 ### Sprint 7
 Base gas-class is made. 
