@@ -139,8 +139,7 @@ full research:
 
 # 5. UML-Diagrams
 
-[![https://cdn.discordapp.com/attachments/555469528843288626/580489194129063947/Classdiagram_Moving_platform.jpg](https://cdn.discordapp.com/attachments/555469528843288626/580489194129063947/Classdiagram_Moving_platform.jpg)](https://cdn.discordapp.com/attachments/555469528843288626/580489194129063947/Classdiagram_Moving_platform.jpg)
-
+![Class diagram](https://drive.google.com/open?export=view&id=1OjfG4JLe00sttSxMasoOGqTvD_HWlrpI)
 # 6. Notes
 
 # 7. Development log
