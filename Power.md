@@ -48,6 +48,9 @@ Its important to have a reliable power supply in a disaster site. The rescue rob
 
 ## Power usage of all the different modules
 A sheet has been compiled with the power usage of all (used) modules in the project.
+The sheet describes the absolute worst case scenario, where all the modules consume the maximum amount of power.
+If the power module can comfortably and safely deliver this amount of power, it is safe for use in the rescue robot.
+
 This sheet can be found at (https://docs.google.com/spreadsheets/d/1F6ghJUtA1ee7GRRfBPmJyE75rucoK37JPt9nRcDcRkQ)
 
 -----
