@@ -266,7 +266,7 @@ Since this is a module we can always start with a single display and add other d
 ## UML Diagrams
 
 The class diagram. This diagram is available on the drive.
-![Class diagram](https://drive.google.com/uc?export=view&id=1rYY5a4WHpyh4JIDmatQyCH0hz38zHJ5L)
+![Class diagram](https://drive.google.com/uc?export=view&id=1mXfaGZpwXWTObUaLDG8yHqaQWQ_zbblJ)
 
 ## Notes
 - When drawing multiple characters, the cursor automatically moves 8 pixels per character written in the x-axis.
