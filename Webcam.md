@@ -51,6 +51,8 @@ We researched the workings of the Pi Camera by studying the following source:
 
 
 ## 6. Development Log
+###sprint 12
+On this sprint we started to implement the canbus in to the webcam class. A start was also made on the converter script to automatically convert h264 files to mp4 files. A few changes have to be made in the webcam class to make it easier. Videos and pictures need to be saved seperately. 
 ### Sprint 11
 * Continu testing camera
   * Implement [concrete camera class](https://github.com/R2D2-2019/rgb_camera/commit/cf3040f0cb6af0cf8bdbdf59d3618bc9d6175c6c)
