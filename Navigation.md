@@ -43,35 +43,13 @@ Link to drive document
 
 ## 4. UML diagrams
 
-[Navigation interface Class Diagram](https://drive.google.com/file/d/1_O0UhAZlRJT-MEe_mXH9n6picNPNPpLy/view)
+## Class Diagram
+![Navigation interface Class Diagram](https://i.imgur.com/ofxipI7.png)
 
-![Activity Diagram](https://cdn1.imggmi.com/uploads/2019/5/28/246c45c52b04c60954a907d07ec8c446-full.png)
-this tutorial is directly copied from [StackEdit](https://stackedit.io/app)
-You can render UML diagrams using [Mermaid](https://mermaidjs.github.io/). For example, this will produce a sequence diagram:
+## Activity Diagram
+![Activity Diagram](https://i.imgur.com/g8uzhL3.png)
 
-```mermaid
-sequenceDiagram
-Alice ->> Bob: Hello Bob, how are you?
-Bob-->>John: How about you John?
-Bob--x Alice: I am good thanks!
-Bob-x John: I am good thanks!
-Note right of John: Bob thinks a long<br/>long time, so long<br/>that the text does<br/>not fit on a row.
-
-Bob-->Alice: Checking with John...
-Alice->John: Yes... John, how are you?
-```
-
-And this will produce a flow chart:
-
-```mermaid
-graph TD;
-    A-->B;
-    A-->C;
-    B-->D;
-    C-->D;
-```
-
-There is a shared drive, this can be used to link to Draw.io for drawing diagrams.
+All diagrams can be found in a higher resolution (and editable) in the Google drive under the navigation folder in the UML folder.
 
 ## 5. Development Log
 A quick summary of the work done to the specific module during the most recent sprint.
