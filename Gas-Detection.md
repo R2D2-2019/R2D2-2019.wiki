@@ -31,7 +31,7 @@ In this research, we will look at a select few dust sensors. The primary focus w
 
 ## 4. UML diagrams
 
-![Class Diagram](https://cdn.discordapp.com/attachments/555768357773901834/570364793526157342/Class_diagram_gas_detection_2.png)
+![Class Diagram](https://imgur.com/ipnjEiC)
 
 The gas_container_c will contain all the gas values. In the process function from gas_sensors_c, the gas_container_c will constantly be updated. Then when the gas_sensors_c class gets a request for a certain gas from the CAN bus, it will consult the gas_container_c the value of that gas and send that back on the CAN bus. gas_sensor_interface_c is a template'd interface class for all the gas sensors. This class inherits from gas_sensor_interface_base_c so that they can be grouped in an array.  
 
