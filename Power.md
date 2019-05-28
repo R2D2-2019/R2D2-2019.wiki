@@ -46,6 +46,12 @@ Its important to have a reliable power supply in a disaster site. The rescue rob
 
 -----
 
+## Power usage of all the different modules
+A sheet has been compiled with the power usage of all (used) modules in the project.
+This sheet can be found at (https://docs.google.com/spreadsheets/d/1F6ghJUtA1ee7GRRfBPmJyE75rucoK37JPt9nRcDcRkQ)
+
+-----
+
 ## Possibilities
 
 ### Wireless charging
