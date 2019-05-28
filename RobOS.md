@@ -99,3 +99,13 @@ case temperature_frame_action_c::action_type:
 3. Go to `code->headers->module.hpp` inside the `comm.listen_for_frames` function add the required frame, in our case it is `frame_type::TEMPERATURE`.
 **Note:** The maximum amount of frames you can listen for the time is 8, this won't be enough in the near future, if more then 8 are going to be necessary you will need to talk to Lex or Koen.
 4. Congrats you made it to the end 🎉 you should now be able to upload RobOS to the Due and the frames should be getting processed.
+
+## Development Log
+
+Sprint x(May 15th ->):
+First version RobOS including a mock test.
+Frame_types added for first demo.
+
+Sprint x:
+Reworked RobOS so that it will be easier in the future to add new fram_types.
+Code clean up.
