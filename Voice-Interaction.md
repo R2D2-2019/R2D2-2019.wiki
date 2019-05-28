@@ -60,6 +60,14 @@ Ground | Ground
 
 ## 5. Development Log
 
+### Sprint 11
++ Redefined the requirements:<br>
+> Removed: ~~Able to access and operate the module without physical contact of operator.~~<br>
+> Added: Module should be operational without physical contact of an operator.<br>
++ Finished research: [Impact of bitrate on library accuracy](https://docs.google.com/document/d/1euc0kd5XKKp53OuoVQR3P9fUaJOoCqzOTMrQ6YPb2zw/edit?usp=sharing)
++ Updated research advice: [Libraries we that could be used for speech recognition](https://docs.google.com/document/d/1x3Tn96l0UYfmwScm9BEBSBjT2rhOTZqoDhvJdphtqL0/edit)
+
+
 ### Sprint 10
 + Redefining the requirements for the server side: [mail](https://docs.google.com/document/d/1XpX3uNOz0eyXj8McfHf0ggYn--64d70WDzDcxycEGbY/edit?usp=sharing) **This is still in progress** 
 
