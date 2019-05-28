@@ -16,20 +16,22 @@
 ## Description
 
 This module is about providing the rescue robots with power.
+There are two sides to this module:
+* The actual electrical system that the different (hardware) sensors, microcontrollers and servo motors will connect to.
+* The software side, which provides the robot controller with information about the battery (percentage full, voltage)
 
 -----
-## User story
+## User stories
 
-As a rescue robot, i need to have a certain amount of energy to complete my mission.
-
-As a rescue worker, i need the rescue robot that has a safe power supply in a disaster site so the robot does not give more risks in the disaster site. 
-
-As an rescue worker I want to see how much battery is remaining in a percentage and a predicted time how long the system will last with the remaining battery percentage to make a planning what I can do as rescue worker with the swarm.
+* As a rescue robot, i need to have a certain amount of energy to complete my mission. 
+* As a rescue worker, i need the rescue robot that has a safe power supply in a disaster site so the robot does not give more risks in the disaster site. 
+* As an rescue worker I want to see how much battery is remaining in a percentage and a predicted time how long the system will last with the remaining battery percentage to make a planning what I can do as rescue worker with the swarm.
+ 
 
 -----
 ## Input
 
-Data from the battery
+Data from the voltage sensor measuring the battery.
 
 ## Output
  - Remaining battery in percentage
@@ -93,7 +95,7 @@ Robots need batteries to work wirelessly, a single battery is a good solution.
 - Not able to implement hot-swap batteries (as it requires 2 or more batteries to be possible)
 
 ### Redundant batteries
-Redundant batteries are 2 batteries of which 1 serves just as a backup incase of damage to the other battery, and when the first battery is empty will be used as the primary battery.
+Redundant batteries are 2 batteries of which 1 serves just as a backup in case of damage to the other battery, and when the first battery is empty will be used as the primary battery.
 
 **Positives:**
 - Higher uptime (due to less battery failures)
@@ -145,7 +147,7 @@ The Arduino due has been chosen as the main microcontroller for the roving robot
 
 # Dc-Dc Step up Converter.
 
-If the chosen battery has an voltage below 5 volt there is the option to use a dc-dc step up converter wich will boost the votlage to 5 volt. Figure 1 compares 3 step up converters. There are to adjustable converters which can be used to configure the output voltage. the 5v DC-DC Booster ce8301 has a fixed output. The 5v DC-DC Booster ce8301 has also an USB type-A output connector.
+If the chosen battery has an voltage below 5 volt there is the option to use a dc-dc step up converter wich will boost the voltage to 5 volt. Figure 1 compares 3 step up converters. There are to adjustable converters which can be used to configure the output voltage. the 5v DC-DC Booster ce8301 has a fixed output. The 5v DC-DC Booster ce8301 has also an USB type-A output connector.
 
 
 |                                    | Input voltage min | Input voltage max | Output voltage min | Output voltage max |
@@ -192,12 +194,12 @@ figure 7. The same measurement circuit as in figure 5 but the l7805CV has been r
 
 ----------
 
-Conclusion  
+**Conclusion**
 The solutions that are available for types of batteries that have a lower voltage input voltage than 5 volt the 5v Dc-DC booster ce3801 is the cheapest option and the MT3608 is an option if the engineer want to configure the output voltage.
 If the voltage is above 5v the available solutions is a stepdown regulator like the LM1117T-3.3 NOPB or L7805CV.  
 
 
-Recommendation  
+**Recommendation**
 The engineer can use a step-up converter when the battery voltage is lower than 5 voltage but the performance won\`t be well with low voltage. A battery with a voltage above 3.5 volt is recommend. The step down voltage regulators works really well and the L7805CV is a cheap option but there can be also chosen for a configure voltage regulator for 15.03 euro\`s which give the engineer more flexibility.  
   
 ----------
