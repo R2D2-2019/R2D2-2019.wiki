@@ -161,7 +161,7 @@ Currently all requirements are directed at the CLI not the GUI:
 
 ### [Voice Interaction](#voice-interaction)
  - Able to interpret a single spoken word as a system command.
- - Able to access and operate the module without physical contact of operator.
+ - Module should be operational without physical contact of an operator. 
  - Has to be speaker independent.
  - Has to function without a internet connection.
 
