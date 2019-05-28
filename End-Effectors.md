@@ -21,6 +21,18 @@ The claw can pick up small / light objects.
 # 2. Interface
 The interface for this module is still being worked on. There will be a different frame for different end effectors since they will most likely require different variables and the frames will be of different sizes. At the moment we are working on the Claw end effector. This end effector will listen to the END_EFFECTOR_CLAW frame.
 
+## Module frames
+### Frame struct
+END_EFFECTOR_TYPE
+- type (end_effector_type)
+
+### Input
+A request to see what end effector is attached to the robot.
+
+### Output
+The type of the end effector attached to the robot.
+
+
 ## Claw
 ### Frame structs
 END_EFFECTOR_CLAW
@@ -81,6 +93,9 @@ If the potentiometer reads a value that is too far off then that means that an o
 \-
 # 6. Development log
 
+### Sprint 11
+We tested the functionality of the claw (if it can pick up objects of certain sizes).
+We Made progress on the interface and the frames for internal communication.
 ### Sprint 10
 We tested the potentiometer in the servo and made formulas to normalise the servo pwm signal and the potentiometer value.
 We made the code for the claw functionality and the interface.
