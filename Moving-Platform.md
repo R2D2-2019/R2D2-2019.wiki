@@ -144,6 +144,8 @@ full research:
 # 6. Notes
 
 # 7. Development log
+## Sprint 11
+The qik-motor controller code has now been finished with all the required features. The qik code has also been edited so that most of the code duplication has been removed. We also made it easier to debug the motor controller with overloads of the << operator for the error codes.
 
 ## Sprint 10
 For the qik-motor controller, we changed up how the variables were stored they now are contained within enum classes. We also added a brake function that uses the brake capabilities of the chip.
