@@ -49,6 +49,9 @@ Link to drive document
 ## Activity Diagram
 ![Activity Diagram](https://i.imgur.com/g8uzhL3.png)
 
+## Sequence Diagram
+![Sequence Diagram](https://i.imgur.com/TFjgiGF.jpg)
+
 All diagrams can be found in a higher resolution (and editable) in the Google drive under the navigation folder in the UML folder.
 
 ## 5. Development Log
