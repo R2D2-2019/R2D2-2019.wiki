@@ -18,28 +18,21 @@ Navigation will take this map and plot a route from a start and end location. It
 Interfaces must be described via the black box principle. Only the operations on a module and the results of these may be described. The implementation may not be described in this section. The interface is divided in two parts:
 
 #### Input
-The input description contains all data or actions that is necessary for the module to react to and work with.
-This includes the input it can get from other modules, e.g. The turn speed the motor controller should use.
-But it also includes input like timers or temperature.
+The input is the following:
+
+- ```path_id```, the ID that the swarm management module gives in order to know who it corresponds to.
+- ```start```, our starting position
+- ```end```, our end position.
 
 #### Output
-The output description contains all data or actions that the module outputs. This includes the data a camera outputs, the LEDs that turn on, the input on the screens, etc.
+The output are a series of steps that need to be made. The steps are for the swarm management module and contain the following:
 
-<sup>All interfaces must have inputs _and_ outputs</sup>
+- ```path_id```, the ID that the swarm management module gives in order to know who it corresponds to.
+- ```step_id```, the id of the actual step, because the steps are in sequence.
+- ```x and y```, the coordinate that corresponds to the previous. 
 
 ## 3. Research
-
-### "Are there IP66 'watertight' Steppermotors suited for prolonged use in a floating boat?"
-
-Put the Management summary for the research here.
-
-Link to drive document
-
-### "What type of microcontroller do we need for module X?" 
-
-Put the Management summary for the research here.
-
-Link to drive document
+For this module there wasn't any research done, this was because the group that actually programmed already did their research part.
 
 ## 4. UML diagrams
 
@@ -47,9 +40,11 @@ Link to drive document
 ![Navigation interface Class Diagram](https://i.imgur.com/ofxipI7.png)
 
 ## Activity Diagram
+The activity diagram contains a description how the A* implementation works. It essentially follows the run loop found in the ```astar``` class it self. The reason for only featuring this, is because the logic can be hard to evaluate, which is why a class diagram is useful.
 ![Activity Diagram](https://i.imgur.com/g8uzhL3.png)
 
 ## Sequence Diagram
+The sequence diagram shows the interaction with the Swarm Activity module. It displays which packages are sent and a broad definition of we apply them afterwards. 
 ![Sequence Diagram](https://i.imgur.com/TFjgiGF.jpg)
 
 All diagrams can be found in a higher resolution (and editable) in the Google drive under the navigation folder in the UML folder.
@@ -58,9 +53,10 @@ All diagrams can be found in a higher resolution (and editable) in the Google dr
 A quick summary of the work done to the specific module during the most recent sprint.
 
 ### Sprint 11
-This sprint we created two visualization tools. One created using matplotlib and another, more game like version using PyGame. We also created new CAN bus frames for interfacing with Swarm Activity and made progress integrating these frames into the module.
+This sprint we created two visualization tools. One created using matplotlib and another, more game like version using PyGame. We also created new CAN bus frames for interfacing with Swarm Activity and made progress integrating these frames into the module. We finalized the in_file implementation, we still lacked the implementation of the grid_in_file and created a singleton for all file managment. The last thing we did was create the UML diagrams for everything at that point. 
 
 ### Sprint 10
+This sprint we spend a lot of time on meetings and the in_file implementation. We've finalised and debugged a lot for file i/o operations. We also did our second round of frame_types based on our meeting with the swarm management team.
 
 ### Sprint 9
 This sprint we implemented the majority of test cases and in_file implementations. The in_file implementation has been created to lower the RAM burden of the navigation module. The in_file implementations do pretty much what you might suggest, every object becomes a .json file that can be read or be written too. We've also made a pull-request for our frame_type that got accepted in internal communication. After we got our frame_type accepted we continued with setting up a small frame of the main.py that does the interaction with the grid.
@@ -70,8 +66,8 @@ During the 8th sprint we received the module and got the chance to program the P
 
 
 ## 5. Unit tests
-
-This needs to be determined how the documentation exactly needs to be done. 
+Every class (except the FileStorage, why will be explained later.) has it's own test case in the repo.
+We test the storing of variables and the operations in conditions that are prone to fail, for example acquiring neighbours can cause an issue with different edge cases so those also tested. The FileStorage class doesn't have it's own test cases, the reason for this, is because all validation of the input and output is already implemented in other test cases. Furthermore the FileStorage class is without a doubt the least complicated class since it's mainly native python calls.
 
 
 # old stuff below (do we need permission to remove this?)
