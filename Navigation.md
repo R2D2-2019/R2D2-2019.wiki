@@ -1,8 +1,6 @@
 # Navigation
 A module that generates a path for our robots.
 
-THIS PAGE IS STILL A W.I.P.
-
 |index| subject |
 |--|--|
 | 1 |Description  |
@@ -13,7 +11,8 @@ THIS PAGE IS STILL A W.I.P.
 | 6 |Development log |
 
 ## 1. Description
-Modules must be briefly described. The description must tell something about its applications and what it can and can't do.
+The Navigation modules' main purpose is pathfinding, our robots will generate a map in which it will need to navigate.
+Navigation will take this map and plot a route from a start and end location. It sends the path to the Swarm Activity database over the CAN bus in steps.
 
 ## 2. Interface description
 Interfaces must be described via the black box principle. Only the operations on a module and the results of these may be described. The implementation may not be described in this section. The interface is divided in two parts:
@@ -43,6 +42,8 @@ Put the Management summary for the research here.
 Link to drive document
 
 ## 4. UML diagrams
+
+[Class Diagram](https://drive.google.com/file/d/1_O0UhAZlRJT-MEe_mXH9n6picNPNPpLy/view)
 
 this tutorial is directly copied from [StackEdit](https://stackedit.io/app)
 You can render UML diagrams using [Mermaid](https://mermaidjs.github.io/). For example, this will produce a sequence diagram:
