@@ -64,7 +64,7 @@ This path is slightly more complicated since we actually need to process some da
 After the commands have been send there is a constant loop of gathering new data and checking if the command is fully executed. Each time the status of the command changes swarm analytics will be informed about this. When the command is fully executed the status will once again be updated and the loop ends.
 
 The diagram is to big to show as a image on this page directly for this reason please follow link below.<br>
-[image link to diagram](https://ibb.co/nL6qZ09)<br>
+[image link to diagram](https://ibb.co/C2DBxMJ)<br>
 The diagram could also be found in the shared drive folder.
 
 
