@@ -139,7 +139,7 @@ full research:
 
 # 5. UML-Diagrams
 
-![Class diagram](https://drive.google.com/open?export=view&id=1OjfG4JLe00sttSxMasoOGqTvD_HWlrpI)
+![Class diagram](https://drive.google.com/open?export=view&id=1cSbbDBkMpWL7798gsO9pV3hX7P91sFWX)
 # 6. Notes
 
 # 7. Development log
