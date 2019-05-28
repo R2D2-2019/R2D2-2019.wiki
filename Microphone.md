@@ -1,13 +1,14 @@
 # Table of Contents
 1. [Description module](#description-module)
-2. [User story](#user-story)
-3. [Input](#input)
-4. [Output](#output)
-5. [Why is this module relevant?](#why-is-this-module-relevant)
-6. [Definition of Ready](#definition-of-ready)
-6. [Definition of Done](#definition-of-done)
-7. [Installing Pyaudio]
-8. [Development Log](#development-log) 
+1. [User story](#user-story)
+1. [Input](#input)
+1. [Output](#output)
+1. [Why is this module relevant?](#why-is-this-module-relevant)
+1. [Definition of Ready](#definition-of-ready)
+1. [Definition of Done](#definition-of-done)
+1. [Installing Pyaudio]
+1. [Power usage]
+1. [Development Log](#development-log) 
 
 ## Description module
 
@@ -57,7 +58,22 @@ lsusb -t
 
 You will see a list of connected usb devices, the one that contains “Class=Audio, Driver=snd-usb-audio”, is the microphone and thus has the index that you will need to use.
 
+## Power Usage
+| Volt | mAmp | Wattage | circumstances                           |
+|------|------|---------|-----------------------------------------|
+| 4.9  | 160  | 0.78    | Peak (startup)                          |
+| 4.9  | 140  | 0.68    | Heavy-load (full operation)             |
+| 4.9  | 110  | 0.54    | Normal / standby (no traffic requested) |
+| 4.9  | 90   | 0.44    | lowest (when sleep)                     |
+
 ## Development Log
+### sprint 12
+Continued working on the [reseach] and added apa with a handy tool called paperpile.
+The research is updated on almost every aspect
+(https://docs.google.com/document/d/1h88VErjuzaRWg_SYTYdKHk5XrEwxishMVMQHdxZkZyY/edit#heading=h.w81nffgbwyah)
+
+The code has been started to use the arduino as a microphone. This has not been tested due to the location of the 
+
 ### sprint 11
 Continued working on the [reseach](https://docs.google.com/document/d/1h88VErjuzaRWg_SYTYdKHk5XrEwxishMVMQHdxZkZyY/edit#heading=h.w81nffgbwyah) The research sould need a tiny bit of work since the references aren't apa yet
 ### sprint 10
