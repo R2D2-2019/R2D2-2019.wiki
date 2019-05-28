@@ -45,6 +45,7 @@ Link to drive document
 
 [Navigation interface Class Diagram](https://drive.google.com/file/d/1_O0UhAZlRJT-MEe_mXH9n6picNPNPpLy/view)
 
+![Activity Diagram](https://cdn1.imggmi.com/uploads/2019/5/28/246c45c52b04c60954a907d07ec8c446-full.png)
 this tutorial is directly copied from [StackEdit](https://stackedit.io/app)
 You can render UML diagrams using [Mermaid](https://mermaidjs.github.io/). For example, this will produce a sequence diagram:
 
