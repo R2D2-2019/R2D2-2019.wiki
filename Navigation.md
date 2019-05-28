@@ -75,6 +75,11 @@ There is a shared drive, this can be used to link to Draw.io for drawing diagram
 ## 5. Development Log
 A quick summary of the work done to the specific module during the most recent sprint.
 
+### Sprint 11
+This sprint we created two visualization tools. One created using matplotlib and another, more game like version using PyGame. We also created new CAN bus frames for interfacing with Swarm Activity and made progress integrating these frames into the module.
+
+### Sprint 10
+
 ### Sprint 9
 This sprint we implemented the majority of test cases and in_file implementations. The in_file implementation has been created to lower the RAM burden of the navigation module. The in_file implementations do pretty much what you might suggest, every object becomes a .json file that can be read or be written too. We've also made a pull-request for our frame_type that got accepted in internal communication. After we got our frame_type accepted we continued with setting up a small frame of the main.py that does the interaction with the grid.
 
