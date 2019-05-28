@@ -64,7 +64,7 @@ This path is slightly more complicated since we actually need to process some da
 After the commands have been send there is a constant loop of gathering new data and checking if the command is fully executed. Each time the status of the command changes swarm analytics will be informed about this. When the command is fully executed the status will once again be updated and the loop ends.
 
 The diagram is to big to show as a image on this page directly for this reason please follow link below.<br>
-[image link to diagram](https://ibb.co/C2DBxMJ)<br>
+[image link to diagram](https://ibb.co/nL6qZ09)<br>
 The diagram could also be found in the shared drive folder.
 
 
@@ -73,7 +73,7 @@ The diagram could also be found in the shared drive folder.
 The command class will be used to store all relevant information for each command, when a command is received and the command id is retrieved from swarm analytics, a class will be created containing the information for this specific command.
 
 This is the class diagram for the command class.
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/YDL2MSD/command-class.jpg" alt="command-class" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/JQgnXyx/command-class.png" alt="command-class" border="0"></a>
 
 Below an explanation for each of the variables and functions:
 
