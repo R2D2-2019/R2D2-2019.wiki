@@ -1,3 +1,6 @@
+# A note on Python
+Documentation and implementation of the Python build environment can be found here: [https://github.com/R2D2-2019/r2d2-python-build](https://github.com/R2D2-2019/r2d2-python-build)
+
 # Build workflow
 The build workflow for R2D2-2019 is based on the BMPTK (bare metal programming tool kit) made by Wouter van Ooijen. This guide will help you install and work with this environment. If you are experiencing any problems installing or working with the environment you can contact the leads, note for windows it is best to contact Gerrit, for linux it is best to contact Lex or Patrick. All of us are able to help you most of the time though.  
 __If you want to compile for raspberry follow steps below and add the steps on this page [[compiling for raspberry]].__
