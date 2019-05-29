@@ -136,7 +136,7 @@ full research:
 [Universal way to keep track of position and orientation](https://docs.google.com/document/d/1xfk4-lTBnbuziD8VGj2zYOtC2N1bZzzvF_q2NZpv1zs/edit?usp=sharing)
 
 # 4 Getting started
-There is a click on design, so the qik2s12v10 does not need wiring :
+There is a click on design, so the qik2s12v10 does not need wiring. The prototype is not finished yet, it is in the TI-lab
 ![wiring](https://cdn.discordapp.com/attachments/555469528843288626/583205127456817162/wiring.png)
 
 # 5. UML-Diagrams
