@@ -44,6 +44,13 @@ Interfaces must be described via the black box principle. Only the operations on
 
 ## 6. Development  Log
 
+### Sprint 15
+Started with writing own implentation. Register is readable. 
+
+### Sprint 13 & 14
+Transform the standard c library that comes with MLX90640. https://github.com/melexis/mlx90640-library/
+
+
 ### Sprint 9
 Updated the wiki to match template and allow more information and a more clear overview.
 
