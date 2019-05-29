@@ -29,6 +29,10 @@ Every module will/can send a frame type specifically for logging over the CAN-bu
 
 For more information visit the trello board where you can find a link to working with Python and mySQL.
 
+This is the Database Design for the non-frame tables
+
+![Database Design](https://trello-attachments.s3.amazonaws.com/5cb4d2ac003d5a2d62856164/631x279/5ba7eadb1d55c85db0d788e309a266f5/R2D2_mysql.png)
+
 ### _old research for Swarm Server_
 
 [Server Environment](https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-Server:-Server-Environment-Research)
