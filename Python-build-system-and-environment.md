@@ -1,0 +1,1 @@
+The Python build system and environment documentation and implementation can be found at: https://github.com/R2D2-2019/r2d2-python-build
