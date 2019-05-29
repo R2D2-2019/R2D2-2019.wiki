@@ -29,6 +29,7 @@ This module will determine the orientation of the robot using a gyroscope. Also 
 The PO gave team 9 the order to first look at gyroscope sensors in the lab. This is why this question can be answered  before the research on what kind of gyroscope sensors we need is done. The goal of this document is to research what gyroscope sensor is can be implemented with the least amount of work. 
 
 
+### [Installation guide](https://github.com/R2D2-2019/R2D2-2019/wiki/MPU9250-installation-guide)
 
 
 ## 4. UML diagrams
