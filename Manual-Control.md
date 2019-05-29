@@ -213,6 +213,20 @@ When steering left or right the value will stay zero when it is between the rang
 When the pedals are slightly pressed, between -5 and 5 the value will stay zero.
 
 # Research
+
+## Strust Formula 1 test
+
+In these tests the steering wheel was tested on the following:
+
++ Accuracy of the steering wheel output.
+    + buttons
+    + pedals (axis)
+    + wheel (axis)
++ If the used formula works correctly.
++ If the formula can be improved.
+
+[Document of testing the steering wheel](https://docs.google.com/document/d/15ycRdl8y3MpueoPI0O52aFo5GHAjpxVm-L-kXFEuThk/edit)
+
 ## Why do we need to make an own controller?
 The project owner told us to not make an controller, but to use an existing controller to connect with a
 pc. More research and time are required for designing, creating and testing a custom-made
