@@ -342,6 +342,11 @@ The class diagram. This diagram is available on the drive.
 - Before a cursor is about to go beyond the width of the screen, it will stop drawing characters. This means that it currently does not continue on the next line.
 
 ## Development Log
+- ### Sprint 11
+    - Made display templates.
+    - Separated the display and chip, added an option to set the offset and screen size.
+    - Added the funcions and frametypes to display hollow and filled circles.
+    - Added the unit tests for manipulating the cursor position and the cursor color.
 - ### Sprint 10
     - Added frames for the display
     - The display can display characters from can bus
