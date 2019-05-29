@@ -76,6 +76,12 @@ Currently, this is the overview of the class diagram. So far, only `uarm_swift_p
 - MeArm
 - SNAM arm
 
+### Sprint 11
+We started looking at the PWM library and how to use it with the small SG90 servos. Small code was written as test but nothing major yet
+
+### Sprint 10
+We build the SNAM arm
+
 ### Sprint 9
 We build the MeArm and started reading up on how to implement it. Started small testing's outside the R2D2 environment to figure out how it works
 
