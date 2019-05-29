@@ -149,6 +149,12 @@ There is a click on design, so the qik2s12v10 does not need wiring. The prototyp
 The qik-motor controller code has now been finished with all the required features. The qik code has also been edited so that most of the code duplication has been removed. We also made it easier to debug the motor controller with overloads of the << operator for the error codes.
 Since there are many cables involved, especially when other arduinos and the canbus are connected. This is why I have made a design and a prototype board to click on the Arduino. Since there was Tuesday a strike, I was not able to finish this…
 
+A lot of tests for the RHINO are performed. The following things are tested:
+
+- The RHINO's turn function: this is done and works great.
+- the RHINO's canbus implementation: this is done, the RHINO can be controlled with manual control using robOS.
+- Speed tests for the RHINO on consistency and time. 
+
 ###turtle:
 To the turtle is a PID added to drive straight wich also can be used as cruise control. There is turn function added but doens`t work perfectly, It`s maybe also a hardware failure because the motors are not always working fine. there is made a calculation for how much it must rotate to rotate a certain degree but it has to be recalculated.
 the calculation came from this [webiste](https://learn.parallax.com/tutorials/robot/activitybot/regular-polygons-and-circles/calculating-angles-rotation)and the measurements are done by the scrum team it self.
