@@ -4,14 +4,15 @@
 
 |index| subject |
 |--|--|
-| 1 |Description  |
-| 2 |User story  |
-| 3 |Input/Output  |
-| 4 | Why is this module relevant? |
-| 5 | Possibilities |
-|6 | Research |
-| 7 | Sources |
-| 8 | Attachments |
+| 1 | Description  |
+| 2 | How to connect |
+| 3 | User story  |
+| 4 | Input/Output  |
+| 5 | Why is this module relevant? |
+| 6 | Possibilities |
+| 7 | Research |
+| 8 | Sources |
+| 9 | Attachments |
 
 ## Description
 
@@ -19,6 +20,20 @@ This module is about providing the rescue robots with power.
 There are two sides to this module:
 * The actual electrical system that the different (hardware) sensors, microcontrollers and servo motors will connect to.
 * The software side, which provides the robot controller with information about the battery (percentage full, voltage)
+
+
+## How to connect
+
+[![power.png](https://i.postimg.cc/wxhs37Z3/power.png)](https://postimg.cc/6TpQm59N)
+This is the most simple way to get a 12V line and a 5V line (The stepp down/up converter can make the '5V' line between 3V and 50V).
+To connect different arduino's to the batteries you can connect the **Vin** pin on the arduino due to the **+12V** line and connect the **ground of the arduino due** (_doesn't matter wich one_) to the **ground of the 12v** line.
+
+The 5V line (_Or other configured voltage_) can be handy for lower voltage operating hardware wich require more current to keep powered.
+
+TODO:
+- Stack more LiPo batteries in paralel to get more power capasity.
+- Order LiPo size cables to create a paralel circuit to provide power.
+
 
 -----
 ## User stories
