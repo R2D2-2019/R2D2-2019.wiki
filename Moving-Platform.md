@@ -146,6 +146,11 @@ full research:
 ## Sprint 11
 The qik-motor controller code has now been finished with all the required features. The qik code has also been edited so that most of the code duplication has been removed. We also made it easier to debug the motor controller with overloads of the << operator for the error codes.
 
+###turtle:
+To the turtle is a PID added to drive straight wich also can be used as cruise control. There is turn function added but doens`t work perfectly, It`s maybe also a hardware failure because the motors are not always working fine. there is made a calculation for how much it must rotate to rotate a certain degree but it has to be recalculated.
+the calculation came from this [webiste](https://learn.parallax.com/tutorials/robot/activitybot/regular-polygons-and-circles/calculating-angles-rotation)and the measurements are done by the scrum team it self.
+Also in the next sprints RTOS should considered to be added because now only 1 encoder can be read wich cost time. if rtos will be added there is a chance that the turn function will work beter.
+
 ## Sprint 10
 For the qik-motor controller, we changed up how the variables were stored they now are contained within enum classes. We also added a brake function that uses the brake capabilities of the chip.
 
