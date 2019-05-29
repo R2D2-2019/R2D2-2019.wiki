@@ -66,6 +66,8 @@ Ground | Ground
 > Added: Module should be operational without physical contact of an operator.<br>
 + Finished research: [Impact of bitrate on library accuracy](https://docs.google.com/document/d/1euc0kd5XKKp53OuoVQR3P9fUaJOoCqzOTMrQ6YPb2zw/edit?usp=sharing)
 + Updated research advice: [Libraries we that could be used for speech recognition](https://docs.google.com/document/d/1x3Tn96l0UYfmwScm9BEBSBjT2rhOTZqoDhvJdphtqL0/edit)
++ created a list of voice commands and is checked by Jorn: https://docs.google.com/spreadsheets/d/1_d49hKaG3qOtR7hFm_w9Ip_EOkHBkzewo8U0i9qy4C0/edit?usp=sharing
+https://docs.google.com/document/d/1H38603w5AYV45uyvhc3s9twIjXgOrvZ-Fs5-SZyOJWI/edit?usp=sharing
 
 
 ### Sprint 10
