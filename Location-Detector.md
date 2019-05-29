@@ -59,6 +59,7 @@ We found that there is little documentation on the input protocol of the BN-280 
 ![](https://cdn1.imggmi.com/uploads/2019/4/18/999aad06be39c64556da61dcac9a4261-full.png)
 
 ![](https://imggmi.com/full/2019/4/18/98e500a6896f6bd92ceb2a6b1ebccd2c-full.png)
+[Class Diagram](https://www.draw.io/?state=%7B%22ids%22:%5B%221mMdPIAQqadgT6fmVWsLVA1Dnb0JzsxD6%22%5D,%22action%22:%22open%22,%22userId%22:%22110752437133868727249%22%7D#G1mMdPIAQqadgT6fmVWsLVA1Dnb0JzsxD6)
 
 ## 5. Development Log 
 ### week 16
