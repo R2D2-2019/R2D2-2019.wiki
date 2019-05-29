@@ -29,6 +29,9 @@ An arduino for a module could be overkill with some modules. Some modules uses l
 ## 5. Unit Test
 
 ## 6. Development Log
+### Sprint 11
+Asked leads what was already done for this module. The leads also gave us suggestions how to make this module.
+
 ### Sprint 10
 Created this module, as requets of the PO. <br>
 Created wiki page, trello board and google drive folder.
