@@ -112,6 +112,11 @@ Below an explanation for each of the variables and functions:
 
 ## Development Log
 
+
+### Sprint 11
+We spent this week on Command UML diagram and wiki updated. Started on research threads in python.
+
+
 ### Sprint 10
 We spent this week on our ideas for the packets that we are going to process as swarm management. coding has also started. We have encountered a number of problems in the python build environment. Issues have been created.
 
