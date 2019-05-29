@@ -166,7 +166,7 @@ int main(void) {
     r2d2::display::module_c<
 	static_cast<std::size_t>(r2d2::claimed_display_cursor::CURSORS_COUNT),
 	r2d2::display::st7735_128x160_s
-	> module(comm, color_display);
+	> module(comm, display);
 	
     for(;;){
 	module.process();
