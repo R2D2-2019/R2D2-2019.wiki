@@ -87,16 +87,30 @@ display.set_character(static_cast<uint8_t>(claimed_display_cursor::YOUR_CURSOR),
 // Write cursor characters frame (cursor_id, text)
 frame_display_8x8_character_via_cursor_s frame{claimed_display_cursor::YOUR_CURSOR, "R2D2"};
 ```
-For more information about character cursors, [click here](#cursor-usage).
-
-
-_Not yet implemented_
 #### Circle:
 ```
 location x and y of center
 radius of a circle
 color
 ```
+```cpp
+// Draws a hollow circle, with 15, 15 as the center point and a radius of 10 pixels in the color blue
+display.set_pixels_circle(15, 15, 10, false, display.color_to_pixel(hwlib::blue));
+
+// Frame type
+frame_display_circle_s frame{15, 15, 10, true, 0, 0, 255};
+```
+or
+```cpp
+// Assuming that the cursor is set at 15, 15 and the color is blue, this call will draw a filled
+// circle at that position in the color blue.
+display.set_pixels_circle(static_cast<uint8_t>(claimed_display_cursor::YOUR_CURSOR, 10, true);
+
+// Frame type. This frame still requires RGB, this should be removed soon.
+frame_display_circle_via_cursor_sframe{claimed_display_cursor::YOUR_CURSOR, 10, true, 0, 0, 255};
+```
+For more information about character cursors, [click here](#cursor-usage).
+
 ## Research  
 ### Hardware
 
