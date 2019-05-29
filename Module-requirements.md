@@ -104,7 +104,7 @@ low priority, no requirements given.
 - platform must be able to mount different modules
 
 ### [Navigation](#navigation)
-- Low Prio no requirements given
+- A* implementation for pathfinding needs to be built (source upon request) 
 
 ### [Power](#power)
 - Robot has to be powered for 30 minutes. 
