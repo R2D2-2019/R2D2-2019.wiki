@@ -254,6 +254,8 @@ The first thing that was tried is connecting the game port following the scheme 
 ## Sprint 11
 Updated information about the steering wheel formula. 
 Added information in research about the steering wheel tests.
+PS2 controller does not work yet.
+In the interface research we have a concept table of output types and looks at other existing libraries
 
 ## Sprint 10
 Updated can bus packet based on some changes, because of robOS. Manual control and Moving Platform now have there own frame and added the thresholds to the steering wheel. Wiki about can bus packet is updated.
