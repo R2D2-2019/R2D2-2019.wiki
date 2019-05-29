@@ -31,7 +31,7 @@ For more information visit the trello board where you can find a link to working
 
 This is the Database Design for the non-frame tables
 
-![Database Design](https://trello-attachments.s3.amazonaws.com/5cb4d2ac003d5a2d62856164/631x279/5ba7eadb1d55c85db0d788e309a266f5/R2D2_mysql.png)
+![Database Design](https://trello-attachments.s3.amazonaws.com/5c88f491a1c0ce3178e63cd5/5cb4d2ac003d5a2d62856164/df19f6d8857df1012a21426a07c1b6c0/R2D2_mysql-2.png)
 
 ### _old research for Swarm Server_
 
