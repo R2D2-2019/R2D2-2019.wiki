@@ -145,6 +145,7 @@ full research:
 # 7. Development log
 ## Sprint 11
 The qik-motor controller code has now been finished with all the required features. The qik code has also been edited so that most of the code duplication has been removed. We also made it easier to debug the motor controller with overloads of the << operator for the error codes.
+Since there are many cables involved, especially when other arduinos and the canbus are connected. This is why I have made a design and a prototype board to click on the Arduino. Since there was Tuesday a strike, I was not able to finish this…
 
 ###turtle:
 To the turtle is a PID added to drive straight wich also can be used as cruise control. There is turn function added but doens`t work perfectly, It`s maybe also a hardware failure because the motors are not always working fine. there is made a calculation for how much it must rotate to rotate a certain degree but it has to be recalculated.
