@@ -193,12 +193,13 @@ Currently the struct contains 3 attributes. If needed the struct could be extend
 **Formula**
 The incoming data of the steering wheel can be converted to the correct format with the following formula: <br>
 
-value = ((current_value - lowest_value) * 200 / (highest_value - lowest_value) - 110) <br>
+value = ((current_value - lowest_value) * range / (highest_value - lowest_value) - (range / 2)) <br>
 
 + current_value = incoming data of controller <br>
 + highest_value = highest value, when axis is moved to one side. <br>
-+ lowest_value = lowest value, when axis is moved to the other side <br>
-+ value = value between -100 & 100 (To ger value between -90 & 90, the value 200 & 110 should be changed) <br>
++ lowest_value = lowest value, when axis is moved to the other side. <br>
++ value = value between the min and max range (e.g. between -100 & 100). <br>
++ range = is the length between the min and max range (e.g. between -100 & 100 is a range of 200). <br>
 
 **Thresholds** <br>
 Some thresholds are added to improve usage of the Trust wheel.
