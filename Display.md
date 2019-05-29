@@ -140,20 +140,37 @@ int main(void) {
     auto rst = hwlib::target::pin_out(hwlib::target::pins::d8);
 
     // use pin_dummy becouse chip select(cs) is controlled by the hardware spi
-    r2d2::display::st7735_unbuffered_c display(spi_bus, pin_dummy, dc, rst);
-
-	// Set color of a claimed cursor to red (255, 0, 0)
-	display.set_cursor_color(static_cast<uint8_t>(claimed_display_cursor::YOUR_CURSOR), hwlib::red);
-
-	// Set position of a claimed cursor to x = 15, y = 50
-	display.set_cursor_position(static_cast<uint8_t>(claimed_display_cursor::YOUR_CURSOR), 15, 50);
+    // There are several screens we can use, for this example the st7735128x160 is chosen
+    r2d2::display::st7735_unbuffered_c<
+	static_cast<std::size_t>(r2d2::claimed_display_cursor::CURSORS_COUNT),
+	r2d2::display::st7735_128x160_s
+	> display(spi_bus, pin_dummy, dc, rst);
 	
-    // set_character can set the desired characters, it can set multiple at once using an array.
+    // Set color of a claimed cursor to red (255, 0, 0)
+    display.set_cursor_color(static_cast<uint8_t>(claimed_display_cursor::YOUR_CURSOR), hwlib::red);
+
+    // Set position of a claimed cursor to x = 15, y = 50
+    display.set_cursor_position(static_cast<uint8_t>(claimed_display_cursor::YOUR_CURSOR), 15, 50);
+	
+    // Set_character can set the desired characters, it can set multiple at once using an array.
     display.set_character(0, 0, 'H', display.color_to_pixel(hwlib::red));
 
     // Write characters to the display through a cursor
     // This will write "R2D2" starting from x = 15 and y = 50 in the color red.
     display.set_character(claimed_display_cursor::YOUR_CURSOR, "R2D2");
+
+    // To use the display as a module add the following code
+    r2d2::comm_c comm;
+
+    // Once again we pass the cursor count and the screen we want to use as template parameters
+    r2d2::display::module_c<
+	static_cast<std::size_t>(r2d2::claimed_display_cursor::CURSORS_COUNT),
+	r2d2::display::st7735_128x160_s
+	> module(comm, color_display);
+	
+    for(;;){
+	module.process();
+    }
 }
 ```
 
