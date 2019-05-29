@@ -44,7 +44,7 @@ https://docs.google.com/document/d/1zf2iicbWecizvPGcugnClvZ_wDfnwuI-xrCz2HAlR6E/
 
 ![activity_diagram](https://i.ibb.co/6w54fFS/activity-diagram-sound.png)
 
-![class_diagram](https://i.ibb.co/tBRYzPk/class-diagram-sound.png)
+![class_diagram](https://i.ibb.co/xfdfQR4/class-diagram-sound.png)
 
 ## 5. Connection diagrams
 ![r2d2_mp3_wires](https://user-images.githubusercontent.com/22635990/55038904-9460e900-5022-11e9-8714-5d2dc7ac1d7f.PNG)
@@ -53,6 +53,12 @@ https://docs.google.com/document/d/1zf2iicbWecizvPGcugnClvZ_wDfnwuI-xrCz2HAlR6E/
 ![dfplayer_bb](https://user-images.githubusercontent.com/22635990/55036438-ee5db080-501a-11e9-9a63-d185d2a3f7fc.png)
 
 ## 6. Development Log
+
+### sprint 11 
+We finished the demo only it broke just before the presentation. An advice document was made in retrospective to the rtttl player feature which can be found here :https://docs.google.com/document/d/18pzlFCHb0vloJW7pibk0c4ToZPzC_JFpMTTHBlVtibI/edit#heading=h.w81nffgbwyah . 
+
+### sprint 10
+We began with the feature rtttl player and changed de class and activity  diagrams accordingly. We would have made an demo but it was not finished in time. 
 
 ### sprint 9
 
