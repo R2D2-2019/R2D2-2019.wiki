@@ -90,7 +90,9 @@ If the potentiometer reads a value that is too far off then that means that an o
 <img src="https://i.imgur.com/GDozWzx.png" border="0" alt="Class diagram end effectors"></a>
 
 # 5. Unit tests
-\-
+The tests are still being worked on. We already tested if the claw can pick up cubes with the sizes 3x3x3 cm and 5x5x5 cm. We have not printed the tips of the claw so separate tests with the tips attached still need to be done. A thing that also could be tested is the grip on different materials and the amount of weight that the claw can hold.
+https://docs.google.com/document/d/1yCiF1QL_twKMFI9juPhW5864F3rBgfmaKQWeQEXYTNY/edit
+
 # 6. Development log
 
 ### Sprint 11
