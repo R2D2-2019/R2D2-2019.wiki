@@ -181,6 +181,19 @@ This way, once you set your own cursor, you can keep writing to it and you can a
 
 Due to the fact that claimed cursors are stored in an enum class they can't be converted implicitly, and thus have to be manually cast to uint8_t's
 
+### Screen usage
+One of the template parameters is a screen struct, in the example this is the st7735_128x160_s. This is so that the screen size and screen offset are not hardcoded, but can be given to the chip as a template parameter. 
+
+At this moment there are three different screen structs:
+
+- st7735_128x160_s
+- st7735_80x160_s
+- ssd1306_128x64_s
+
+For now, only the st7735_80x160_s has an offset. 
+
+These screen structs make sure that the screens and the chip itself are not the same. A display consists of a screen and of a chip. That is why these two factors have been pulled apart.
+
 ## What screens are available?
 The product owner wanted us to look up different screens. These screens have to meet the following criteria:
 
