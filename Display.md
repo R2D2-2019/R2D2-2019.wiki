@@ -194,6 +194,31 @@ For now, only the st7735_80x160_s has an offset.
 
 These screen structs make sure that the screens and the chip itself are not the same. A display consists of a screen and of a chip. That is why these two factors have been pulled apart.
 
+### Different displays
+There are a few displays available at the moment and some have their colors inverted. For now we support two chips: the ssd1306 and the st7735.
+
+If you are using the ssd1306 you can choose one of the following classes to use:
+
+- r2d2::display::ssd1306_oled_buffered_c
+- r2d2::display::ssd1306_oled_unbuffered_c
+
+These are the buffered and the unbuffered versions respectively.
+
+If you are using the st7735 you have a few more options because of the color inversion:
+
+- r2d2::display::st7735_buffered_c 
+- r2d2::display::st7735_unbuffered_c 
+- r2d2::display::st7735_inverted_color_buffered_c
+- r2d2::display::st7735_inverted_color_unbuffered_c
+
+To use these simply change this piece of the code example:
+```
+r2d2::display::[change this]<
+		static_cast<std::size_t>(r2d2::claimed_display_cursor::CURSORS_COUNT),
+		r2d2::display::[change this to the screen struct you want to use]
+		> display(spi_bus, pin_dummy, dc, rst);
+```
+
 ## What screens are available?
 The product owner wanted us to look up different screens. These screens have to meet the following criteria:
 
