@@ -155,10 +155,9 @@ A lot of tests for the RHINO are performed. The following things are tested:
 - the RHINO's canbus implementation: this is done, the RHINO can be controlled with manual control using robOS.
 - Speed tests for the RHINO on consistency and time. 
 
-###turtle:
-To the turtle is a PID added to drive straight wich also can be used as cruise control. There is turn function added but doens`t work perfectly, It`s maybe also a hardware failure because the motors are not always working fine. there is made a calculation for how much it must rotate to rotate a certain degree but it has to be recalculated.
-the calculation came from this [webiste](https://learn.parallax.com/tutorials/robot/activitybot/regular-polygons-and-circles/calculating-angles-rotation)and the measurements are done by the scrum team it self.
-Also in the next sprints RTOS should considered to be added because now only 1 encoder can be read wich cost time. if rtos will be added there is a chance that the turn function will work beter.
+### Turtle:
+To the turtle is a PID added so it can drive straight witch also can be used as a cruise control. There is a turn function added but does not work perfectly, It`s maybe a hardware failure because the motors are not always working fine. there is made a calculation for the turn function how much it a wheel must rotate to rotate a certain degree but it has to be recalculated. the calculation came from this [webiste](https://learn.parallax.com/tutorials/robot/activitybot/regular-polygons-and-circles/calculating-angles-rotation) and the measurements are done by the scrum team it self.
+Also in the next sprints RTOS should considered to be added because now only 1 encoder can be read witch cost to much time. If rtos will be added there is a chance that the turn function will work beter.
 
 ## Sprint 10
 For the qik-motor controller, we changed up how the variables were stored they now are contained within enum classes. We also added a brake function that uses the brake capabilities of the chip.
