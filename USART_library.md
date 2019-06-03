@@ -1,5 +1,3 @@
-## This is the readme for the new version of USART. As this will take some time to update all the old code before everything is updated to the new format.
-
 ## Hardware USART-library
 ### Including this library
 
