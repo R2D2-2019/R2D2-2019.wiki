@@ -43,6 +43,8 @@ Interfaces must be described via the black box principle. Only the operations on
 \-
 
 ## 6. Development  Log
+### Spring 16
+Implemented more functionality to the mlx chip. It can now get and set a refresh rate, 'ask' the chip if a new frame is available, set the reading pattern, get the Vdd, Ta and Gain parameters.
 
 ### Sprint 15
 Started with writing own implentation. Register is readable. 
