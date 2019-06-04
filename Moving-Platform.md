@@ -79,6 +79,8 @@ Functions to test:
 | Break | Works |
 
 [Document of testing: BEETLE](https://docs.google.com/document/d/1X6yY_nGSQVP-2y89PQnrDox13UDaZom6HZAaJ0LtK8o/edit?usp=sharing)
+[RHINO turn Test1](https://drive.google.com/file/d/1lXJkdVRAuTQec6OiS2mDRjKXy76CpZdk/view?usp=sharing)
+[RHINO Turn Test2](https://drive.google.com/file/d/16RvaQPOko-NLFpaHB5nLmSjCjnfTf-RD/view?usp=sharing)
 
 ## RHINO: Hardware test
 Functions to test:
