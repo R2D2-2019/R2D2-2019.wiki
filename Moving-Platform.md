@@ -81,6 +81,7 @@ Functions to test:
 [Document of testing: BEETLE](https://docs.google.com/document/d/1X6yY_nGSQVP-2y89PQnrDox13UDaZom6HZAaJ0LtK8o/edit?usp=sharing)
 [RHINO turn Test1](https://drive.google.com/file/d/1lXJkdVRAuTQec6OiS2mDRjKXy76CpZdk/view?usp=sharing)
 [RHINO Turn Test2](https://drive.google.com/file/d/16RvaQPOko-NLFpaHB5nLmSjCjnfTf-RD/view?usp=sharing)
+[RHINO Speed Test](https://drive.google.com/open?id=18b2Kg044nDf5zMMCas3K8xsQC-jp_pFa)
 
 ## RHINO: Hardware test
 Functions to test:
