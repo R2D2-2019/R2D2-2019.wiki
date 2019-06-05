@@ -11,22 +11,23 @@ A module that handles the processes of multiple modules on a arduino.
 | 6 |[Development log](#6-Development-Log) |
 
 ## 1. Description
-An arduino for a module could be overkill with some modules. Some modules uses little computing power, so a system that makes it possible to run multiple modules on a arduino at the same time should be implemented. This is to avoid a big stack of arduino’s. 
+The robot consists of many, often small modules. Requiring each module to have their own Arduino Due is quite wasteful of space, electricity and processing power. When it comes to processing power, many modules would nicely fit on a single Due without issue. The module scheduler allows for that. This module has two main tasks:
+ - Provide an RTOS environment that integrates with the generic module interface to facilitate modules.
+ - Examine all Arduino modules and make a schematic of what modules can go together on an Arduino, such that the least amount of Arduino's is used while providing enough processing power.
 
 
 ## 2. Interface 
-
-#### Input
-
-
-#### Output
-
+The module facilitates; it doesn't directly have "input" or "output".
 
 ## 3. Research
+-
 
 ## 4. UML Diagrams
+This is the UML class diagram for the module scheduler:
+[![Module-Scheduler.png](https://i.postimg.cc/qqggXrxV/Module-Scheduler.png)](https://postimg.cc/hQWScHYp)
 
 ## 5. Unit Test
+-
 
 ## 6. Development Log
 ### Sprint 11
