@@ -255,6 +255,9 @@ This diagram describes the controller interface. [click here](https://www.draw.i
 
 # Development log
 
+## Sprint 12
+Created a [diagram](https://drive.google.com/file/d/1vZuhMsqnRnA-Gt3jGXj3i7Q5JDefaiET/view) for the controller interface.
+
 ## Sprint 11
 Updated information about the steering wheel formula. 
 Added information in research about the steering wheel tests.
