@@ -24,7 +24,9 @@ The pull request needs to be reviewed by someone appointed by the leads and one 
 
 The goal is to merge the release into master at the end of a sprint this way we review only once a week.
 
-  
+### Feedback points during a PR review
+When reviewing your PR to master, the reviewer will create a so-called conversation. A review consists of multiple conversations. A conversation is linked to a certain line of code.
+The person that opens the conversation, is also the one who resolves it. You *don't* resolve conversations yourself.
 
 ## Review guide:
 
