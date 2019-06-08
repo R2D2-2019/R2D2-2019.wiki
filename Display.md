@@ -335,7 +335,7 @@ Since this is a module we can always start with a single display and add other d
 ## UML Diagrams
 
 The class diagram. This diagram is available on the drive.
-![Class diagram](https://ibb.co/zPN4PZk)
+<a href="https://ibb.co/zPN4PZk"><img src="https://i.ibb.co/L9vZ91G/Display-c.jpg" alt="Display-c" border="0"></a><br /><a target='_blank' href='https://nl.imgbb.com/'>vww forum</a><br />
 
 ## Notes
 - When drawing multiple characters, the cursor automatically moves 8 pixels per character written in the x-axis.
