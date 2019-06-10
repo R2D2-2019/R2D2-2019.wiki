@@ -14,7 +14,7 @@ The vein detection module will highlight veins detected in an image.
 This module will output a camera image with highlighted veins.
 
 ## 3. UML activity diagram
-[Activity diagram](https://www.draw.io/#G1_S4WCuqMYOP8Kv27CGp6GXdjzVMU4rig)
+[Activity diagram](https://drive.google.com/file/d/1_S4WCuqMYOP8Kv27CGp6GXdjzVMU4rig/view?usp=sharing)
 The program starts in the camera class with turning on the camera. It then gets a frame of the camera and sends it to the display class. If you give it the command to check for veins then it will make a snapshot of the current frame and put a grey filter over it. We then follow the process of Vision to find if there are clear veins on the snapshot, if not it will return to just sending the frames to display. If the process of Vision is finished then it will overwrite the current result image which is by default black. Then it checks if the camera is on or off. If its on then it will continue the loop, else it will end the loop.
 
 ## 4. Research
