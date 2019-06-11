@@ -123,3 +123,17 @@ TEST_CASE("hello world receives", "[hello_world]") {
     REQUIRE(usart.get_char() == 'A');
 }
 ```
+
+## Tests
+
+To make sure everything works in the usart library we have a main.cpp. This file is used to test the hardware usart. In this test we are using usart0. The pins of usart0 are RX1 and TX1. For this test we can simply connect both pins together like in the picture below:
+
+![connection](https://i.imgur.com/Aj4WdZs.png)
+
+To run the test simply flash the binary to the arduino and it will start displaying "Test: %c" where %c is a letter from 'a' to 'z' this should happen in alphabetical order.
+
+![cout](https://i.imgur.com/UosU5ru.png)
+
+If we want to make sure the baud rate is correct we can use the logic analyzer and the baudrate calculator in the test the baudrate should be close to '115200':
+
+![usart test](https://i.imgur.com/nBDvRP1.png)
