@@ -153,6 +153,42 @@ There is a click on design, so the qik2s12v10 does not need wiring. The prototyp
 # 5. UML-Diagrams
 
 ![Class diagram](https://drive.google.com/uc?export=view&id=1cSbbDBkMpWL7798gsO9pV3hX7P91sFWX)
+
+## Class diagram explanation
+
+### moving_platform_c
+For this class we have chosen to make it abstract since some of the function can be different and some functions have to be a certain way regardless of what platform it is.
+
+### rhino_c (example)
+An example of an implementation of the above class is the Rhino class, the rhino has to move forward using the Qik motor controller. This is different from the Turtle and that is why this is why we have an abstract class.
+
+### Qik2s12v10_c
+
+The Qik2s12v10_c class contains all the functionalities of the chip it is meant for, it requires a usart connection to work and most of the commands for the motor controller are sent using usart.
+
+The previous version of this class combined private variables and enums (not enum classes) since this can be seen as inconsistent we have chosen to use enum classes for type safety and no implicit conversions.
+	There is some functionality not listed in this class diagram those functionalities are:
+	A << operator that is used to cout qik_2s12v10_set_configuration_parameter_return to a readable string for the user.
+	A << operator that converts qik_2s12v10_registers to uint8_t.
+	A << operator that converts qik_2s12v10_configuration_parameter to uint8_t.
+	A << operator that converts qik_2s12v10_error to a readable error string.
+
+### qik_2s12v10_registers
+
+This enum class contains all the callable registers needed to control the qik2s12v10 chip. One of the reasons why it has an own enum class is another chip, the 2s9v1, uses the same registers. To make our code and this enum class compatible with that chip little change is required.
+
+### qik_2s12v10_error
+	
+For every error state of the chip, another bit is set in an error byte, to compare this to an error we have taken all the errors and put them in an enum class. We have also made some functionality to print the errors using << operator. This is all done using couts since it will only be read out by a computer connected to the Arduino for now.
+
+### qik_2s12v10_set_configuration_parameter_return
+
+There are some configurations parameters that can be set, these have some limitations checked by the chip. Whenever one of the things sent to the chip is wrong, an error code is sent back. This error code can have multiple we put this in an enum class and made the << operator. Again this operator can only be used when connected to a computer however the function to set a parameter should not be called often since this is on EEPROM and it has limited writes.
+
+### qik_2s12v10_configuration parameters
+	
+This enum class contains all possible configuration parameters that can be set by the 2sv12v10 chip again these parameters have some overlap with the 2s9v1 chip so for reusability this has been set in an enum class.
+
 # 6. Notes
 
 # 7. Development log
