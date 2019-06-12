@@ -65,3 +65,12 @@ Myrijam. (2017, 07 29). assistance system for vein detection. Opgehaald van Hack
 Near-infrared spectroscopy. (2019, 2 12). Opgehaald van Wiki: https://en.wikipedia.org/wiki/Near-infrared_spectroscopy 
 
 Zichtbaar spectrum. (2018, 11 6). Opgehaald van Wiki: https://nl.wikipedia.org/wiki/Zichtbaar_spectrum 
+
+# DEVlog
+
+## [12-06-19]
+**Added class diagram to wiki page. See above "chapter 3.".**
+**Enhanched camera class**
+* Name conversions
+* Some functions could be seperated
+* get_current_frame didn't return a frame but was void and displayed a frame, now it returns a frame and a new function had been introduced show_current frame to display a given frame.
