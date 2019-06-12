@@ -339,6 +339,516 @@ The class diagram. This diagram is available on the drive.
 <a href="https://ibb.co/zPN4PZk"><img src="https://i.ibb.co/L9vZ91G/Display-c.jpg" alt="Display-c" border="0"></a><br />
 
 ## Tests
+## software tests:
+All software tests currently available are testing functionality of the cursor part of the display, for these tests a display_dummy_c was used since the display implementations itself use hardware I2C. At this point in time there is no way to create a "mock" I2C interface so all classes relying on the use of I2C can only be tested using hardware tests. Since only the cursors can be tested this section will only contain a few tests. below follows an explanation for each test. The test code can be found [here](https://github.com/R2D2-2019/display/blob/master/test/main.cpp) also for each test the part of code used will be available on this page. In the following part coordinates and color values will be displayed using (x,y) for positions and (red,green,blue) for colors. For all tests the `st7735_128x160_s` is used this means that the display_dummy_c has a width of 128 pixels and a height of 160 pixels. Since it is good practice to test functionality of a certain part of code all functions of the cursor are tested here. These tests include all possibility of wrong user input and correct user input. For example giving negative positions will result in compile errors so there are no tests for this.
+
+### Cursor initialization:
+When a cursor is first created its position is set to (0,0) and its color to (0,0,0) meaning black.
+This can be tested by creating a cursor and getting the before mentioned values. 
+
+<details> <summary>Code</summary>
+
+```C++
+/*
+* Tests the default initialization of the cursors.
+* The cursor used is the open_cursor
+*/
+TEST_CASE("Default cursor initialization", "[cursor]") {
+	// Dummy display does nothing in set_pixel
+	// The chosen screen defines the dimensions it has
+	r2d2::display::display_dummy_c<r2d2::display::st7735_128x160_s> test_display;
+	auto curs =  test_display.get_cursor(
+	static_cast<uint8_t>(r2d2::claimed_display_cursor::OPEN_CURSOR));
+
+	REQUIRE(curs.cursor_x  ==  0);
+	REQUIRE(curs.cursor_y  ==  0);
+	REQUIRE(curs.cursor_color  ==  hwlib::color(0, 0, 0));
+}
+```
+</details>
+
+### Manipulating the cursor position:
+This test focuses  on changing the cursor position around on the screen, it starts at at (0,0) in this test 2 positions are tested which are the following, (50,75) and (125,30) both positions are tested using the same cursor first setting it to (50,75) then checking if the cursor is at the correct position, then setting it to (125,30) and checking again if the cursor is at the correct position. **Note:** these test only include moving the cursor around within the screen bounds the out of bounds check is tested in another test.
+
+<details> <summary>Code</summary>
+
+``` C++
+/*
+* Testing the cursor position manipulation using the set_cursor_position frame
+* The cursor used is the open_cursor
+*
+* The test will move the cursor to 50,75 and then to 125,30
+*/
+
+TEST_CASE("Manipulate cursor position", "[cursor]") {
+	// Dummy display does nothing in set_pixel
+	r2d2::display::display_dummy_c<r2d2::display::st7735_128x160_s>	test_display;
+
+	SECTION("To 50,75") {
+		test_display.set_cursor_position(
+		static_cast<uint8_t>(r2d2::claimed_display_cursor::OPEN_CURSOR), 50, 75);  
+
+		auto cursor_first =  test_display.get_cursor(static_cast<uint8_t>(r2d2::claimed_display_cursor::OPEN_CURSOR));
+
+		REQUIRE(cursor_first.cursor_x  ==  50);
+		REQUIRE(cursor_first.cursor_y  ==  75);
+	}
+
+	SECTION("To 125,30") {
+		test_display.set_cursor_position(
+		static_cast<uint8_t>(r2d2::claimed_display_cursor::OPEN_CURSOR), 125, 30);
+		
+		auto cursor_second =  test_display.get_cursor(
+		static_cast<uint8_t>(r2d2::claimed_display_cursor::OPEN_CURSOR));
+		
+		REQUIRE(cursor_second.cursor_x  ==  125);
+		REQUIRE(cursor_second.cursor_y  ==  30);
+	}
+}
+```
+</details>
+
+### Manipulating the cursor position out of bounds:
+This test focuses on the behavior of cursors when they are moved to a out of bounds position, since a user might not know the size of the display or just accidentally puts in a to high number for the position. The cursor has the functionality to keep its current position when a new positions is out of the screen. If only one (x or y) is out of bounds the other will be set to the new position but the out of bounds one will remain the same as the current position. This test consists of three parts.
+* Testing only X out of bounds and Y within bounds.
+*  Testing only Y out of bounds and X within bounds.
+* Testing both out of bounds.
+These tests use the same dummy display so this is constructed first, see code below. Each test section sets the start position of the cursor again to prevent the earlier position change from affecting the test results.
+
+<details><summary>Code</summary>
+
+``` C++
+/*
+* Testing the cursor position manipulation using the set_cursor_position frame
+* The cursor used is the open_cursor
+* The test consists of 3 parts testing both X,Y out of bounds and each seperatly.
+*
+* The test will try to move the cursor to (130,50),(50,180),(130,180)
+* since either X,Y or both are out of bounds the cursor,
+* will remain on the start position for the out of bounds position
+*/
+TEST_CASE("Manipulate cursor position out of bounds",
+"[cursor, position, internal_communication]") {
+	// The bus itself doesn't take any constructor arguments
+	r2d2::mock_comm_c mock_bus;
+
+	// Dummy display does nothing in set_pixel
+	r2d2::display::display_dummy_c<r2d2::display::st7735_128x160_s> test_display;
+ 
+	r2d2::display::module_c module(mock_bus, test_display);
+
+```
+</details>
+
+#### Only X out of bounds.
+This test uses a X out of bounds value namely 130 the screen is only 128 pixels wide so this X is out of bounds. This means the X should remain at the start_x value. The Y value of 50 is within bounds so the Y position should be new_y.
+
+<details><summary> Code</summary>
+
+``` C++
+SECTION("X out of bounds"){
+	constexpr  uint8_t start_x =  50;
+	constexpr  uint8_t start_y =  75;
+
+	// Send the cursor to 50,75
+	auto frame_start_pos =  mock_bus.create_frame<r2d2::frame_type::CURSOR_POSITION>(
+	{static_cast<uint8_t>(r2d2::claimed_display_cursor::OPEN_CURSOR), start_x, start_y});
+
+	// Actually place the frame on the bus, so the module
+	// can see and process it.
+
+	mock_bus.accept_frame(frame_start_pos); 
+
+	module.process(); 
+
+	//send cursor to 130,50
+	//130 being out of bounds 50 is within bounds.
+
+	constexpr  uint8_t new_x =  130;
+	constexpr  uint8_t new_y =  50;  
+
+	auto frame_pos =  mock_bus.create_frame<r2d2::frame_type::CURSOR_POSITION>(
+	{static_cast<uint8_t>(r2d2::claimed_display_cursor::OPEN_CURSOR), new_x, new_y});
+
+	mock_bus.accept_frame(frame_pos); 
+
+	module.process();
+
+	auto cursor_post =  test_display.get_cursor(static_cast<uint8_t>(r2d2::claimed_display_cursor::OPEN_CURSOR));
+
+	REQUIRE(cursor_post.cursor_x  == start_x);
+	REQUIRE(cursor_post.cursor_y  == new_y);
+}
+```
+</details>
+
+#### Only Y out of  bounds:
+This test uses a Y out of bounds value namely 180 the screen is only 160 pixels wide so this Y is out of bounds. This means the Y should remain at the start_y value. The X value of 50 is within bounds so the X position should be new_x.
+
+<details><summary>Code</summary>
+
+``` C++
+SECTION("Y out of bounds"){
+	constexpr  uint8_t start_x =  50;
+	constexpr  uint8_t start_y =  75;
+	// Send the cursor to 50,75
+	auto frame_start_pos =  mock_bus.create_frame<r2d2::frame_type::CURSOR_POSITION>(
+	{static_cast<uint8_t>(r2d2::claimed_display_cursor::OPEN_CURSOR), start_x, start_y});
+ 
+	// Actually place the frame on the bus, so the module
+	// can see and process it.
+	mock_bus.accept_frame(frame_start_pos);
+
+	module.process();
+
+	//send cursor to 50,180
+	//180 being out of bounds 50 is within bounds.
+	constexpr  uint8_t new_x =  50;
+	constexpr  uint8_t new_y =  180;
+
+	auto frame_pos =  mock_bus.create_frame<r2d2::frame_type::CURSOR_POSITION>(
+	{static_cast<uint8_t>(r2d2::claimed_display_cursor::OPEN_CURSOR), new_x, new_y});
+
+	mock_bus.accept_frame(frame_pos);
+	module.process(); 
+
+	auto cursor_post =  test_display.get_cursor(static_cast<uint8_t>(r2d2::claimed_display_cursor::OPEN_CURSOR));
+
+	REQUIRE(cursor_post.cursor_x  == new_x);
+	REQUIRE(cursor_post.cursor_y  == start_y);
+}
+
+```
+</details>
+
+#### X and Y out of bounds:
+This test uses a Y out of bounds value namely 180 the screen is only 160 pixels wide so this Y is out of bounds. This means the Y should remain at the start_y value. The X value of 130 is also out of bounds so the X position should remain at start_x.
+
+<details><summary>Code</summary>
+
+``` C++
+SECTION("X and Y out of bounds"){
+	constexpr  uint8_t start_x =  50;
+	constexpr  uint8_t start_y =  75;
+	// Send the cursor to 50,75
+
+	auto frame_start_pos = mock_bus.create_frame<r2d2::frame_type::CURSOR_POSITION>(
+	{static_cast<uint8_t>(r2d2::claimed_display_cursor::OPEN_CURSOR), start_x, start_y});
+
+	// Actually place the frame on the bus, so the module
+	// can see and process it.
+	mock_bus.accept_frame(frame_start_pos);
+	module.process();
+
+	//send cursor to 130,180
+	//130 and 180 being out of bounds.
+	constexpr  uint8_t new_x =  130;
+	constexpr  uint8_t new_y =  180;
+
+	auto frame_pos =  mock_bus.create_frame<r2d2::frame_type::CURSOR_POSITION>(
+	{static_cast<uint8_t>(r2d2::claimed_display_cursor::OPEN_CURSOR), new_x, new_y});
+
+  
+	mock_bus.accept_frame(frame_pos);
+	module.process();
+ 
+	auto cursor_post =  test_display.get_cursor(static_cast<uint8_t>(r2d2::claimed_display_cursor::OPEN_CURSOR));
+
+	REQUIRE(cursor_post.cursor_x  == start_x);
+	REQUIRE(cursor_post.cursor_y  == start_y);
+}
+```
+</details>
+
+### Manipulating the cursor position through character writing:
+The previous test focused on setting the cursors position through giving it specific values, this test checks if the cursor moves the correct amount after writing a character. The font used for writing characters is 8 pixels wide, so after each character the cursor should have moved 8 pixels.
+The test is made up out of two parts, one checking the cursor movement within the screen bounds and the other out of the screen bounds. The string used to test the cursor placement is the following `Test!` this sting has a length of 5 characters and the cursor should move 5*8 = 40 pixels to the right  after writing the string. While writing characters the Y position is not manipulated. Both tests use the same test display the below code is shared for both tests:
+
+<details><summary>Code</summary>
+
+``` C++
+TEST_CASE("Manipulate cursor position through character writing",
+"[cursor, internal_communication]") {
+	// The bus itself doesn't take any constructor arguments
+	r2d2::mock_comm_c mock_bus;
+	// Dummy display does nothing in set_pixel
+	r2d2::display::display_dummy_c<r2d2::display::st7735_128x160_s> test_display;
+ 
+	r2d2::display::module_c module(mock_bus, test_display);
+```
+</details>
+
+#### within bounds:
+In this part of the test the cursor starts at (50,75) this results in 128-50=78 remaining pixels on the right side of the cursor, so after writing the string the cursor should still be within the screen bounds and at the position (90,75).  
+
+<details><summary>Code</summary>
+
+```C++
+SECTION("Within bounds") {
+	constexpr  uint8_t start_x =  50;
+	constexpr  uint8_t start_y =  75;
+	constexpr  uint8_t string_length =  5;
+	// Send the cursor to 50,75
+	auto frame_pos = mock_bus.create_frame<r2d2::frame_type::CURSOR_POSITION>(
+	{static_cast<uint8_t>(r2d2::claimed_display_cursor::OPEN_CURSOR),start_x, start_y})
+
+	// Actually place the frame on the bus, so the module
+	// can see and process it.
+	mock_bus.accept_frame(frame_pos);
+
+	// Manually call the process function on the module
+	// to allow it to process everything.
+	module.process();
+ 
+	// Sanity check
+	auto cursor_pre =  test_display.get_cursor(
+	static_cast<uint8_t>(r2d2::claimed_display_cursor::OPEN_CURSOR));
+ 
+	REQUIRE(cursor_pre.cursor_x  == start_x);
+	REQUIRE(cursor_pre.cursor_y  == start_y);
+
+	auto frame_char =  mock_bus.create_frame<
+	r2d2::frame_type::DISPLAY_8X8_CHARACTER_VIA_CURSOR>(
+	{static_cast<uint8_t>(r2d2::claimed_display_cursor::OPEN_CURSOR),
+	{'T', 'e', 's', 't', '!'}});
+
+  	mock_bus.accept_frame(frame_char);
+	module.process();
+	auto cursor_post =  test_display.get_cursor(
+	static_cast<uint8_t>(r2d2::claimed_display_cursor::OPEN_CURSOR));
+	
+	REQUIRE(cursor_post.cursor_x  == start_x + (string_length *  8));
+	REQUIRE(cursor_post.cursor_y  == start_y);
+}
+```
+</details>
+
+#### out of bounds:
+This test focuses on testing if the cursor behaves correctly when writing more text then fits on the screen. Also know as running out of bounds. The start position for this test is (100,75) meaning only 28 pixels are left for writing characters. The string size is 40 so it won't fit as whole. The cursor will try to write as many characters as possible which will result in only writing `Tes` after writing the `s` the cursor is at position 124 of 128 so there is no more room for writing another character and the function stop writing. The test checks if the cursor is at position 124 and not overflowed to 132 for example.
+
+<details><summary>Code</summary>
+
+``` C++
+SECTION("Out of bounds") {
+	constexpr  uint8_t start_x =  100;
+	constexpr  uint8_t start_y =  75;
+	// Send the cursor to 100,75
+
+	auto frame_pos = mock_bus.create_frame<r2d2::frame_type::CURSOR_POSITION>(
+	{static_cast<uint8_t>(r2d2::claimed_display_cursor::OPEN_CURSOR),start_x, start_y});
+	
+	// Actually place the frame on the bus, so the module
+	// can see and process it.
+	mock_bus.accept_frame(frame_pos);
+
+	// Manually call the process function on the module
+	// to allow it to process everything.
+	module.process();
+
+	// Sanity check
+	auto cursor_pre = test_display.get_cursor(
+	static_cast<uint8_t>(r2d2::claimed_display_cursor::OPEN_CURSOR));
+
+	REQUIRE(cursor_pre.cursor_x  == start_x);
+	REQUIRE(cursor_pre.cursor_y  == start_y);
+	
+	auto frame_char = mock_bus.create_frame<
+
+	r2d2::frame_type::DISPLAY_8X8_CHARACTER_VIA_CURSOR>(
+	{static_cast<uint8_t>(r2d2::claimed_display_cursor::OPEN_CURSOR),
+	{'T', 'e', 's', 't', '!'}});
+ 
+	mock_bus.accept_frame(frame_char);
+	module.process();
+
+	auto cursor_post = test_display.get_cursor(
+	static_cast<uint8_t>(r2d2::claimed_display_cursor::OPEN_CURSOR));
+
+  	REQUIRE(cursor_post.cursor_x  ==  // should result in 124
+	(start_x + ((r2d2::display::st7735_128x160_s::width - start_x) /  8) *  8));
+
+	REQUIRE(cursor_post.cursor_y  == start_y);
+}
+
+```
+</details>
+
+
+
+### Changing the cursor color:
+Each cursor has the possibility of changing its color, each following object drawn with this cursor has this color. The color is set using the red,green and blue values given for each test. After setting the color using the `CURSOR_COLOR` frame, the color are checked by getting the cursor and the color values for each channel(r,g,b)
+This is a four part test, each test sets the cursor to another color starting with only single changes to only one color and after that a test setting it to white which requires a change to all the color parameters.
+all tests use the same dummy display which is constructed in the code block below.
+
+<details><summary> Code</summary>
+
+``` C++
+/*
+* The cursor also stores color, and thus has to be be able to be changed.
+* The test will take a color, change it to red, green, blue and white.
+*/  
+TEST_CASE("Change cursor color", "[cursor, internal_communication]") {
+	// The bus itself doesn't take any constructor arguments
+	r2d2::mock_comm_c mock_bus;
+ 
+	// Dummy display does nothing in set_pixel
+	r2d2::display::display_dummy_c<r2d2::display::st7735_128x160_s> test_display;
+ 
+	r2d2::display::module_c module(mock_bus, test_display);
+```
+
+</details>
+
+#### setting color to red:
+This part of the test sets the color of the cursor to red this will result in the following values (255,0,0).
+
+<details><summary>Code</summary>
+
+``` C++
+SECTION("To red") {
+	uint8_t red =  255;
+	uint8_t green =  0;
+	uint8_t blue =  0;
+	// Change the color to red
+	auto frame_color =
+	mock_bus.create_frame<r2d2::frame_type::CURSOR_COLOR>(
+	{static_cast<uint8_t>(r2d2::claimed_display_cursor::OPEN_CURSOR),red, green, blue});
+
+	// Actually place the frame on the bus, so the module
+	// can see and process it.
+	mock_bus.accept_frame(frame_color);
+	// Manually call the process function on the module
+	// to allow it to process everything.
+	module.process();
+
+	// Sanity check
+	auto cursor = test_display.get_cursor(
+	static_cast<uint8_t>(r2d2::claimed_display_cursor::OPEN_CURSOR));
+
+	auto cursor_color = cursor.cursor_color;
+
+	REQUIRE(cursor_color.red  == red);
+	REQUIRE(cursor_color.green  == green);
+	REQUIRE(cursor_color.blue  == blue);
+}
+```
+</details>
+
+#### setting color to green:
+This part of the test sets the color of the cursor to green this will result in the following values (0,255,0).
+
+<details><summary>Code</summary>
+
+``` C++
+SECTION("To green") {
+	uint8_t red =  0;
+	uint8_t green =  255;
+	uint8_t blue =  0;
+	// Change the color to green
+
+	auto frame_color =
+	mock_bus.create_frame<r2d2::frame_type::CURSOR_COLOR>(
+	{static_cast<uint8_t>(r2d2::claimed_display_cursor::OPEN_CURSOR), red, green, blue});
+
+	// Actually place the frame on the bus, so the module
+	// can see and process it.
+	mock_bus.accept_frame(frame_color);
+	
+	// Manually call the process function on the module
+	// to allow it to process everything.
+	module.process();
+
+	// Sanity check
+	auto cursor = test_display.get_cursor(
+	static_cast<uint8_t>(r2d2::claimed_display_cursor::OPEN_CURSOR));  
+
+	auto cursor_color = cursor.cursor_color;
+
+	REQUIRE(cursor_color.red  == red);
+	REQUIRE(cursor_color.green  == green);
+	REQUIRE(cursor_color.blue  == blue);
+}
+
+```
+
+</details>
+
+#### setting color to blue:
+This part of the test sets the color of the cursor to blue this will result in the following values (0,0,255).
+
+<details><summary> Code</summary>
+
+```C++
+SECTION("To blue") {
+	uint8_t red =  0;
+	uint8_t green =  0;
+	uint8_t blue =  255;
+
+	// Change the color to blue
+	auto frame_color =
+	mock_bus.create_frame<r2d2::frame_type::CURSOR_COLOR>({static_cast<uint8_t>(r2d2::claimed_display_cursor::OPEN_CURSOR),red, green, blue});
+
+  	// Actually place the frame on the bus, so the module
+	// can see and process it.
+	mock_bus.accept_frame(frame_color);.
+	
+  	// Manually call the process function on the module
+	// to allow it to process everything.
+	module.process();
+
+	// Sanity check
+	auto cursor = test_display.get_cursor(
+	static_cast<uint8_t>(r2d2::claimed_display_cursor::OPEN_CURSOR));
+
+  	auto cursor_color = cursor.cursor_color;
+	REQUIRE(cursor_color.red  == red);
+	REQUIRE(cursor_color.green  == green);
+	REQUIRE(cursor_color.blue  == blue);
+}
+```
+</details>
+
+
+#### setting color to white:
+This part of the test sets the color of the cursor to white this will result in the following values (255,255,255). 
+
+<details><summary>Code</summary>
+
+``` C++
+SECTION("To white") {
+	uint8_t red =  255;
+	uint8_t green =  255;
+	uint8_t blue =  255;
+	// Change the color to white
+
+	auto frame_color =
+	mock_bus.create_frame<r2d2::frame_type::CURSOR_COLOR>(
+	{static_cast<uint8_t>(r2d2::claimed_display_cursor::OPEN_CURSOR),red, green, blue});
+	
+	// Actually place the frame on the bus, so the module
+	// can see and process it.
+	mock_bus.accept_frame(frame_color);
+
+	// Manually call the process function on the module
+	// to allow it to process everything.
+	module.process();
+	
+	// Sanity check
+	auto cursor = test_display.get_cursor(
+	static_cast<uint8_t>(r2d2::claimed_display_cursor::OPEN_CURSOR));
+
+	auto cursor_color = cursor.cursor_color;
+
+	REQUIRE(cursor_color.red  == red);
+	REQUIRE(cursor_color.green  == green);
+	REQUIRE(cursor_color.blue  == blue);
+}
+
+```
+</details>
+
+## hardware tests:
+Not available at this point in time, are in the making.
 
 
 ## Notes
