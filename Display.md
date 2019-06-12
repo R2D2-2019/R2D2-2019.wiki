@@ -137,6 +137,7 @@ To get this module up and running you need to first wire up the according to dis
 
 ### Code example
 To use the code to display something you first have to include the file that matches the display, afterward, we have different functions to display different things, here is an example with the st7735 display:
+<details><summary>Click to view code example</summary>
 
 ```cpp
 #include <hwlib.hpp>
@@ -188,6 +189,7 @@ int main(void) {
     }
 }
 ```
+</details>
 
 ### Cursor usage
 If you have looked at the frame types, or the interface, you will notice the term cursor being used. What we mean with a cursor is a way to store information. When you want to work with display, you have to claim your own cursor (related to a module) in the internal communication library. Specifically in the "_claimed_display_cursor_" enum. Then, you can use that value as your cursor target (or cursor id, the terms are interchangeable).
