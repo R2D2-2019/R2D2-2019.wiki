@@ -6,8 +6,9 @@
 | 3 |[Research](#Research)  |
 | 4 |[Getting Started](#Getting-Started)  |
 | 5 |[UML Diagrams](#UML-Diagrams)  |
-| 6 |[Notes](#Notes) |
-| 7 |[Development log](#Development-Log) |
+| 6 |[Tests](#tests)|
+| 7 |[Notes](#Notes) |
+| 8 |[Development log](#Development-Log) |
 ---
 ## Description
 The display module is responsible for handling the input of the other modules and displaying it on a display.
@@ -336,6 +337,9 @@ Since this is a module we can always start with a single display and add other d
 
 The class diagram. This diagram is available on the drive.
 <a href="https://ibb.co/zPN4PZk"><img src="https://i.ibb.co/L9vZ91G/Display-c.jpg" alt="Display-c" border="0"></a><br />
+
+## Tests
+
 
 ## Notes
 - When drawing multiple characters, the cursor automatically moves 8 pixels per character written in the x-axis.
