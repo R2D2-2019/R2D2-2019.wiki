@@ -16,9 +16,11 @@
 |--|--|
 | 1 |[Description](#1-Description)  |
 | 2 |[Interface description](#2-Interface-description)  |
-| 3 |[Research](#3-Research)  |
-| 4 |[Recommendation](#4-Recommendation)  |
-| 5 |[Development log](#5-Development-Log)  |
+| 3 |[Activity diagrams and class diagram](#) |
+| 4 |[Research](#4-Research)  |
+| 5 |[Recommendation](#5-Recommendation)  |
+| 6 |[Development log](#6-Development-Log)  |
+
 
 ## 1. Description
 The external communication module is responsible for the following communication types:
@@ -61,27 +63,37 @@ For deploying the code for the ESP 8266 is the Arduino IDE used. You need to set
 6. Set your board type 
 7. Try to run the blink example from the Arduino IDE to test your configuration
 
+## 3. Activity diagrams and class diagram
 
-## 3. Research
+Class diagram of external communication:
 
-**3.1. Selected available wireless protocols**
+T.B.A by David de Jong
+
+<img src="https://i.imgur.com/44OLJAf.png" width="50%" height="50%">
+
+
+
+
+## 4. Research
+
+**4.1. Selected available wireless protocols**
 1.  IEEE 802.11 b/g/n (Wifi)
 2.  LoRa
 3.  Enhanced ShockBurst (ESB)
 
-**3.2. Why these protocols?**<br>
+**4.2. Why these protocols?**<br>
 These protocols have been selected because the hardware is "on-hand" and available. The product owner requested that we move fast and use already-bought hardware to keep costs low, so these have been selected.
 
-**3.3. Research question**<br>
-**3.3.1. Main question**<br>
+**4.3. Research question**<br>
+**4.3.1. Main question**<br>
 Which of the selected available wireless protocol provides the most bandwidth, smallest amount of packet loss and the least amount of latency when communicating 50 meters or further on an embedded device?
 
-**3.3.2. Sub questions**
+**4.3.2. Sub questions**
 1.  Which of the selected available wireless protocols provides the most bandwidth when communicating 50 meters or further on an embedded device?
 2.  Which of the selected available wireless protocols provides the smallest amount of packet loss when communicating 50 meters or further on an embedded device?
 3.  Which of the selected available wireless protocols provides the least amount of latency when communicating 50 meters or further on an embedded device?
 
-**3.3.3. Field tests**
+**4.3.3. Field tests**
 
 1.  IEEE 802.11 b/g/n (Wifi)<br>
  "**What is the maximum range of the ESP8266 while maintaining no packet loss?**" ([Measurement report](https://drive.google.com/open?id=1VM1M4yqs7OQBlBe_0exeZ8eW2mgkKjXX4OmHkfrJxMo))<br>
@@ -91,13 +103,13 @@ The maximum range of the ESP8266 is around 150 meters. Increasing the range furt
 **What is the maximum range of the NRF24L01 while maintaining packet losses below 40%? ([Measurement report](https://drive.google.com/open?id=1aTC5qk_C4MwuxpVKJ4HR_R5y227OdYptUusE0p6N-O4))**<br>
 The maximum range of the NRF24L01 is around 80 meters. Increasing the range further will result in huge delays, packet loss and even connection loss.
 
-### 3.4. More research documentation [link](https://drive.google.com/open?id=1YEv0rRthWBPvho3einJ44LrPwxoyvZtkPtMgxCMLkpQ)
+### 4.4. More research documentation [link](https://drive.google.com/open?id=1YEv0rRthWBPvho3einJ44LrPwxoyvZtkPtMgxCMLkpQ)
 
-## 4. Recommendation
+## 5. Recommendation
 
 Considering the different protocols and test results, we recommend that the 802.11 b/g/n protocol is used during the project for intrasystem communication.
 
-## 5. Development Log
+## 6. Development Log
 
 #### Target functionality
 - Communication between Arduino Due and an ESP8266 module
