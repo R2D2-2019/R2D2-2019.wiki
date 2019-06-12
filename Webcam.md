@@ -1,3 +1,4 @@
+
 # Webcam
 
 |index| subject |
@@ -20,10 +21,47 @@ Pretty straightforward, you want to be able to use the camera to capture light a
 - Network implementation
 A big part of the usage of the camera is to allow the operator to see what is happening around the robot and make decisions based on it.
 
+
+### Good to know 
+When a new edge case has been introduced it's imperative one understands how the camera works. I won’t be getting into the detailed ins-n-outs of how it works however I do feel obligated to highlight two misconceptions:
+
+#### “The camera gets all the light on the sensor at a single moment”
+It simply doesn’t. The 'problem' is in the [shutter](https://en.wikipedia.org/wiki/Shutter_(photography)). 
+
+As a point of reference, see it as a pointer to an index of 2d Array. Here’s a simple code example:
+```python
+sensor_data = [0,0,0,0], [0,0,0,0], [0,0,0,0]
+shutter_row = sensor_data[0]
+```
+Most readers might already see an issue happening when the sensor_data is mutated (i.e. it’s currently changing). Imagine I wish to loop through all values and getting the following situation:
+```python
+sensor_data = [0,0,0,0], [0,0,0,0], [0,0,0,0]
+shutter_row = sensor_data[0]
+sensor_data = [0,0,0,0], [1,0,0,0], [0,0,0,0]
+shutter_row = sensor_data[1]
+```
+
+You will end up with an image that is not what you expected, because the light on the sensor has changed. This can become a big issue when there are two objects who are moving at a different pace. [Take a helicopter, when you are filming a helicopter and are only focused on the cabin the rotors will look very odd.](https://www.youtube.com/watch?v=jQDjJRYmeWg ) This is because the image data is already manipulated when the shutter has reached it. 
+
+A solution to this problem is using a so called “Global shutter”, as the name implies it does what you originally might have expected. The downside is these are usually more expensive and are not available in Raspberry PI camera format. If the image is not what you expect it to be and there is motion in play, safe bet this issue has a lot to do with it. Increasing the FPS is a possible solution or even an entirely different camera.
+
+#### Idle state
+The camera is never “idle”. 
+
+You are not requesting data, that is something entirely different. What does this mean? 
+It means that the camera is still processing data in the background! Auto-exposures, contrast ratios, white balance, and a host of other processes are still running in the background. 
+
+What does this mean for the end user? It means that when you ask the camera for a frame, you are asking the current values regardless if the camera intended to use it for background processes. The odds are small that you will experience this, but there is the possibility the image looks blurry and odd, because the camera did not have any time to fix the image.
+
+For more information I recommend reading the [official documentation]( https://picamera.readthedocs.io) of the library
+
+
+
+
 ## 2. Interface description
 
 #### Input
-Light
+- Image sensor data
 #### Output
 What we have:
   - h264 output file
@@ -52,9 +90,9 @@ We researched the workings of the Pi Camera by studying the following source:
 
 ## 6. Development Log
 ###sprint 12
-On this sprint we started to implement the canbus in to the webcam class. A start was also made on the converter script to automatically convert h264 files to mp4 files. A few changes have to be made in the webcam class to make it easier. Videos and pictures need to be saved seperately. 
+On this sprint we started to implement the canbus into the webcam class. A start was also made on the converter script to automatically convert h264 files to mp4 files. A few changes must be made in the webcam class to make it easier. Videos and pictures need to be saved separately. 
 ### Sprint 11
-* Continu testing camera
+* Continue testing camera
   * Implement [concrete camera class](https://github.com/R2D2-2019/rgb_camera/commit/cf3040f0cb6af0cf8bdbdf59d3618bc9d6175c6c)
   *  Continued testing camera output (720p60fps capable)
 
@@ -67,8 +105,7 @@ On this sprint we started to implement the canbus in to the webcam class. A star
 * Begin writing the base (abstract) class for RGB camera
 
 ### Sprint 6
-We wanted to start development on the camera, however we needed to create the interface in collaboration with the other vision teams. Given the fact that we are supposed to switch modules in sprint 7 and we were not allowed to start up new modules, we did not get a chance to do so. During this sprint we have only managed to clean the trello board, create the wiki page and made the minutes for the requirements meeting. 
-
+We wanted to start development on the camera, however we needed to create the interface in collaboration with the other vision teams. Given the fact that we are supposed to switch modules in sprint 7 and we were not allowed to start up new modules, we did not get a chance to do so. During this sprint we have only managed to clean the Trello board, create the wiki page and made the minutes for the requirements meeting. 
 
 ### Sprint 5
 We've received the module, in cooperation with Sjoerd (Scrum master Team #5). On the 15th of April (2019) we had our requirements analysis with the PO. The following requirements have been decided:
