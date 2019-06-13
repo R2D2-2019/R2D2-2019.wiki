@@ -24,7 +24,7 @@ The module facilitates; it doesn't directly have "input" or "output".
 
 ## 4. UML Diagrams
 This is the UML class diagram for the module scheduler:
-[![Module-Scheduler.png](https://i.postimg.cc/qqggXrxV/Module-Scheduler.png)](https://postimg.cc/hQWScHYp)
+[![Module-Scheduler.png](https://i.postimg.cc/CL7dm443/Module-Scheduler.png)](https://postimg.cc/PPLtqY9y)
 
 ## 5. Unit Test
 -
