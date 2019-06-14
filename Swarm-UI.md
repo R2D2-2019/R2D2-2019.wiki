@@ -52,7 +52,7 @@ Download the latest version of the python build from [this](https://github.com/R
 After everything is downloaded, open up one terminal/command prompt and navigate to the r2d2-python-build folder and run "python3 manager/manager.py", this is required for all python modules. Then open a new terminal/command prompt, navigate to the r2d2-python-build again, and run "python3 modules/swarm_ui/main.py". Now you should enter the command line interface and be able to execute commands as you wish.
 
 ## Quicksetup
-Navigate to the directory you want the cli to be installed in, or the directory above an aleady install r2d2 build and run `git clone https://github.com/R2D2-2019/r2d2-python-build.git ; cd r2d2-python-build/ ; export PYTHONPATH="$PYTHONPATH:$PWD" ; cd modules/ ; git clone https://github.com/R2D2-2019/swarm_ui.git ; cd ..; python3 manager/manager.py & sleep 1 ;  python3 modules/swarm_ui/main.py ; pkill -9 -f manager/manager.py ; cd ..`
+Navigate to the directory you want the r2d2-build and swarm-cli to be installed in, or the directory above an already installed r2d2 build and run `git clone https://github.com/R2D2-2019/r2d2-python-build.git ; cd r2d2-python-build/ ; export PYTHONPATH="$PYTHONPATH:$PWD" ; cd modules/ ; git clone https://github.com/R2D2-2019/swarm_ui.git ; cd ..; python3 manager/manager.py & sleep 1 ;  python3 modules/swarm_ui/main.py ; pkill -9 -f manager/manager.py ; cd ..`
 
 
 ## Research
