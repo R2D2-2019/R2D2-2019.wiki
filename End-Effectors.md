@@ -66,6 +66,7 @@ These values can be between 1 - 16000 for this end effector, these values can be
 
 - d34 
 This pin is ment for sending the PWM(Pulse-width modulation) Signals to the Servo motor. these values are also integers(uint8_t) do not have a wide range compared to the a0. The range for this end effector will be around 10 - 35.
+Each integer is a position for the claw to be in. This means that the maximum of being opened and closed are const values for a certain end effector. These values still variate per different type of end effector.
 
 # 3. Research
 When the swarm is operational in the field, they operate as the third arm of a rescue worker. This means they need to be able to assist the rescue effort in ways unforeseen forehand. To fully equip the robots to deal with every situation that comes their way, end effectors offer a solution. Yet end effectors are a broad concept, and some may fit the use of the R2D2 project more than others.
