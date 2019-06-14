@@ -60,11 +60,11 @@ Depending on the input the claw will do as follows:
 | Yellow | a0 |
 
 ### Explanation
-####a0 
+-a0 
 This pin is ment for reading the Potentiometer on the SG90 Servo motor, it sends integer(uint16_t) values to the arduino.
 These values can be between 1 - 16000 for this end effector, these values can be used to detect collision if the claw has a hold on an object with a certain algorithm that is combined with the PWM signals. Furthermore about this algorithm will be explained in the research.
 
-####d34 
+-d34 
 This pin is ment for sending the PWM(Pulse-width modulation) Signals to the Servo motor. these values are also integers(uint8_t) do not have a wide range compared to the a0. The range for this end effector will be around 10 - 35.
 
 # 3. Research
