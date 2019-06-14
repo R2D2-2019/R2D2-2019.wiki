@@ -370,7 +370,7 @@ TEST_CASE("Default cursor initialization", "[cursor]") {
 </details>
 
 ### Manipulating the cursor position:
-This test focuses  on changing the cursor position around on the screen, it starts at at (0,0) in this test 2 positions are tested which are the following, (50,75) and (125,30) both positions are tested using the same cursor first setting it to (50,75) then checking if the cursor is at the correct position, then setting it to (125,30) and checking again if the cursor is at the correct position. **Note:** these test only include moving the cursor around within the screen bounds the out of bounds check is tested in another test.
+This test focuses  on changing the cursor position around on the screen, it starts at at (0,0) in this test 2 positions are tested which are the following, (50,75) and (125,30) both positions are tested using the same cursor first setting it to (50,75) then checking if the cursor is at the correct position, then setting it to (125,30) and checking again if the cursor is at the correct position. **Note:** these test only include moving the cursor around within the screen bounds. The out of bounds check is tested in another test.
 
 <details> <summary>Code</summary>
 
