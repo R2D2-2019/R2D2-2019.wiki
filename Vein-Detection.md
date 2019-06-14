@@ -15,7 +15,7 @@ The vein detection module will highlight veins detected in an image.
 This module will output a camera image with highlighted veins.
 
 ## 3. Class diagram
-<img src="https://i.imgur.com/6AOAl6e.png" border="0" alt="Class diagram end effectors"></a>
+<img src="https://i.imgur.com/6AOAl6e.png" border="0" alt="Class diagram vein detection"></a>
 
 ## 4. UML activity diagram
 [Activity diagram](https://drive.google.com/file/d/1_S4WCuqMYOP8Kv27CGp6GXdjzVMU4rig/view?usp=sharing)
