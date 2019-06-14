@@ -59,6 +59,10 @@ Depending on the input the claw will do as follows:
 | Orange | d34 |
 | Yellow | a0 |
 
+###Explanation
+a0-
+d34-
+
 # 3. Research
 When the swarm is operational in the field, they operate as the third arm of a rescue worker. This means they need to be able to assist the rescue effort in ways unforeseen forehand. To fully equip the robots to deal with every situation that comes their way, end effectors offer a solution. Yet end effectors are a broad concept, and some may fit the use of the R2D2 project more than others.
 
