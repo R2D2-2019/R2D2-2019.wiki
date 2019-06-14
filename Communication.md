@@ -69,7 +69,7 @@ Class diagram of external communication:
 
 T.B.A by David de Jong
 
-<img src="https://imgur.com/3trmPJD" width="50%" height="50%">
+<img src="https://i.imgur.com/3trmPJD.png" width="50%" height="50%">
 
 Activity diagram of ESP_c:
 
