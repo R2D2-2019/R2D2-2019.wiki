@@ -95,7 +95,9 @@ PWM_signal = claw_step + 13
 If the potentiometer reads a value that is too far off then that means that an object is blocking the claw from closing further, and the claw can stop closing and stay in the desired state holding the object.
 
 ### Detecting Collision
-Working with a expected_pot_value and a real pot_value makes it possible to detect collision
+Working with a expected/fake pot_value and a real pot_value makes it possible to detect collision. When the claw is closing both of the pot values will be almost similar as you can see in this diagram. Once the claw reaches the object while closing, the real value will stop giving the "expected values", meanwhile the fake pot value will give the "expected values". This means both values spread out from each other, once the difference is big enough it will stop closing and collision is detected.
+
+<img src="https://imgur.com/mYmgrlO" width="50%" height="50%">
 
 # 4. UML-diagrams
 
