@@ -59,7 +59,7 @@ Depending on the input the claw will do as follows:
 | Orange | d34 |
 | Yellow | a0 |
 
-###Explanation
+### Explanation
 a0-
 d34-
 
