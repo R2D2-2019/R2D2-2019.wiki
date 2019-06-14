@@ -41,6 +41,12 @@ The module should provide a reliable method of communication to the base station
 
 The base station support direct remote control of an individual robot. This means that it will issue control signals to robots. These signals are prioritized over generic communications since it is sensitive to latency.
 
+### Use Case
+
+Reasoning behind this use case is getting a good overview of the concept
+
+<img src="https://i.imgur.com/1ti99en.png" width="50%" height="50%">
+
 ## 2. Interface description
 #### Input
 -   When receiving: A message from the ether.
