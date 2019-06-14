@@ -61,11 +61,11 @@ Depending on the input the claw will do as follows:
 
 ### Explanation
 - a0 
-is for pot
+This pin is ment for reading the Potentiometer on the SG90 Servo motor, it sends integer values to the arduino.
+These values can be between 1 - 16000 for this end effector, with a certain algorithm these values can be used to detect collision if the claw has a hold on an object. Furthermore about this algorithm will be explained in the research.
 
 - d34 
-
-is for pwm signal
+This pin is ment for reading the PWM Signals
 
 # 3. Research
 When the swarm is operational in the field, they operate as the third arm of a rescue worker. This means they need to be able to assist the rescue effort in ways unforeseen forehand. To fully equip the robots to deal with every situation that comes their way, end effectors offer a solution. Yet end effectors are a broad concept, and some may fit the use of the R2D2 project more than others.
