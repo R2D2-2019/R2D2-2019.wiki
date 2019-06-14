@@ -97,7 +97,8 @@ If the potentiometer reads a value that is too far off then that means that an o
 ### Detecting Collision
 Working with a expected/fake pot_value and a real pot_value makes it possible to detect collision. When the claw is closing both of the pot values will be almost similar as you can see in this diagram. Once the claw reaches the object while closing, the real value will stop giving the "expected values", meanwhile the fake pot value will give the "expected values". This means both values spread out from each other, once the difference is big enough it will stop closing and collision is detected.
 
-<img src="<blockquote class="imgur-embed-pub" lang="en" data-id="5qZ5EPk"><a href="//imgur.com/5qZ5EPk">View post on imgur.com</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>" width="50%" height="50%">
+<img src="https://i.imgur.com/5qZ5EPk.png" width="50%" height="50%">
+<img src="https://i.imgur.com/p8X0TGD.png" width="50%" height="50%">
 
 # 4. UML-diagrams
 
