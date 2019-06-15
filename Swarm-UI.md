@@ -47,7 +47,8 @@ There will also be commands that are not necessarily frames, these commands are 
 
 ## Setup
 ### Setting up the python enviroment
-Download the latest version of the python build from [this](https://github.com/R2D2-2019/r2d2-python-build) link, using "git pull https://github.com/R2D2-2019/r2d2-python-build.git". Then enter the directory and after that, the modules sub directory. Here you have to download the latest Swarm UI from [this](https://github.com/R2D2-2019/swarm_ui) link, using "git pull https://github.com/R2D2-2019/swarm_ui.git".
+Download the latest version of the python build from [this](https://github.com/R2D2-2019/r2d2-python-build) link, using "git pull https://github.com/R2D2-2019/r2d2-python-build.git". Then enter the directory and after that, the modules sub directory. Here you have to download the latest Swarm UI from [this](https://github.com/R2D2-2019/swarm_ui) link, using "git pull https://github.com/R2D2-2019/swarm_ui.git". 
+Make sure to add the r2d2-python-build folder to your pythonpath.
 ### Running the command line interface
 After everything is downloaded, open up one terminal/command prompt and navigate to the r2d2-python-build folder and run "python3 manager/manager.py", this is required for all python modules. Then open a new terminal/command prompt, navigate to the r2d2-python-build again, and run "python3 modules/swarm_ui/main.py". Now you should enter the command line interface and be able to execute commands as you wish.
 
