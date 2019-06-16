@@ -1,5 +1,3 @@
-# Gyroscope sensor
-
 |index| subject |
 |--|--|
 | 1 |Description  |
@@ -10,12 +8,9 @@
 | 6 |Development log |
 
 ## 1. Description
-This module will determine the orientation of the robot using a gyroscope. Also the acceleration of the robot wil be determined and also the orientation of the robot to the north.
+This module will determine the orientation of the robot using a gyroscope. Also the acceleration of the robot will be determined and also the orientation of the robot to the north. By combining acceleration, gyro, en compass data a accurate orientation can be calculated. 
 
 ## 2. Interface description
-
-#### Input
--
 
 #### Output
 - The orientation of the gyroscope in 3axis.
@@ -33,7 +28,7 @@ The PO gave team 9 the order to first look at gyroscope sensors in the lab. This
 
 
 ## 4. UML diagrams
-
+![Gyro class diagram](http://i63.tinypic.com/2jfzreo.png)
 
 
 ## 5. Unit tests
