@@ -20,6 +20,10 @@
 
 
 ## 3. Research
+[What sensors are available for temperature measement?](https://docs.google.com/document/d/1gFogawqRqdWV_h872IEADgrDx0l9_8zfq3F9Fhd_44U/edit?usp=sharing)
+### Preface
+The PO gave team 9 the order to first look at temperature sensors in the lab. This is why this question can be answered  before the research on what kind of temperature sensors we need is done. The goal of this document is to research what temperature sensor is can be implemented with the least amount of work. 
+
 
 
 
