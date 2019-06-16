@@ -1,4 +1,20 @@
 # Installation
+## Test main
+
+    
+    auto bus = r2d2::i2c::i2c_bus_c(r2d2::i2c::i2c_bus_c::interface::interface_1, 400000);
+
+    r2d2::gyroscope::mpu9250_c gyro(bus);
+
+    for (;;) {
+
+        r2d2::gyroscope::gyro_data_s gyro_data = gyro.get_gyro_xyz();
+        hwlib::cout << "gx: "<< gyro_data.x << "\n" << "gy: "<< gyro_data.y << "\n"<< "gz: "<< gyro_data.z<< "\n\n";
+
+        r2d2::gyroscope::accel_data_s accel_data = gyro.get_accel_xyz();
+        hwlib::cout << "ax: "<< accel_data.x << "\n" << "ay: "<< accel_data.y << "\n"<< "az: "<< accel_data.z<< "\n\n";
+        hwlib::wait_ms(1000);
+    }
 
 ## Aansluitschema
 ![Aansluitschema mpu9250](http://i66.tinypic.com/14lst1v.png)
