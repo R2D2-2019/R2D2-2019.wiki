@@ -88,7 +88,7 @@ After checking for messages it will check if there is a message from the due and
 
 Activity diagram of external_communication_c:
 
-The diagram starts with reading the CAN_bus. If there is data from the CAN-bus it will send it to the ESP and then it will read the ESP. If there is no new data on the CAN it will go straight to reading the ESP. Then it will check if there is new data on the ESP and will send it to the CAN-bus if there is new data and it will start over the diagram, Else it will immediately start the diagram over.
+The diagram starts with reading the CAN_bus. If there is data from the CAN-bus it will send it to the ESP and then it will read the ESP. If there is no new data on the CAN it will go straight to reading the ESP. Then it will check if there is new data on the ESP and will send it to the CAN-bus if there is new data and it will start over the diagram, Else it will immediately start the diagram over. We chose to do it in a serial manner. The reason is because we want to minimalize the chance that the ESP is too busy with reading or writing and then skips a read or write. 
 
 <img src="https://i.imgur.com/s3TXAuy.png" width="15%" heigth="15%">
 
