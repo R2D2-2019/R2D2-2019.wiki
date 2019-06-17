@@ -154,7 +154,7 @@ White                  | 4             | Ground                                 
 | 15           | 3.3V        |
 
 ### Arduino shield diagram
-![](https://drive.google.com/uc?export=view&id=1stWTiiJCIlS5UOg8LQmbriK_DiE7emu9)
+![](https://cdn.discordapp.com/attachments/555469528843288626/590149162658430977/wiring.png)
 
 Fritzing bestand: https://drive.google.com/file/d/1xDFCwHwfHwnv5H3i32u6ML6j-KRMsCbn/view
 
