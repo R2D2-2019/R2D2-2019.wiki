@@ -82,7 +82,7 @@ Activity diagram of ESP_c:
 
 The diagram begins with starting up the Arduino Due. Then it will setup the Arduino Due so it can know what pin is for the ESP and set in the password and SSID of the ESP. It then checks if it connects. If it is not connecting it will retry it until it succeeds. It will then try to connect with the client and only continues if it succeeds. Then it will check again for the connection for the ESP and it will try to connect until it succeeds. If the client is gone it will try to connect again. If the due is available for reading it will read what the due wants to send and goes to check for the client, else it skips reading the due. It will do the same for the client.
 After checking for messages it will check if there is a message from the due and if the client is available. if it is available it will send the message to the client. Then it will check if the client has send a message and check if the due is available. If it is available it will send the message to the due. Afterwards it will check if the client is still connected and will make the same path again.
-
+We chose that we want to be sure that the connection is good before we try sending data for safety and/or sending data to nothing. If the due or client is not available we will skip them a loop. Otherwise we stand too long waiting to be available and are going to miss inputs
 
 <img src="https://i.imgur.com/fgLjFX8.png" width="50%" heigth="50%">
 
