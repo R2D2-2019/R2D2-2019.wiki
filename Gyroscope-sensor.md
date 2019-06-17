@@ -28,8 +28,22 @@ The PO gave team 9 the order to first look at gyroscope sensors in the lab. This
 
 
 ## 4. UML diagrams
-![Gyro class diagram](http://i63.tinypic.com/2jfzreo.png)
+![Gyro class diagram](http://i68.tinypic.com/34e3mtw.png)
 
+### Description
+The way this code is setup is fairly simple. Request data return data. This code does not need other design pattern to be clear and easily mutable.
+
+### mpu9250_c
+This class is responsible for the communication with the mpu9250 chip. This class tells the i2c bus at what register the mpu9250 chip is requesting data. This is done for gyroscope and acceleration data. 
+
+### gyro_data_s
+This struct  represents the data structure of the gyroscope data. The gyro data represents the change in orientation since the last time the data is being requested.
+
+### accel_data_s
+This struct represents the data structure of the acceleration data. The acceleration data represents the force that in being put on the chip at that moment.
+
+### mpu9250_adress_map
+This enum class contains all the register values form the mpu9250. This is being done so we don’t need to use magic values in the code.
 
 ## 5. Unit tests
 
