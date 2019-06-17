@@ -73,8 +73,8 @@ For deploying the code for the ESP 8266 is the Arduino IDE used. You need to set
 
 Class diagram of external communication:
 
-Reasoning for only two classes is to keep it simple for a complicated module. One class which is the ESP class is to control the hardware part of this module. The chip will be connected through SPI. The class also shows the connection between ESP's. Configuration is also handled in the class. 
-The External Communication class is the data controller. It makes communication between CAN bus and ESP possible. The class also controls data from USART to ESP.
+Reasoning for only two classes is to keep it simple and clear for a complicated module. One class which is the ESP class is to control the hardware part of this module. The chip will be connected through SPI. The class also shows the connection between ESP's. Configuration is also handled in the class. 
+The External Communication class is the data controller. It makes communication between CAN bus and ESP possible. The class also controls data from USART to ESP. 
 
 <img src="https://i.imgur.com/4hOT031.png" width="50%" height="50%">
 
