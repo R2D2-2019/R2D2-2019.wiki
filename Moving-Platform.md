@@ -61,6 +61,7 @@ In this research, a comparison between different ground, marine and aerial platf
 
 [Which type of platform is best for this project?](https://docs.google.com/document/d/1jOD8jfJ6-IHCHjUIqICIlPAuc4VlQVTYyELq6_njSkI/edit?usp=sharing)
 
+
 ## Beetle: Hardware test
 
 
@@ -77,20 +78,16 @@ Functions to test:
 | M1 full speed forward | Works |
 | M1 full speed backward | Works |
 | Break | Works |
+| 90 degrees turn left | Works |
+| 90 degrees turn right | Works|
+| Straight line forward | Not straight enough |
+| Straight line backward| Not straight enough | 
+| Move x centimeters forward | not yet implemented |
+| Move x centimeneters backward |  not yet implemented |
 
 [Document of testing: BEETLE](https://docs.google.com/document/d/1X6yY_nGSQVP-2y89PQnrDox13UDaZom6HZAaJ0LtK8o/edit?usp=sharing)
 
-## RHINO: Hardware test
-Functions to test:
-- Both motors full speed forward. 
-- Both motors full speed backwards.
-- M0 full speed forward
-- M0 full speed backward 
-- M1 full speed forward
-- M1 full speed backward 
-- Break
-
-[Document of testing: RHINO](https://docs.google.com/document/d/1FXH087L04zHBaf8RiTT0AQGMd7JAKw9M_OBxuXGBvag/edit?usp=drivesdk)
+[Beelte test video Turn 90 degrees forward and backward](https://drive.google.com/open?id=1twfhB8rRB8wNqgRQiF0WhM6V6hhMTR-7)
 
 [RHINO turn Test1](https://drive.google.com/file/d/1lXJkdVRAuTQec6OiS2mDRjKXy76CpZdk/view?usp=sharing)
 
