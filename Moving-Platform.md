@@ -187,17 +187,14 @@ There are some configurations parameters that can be set, these have some limita
 	
 This enum class contains all possible configuration parameters that can be set by the 2sv12v10 chip again these parameters have some overlap with the 2s9v1 chip so for reusability this has been set in an enum class.
 
-# 6. Notes
-
-# 7. Development log
-## Sprint 13
+### Update class Diagram
 Updated class diagram with the following items:
 
 These changes were made due to review of the current class diagram. We had an empty implementation of the move functions. These (implementations of) these functions will be added when the moving_platform can actually receive a coördinate and move there. This will not be ready until navigation, mapping and swarm activity are ready.
 Furthermore, there were some style errors: typo’s and inconsistency according to style guide.
 
 Changes are listed below.
-
+```
 moving_platform_c: 
 - speed & steering_angle are now private instead of protected.
 - base_module_c was missing.
@@ -229,7 +226,12 @@ rhino_c:
 - added 2 motor_encoder pins to the constructor.
 - added _c postfix to class.
 - move(const int8_t &, const int8_t&) has been removed.
+```
 
+# 6. Notes
+
+# 7. Development log
+## Sprint 13
 
 ## Sprint 11
 The qik-motor controller code has now been finished with all the required features. The qik code has also been edited so that most of the code duplication has been removed. We also made it easier to debug the motor controller with overloads of the << operator for the error codes.
