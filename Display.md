@@ -858,6 +858,15 @@ Not available at this point in time, are in the making.
 - Before a cursor is about to go beyond the width of the screen, it will stop drawing characters. This means that it currently does not continue on the next line.
 
 ## Development Log
+- ### Sprint 13
+    - Added software test for cursor out of bounds check
+    - Added descriptions for software tests to wiki
+    - Started work on research regarding text color and viewing angle/light intensity
+- ### Sprint 12
+    - Merged all earlier code into master
+    - changed some code based on PR feedback
+    - Updated class diagram based on the PR feedback
+    - [link to pr](https://github.com/R2D2-2019/display/pull/36)
 - ### Sprint 11
     - Made display templates.
     - Separated the display and chip, added an option to set the offset and screen size.
