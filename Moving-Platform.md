@@ -192,6 +192,47 @@ This enum class contains all possible configuration parameters that can be set b
 # 6. Notes
 
 # 7. Development log
+## Sprint 13
+Updated class diagram with the following items:
+
+These changes were made due to review of the current class diagram. We had an empty implementation of the move functions. These (implementations of) these functions will be added when the moving_platform can actually receive a coördinate and move there. This will not be ready until navigation, mapping and swarm activity are ready.
+Furthermore, there were some style errors: typo’s and inconsistency according to style guide.
+
+Changes are listed below.
+
+moving_platform_c: 
+- speed & steering_angle are now private instead of protected.
+- base_module_c was missing.
+- set_speed is now pure virtual.
+- set_steering is now pure virtual
+- move(const int8_t &) is now virtual instead of pure virtual
+- move(const int8_t &) is now virtual move(const uint16_t &)
+- move(const int8_t &, const int8_t&) has been removed.
+
+turtle_c:
+- Added 2 motor_encoder pins to the constructor.
+- Fixed typo's
+- added _c postfix to class.
+- move(const int8_t &, const int8_t&) has been removed.
+
+beetle_c:
+- added 2 motor_encoder pins to the constructor.
+- Fixed typo's
+- added _c postfix to class.
+- move(const int8_t &, const int8_t&) has been removed.
+
+turtle_encoder_c:
+- renamed class from encoder to turtle_encoder
+- Added return type of get_speed()
+- Changed time to interval
+- Change time type from int8_t to uint64_fast_t
+
+rhino_c:
+- added 2 motor_encoder pins to the constructor.
+- added _c postfix to class.
+- move(const int8_t &, const int8_t&) has been removed.
+
+
 ## Sprint 11
 The qik-motor controller code has now been finished with all the required features. The qik code has also been edited so that most of the code duplication has been removed. We also made it easier to debug the motor controller with overloads of the << operator for the error codes.
 Since there are many cables involved, especially when other arduinos and the canbus are connected. This is why I have made a design and a prototype board to click on the Arduino. Since there was Tuesday a strike, I was not able to finish this…
