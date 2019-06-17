@@ -152,3 +152,12 @@ Considering the different protocols and test results, we recommend that the 802.
 - SPISlave is a bust. Looking into using the ESP-01 with AT-commands over a serial connection (UART).
 - Created test code using the USART library [test code](https://drive.google.com/file/d/1etyeK6Q0kw0uJIdIoeO5FKgUmQ-B6cYP/view?usp=sharing). **NOTE:** code doesn't work yet. There is a problem in the USART library, problem has been submitted.
 
+### Sprint 12
+- Product owner made this module a first priority
+- Planned for 3 things to get fast prototypes to make sure there is something to demonstrate and work with.
+-- 1. Create system that connects two points wireless, this allows for example separate manual control and moving platform
+-- 2. Create multipoint system that allows multiple points to be connected, there is no filter or selection about who gets which message.
+-- 3. Create a system in which a central system decides which modules are communicating, this allows for more or less multiple can-busses on the same wireless network
+- Started with research about difference between ESP8266 and ESP32
+- Started research on peer to peer and client-server
+
