@@ -45,8 +45,9 @@ Not implemented yet:
 ### Qik2s12v10
 For the Beetle and the Rhino are the qik2s12v10 motorcontrollers used. They are communicating via usart to the board.
 See figure below for the wiring scheme.
-![Wiring scheme qik2s12v10](https://cdn.discordapp.com/attachments/555469528843288626/580484478032412682/unknown.png)
+![Wiring scheme qik2s12v10](https://i.ibb.co/LpW52H6/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3535353436393532383834333238383632362f3538303438343437383033323431323638322f756e6b6e6f776e2e706e67.png)
 For 2 engines, the other is on the other side on the board, with also the red cable to the top. 
+The encoders were not properly connected to the board Probotis BV supplied. We soldered the ground and the 5 volts ourselves at the back of the board as you can see in the following [picture](https://drive.google.com/open?id=1K4JWM0nq5DL-dpNaeAats2l_pDCsijds).
 
 ### Turtle
 ![Wire scheme](https://imgur.com/baBQexp.png)
