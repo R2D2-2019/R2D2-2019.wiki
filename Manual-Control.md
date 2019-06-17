@@ -13,6 +13,14 @@ All robots need a type of controller to be given instructions. But we don't want
 ---
 
 ## Responsible Persons
+### Current team
+> Jordy (Code & Research)
+
+> Bas (Code & Research)
+
+> Vera (Code & Research)
+
+### Previous team
 > Tony(Researcher) 
 
 > Marty(Researcher)
@@ -22,7 +30,9 @@ All robots need a type of controller to be given instructions. But we don't want
 ---
 
 # Description
-A module that reads what type of button is pressed from a PS2 controller and which direction the analog sticks are pushed. The module also read from a "Trust Formula race master" wheel which direction its pulled, which of its pedals is pressed and from a PC keyboard.
+This module will make it easier for other modules to use controllers to manually control their module. We will support multiple types of controllers so the rescue workers can use whatever controller is most suitable for their task. 
+
+We support multiple controllers by mapping them all to the same controller, [the "R2D2 controller"](https://github.com/R2D2-2019/R2D2-2019/wiki/Manual-Control#uml-diagrams), this controller is based on the buttons of a Xbox 360 controller. Every controller will act like it is the "R2D2 Controller", including steering wheels, joysticks and regular controllers.
 
 ## User stories
 As an operator I want to control the robot on the computer and on a controller.
