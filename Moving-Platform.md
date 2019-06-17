@@ -149,7 +149,8 @@ There is a click on design, so the qik2s12v10 does not need wiring. The prototyp
 
 # 5. UML-Diagrams
 
-![Class diagram](https://user-images.githubusercontent.com/31653244/59593022-7a024d00-90f1-11e9-8de6-94067673fb3a.png)
+![Class Diagram](https://user-images.githubusercontent.com/31653244/59596713-8938c900-90f8-11e9-9f37-209695454fbc.png)
+
 
 ## Class diagram explanation
 
