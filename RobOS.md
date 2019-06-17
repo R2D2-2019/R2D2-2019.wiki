@@ -15,12 +15,14 @@
 |--|--|
 | 1 |[Description](#1-Description)  |
 | 2 |[RobOS current state](#2-robOS-current-state)  |
-| 3 |[How to use RobOS](#3-How-to-use-RobOS)  |
+| 3 |[Diagrams](#3-Diagrams)  |
+| 4 |[How to use RobOS](#4-How-to-use-RobOS)  |
 # 1. Description
 
 <p>RobOS is the operating system that combines all modules by handling their internal communication. RobOS listens for frame_types processes frame_types and send beck out frame_types. These frame types are packets in the shape of structs with different data elements. RobOS can acces these elements to either copy, send or change the data that is stored in these elements.</p>
 
 # 2. RobOS current state
+<p>17-6-2019: The robOS structure is redefined to be more modular to prevent the robOS being used as a proxy. The code is not yet adapted to this and the release branch has to be cleaned up. </p>
 
 <p>16-5-2019: RobOS is now setup for the first demo scheduled on 22th May. In short, for this demo RobOS will be handling 5 modules. "Manual control", "moving platform", "distance sensor", "power" and "display". RobOS can now listen to the frames send by "manual control", "distance sensor" and "power". RobOS can send frames to "display" and "moving platform."</p>
 
@@ -28,9 +30,16 @@
   <img src="https://imgur.com/wc8vI08.png" width="60%" height="60%">
 </p>
 
-# 3. How to use RobOS
+# 3. Diagrams
+## 3.1 UML
+Todo
+## 3.2 Position in the system
+![RobOS Idea](https://user-images.githubusercontent.com/22635990/59596240-9ef9be80-90f7-11e9-9a9a-013cf6c5595f.png)
 
-## 3.1. Creating a new module
+
+# 4. How to use RobOS
+
+## 4.1. Creating a new module
 
 In order to add a module to RobOS you first need to add a new class for this module.
 In this example we will be adding the temperature module
@@ -85,10 +94,10 @@ In this example it only prints the ambient temperature and object temperature, w
 
 Printing something in the terminal is not the use case of the RobOS module and is just as an example. In the actual temperature module code, the received temperature is using the `display_ostream.hpp` class to send the temperature to a display.
 
-## 3.2. Making use of the new module
+## 4.2. Making use of the new module
 
 1. Inside `code->headers->frame_handler.hpp` include the newly created module.
-2. Inside the switch statement add a case for your new module, it should look like this:<br>
+1. Inside the switch statement add a case for your new module, it should look like this:<br>
 ```c++
 case temperature_frame_action_c::action_type:
 	temperature_frame_action_c(comm, frame).reply_to_data();
@@ -96,11 +105,13 @@ case temperature_frame_action_c::action_type:
 ```
 **Note:** replace `temperature_frame_action_c` with your created module.
 
-3. Go to `code->headers->module.hpp` inside the `comm.listen_for_frames` function add the required frame, in our case it is `frame_type::TEMPERATURE`.
+1. Go to `code->headers->module.hpp` inside the `comm.listen_for_frames` function add the required frame, in our case it is `frame_type::TEMPERATURE`.
 **Note:** The maximum amount of frames you can listen for the time is 8, this won't be enough in the near future, if more then 8 are going to be necessary you will need to talk to Lex or Koen.
-4. Congrats you made it to the end 🎉 you should now be able to upload RobOS to the Due and the frames should be getting processed.
+1. Congrats you made it to the end 🎉 you should now be able to upload RobOS to the Due and the frames should be getting processed.
 
-## Development Log
+## 5 Development Log
+Sprint 18 (19-6-19):
+The position and role of RobOS is refined and diagrams are made. The main idea behind the role is to maintain control over the system but can be bypassed by sensors that require a high bandwidth such as audio and video. 
 
 Sprint x(May 15th ->):
 First version RobOS including a mock test.
