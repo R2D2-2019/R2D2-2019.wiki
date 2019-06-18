@@ -267,9 +267,9 @@ This diagram describes the controller interface. [click here](https://www.draw.i
 As shown in the image above, the controller has 10 buttons, 2 sliders (also know as triggers) and 2 joysticks. The idea is to bind all types of controllers to this layout. So if, for example, you have a steering wheel. You can bind the steering wheel to the x-axis of joystick_l. 
 
 #### Decisions:
-We chose to port all controllers to the R2D2-controller instead of porting all controllers to actions. This decision was because implementing the actions-method brought along a lot of implementing problems. In hindsight, the actions-method was too complex for what we needed from the R2D2-controller. 
+We chose to port all controllers to the virtual R2D2-controller(as shown in the image above) instead of porting all controllers to actions. This decision was because implementing the actions-method brought along a lot of implementing problems. In hindsight, the actions-method was too complex for what we needed from the R2D2-controller. 
 
-We also decided that the R2D2-controller looks like a Xbox controller. This is because this controller is very well known and a lot of controllers are based on those designs. Also, this controllers covers most of the input types. 
+We also decided that the virtual R2D2-controller looks like a Xbox controller. This is because this controller is very well known and a lot of controllers are based on those designs. Also, this controllers covers most of the input types. 
 
 Also we used enums for input types to prevent magic numbers. This also looks cleaner in the code. 
 
