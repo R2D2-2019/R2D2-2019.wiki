@@ -8,8 +8,10 @@
 |3.1|[How can the available gas sensors be implemented?](https://drive.google.com/open?id=1fJ5VdYwux1X5YncZ0iBUilYxPBqR8m6e)|
 | 3.2| [How can the selected dust sensors be implemented?](https://drive.google.com/open?id=1NHCJDZ2WEqQQxmEK63FHPDYCPHnYgVKG) | 
 | 3.5| [research measurement of gasses](https://github.com/R2D2-2019/R2D2-2019/wiki/Research-measurement-of-gasses)|
-| 4 |[UML Diagrams](https://github.com/R2D2-2019/R2D2-2019/wiki/Gas-Detection#4-uml-diagrams)  |
-| 5 | [Development Log](https://github.com/R2D2-2019/R2D2-2019/wiki/Gas-Detection#5-development-log) |
+| 4 | [UML Diagrams](https://github.com/R2D2-2019/R2D2-2019/wiki/Gas-Detection#4-uml-diagrams)  |
+| 5 | [Getting started]() |
+| 6 | [Unit tests]() |
+| 7 | [Development Log](https://github.com/R2D2-2019/R2D2-2019/wiki/Gas-Detection#5-development-log) |
 
 ## 1. Description
 The gas detection module collects all the data from the connected gas sensors. This module will then calculate the PPM values of the relevant gasses with the collected data. Those PPM (particles per million) values give a clear indication about how much of a certain gas is present. 
