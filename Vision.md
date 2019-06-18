@@ -1,6 +1,3 @@
-# Module X
-A module that does something, somehow.
-
 |index| subject |
 |--|--|
 | 1 |Description  |
@@ -12,56 +9,46 @@ A module that does something, somehow.
 | 7 |Development log |
 
 ## 1. Description
-Modules must be briefly described. The description must tell something about its applications and what it can and can't do.
+The Vision module is responsible for detecting QR codes in video frames (probably from the Camera module) and extracting their data so that other modules can react to/use it.
 
 ## 2. Interface description
-Interfaces must be described via the black box principle. Only the operations on a module and the results of these may be described. The implementation may not be described in this section. The interface is divided in two parts:
 
 #### Input
-The input description contains all data or actions that is necessary for the module to react to and work with.
-This includes the input it can get from other modules, e.g. The turn speed the motor controller should use.
-But it also includes input like timers or temperature.
+The module needs to receive a video feed frame-by-frame.
+
+Technical input:
+> TODO: Describe how we are receiving video frames.
 
 #### Output
-The output description contains all data or actions that the module outputs. This includes the data a camera outputs, the LEDs that turn on, the input on the screens, etc.
+Our output will be a CAN bus frame type that describes the data we extracted from the QR code.
 
-<sup>All interfaces must have inputs _and_ outputs</sup>
+Technical output:
+> TODO: describe the exact data our frame type holds.
 
 
 ## 3. Research
-The research part should be kept to a minimum. 
-It's recommended to paste an URL here to the designated research document. 
-An example of such a piece would be:
-
-### "What type of X do we need for Y?" 
-
-Put the Management summary for the research here.
-Link to drive document
-
-Keep in mind that this shouldn't bog the entire screen, if you feel like it's more useful to paste it on the page.
-Place it in a [details](https://gist.github.com/ericclemmons/b146fe5da72ca1f706b2ef72a20ac39d#file-example-md) tag.
+> Empty for now.
 
 ## 4. UML diagrams
-There is a shared drive, this can be used to link to Draw.io for drawing diagrams.
-It is recommended to show the different constructed diagrams here.
+> TODO: put Class and Activity diagram here.
 
 ## 5. Getting started
-There needs to be a small introduction of how people can start using your module for development. The following criteria under advisement when setting up your page:
-
-- Code example
-- Wiring tips
-- Advice for acquiring parts (are they in the lab? do you need to place an order?)
-
-Ensure that your user has all the information to actually get started that is specific to this module.
+> TODO: Put a code example with explanation here.
 
 ## 6. Unit tests
-This needs to be determined how the documentation exactly needs to be done. 
+
+### Video Feed tests
+These test if our VideoFeed class correctly connects to a USB webcam, correctly disconnects and if we're able to set and get the resolution of the camera.
+
+> More to follow.
 
 ## 7. Development log
-A quick summary of the work done to the specific module during the most recent sprint.
-Every summary has a header with the week/sprint, the most recent sprint needs to be above the older ones.
-Example:
-### Sprint 7
-This sprint we have researched X and programmed Y. The current state of the module is Z.
-### Sprint 6
-This sprint we have researched X and programmed Y. The current state of the module is Z.
+### Sprint 14
+- Had a conversation with Camera and SMM about our in- and output.
+- Sliced our work into different classes (QRCode, QR_Reader).
+- Implementing these classes.
+- Created a sequence diagram.
+
+### Sprint 13
+- Claimed this wiki and cleaned up/organized trello board from the old owners.
+- Quickly mocked up a couple Python scripts for detecting QR codes.
