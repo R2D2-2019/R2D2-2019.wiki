@@ -71,7 +71,13 @@ This is an overview of all the classes.
 \-
 
 ## 6. Development  Log
-### Spring 16
+### Sprint 18
+Refactoring of code + created UML diagrams.
+
+### Sprint 17
+Large refactoring
+
+### Sprint 16
 Implemented more functionality to the mlx chip. It can now get and set a refresh rate, 'ask' the chip if a new frame is available, set the reading pattern, get the Vdd, Ta and Gain parameters.
 
 ### Sprint 15
