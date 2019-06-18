@@ -104,6 +104,9 @@ Working with a expected/fake pot_value and a real pot_value makes it possible to
 
 <img src="https://i.imgur.com/GDozWzx.png" border="0" alt="Class diagram end effectors"></a>
 
+## Explanation
+We decided to make a base end_effector class and let the different kinds of end effectors inherit from the base class. The reason behind this is so that we can give a generic end_effector object to the module class which makes the module class compatible with every kind of end effector. Every end effector has to override the process function because it is impossible to make a generic process function that works with every single end effector. The type of the end effector gets set in the constructor of the end effector and can be requested with get_type() to get the type of end effector that is connected. The set_listen_for_frames function has to be overwritten by the end effector to set the frames that the module will listen to. By default the module will listen to all end effector frames but with the set_listen_for_frames you can for example listen to only claw frames. The last function that any end effector class has to overwrite is the reset function. This function is used to reset the end effector to its default state, this is different for every end effector. In case of the claw the reset function would open the claw.
+
 # 5. Unit tests
 The tests are still being worked on. We already tested if the claw can pick up cubes with the sizes 3x3x3 cm and 5x5x5 cm. We have not printed the tips of the claw so separate tests with the tips attached still need to be done. A thing that also could be tested is the grip on different materials and the amount of weight that the claw can hold.
 https://docs.google.com/document/d/1yCiF1QL_twKMFI9juPhW5864F3rBgfmaKQWeQEXYTNY/edit
