@@ -30,7 +30,18 @@ Technical output:
 > Empty for now.
 
 ## 4. UML diagrams
-> TODO: put Class and Activity diagram here.
+
+### Class Diagram
+> TODO: put Class diagram here.
+
+### Activity Diagram
+
+This activity diagram describes how our class structure interacts with each other and shows the 'flow' of our module.
+It describes the process it goes through each at setup and each update. The module class creates video feed and QR reader objects. it then gets a video frame from the video feed and passes it to the QR reader, which finds all barcodes in the frame and generates an instance of the QrQcode using the barcode data. The vision module takes the QrReader's list of QR codes generates a CAN frame type using the QrCode's data and puts it on the bus. When we've sent the entire list we're done. Class structure decisions can be found in the class diagram description. 
+
+![Activity Class Diagram](https://i.imgur.com/hMn4A3B.png)
+
+
 
 ## 5. Getting started
 > TODO: Put a code example with explanation here.
