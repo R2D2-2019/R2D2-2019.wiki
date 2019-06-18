@@ -17,6 +17,9 @@ This module will output a camera image with highlighted veins.
 ## 3. Class diagram
 <img src="https://i.imgur.com/6AOAl6e.png" border="0" alt="Class diagram vein detection"></a>
 
+### Explanation
+We decided to make a base vein detection class which processes the image and highlights the veins. We made a separate class for the camera to handle the incoming frames. For every feature that seemed to large to fit into 1 function we decided to make a separate class, in this case the HSV class. The HSV class is used to distinguish between the skin and background of the image. All features small enough to fit into 1 function such as CLAHE are a function inside the vein detection class.
+
 ## 4. UML activity diagram
 [Activity diagram](https://drive.google.com/file/d/1_S4WCuqMYOP8Kv27CGp6GXdjzVMU4rig/view?usp=sharing)
 The program starts in the camera class with turning on the camera. It then gets a frame of the camera and sends it to the display class. If you give it the command to check for veins then it will make a snapshot of the current frame and put a grey filter over it. We then follow the process of Vision to find if there are clear veins on the snapshot, if not it will return to just sending the frames to display. If the process of Vision is finished then it will overwrite the current result image which is by default black. Then it checks if the camera is on or off. If its on then it will continue the loop, else it will end the loop.
