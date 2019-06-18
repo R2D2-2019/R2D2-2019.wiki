@@ -39,6 +39,12 @@ Interfaces must be described via the black box principle. Only the operations on
 
 <img src= "https://trello-attachments.s3.amazonaws.com/5cd2a821401984562819fc8a/778x643/4ae911e6c449e0e159ca129be5596f61/Thermal_Vision_Class_Diagram.png" border="0" alt="Class diagram Thermal Vision"></a>
 
+<img src= "https://i.imgur.com/LMqeEqa.png" border="0" alt="Class diagram"></a>
+<img src= "https://i.imgur.com/xTnPoZf.png" border="0" alt="Class diagram"></a>
+<img src= "https://i.imgur.com/NGpAK9h.png" border="0" alt="Class diagram"></a>
+<img src= "https://i.imgur.com/Vr3wJZm.png" border="0" alt="Class diagram"></a>
+<img src= "https://i.imgur.com/W6gOyKl.png" border="0" alt="Class diagram"></a>
+
 ## 5. Unit Tests
 \-
 
