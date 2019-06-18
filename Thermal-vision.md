@@ -44,7 +44,7 @@ Interfaces must be described via the black box principle. Only the operations on
 <img src= "https://i.imgur.com/NGpAK9h.png" border="0" alt="Class diagram"></a>
 <img src= "https://i.imgur.com/Vr3wJZm.png" border="0" alt="Class diagram"></a>
 <img src= "https://i.imgur.com/W6gOyKl.png" border="0" alt="Class diagram"></a>
-
+<img src= "https://i.imgur.com/YStPQ3j.png" border="0" alt="Class diagram"></a>
 ## 5. Unit Tests
 \-
 
