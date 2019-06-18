@@ -39,11 +39,33 @@ Interfaces must be described via the black box principle. Only the operations on
 
 <img src= "https://trello-attachments.s3.amazonaws.com/5cd2a821401984562819fc8a/778x643/4ae911e6c449e0e159ca129be5596f61/Thermal_Vision_Class_Diagram.png" border="0" alt="Class diagram Thermal Vision"></a>
 
+<br>
+
+This is the `dynamic_var_c` class responsible for reading RAM data. RAM data changes the whole time.
+
 <img src= "https://i.imgur.com/LMqeEqa.png" border="0" alt="Class diagram"></a>
+
+<br>
+
+This is the `lookupable_c` class. It reads calibration data for every pixel given a row and col.
+
 <img src= "https://i.imgur.com/xTnPoZf.png" border="0" alt="Class diagram"></a>
-<img src= "https://i.imgur.com/NGpAK9h.png" border="0" alt="Class diagram"></a>
+
+<br>
+
+This is the `pixel_manipulator_c` class. It takes a `array<array<float, 32>, 24>` as parameter and it calculates the values to a temperature. There are multiple steps for converting it into a temperature.
+
+
 <img src= "https://i.imgur.com/Vr3wJZm.png" border="0" alt="Class diagram"></a>
+
+<br>
+
+The `static_var_c` class is responsible for reading EEPROM data and storing it into the `mlx90640_parameters_s` struct. Only done after POR once.
+
 <img src= "https://i.imgur.com/W6gOyKl.png" border="0" alt="Class diagram"></a>
+
+This is an overview of all the classes.
+
 <img src= "https://i.imgur.com/YStPQ3j.png" border="0" alt="Class diagram"></a>
 ## 5. Unit Tests
 \-
