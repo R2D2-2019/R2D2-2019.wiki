@@ -49,6 +49,48 @@ Here is an overview of which gas ID corresponds to which type of gas.
 | ALCOHOL | 3 | 
 
 ## 5. Getting started
+This module consists of multiple chips/breakout boards which are used to detect gasses. The supported chips/breakout boards are:
+
+| | Research about sensor | Sensor in our possession| Test sensor if hardware is working|Implement sensor with hwlib| Testplan for sensors|Write testcode for sensor|Testing sensor in test environment|Process test results| 
+|--|--|--|--|--|--|--|--|--| 
+| [MQ-2](#51-MQ-2) | **✔** |**✔** | **✔** | **✔**| | | | | 
+| [MQ-3](#52-MQ-3) | **✔** |**✔** | **✔** |**✔** | | | | | 
+| [DSM501A](#53-DSM501A) | **✔**| **✔** | **✔**|**✔** |  | | | 
+
+### 5.1 MQ-2
+
+### 5.2 MQ-3
+This breakout board is used to detect alcohol. The module could be connected to a digital input pin or analog input pin. The digital input is high when above a certain treshold set by the potentiometer. However as it is we only use the analog input. The analog input is read and calculations are performed to get a correct ppm output.
+
+The breakout board should be connected as displayed in the picture underneath. I will explain the pins from left to right: <br>
+- 1 VCC The 3.3-5V input voltage (red wire)
+- 2 GND The 0V reference voltage (black wire)
+- 3 D0 The digital output used for a trigger above potentiometer value (not connected)
+- 4 A0 The analog output used for analog values (blue wire)
+
+<img src="https://drive.google.com/uc?export=view&id=1107m8zDHx8XWlyXJ8X0svLSIP168xvZW" width="50%" height="50%"> <br>
+
+After connecting the breakout board you should clone the [gas detection](https://github.com/R2D2-2019/gas_detection) code and flash it on the microcontroller. The main should be configured so it can be used for the MQ-3. 
+Change the sensor_amount and gasses_amount to the desired amount and create the following objects as you want, the gas_s, mq_sensors_gas_curve_c, r2d2::gas_detection::gas_container_c<gasses_amount>, r2d2::gas_detection::mq_sensor_c<gasses_amount> and r2d2::gas_detection::module_c<sensors_amount, gasses_amount>.
+
+if you want to use mulitple sensors the objects discussed above should be configured so that all the sensors are constructed. Further explaination of how to use multiple sensors is discussed in the [multiple sensors](#54-multiple-sensors) section
+
+after that the sample_interval should be set and the process is called.
+```
+    // Setting interval and sample time for calibration.
+    mq_2.set_sample_interval_time(10, 500);
+    mq_2.calibrate();
+
+    // Setting interval and sample time for getting results.
+    mq_2.set_sample_interval_time(1, 20);
+
+    for (;;) {
+        gas_sensors.process();
+}
+```
+### 5.3 DSM501A
+
+### 5.4 Multiple sensors
 
 ## 6. Unit tests
 
