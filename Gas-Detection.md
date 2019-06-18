@@ -11,6 +11,8 @@
 | 4 | [UML Diagrams](#4-uml-diagrams)  |
 | 5 | [Getting started](#5-getting-started) |
 | 6 | [Unit tests](#6-unit-tests) |
+| 6.1 | [Hardware tests](#61-hardware-tests) |
+| 6.2 | [Software tests](#62-software-tests) |
 | 7 | [Development Log](#7-development-log) |
 
 ## 1. Description
@@ -93,6 +95,241 @@ after that the sample_interval should be set and the process is called.
 ### 5.4 Multiple sensors
 
 ## 6. Unit tests
+### 6.1 hardware tests
+### 6.1.1 MQ-2
+### 6.1.2 MQ-3
+### What are we going to test
+In this test we want to measure the raw values outputted by the MQ-3 module. The raw values will not be used in the code of gas detected, but a few calculations will be applied to the raw data. Using the raw data we can eventually calculate the result of the calculation if we want to. That is why we are going to measure the raw data.
+
+The distance at which the alcoholic substances are still detectable is important as well. When trying to measure alcoholic substances the substance should be in range of the module. We are going to test what the maximum range is.
+
+We are going to test and answer the following questions:
+- What is the maximum measuring distance of the MQ-3 module?
+- Does the MQ-3 module respond when various alcoholic and non-alcoholic substances are presented?
+
+### How are we going to test
+Before measuring using the mq-3 module we have to preheat the components. In the datasheet is stated that the preheat time is over 24 hours. For our test we preheat the module for 24 hours. After the preheat time is expired the test will start.
+
+Every alcoholic substance should be presented in the same distance and amount. That is why we use a amount of 2 centiliter per substance. We measure at the same distance every time. We will use multiple distances for testing purposes. The distances we will use is 1, 5, 10 centimeter. If the 10 centimeter distance is still easily detectable higher distances will be used.
+
+The largest distance is the noted when the value increases by at least 30 for a period of time of 30 seconds.
+
+Each substance is presented for 30 seconds. Between measurements we wait till the value is low again and the value is almost stable.
+
+The module is tested in a home environment. We chose to test the module in a home environment because the module should function everywhere. Not specifically  in a lab environment. In later test we might test what the impact of location/different air is on the output.
+
+During this test we used the analog output to check the values instead of the digital trigger output.
+
+The code we used to get the raw data of the breakout board is the following:
+<details><summary><b>Click here to display the code</b></summary>
+<p>
+
+```
+int main(void) {
+    // kill the watchdog
+    WDT->WDT_MR = WDT_MR_WDDIS;
+    hwlib::wait_ms(1000);
+    
+    // The pin to read the analogue value of mq_sensor.
+    auto mq_pin = hwlib::target::pin_adc(hwlib::target::ad_pins::a0);
+
+    for (;;) {
+        char input = '\0';
+        input = hwlib::cin.getc();
+        
+        if(input == 'a') {
+            hwlib::cout << mq_pin.read() << "\n";
+        }
+
+        if (input == 'b') {
+            hwlib::cout << "start\n";
+            for(int i = 30; i > 0; --i) {
+                hwlib::cout << mq_pin.read() << "\n";
+                hwlib::wait_ms(1'000);
+            }
+            hwlib::cout << "end\n\n";
+        }
+    }
+}
+```
+
+</p>
+</details>
+
+### What substances are used for testing
+The substances for testing the module are alcoholic drinks, pure alcohol and non-alcoholic drinks.
+
+The substances are poured into a small cup and presented to the module. and as explained before each substance is tested using 1 centiliter of the substance.
+
+**Alcoholic drinks:**
+- Hertog Jan 5.1%
+- Sherry medium 15%
+- Jagdschloss 35%
+- Jonge dubbele graan jenever 35%
+
+**Pure alcohol:**
+- 96% denatured alcohol (alcohol, denat and aqua)
+
+**non-alcoholic drinks:**
+- Tap water
+- Coca cola
+- Heineken 0.0%
+
+### Expected results
+All the alcoholic drinks should increase the raw output value of the module. We expect that the module reacts better on higher percentage alcoholic drinks and pure alcohol. We expect that the highest increase of value is when we present the pure alcohol. 
+
+We expect that the distance of the measurement matters. The amount of vapor that reaches the module decreases when the distance increases is what we think happens. The maximimum distance is expected to be around 10 centimeters.
+
+### Results
+
+The results of the tests are shown below. Click the result you want to see. A x in a cell means the alcoholic drink is not detectable at that range. The drink is not measured at this distances because of that.
+
+<details><summary><b>Click here to display the 10 cm results</b></summary>
+<p>
+
+**10cm**|**Hertog Jan 5.1%**|**Sherry medium 15%**|**Jagdschloss 35%**|**Jonge dubbele graan jenever 35%**|**96% denatured alcohol**|**Tap water**|**Heineken 0.0%**
+:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
+Base|284|x|x|x|324|x|x
+1|387|x|x|x|1047|x|x
+2|427|x|x|x|1235|x|x
+3|445|x|x|x|1345|x|x
+4|432|x|x|x|1484|x|x
+5|413|x|x|x|1528|x|x
+6|403|x|x|x|1575|x|x
+7|387|x|x|x|1628|x|x
+8|373|x|x|x|1580|x|x
+9|364|x|x|x|1655|x|x
+10|355|x|x|x|2253|x|x
+11|347|x|x|x|2634|x|x
+12|337|x|x|x|2819|x|x
+13|331|x|x|x|2922|x|x
+14|330|x|x|x|2925|x|x
+15|326|x|x|x|2853|x|x
+16|323|x|x|x|2742|x|x
+17|344|x|x|x|2626|x|x
+18|361|x|x|x|2514|x|x
+19|359|x|x|x|2424|x|x
+20|355|x|x|x|2351|x|x
+21|343|x|x|x|2264|x|x
+22|337|x|x|x|2166|x|x
+23|328|x|x|x|2080|x|x
+24|324|x|x|x|2006|x|x
+25|321|x|x|x|2405|x|x
+26|318|x|x|x|2880|x|x
+27|316|x|x|x|3008|x|x
+28|309|x|x|x|2925|x|x
+29|307|x|x|x|2701|x|x
+30|301|x|x|x|2470|x|x
+
+</p>
+</details>
+
+<details><summary><b>Click here to display the 5 cm results</b></summary>
+<p>
+
+**5cm**|**Hertog Jan 5.1%**|**Sherry medium 15%**|**Jagdschloss 35%**|**Jonge dubbele graan jenever 35%**|**96% denatured alcohol**|**Tap water**|**Heineken 0.0%**
+:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
+Base|278|270|x|x|332|x|x
+1|285|344|x|x|332|x|x
+2|285|349|x|x|330|x|x
+3|364|345|x|x|404|x|x
+4|471|340|x|x|456|x|x
+5|478|335|x|x|453|x|x
+6|460|330|x|x|445|x|x
+7|453|323|x|x|433|x|x
+8|453|320|x|x|738|x|x
+9|438|317|x|x|1365|x|x
+10|418|315|x|x|1546|x|x
+11|403|312|x|x|1457|x|x
+12|391|312|x|x|1371|x|x
+13|377|309|x|x|1465|x|x
+14|371|307|x|x|2486|x|x
+15|361|304|x|x|3047|x|x
+16|352|302|x|x|3268|x|x
+17|346|298|x|x|3231|x|x
+18|339|296|x|x|3019|x|x
+19|333|296|x|x|2795|x|x
+20|327|300|x|x|2568|x|x
+21|325|303|x|x|2413|x|x
+22|326|304|x|x|2646|x|x
+23|325|314|x|x|2963|x|x
+24|323|320|x|x|3165|x|x
+25|319|323|x|x|3273|x|x
+26|315|327|x|x|3107|x|x
+27|313|332|x|x|2837|x|x
+28|309|332|x|x|2636|x|x
+29|306|329|x|x|2423|x|x
+30|304|329|x|x|2219|x|x
+
+</p>
+</details>
+
+<details><summary><b>Click here to display the 1 cm results</b></summary>
+<p>
+
+**1cm**|**Hertog Jan 5.1%**|**Sherry medium 15%**|**Jagdschloss 35%**|**Jonge dubbele graan jenever 35%**|**96% denatured alcohol**|**Tap water**|**Heineken 0.0%**
+:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
+Base|307|280|315|277|330|x|x
+1|378|296|310|1816|336|x|x
+2|405|326|378|1680|335|x|x
+3|400|350|586|1559|331|x|x
+4|391|356|619|1449|631|x|x
+5|379|354|618|1354|832|x|x
+6|369|345|595|1270|792|x|x
+7|541|339|1089|1191|718|x|x
+8|703|334|1206|1123|662|x|x
+9|757|334|1297|1073|762|x|x
+10|759|335|1296|1027|1341|x|x
+11|716|569|1374|979|1455|x|x
+12|692|1008|1653|939|1947|x|x
+13|663|1049|2679|895|2875|x|x
+14|619|977|3170|855|2877|x|x
+15|581|898|3348|818|2639|x|x
+16|551|821|3437|779|2374|x|x
+17|523|759|3501|739|2136|x|x
+18|503|708|3535|707|1947|x|x
+19|482|668|3546|682|1796|x|x
+20|466|630|3537|656|1669|x|x
+21|452|600|3482|636|1636|x|x
+22|439|573|3402|614|1712|x|x
+23|424|551|3406|602|1781|x|x
+24|415|529|3455|611|1867|x|x
+25|405|510|3499|613|1892|x|x
+26|395|498|3483|610|1915|x|x
+27|388|490|3328|614|1934|x|x
+28|382|477|3118|603|2032|x|x
+29|375|464|2895|589|2053|x|x
+30|368|458|2708|573|2247|x|x
+
+</p>
+</details>
+
+<details><summary><b>Click here to display the maximum distances</b></summary>
+<p>
+
+-|**Hertog Jan 5.1%**|**Sherry medium 15%**|**Jagdschloss 35%**|**Jonge dubbele graan jenever 35%**|**96% denatured alcohol**|**Tap water**|**Heineken 0.0%**
+:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
+**Base**|284|270|296|277|314|320|321
+**Highest value**|323|320|316|294|512|316|325
+**Increment**|39|50|20|17|198|-4|4
+**Distance (cm)**|11|6|3|3|11|0|0.5
+
+
+</p>
+</details>
+
+#### summary
+All the alcoholic drinks are detected. However The amount of distance it takes to detect is different for all the drinks. Some of the drinks are detected when hold on a distance of 3 centimeters and others on a distance of 11 centimeter. 
+
+Tap water is not detected as an alcoholic drink and heineken 0.0% had a little increase in value. I do not count this as a detection. This could be an error in the breakout board and reading of the board.
+
+While testing we noticed that wind is a strong factor in measurement. While some wind is present in the direction of the breakout board then the value increases dramaticly. We tried to reduce this influence by measuring the substance inside a building where non/not much wind is present.
+
+The alcohol sensor works when presenting an alcoholic drink in a range of a minimum of 3 centimeters.
+
+### 6.1.3 DSM501A
+
+### 6.2 software tests
 
 ## 7. Development Log
 
