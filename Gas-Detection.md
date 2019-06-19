@@ -96,8 +96,8 @@ after that the sample_interval should be set and the process is called.
 
 ## 6. Unit tests
 ### 6.1 hardware tests
-### 6.1.1 MQ-2
-### 6.1.2 MQ-3
+#### 6.1.1 MQ-2
+#### 6.1.2 MQ-3
 <details><summary><b>What are we going to test</b></summary>
 <p>
 In this test we want to measure the raw values outputted by the MQ-3 module. The raw values will not be used in the code of gas detected, but a few calculations will be applied to the raw data. Using the raw data we can eventually calculate the result of the calculation if we want to. That is why we are going to measure the raw data.
@@ -340,7 +340,7 @@ What we should test further:
 </p>
 </details>
 
-### 6.1.3 DSM501A
+#### 6.1.3 DSM501A
 
 ### 6.2 software tests
 
