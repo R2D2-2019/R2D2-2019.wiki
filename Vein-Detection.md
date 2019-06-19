@@ -24,6 +24,8 @@ As you may have noticed, HSV is a separate class. While all the other steps for 
 
 The CLAHE function in vein-detection enhances the contrast using a limited histogram equalization. This makes the veins look more present since they are quite vague in the original frame obtained from an IR-camera.
 
+The image denoising function in vein-detection removes the salt and pepper noise created by using CLAHE. To remove the noise we have decided to use a median filter which works very well for removing this kind of noise.
+
 ## 4. Using the vein-detection module
 
 In order to make the vein detection work we have to start by downloading it from github. 
