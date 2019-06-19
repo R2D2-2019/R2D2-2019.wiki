@@ -233,6 +233,11 @@ rhino_c:
 
 # 7. Development log
 ## Sprint 13
+### Overall:
+UML class diagram is changed. This means we had to refactor the code. Master branch has the most updated code with the beetle class operational. Rhino code is still in the works of merging with Master(but has a working version on release).
+
+### Rhino:
+Rhino is now able to turn accurately with the encoders. The Rhino will be able to turn accurately with 0 to 180 degrees in both directions. The turn is made stationary, so at the moment you can't drive and turn at the same time.
 
 ## Sprint 11
 The qik-motor controller code has now been finished with all the required features. The qik code has also been edited so that most of the code duplication has been removed. We also made it easier to debug the motor controller with overloads of the << operator for the error codes.
