@@ -82,9 +82,10 @@ Currently, this is the overview of the class diagram. So far, only `uarm_swift_p
 - SNAM arm
 ### Sprint 13
 We have finished processing the comments from the code review of the pull request to the master branch.
+The previous sprint we had an issue with our uarm that the usb port broke off. This issue is apparently very common and multiple of the Uarm's have this issue. The last working Uarm has been taken from storage to be used and it has been tested for its basic functionalities.
 
 ### Sprint 12
-The Uarm had an issue where the usb port broke of, this has been mentioned to the ceo. This issue is apparently very common and multiple of the Uarm's have this issue. The last working Uarm has been taken from storage to be used and it has been tested for it's basic functionalities.
+The Uarm had an issue where the usb port broke of, this has been mentioned to the ceo. 
 
 ### Sprint 11
 We started looking at the PWM library and how to use it with the small SG90 servos. Small code was written as test but nothing major yet
