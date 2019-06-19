@@ -17,7 +17,8 @@
 | 1 |[Description](#1-Description)  |
 | 2 |[Interface description](#2-Interface-description)  |
 | 3 |[Research](#3-Research)  |
-| 4 |[Getting started](#5-Getting-started)
+| 4 |[Getting started](#4-Getting-started)
+| 5 |[Development log](#5-Development-log)
 
 
 ## 1. Description
@@ -54,20 +55,21 @@ We also used the datasheet that comes with the lidar [(datasheet)](https://drive
 We tested the HC-SR04 sensor in distances up to 4 meters, with different circumstances. Focusing mainly on the effect of wind and the shape of objects. From the tests we can derive that the sensor is accurate (1% deviation) up to 4 meters with normal circumstances (low-medium wind, flat object). High wind and a smaller/rounder object will cause the sensor to be less accurate. (up to 7.5% deviation).<br>
 Read the measurement report for more information and the test results.
 
+**3.3. Recommendation**
 
-## 4. Recommendation
 Because we tested the lidar and the ToF sensor we know for sure that the lidar is more usefull for the project, because it has a longer range, is more accurate and it scans in 360 degrees. The lidar is also able to detect shapes because it could make an image of different measurement points. <br>
 The ultrasone sensor also has a shorter range than the lidar and detects objects in a wider angle than the lidar so it can be handy in some circumstances.<br>
 <br>
 By reviewing all the measurements and the datasheets of the modules we came to the conclusion that we would recomend the lidar module to use as main distance detecting module and if needed we can add ultrasone sensor(s) to detecht objects like glass (objects with less than 80% light reflectiness).
 
 
-## 5. Getting started
+## 4. Getting started
 The lidar can easily be connected to the Due directly by connecting the coloured wires in the following way: 
 [image](https://drive.google.com/file/d/1p8dHeSFTrzzO2L1gD4lvhTBrvB8Yh3gr/view) <br>
 The code for the lidar is avaiable at [this github repo](https://github.com/R2D2-2019/distance_sensor/tree/master). [This class diagram](https://drive.google.com/file/d/1dTIUdaE67EWEu5KUVIcLmHjUDIHP2TRj/view) matches the code.
 
-## 6. Development log
+
+## 5. Development log
 
 ### Sprint 13
 This sprint the code has been updated to use the new usart library, the feature-interpret_data branch has been finished and merged with the feature-canbuspacket branch. Furthermore, the unit tests and the class diagram have been updated. 
