@@ -98,7 +98,8 @@ after that the sample_interval should be set and the process is called.
 ### 6.1 hardware tests
 ### 6.1.1 MQ-2
 ### 6.1.2 MQ-3
-### What are we going to test
+<details><summary><b>What are we going to test</b></summary>
+<p>
 In this test we want to measure the raw values outputted by the MQ-3 module. The raw values will not be used in the code of gas detected, but a few calculations will be applied to the raw data. Using the raw data we can eventually calculate the result of the calculation if we want to. That is why we are going to measure the raw data.
 
 The distance at which the alcoholic substances are still detectable is important as well. When trying to measure alcoholic substances the substance should be in range of the module. We are going to test what the maximum range is.
@@ -107,7 +108,11 @@ We are going to test and answer the following questions:
 - What is the maximum measuring distance of the MQ-3 module?
 - Does the MQ-3 module respond when various alcoholic and non-alcoholic substances are presented?
 
-### How are we going to test
+</p>
+</details>
+
+<details><summary><b>How are we going to test</b></summary>
+<p>
 Before measuring using the mq-3 module we have to preheat the components. In the datasheet is stated that the preheat time is over 24 hours. For our test we preheat the module for 24 hours. After the preheat time is expired the test will start.
 
 Every alcoholic substance should be presented in the same distance and amount. That is why we use a amount of 2 centiliter per substance. We measure at the same distance every time. We will use multiple distances for testing purposes. The distances we will use is 1, 5, 10 centimeter. If the 10 centimeter distance is still easily detectable higher distances will be used.
@@ -121,8 +126,6 @@ The module is tested in a home environment. We chose to test the module in a hom
 During this test we used the analog output to check the values instead of the digital trigger output.
 
 The code we used to get the raw data of the breakout board is the following:
-<details><summary><b>Click here to display the code</b></summary>
-<p>
 
 ```
 int main(void) {
@@ -156,7 +159,8 @@ int main(void) {
 </p>
 </details>
 
-### What substances are used for testing
+<details><summary><b>What substances are used for testing</b></summary>
+<p>
 The substances for testing the module are alcoholic drinks, pure alcohol and non-alcoholic drinks.
 
 The substances are poured into a small cup and presented to the module. and as explained before each substance is tested using 1 centiliter of the substance.
@@ -175,17 +179,24 @@ The substances are poured into a small cup and presented to the module. and as e
 - Coca cola
 - Heineken 0.0%
 
-### Expected results
+</p>
+</details>
+
+<details><summary><b>Expected results</b></summary>
+<p>
 All the alcoholic drinks should increase the raw output value of the module. We expect that the module reacts better on higher percentage alcoholic drinks and pure alcohol. We expect that the highest increase of value is when we present the pure alcohol. 
 
 We expect that the distance of the measurement matters. The amount of vapor that reaches the module decreases when the distance increases is what we think happens. The maximimum distance is expected to be around 10 centimeters.
 
-### Results
+</p>
+</details>
 
-The results of the tests are shown below. Click the result you want to see. A x in a cell means the alcoholic drink is not detectable at that range. The drink is not measured at this distances because of that.
-
-<details><summary><b>Click here to display the 10 cm results</b></summary>
+<details><summary><b>Results</b></summary>
 <p>
+The results of the tests are shown below. Click the result you want to see. A x in a cell means the alcoholic drink is not detectable at that range. The drink is not measured at this distances because of that.
+The values are raw data values directly from the chip. This is read using an analog input pin. The values does not represent any measure that is known. The values can be converted to ppm. We chose not to convert it to ppm for this test, because we wanted to focus purely on detection and not the values ppm values. An increase in the value in the table does mean a higher concentration of alcohol in the air. But the ppm value might does not scale lineair to the value outputted by the MQ-3. 
+
+**10 centimeter distance measurements**
 
 **10cm**|**Hertog Jan 5.1%**|**Sherry medium 15%**|**Jagdschloss 35%**|**Jonge dubbele graan jenever 35%**|**96% denatured alcohol**|**Tap water**|**Heineken 0.0%**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
@@ -221,11 +232,7 @@ Base|284|x|x|x|324|x|x
 29|307|x|x|x|2701|x|x
 30|301|x|x|x|2470|x|x
 
-</p>
-</details>
-
-<details><summary><b>Click here to display the 5 cm results</b></summary>
-<p>
+**5 centimeter distance measurements**
 
 **5cm**|**Hertog Jan 5.1%**|**Sherry medium 15%**|**Jagdschloss 35%**|**Jonge dubbele graan jenever 35%**|**96% denatured alcohol**|**Tap water**|**Heineken 0.0%**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
@@ -261,11 +268,7 @@ Base|278|270|x|x|332|x|x
 29|306|329|x|x|2423|x|x
 30|304|329|x|x|2219|x|x
 
-</p>
-</details>
-
-<details><summary><b>Click here to display the 1 cm results</b></summary>
-<p>
+**1 centimeter distance measurements**
 
 **1cm**|**Hertog Jan 5.1%**|**Sherry medium 15%**|**Jagdschloss 35%**|**Jonge dubbele graan jenever 35%**|**96% denatured alcohol**|**Tap water**|**Heineken 0.0%**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
@@ -301,11 +304,7 @@ Base|307|280|315|277|330|x|x
 29|375|464|2895|589|2053|x|x
 30|368|458|2708|573|2247|x|x
 
-</p>
-</details>
-
-<details><summary><b>Click here to display the maximum distances</b></summary>
-<p>
+**The maximum distances**
 
 -|**Hertog Jan 5.1%**|**Sherry medium 15%**|**Jagdschloss 35%**|**Jonge dubbele graan jenever 35%**|**96% denatured alcohol**|**Tap water**|**Heineken 0.0%**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
@@ -314,18 +313,32 @@ Base|307|280|315|277|330|x|x
 **Increment**|39|50|20|17|198|-4|4
 **Distance (cm)**|11|6|3|3|11|0|0.5
 
-
 </p>
 </details>
 
-#### summary
+
+<details><summary><b>Summary</b></summary>
+<p>
 All the alcoholic drinks are detected. However The amount of distance it takes to detect is different for all the drinks. Some of the drinks are detected when hold on a distance of 3 centimeters and others on a distance of 11 centimeter. 
 
 Tap water is not detected as an alcoholic drink and heineken 0.0% had a little increase in value. I do not count this as a detection. This could be an error in the breakout board and reading of the board.
 
-While testing we noticed that wind is a strong factor in measurement. While some wind is present in the direction of the breakout board then the value increases dramaticly. We tried to reduce this influence by measuring the substance inside a building where non/not much wind is present.
-
 The alcohol sensor works when presenting an alcoholic drink in a range of a minimum of 3 centimeters.
+
+</p>
+</details>
+
+<details><summary><b>Evaluation</b></summary>
+<p>
+The test we did is very focussed on the detection of alcoholic drinks. Other things like markers, make-up remover, beauty products and cleaning liquid does contain alcohol as well. These kind of substances should be tested too. The breakout board detects alcohol better when is it blown into it. Just keeping the alcohol in range is enough sometimes. But blowing alcohol to it makes it easier for the MQ-3 to detect.
+
+What we should test further:
+- Other alcoholic substances like markers, make-up remover, beauty products and cleaning liquid.
+- Blowing alcohol to the module from a larger distances.
+- The effect of other gasses in the air.
+
+</p>
+</details>
 
 ### 6.1.3 DSM501A
 
