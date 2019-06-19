@@ -194,7 +194,9 @@ We expect that the distance of the measurement matters. The amount of vapor that
 <details><summary><b>Results</b></summary>
 <p>
 The results of the tests are shown below. Click the result you want to see. A x in a cell means the alcoholic drink is not detectable at that range. The drink is not measured at this distances because of that.
-The values are raw data values directly from the chip. This is read using an analog input pin. The values does not represent any measure that is known. The values can be converted to ppm. We chose not to convert it to ppm for this test, because we wanted to focus purely on detection and not the values ppm values. An increase in the value in the table does mean a higher concentration of alcohol in the air. But the ppm value might does not scale lineair to the value outputted by the MQ-3. 
+The values are raw data values directly from the chip. This is read using an analog input pin. The values does not represent any measure that is known. The values can be converted to ppm. We chose not to convert it to ppm for this test, because we wanted to focus purely on detection and not the values ppm values. An increase in the value in the table does mean a higher concentration of alcohol in the air. But the ppm value might does not scale lineair to the value outputted by the MQ-3.
+
+The base is the starting point of the measurement. The module does in most cases already measure some alcohol in the air. The starting point from where the measurement has been started is the base. When we start measuring 30 times the base is the value when we pressed the start button of the measuring. The 30 measurements are taken 1 second apart from each other. Somethimes the value might go up and sometimes the value might go down because the concentration of alcohol in the air is getting higher of lower.
 
 **10 centimeter distance measurements**
 
@@ -305,6 +307,8 @@ Base|307|280|315|277|330|x|x
 30|368|458|2708|573|2247|x|x
 
 **The maximum distances**
+
+The highest value is the highest value measured when the alcoholic substance is hold on the distance in the table. The increment is the difference of the highest value and base value thus increment = highest value - base.
 
 -|**Hertog Jan 5.1%**|**Sherry medium 15%**|**Jagdschloss 35%**|**Jonge dubbele graan jenever 35%**|**96% denatured alcohol**|**Tap water**|**Heineken 0.0%**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
