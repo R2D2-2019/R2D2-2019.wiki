@@ -17,8 +17,7 @@
 | 1 |[Description](#1-Description)  |
 | 2 |[Interface description](#2-Interface-description)  |
 | 3 |[Research](#3-Research)  |
-| 4 |[Recommendation](#4-Recommendation) |
-| 5 |[Lidar to Due](#5-Lidar-to-Due)
+| 4 |[Getting started](#5-Getting-started)
 
 
 ## 1. Description
@@ -63,7 +62,13 @@ The ultrasone sensor also has a shorter range than the lidar and detects objects
 By reviewing all the measurements and the datasheets of the modules we came to the conclusion that we would recomend the lidar module to use as main distance detecting module and if needed we can add ultrasone sensor(s) to detecht objects like glass (objects with less than 80% light reflectiness).
 
 
-## 5. Lidar to Due
+## 5. Getting started
 The lidar can easily be connected to the Due directly by connecting the coloured wires in the following way: 
 [image](https://drive.google.com/file/d/1p8dHeSFTrzzO2L1gD4lvhTBrvB8Yh3gr/view) <br>
 The code for the lidar is avaiable at [this github repo](https://github.com/R2D2-2019/distance_sensor/tree/master). [This class diagram](https://drive.google.com/file/d/1dTIUdaE67EWEu5KUVIcLmHjUDIHP2TRj/view) matches the code.
+
+## 6. Development log
+
+### Sprint 13
+This sprint the code has been updated to use the new usart library, the feature-interpret_data branch has been finished and merged with the feature-canbuspacket branch. Furthermore, the unit tests and the class diagram have been updated. 
+We also started working on an implementation of the HC-SR04 ultrasonic sensor, to provide an alternative to the lidar when placing a lidar module is not possible because of, for example, the power usage or size of the lidar module.
