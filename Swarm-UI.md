@@ -1,3 +1,4 @@
+
 # Module Swarm UI
 The swarm needs to be able to communicate with the operator and vice versa, this is the role of Swarm UI. 
 
@@ -34,7 +35,7 @@ Users can enter any of the commands listed when executing `help [optional keywor
 
 #### Output
 ###### Commands
-Swarm UI does not contain any real logic as to whether user entered commands are actually valid in value, it only checks whether all necessary parameters are given, and if these are of the correct type (e.g. int must be int, bool a bool, etc.). These commands are passed on to Swarm Management for further evaluation, the commands get sent using a `FrameUiCommand`.
+Swarm UI does not contain any real logic as to whether user entered commands are actually valid in value, it only checks whether all necessary parameters are given, and if these are of the correct type (e.g. int must be int, bool a bool, etc.). These commands are passed on to Swarm Management for further evaluation, the commands get sent using a `FrameUiCommand`. `FrameUiCommand` contains a command name, parameter list and the destination of the command.
 
 ###### Console print
 After the user has entered a command, appropriate information according to the command entered will be printed to the console.
