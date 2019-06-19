@@ -16,7 +16,7 @@ The vein detection module will highlight veins detected in an image.
 This module will output a camera image with highlighted veins.
 
 ## 3. Class diagram
-![vein_detection class diagram](https://user-images.githubusercontent.com/31623036/59756731-a0a7bb80-928a-11e9-96f5-499c04ae1477.png)
+![vein_detection class diagram](https://user-images.githubusercontent.com/31737630/59764207-98a44780-929b-11e9-96fa-0f0d8e3a50b2.png)
 
 ### Explanation
 We decided to make a base vein detection class which processes the image and highlights the veins. We made a separate class for the camera to handle the incoming frames. For every feature that seemed to large to fit into 1 function we decided to make a separate class, in this case the HSV class. The HSV class is used to distinguish between the skin and background of the image. All features small enough to fit into 1 function such as CLAHE are a function inside the vein detection class.
