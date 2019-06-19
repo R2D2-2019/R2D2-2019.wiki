@@ -346,6 +346,19 @@ What we should test further:
 
 ## 7. Development Log
 
+### Sprint 13
+- Created test for MQ-3 sensor.
+- Performed test for MQ-3 sensor.
+- Processed results of MQ-3 sensor test.
+- Created connection diagram for MQ-3 sensor.
+- Updated wiki layout to current wiki template 
+
+| | Research about sensor | Sensor in our possession| Test sensor if hardware is working|Implement sensor with hwlib| Testplan for sensors|Write testcode for sensor|Testing sensor in test environment|Process test results| 
+|--|--|--|--|--|--|--|--|--| 
+|  MQ-2| **✔** |**✔** | **✔** | **✔**| | | | | 
+|  MQ-3| **✔** |**✔** | **✔** |**✔** | **✔** | **✔** |  **✔** |  **✔** | 
+| DSM501A | **✔**| **✔** | **✔**|**✔** |  | | |
+
 ### Sprint 10
 Implemented MQ class with interface class. Implemented enumeration for gas types. Process function is working with MQ-sensors.
 
