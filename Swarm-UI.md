@@ -61,8 +61,23 @@ Navigate to the directory you want the r2d2-build and swarm-cli to be installed 
 ## 6. Unit tests
 
 ## 7. Development Log
+#### Sprint 13
+Got our research ready version on master. And started with research about user friendliness.
+
+#### Sprint 12
+Added a lot of required documentation. And opened a pull request.
+
+
+#### Sprint 11
+Changed commands to be more user friendly. And added targeting. Now you can set a target and this will be the destination of all following commands.
+
+
+#### Sprint 10
+We switched from a tree structure to a category structure, now there is a category for global commands, json commands and frame commands. This was a lot more user friendly as it cuts out all the paths that you needed to remember in the previous tree structure.
+
+
 #### Sprint 9
-We made a lot of internal changes to the code. Mostly how the commands are saved, and increased the performance a lot by using the python dictionary searching functionality. We also discussed how swarm UI and swarm server are going to communicate.(can be found in [this](https://docs.google.com/document/d/1Os19hqnqh1QjiJVSL9kkHsbZJmAHYGIJk4a--wRPf0E/edit?usp=sharing) document)
+We made a lot of internal changes to the code. Mostly how the commands are saved, and increased the performance a lot by using the python dictionary searching functionality. We also discussed how swarm UI and swarm server are going to communicate(can be found in [this](https://docs.google.com/document/d/1Os19hqnqh1QjiJVSL9kkHsbZJmAHYGIJk4a--wRPf0E/edit?usp=sharing) document).
 
 #### Sprint 8
 We have mostly been reading up on the code and documentation. There were still some open issues like the feedback from [this](https://github.com/R2D2-2019/swarm_controller/pull/5) pull request, so we fixed that. We also started working on parsing the documentation of [these](https://github.com/R2D2-2019/internal_communication/blob/master/code/headers/frame_types.hpp) frames.
