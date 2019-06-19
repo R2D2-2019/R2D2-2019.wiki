@@ -4,8 +4,9 @@
 | 1 |[Description](#1-Description)  |
 | 2 |[Interface description](#2-Interface-description)  |
 | 3 |[Class diagram](#3-Class-diagram)  |
-| 4 |[UML activity diagram](#4-UML-activity-diagram)  |
-| 5 |[Research](#5-Research)  |
+| 4 |[Using the vein-detection module](#4-Using-the-vein-detection-module)  |
+| 5 |[UML activity diagram](#5-UML-activity-diagram)  |
+| 6 |[Research](#6-Research)  |
 
 ## 1. Description
 The vein detection module will highlight veins detected in an image.
@@ -20,11 +21,48 @@ This module will output a camera image with highlighted veins.
 ### Explanation
 We decided to make a base vein detection class which processes the image and highlights the veins. We made a separate class for the camera to handle the incoming frames. For every feature that seemed to large to fit into 1 function we decided to make a separate class, in this case the HSV class. The HSV class is used to distinguish between the skin and background of the image. All features small enough to fit into 1 function such as CLAHE are a function inside the vein detection class.
 
-## 4. UML activity diagram
+## 4. Using the vein-detection module
+
+In order to make the vein detection work we have to start by downloading it from github. 
+
+You can either clone from the github webpage: [link](https://github.com/R2D2-2019/vein_detection/tree/release)
+
+Or you can use any git cmd 3rd party application and run: 
+`git pull https://github.com/R2D2-2019/vein_detection/tree/release`
+
+Now open your Python editor and select the vein-detection repository as your project. 
+In your terminal run: `pip install -r requirements.txt`
+
+Make sure your IR-camera is connected to the device you are running this code from. Now feel free to run `main.py` this should run the application and show two frames in one window, left being the original camera output (gray-scaled) and right being the vein detection output.
+
+If the camera is not found open `main.py` in your Python editor. 
+
+Original code:
+```python
+import vein_detection as vd  
+import time  
+  
+  
+def main():  
+    vd_class = vd.VeinDetection(0)  
+  
+    # wait for camera to warm up  
+  time.sleep(1)  
+    vd_class.run()  
+  
+  
+if __name__ == "__main__":  
+    main()
+```
+Change `vd_class = vd.VeinDetection(0) -> vd.VeinDetection(1)` to switch camera, if you are running this from a laptop it will use your default webcam.
+
+TODO // test 
+
+## 5. UML activity diagram
 [Activity diagram](https://drive.google.com/file/d/1_S4WCuqMYOP8Kv27CGp6GXdjzVMU4rig/view?usp=sharing)
 The program starts in the camera class with turning on the camera. It then gets a frame of the camera and sends it to the display class. If you give it the command to check for veins then it will make a snapshot of the current frame and put a grey filter over it. We then follow the process of Vision to find if there are clear veins on the snapshot, if not it will return to just sending the frames to display. If the process of Vision is finished then it will overwrite the current result image which is by default black. Then it checks if the camera is on or off. If its on then it will continue the loop, else it will end the loop.
 
-## 5. Research
+## 6. Research
 ### What kind of Multi spectral camera is needed 
 
 #### What will the multis pectral camera be used for? 
