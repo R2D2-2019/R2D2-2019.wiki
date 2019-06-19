@@ -33,6 +33,11 @@ When we keep the weight, budget, lifting capacity and size of the arm in mind, w
 <br>
 [Installation of Servo Controlled 4DOF DIY](https://github.com/R2D2-2019/R2D2-2019/wiki/Servo-Controlled-4DOF-DIY)
 
+### Conversation with a professional about inverse kinematics (Marius Verstegen)
+Inverse kinematics is the mathematical process of recovering the movements of an object in the world from some other data, such as a film of those movements, or a film of the world as seen by a camera which is itself making those movements. This is useful in robotics and in film animation.
+
+We thought that the inverse kinematics were complex. So we wanted to meet a professional who could taught us some basics about it. The conversation is documented in this file ["Inverse kinematics conversation with Marius"](https://docs.google.com/document/d/1mG4doOo1VOwVIjqMK5cTDLGRxDVNZ_aC6CgtTRC9huc/edit?usp=sharing)
+
 ## 4. UML diagrams
 ### `gcode_generator_c`
 The `gcode_generator_c` is an interface. The reason this is an interface is because every robot arm may have different gcode commands. The interface has a protected `char buffer[Size]`, because the size of every arm may differ aswell. The `uarm_gcode_generator_c` inherits from `gcode_generator_c` and is responsible for creating a gcode command for the uArm Swift Pro.
