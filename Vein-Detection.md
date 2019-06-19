@@ -20,7 +20,9 @@ This module will output a camera image with highlighted veins.
 
 ### Explanation
 We decided to make a base vein detection class which processes the image and highlights the veins. We made a separate class for the camera to handle the incoming frames. For every feature that seemed to large to fit into 1 function we decided to make a separate class, in this case the HSV class. The HSV class is used to distinguish between the skin and background of the image. All features small enough to fit into 1 function such as CLAHE are a function inside the vein detection class. 
-<br>As you may have noticed, HSV is a separate class. While all the other steps for vein-detection have been implemented as functions. This was due to the vast amount of code and testing that came with HSV. We made this a separate class to be able to do better testing, adding sliders etc. Keeping the vein-detection class compact and clean.
+<br>As you may have noticed, HSV is a separate class. While all the other steps for vein-detection have been implemented as functions. This was due to the vast amount of code and testing that came with HSV. We made this a separate class to be able to do better testing, adding sliders etc. Keeping the vein-detection class compact and clean.<br>
+
+The HSV class has one public function called threshold_frame, it asks for a frame and returns the frame with HSV tresholding applied, the HSV range can be specified using a slider, moving the slider will show the result in real-time. We chose this instead of using hardcoded numbers since everyone has a different skin colour and light can also have a big impact on the results. HSV is necessary to filter out the background which leaves just the bodypart in the image, this counters false edges in the Canny Edge step and results in only the veins being detected.
 
 The CLAHE function in vein-detection enhances the contrast using a limited histogram equalization. This makes the veins look more present since they are quite vague in the original frame obtained from an IR-camera.
 
