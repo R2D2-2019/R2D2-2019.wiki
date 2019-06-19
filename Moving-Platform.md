@@ -88,13 +88,45 @@ Functions to test:
 
 [Document of testing: BEETLE](https://docs.google.com/document/d/1X6yY_nGSQVP-2y89PQnrDox13UDaZom6HZAaJ0LtK8o/edit?usp=sharing)
 
-[Beelte test video Turn 90 degrees forward and backward](https://drive.google.com/open?id=1twfhB8rRB8wNqgRQiF0WhM6V6hhMTR-7)
+[Beetle test video Turn 90 degrees forward and backward](https://drive.google.com/open?id=1twfhB8rRB8wNqgRQiF0WhM6V6hhMTR-7)
+## Rhino
+
+Functions to test:
+
+|Testcase| Result |
+|--|--|
+| Both motors full speed forward.| This does not work correctly. The platform is spinning |
+| Both motors full speed backwards. | This does not work correctly. The platform is spinning backwards |
+| M0 full speed forward | Works |
+| M0 full speed backward | Works |
+| M1 full speed forward | Works |
+| M1 full speed backward | Works |
+| Break | Works |
+| 45 degrees turn left | Works |
+| 45 degrees turn right | Works|
+| 90 degrees turn left | Works |
+| 90 degrees turn right | Works|
+| 180 degrees turn left | Works |
+| 180 degrees turn right | Works|
+| Straight line forward | Not straight enough |
+| Straight line backward| Not straight enough | 
+| Move x centimeters forward | not yet implemented |
+| Move x centimeneters backward |  not yet implemented |
 
 [RHINO turn Test1](https://drive.google.com/file/d/1lXJkdVRAuTQec6OiS2mDRjKXy76CpZdk/view?usp=sharing)
 
 [RHINO Turn Test2](https://drive.google.com/file/d/16RvaQPOko-NLFpaHB5nLmSjCjnfTf-RD/view?usp=sharing)
 
 [RHINO Speed Test](https://drive.google.com/open?id=18b2Kg044nDf5zMMCas3K8xsQC-jp_pFa)
+
+## Rhino turn test with encoders.
+These tests use the encoders on the motors to make the turn as accurate as possible. This means it is not hardcoded in any way to turn or move for a specific time. The time to complete the turn depends on the surface(and resistance) its turning on. The revolutions of the encoder and the tracks will always be the same.
+
+[RHINO Turn test 45 degrees](https://drive.google.com/open?id=1-7A8m12bjjGXBdNP3aGGgGOexnQ0L5E1)
+
+[RHINO Turn test 90 degrees](https://drive.google.com/open?id=1-08xJDii6sPidNqlJq9NaoTZiROkvefG)
+
+[RHINO Turn test 180 degrees](https://drive.google.com/open?id=1-CWNKWj-inXDurvFTiEl8XnNdlFlJBNE)
 
 
 ## Turtle tests
