@@ -82,7 +82,10 @@ Currently, this is the overview of the class diagram. So far, only `uarm_swift_p
 - SNAM arm
 ### Sprint 13
 We have finished processing the comments from the code review of the pull request to the master branch.
-The previous sprint we had an issue with our uarm that the usb port broke off. This issue is apparently very common and multiple of the Uarm's have this issue. The last working Uarm has been taken from storage to be used and it has been tested for its basic functionalities.
+The previous sprint we had an issue with our Uarm that the USB port broke off. This issue is apparently very common and multiple of the Uarm's have this issue. The last working Uarm has been taken from storage to be used and it has been tested for its basic functionalities. After when the Uarm was tested we added some extra functionalities, such as move to polaire coordinates and move a specific motor separately 
+
+Also we have got some interest in inverse kinematics for the robot arms beside the Uarm, but we thought that the inverse kinematics methods were complex. So we wanted to meet a professional who could taught us some basics about it. The conversation is documented in this file ["Inverse kinematics conversation with Marius"](https://docs.google.com/document/d/1mG4doOo1VOwVIjqMK5cTDLGRxDVNZ_aC6CgtTRC9huc/edit?usp=sharing)
+
 
 ### Sprint 12
 The Uarm had an issue where the usb port broke of, this has been mentioned to the ceo. 
