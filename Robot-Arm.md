@@ -40,7 +40,7 @@ We thought that the inverse kinematics were complex. So we wanted to meet a prof
 
 ## 4. UML diagrams
 
-####Full class diagram without the DIY robot arms:
+### 'Full class diagram without the DIY robot arms'
 ![](https://cdn.discordapp.com/attachments/590072613968019511/591268666566377483/class_diagram.png)
 
 ### `gcode_generator_c`
