@@ -17,12 +17,16 @@
 | 1 |[Description](#1-Description)  |
 | 2 |[Interface description](#2-Interface-description)  |
 | 3 |[Research](#3-Research)  |
-| 4 |[Getting started](#4-Getting-started)
-| 5 |[Development log](#5-Development-log)
+| 4 |[UML diagrams](#4-UML-diagrams)  |
+| 5 |[Getting started](#5-Getting-started)
+| 6 |[Unit tests](#6-Unit-tests)  |
+| 7 |[Development log](#7-Development-log)
 
 
 ## 1. Description
-This module will be used to read the distance to objects in a direction. It can be used for different situations and sub-modules will specify different sensors.
+This module will be used to read the distance to objects in a direction. This module will have multiple implementations to provide a distance sensor for most situations and applications. All of these implementations will use the same interface on the canbus so they can be easily switched.
+The following implementations will be available:
+- LIDAR (*Laser Imaging Detection And Ranging*): LIDAR offers 360 degrees distance detection. However, because of module limitations the LIDAR implementation will only send the smallest detected distance.
 
 
 ## 2. Interface description
@@ -63,13 +67,48 @@ The ultrasone sensor also has a shorter range than the lidar and detects objects
 By reviewing all the measurements and the datasheets of the modules we came to the conclusion that we would recomend the lidar module to use as main distance detecting module and if needed we can add ultrasone sensor(s) to detecht objects like glass (objects with less than 80% light reflectiness).
 
 
-## 4. Getting started
+## 4. UML diagrams
+![Distance sensor class diagram](https://trello-attachments.s3.amazonaws.com/5c7a5941e45bf6154bce5cbc/5cc01ec30275be7d168a8b42/a10601f42e053236f9931719a7d7eae2/Class_diagram_Distance.png)
+
+The diagram above describes how the code of this module is structured. The ```module_c``` class is, as with all modules, the class that controls the rest of the module. It processes the input and sends the output of this module on the canbus.
+The module_c class has a ```lidar_c``` variable ```lidar``` that represents the lidar module. In the ```process()``` function module_c will check for a distance request on the canbus. If such a request has been received it will check for lidar input, detect what the smallest detected distance is and send this over the canbus.
+
+The ```lidar_c``` class represents a delta2b lidar module. It is responsible for parsing the delta2b output and make it accessible for other classes. Because waiting for and parsing lidar input takes rather long, it has been decided that the ```lidar_c``` class only updates its data on request. This is done by calling the ```receive_packet()``` function.
+The ```lidar_c``` class has five private const static variables: ```frame_type_value```, ```error_protocol_version_value```, ```data_protocol_version_value```, ```error_command_word_value``` and ```data_command_word_value```. These are message values specific to the delta2b and are used to check input messages.
+The ```lidar_c``` class also has a private ```usart_connection_c``` variable named ```usart```. This ```usart_connection_c``` is used for the serial communication between the distance module and the lidar.
+```lidar_c``` has two public variables: ```header``` and ```measurements```. ```header``` is used to store the header information of the last received message. ```header``` is a ```lidar_packet_header_s``` struct, where one can retrieve the following data:
+- ```frame_length```: The length of the last frame excluding the checksum
+- ```protocol_version```: The protocol version of the last frame, which will be 0x00 for an error or 0x01 for a data packet.
+- ```frame_type```: This should always be 0x61.
+- ```command_word```: This is 0xAE when the last frame was an error or 0xAD when a data packet
+- ```data_length```: The length of the last frame in bytes excluding the header and checksum
+- ```radar_speed```: Turning speed of the lidar when the last frame was send.
+- ```zero_offset```: The absolute angle offset of the last frame. This is 0xFFFF if the last frame was an error.
+- ```starting_angle```: The angle offset of the lidar when the last frame was send. This is 0xFFFF if the last frame was an error.
+
+The variable ```measurements``` is a ```measurement_data_s``` array with a length of 720 that saves the measurements every half degree. Here, the indexes have steps of half angles starting at zero offset at index 0. So index 20 is angle offset 10 and 21 is angle offset 10.5.
+
+A ```measurement_data_s``` struct has the following two variables:
+- ```signal```: The strength of the signal when the measurement was made.
+- ```distance_value```: The distance in millimeters.
+
+## 5. Getting started
 The lidar can easily be connected to the Due directly by connecting the coloured wires in the following way: 
 [image](https://drive.google.com/file/d/1p8dHeSFTrzzO2L1gD4lvhTBrvB8Yh3gr/view) <br>
 The code for the lidar is avaiable at [this github repo](https://github.com/R2D2-2019/distance_sensor/tree/master). [This class diagram](https://drive.google.com/file/d/1dTIUdaE67EWEu5KUVIcLmHjUDIHP2TRj/view) matches the code.
 
 
-## 5. Development log
+## 6. Unit tests
+To test the software of the module, five testcases have been made:
+- ```Lidar - receive valid error packet```: This testcase sends a valid error frame to the ```lidar_c``` class using the ```test_usart_c``` usart connection. The testcase checks if the ```lidar_c``` accepts the frame and then checks the header to see if the error frame was parsed correctly.
+- ```Lidar - receive valid packet with invalid checksum```: This testcase sends an error frame with an incorrect checksum to the ```lidar_c``` class using the ```test_usart_c``` usart connection. The testcase checks whether the frame is rejected or not.
+- ```Lidar - invalid frame type```: This testcase sends a frame with an incorrect frame type to the ```lidar_c``` class using the ```test_usart_c``` usart connection. The testcase checks whether the frame is rejected or not.
+- ```Lidar - unknown command word```: This testcase sends a frame with an incorrect command to the ```lidar_c``` class using the ```test_usart_c``` usart connection. The testcase checks whether the frame is rejected or not.
+- ```Lidar - receive valid data packet```: This testcase sends a valid data packet with some measurement data to the ```lidar_c``` class using the ```test_usart_c``` usart connection. The testcase checks if the header has been parsed correctly and if the measurements have been parsed and stored correctly.
+
+These five testcases check the core functionality of the lidar_c class, including the parsing of measurement data and errors, the parsing of frame headers and the rejection of invalid frames.
+
+## 7. Development log
 
 ### Sprint 13
 This sprint the code has been updated to use the new usart library, the feature-interpret_data branch has been finished and merged with the feature-canbuspacket branch. Furthermore, the unit tests and the class diagram have been updated. 
