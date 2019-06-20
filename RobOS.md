@@ -31,8 +31,9 @@
 </p>
 
 # 3. Diagrams
-## 3.1 UML
-Todo
+## 3.1 UML (Planned to make this. Not yet on github as code)
+![RobOS Class Diagram](https://user-images.githubusercontent.com/22635990/59864202-936ff700-9386-11e9-96c9-dfc0ccdd98ca.png)
+
 ## 3.2 Position in the system
 ![RobOS Idea (1)](https://user-images.githubusercontent.com/22635990/59864035-41c76c80-9386-11e9-8848-97be4a02b05a.png)
 
