@@ -56,7 +56,7 @@ These tabs have been configured by hand and should work out of the box. Modifyin
 At the top of the page, you'll see a few quick actions.
 
 |Button|Effect|Dangerous|
-|---|---||
+|---|---|---|
 |Start|Starts the container|No|
 |Stop|Stops the container|No*|
 |Restart|Shuts the container down before starting it up again|No*|
