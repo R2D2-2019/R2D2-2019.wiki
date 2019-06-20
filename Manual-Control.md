@@ -276,6 +276,9 @@ Also we used enums for input types to prevent magic numbers. This also looks cle
 
 # Development log
 
+## Sprint 13
+This week the UML diagram has been updated, and an explanation for the diagram is written. The interface is also implemented in code and tests for this code are written. Frames for manual control have also been made, so manual control is ready to be programmed for the canbus. 
+
 ## Sprint 12
 Created a [diagram](https://drive.google.com/file/d/1vZuhMsqnRnA-Gt3jGXj3i7Q5JDefaiET/view) for the controller interface.
 
