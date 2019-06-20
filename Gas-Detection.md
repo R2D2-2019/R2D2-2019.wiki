@@ -355,7 +355,8 @@ What we should test further:
 - Performed test for MQ-3 sensor.
 - Processed results of MQ-3 sensor test.
 - Created connection diagram for MQ-3 sensor.
-- Updated wiki layout to current wiki template 
+- Updated wiki layout to current wiki template.
+- Made changes requested in pull request 6. 
 
 | | Research about sensor | Sensor in our possession| Test sensor if hardware is working|Implement sensor with hwlib| Testplan for sensors|Write testcode for sensor|Testing sensor in test environment|Process test results| 
 |--|--|--|--|--|--|--|--|--| 
