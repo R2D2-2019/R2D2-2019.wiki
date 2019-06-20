@@ -39,6 +39,10 @@ Inverse kinematics is the mathematical process of recovering the movements of an
 We thought that the inverse kinematics were complex. So we wanted to meet a professional who could taught us some basics about it. The conversation is documented in this file ["Inverse kinematics conversation with Marius"](https://docs.google.com/document/d/1mG4doOo1VOwVIjqMK5cTDLGRxDVNZ_aC6CgtTRC9huc/edit?usp=sharing)
 
 ## 4. UML diagrams
+
+####Full class diagram without the DIY robot arms:
+![](https://cdn.discordapp.com/attachments/590072613968019511/591268666566377483/class_diagram.png)
+
 ### `gcode_generator_c`
 The `gcode_generator_c` is an interface. The reason this is an interface is because every robot arm may have different gcode commands. The interface has a protected `char buffer[Size]`, because the size of every arm may differ aswell. The `uarm_gcode_generator_c` inherits from `gcode_generator_c` and is responsible for creating a gcode command for the uArm Swift Pro.
 <p align="center">
