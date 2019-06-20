@@ -34,7 +34,7 @@
 ## 3.1 UML
 Todo
 ## 3.2 Position in the system
-![RobOS Idea](https://user-images.githubusercontent.com/22635990/59596240-9ef9be80-90f7-11e9-9a9a-013cf6c5595f.png)
+![RobOS Idea (1)](https://user-images.githubusercontent.com/22635990/59864035-41c76c80-9386-11e9-8848-97be4a02b05a.png)
 
 
 # 4. How to use RobOS
