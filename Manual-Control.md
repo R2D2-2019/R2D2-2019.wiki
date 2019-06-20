@@ -8,7 +8,9 @@ All robots need a type of controller to be given instructions. But we don't want
 | 2 | [Interface](#interface) |
 | 3 | [Research](#research) |
 | 4 | [UML diagrams](#uml-diagrams) |
-| 5 | [Development log](#development-log) |
+| 5 | [Gettting Started](#getting-started) | 
+| 6 | [(Unit) Tests](#unit-tests) | 
+| 7 | [Development log](#development-log) |
 
 ---
 
@@ -272,6 +274,16 @@ We chose to port all controllers to the virtual R2D2-controller(as shown in the 
 We also decided that the virtual R2D2-controller looks like a Xbox controller. This is because this controller is very well known and a lot of controllers are based on those designs. Also, this controllers covers most of the input types. 
 
 Also we used enums for input types to prevent magic numbers. This also looks cleaner in the code. 
+
+# Getting Started
+
+# (Unit) Tests
+For the sprint transmission, we checked if the implemented functions are working correctly. We did this, because we want to be sure that we use correct code. We also want to be sure to push correct code to github (especially for release and master)
+The output of our test is written below:
+
+This feature is almost done. Hardware is working. Most functions are giving the output as expected. Steering wheel is giving an output of 10 too high. This should be an easy fix. The pedals are having a worse output. Left pedal is working correctly, but the right pedal is giving 91 instead of 100 when the pedal is fully pressed. This is probably the same error that is causing the -21 when both pedals are pressed, while this should be outputting 0. 
+
+Full document can be found [here](https://docs.google.com/document/d/1exo1rwNhQQ39gPYBJDMRylF4CuWlHIZfgZvROe_HAkM/edit?usp=sharing)
 
 
 # Development log
