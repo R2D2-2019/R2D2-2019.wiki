@@ -29,6 +29,14 @@ Possible suppliers: [Antratek](https://www.antratek.nl/load-cell-10kg-straight-b
 
 Possible suppliers: [Antratek](https://www.antratek.nl/load-cell-100g-straight-bar-tal221), [Sparkfun](https://www.sparkfun.com/products/14727)
 
+# Schematics
+## Wiring diagram loadcell(tal221 + HX711)
+![](https://prnt.sc/o4xy8p.png)
+
+You only really need 2 cables between the amplifier circuit and the arduino. The Data wire(yellow) and the clock wire (green). The red wire is to be connected to a voltage between 2.7V and 5.5V. The black wire goes to ground.
+
+[Full explanation load cell](https://docs.google.com/document/d/e/2PACX-1vTIKGiZmj-QGNxib-hTr59N_7bES3lrMcQMEaDaQbixKI9NLYauD4S1ma6KImZgtD7w38BYLYaLna9N/pub)
+
 ## Requirements
 A [Load cell amplifier](https://cdn.sparkfun.com/datasheets/Sensors/ForceFlex/hx711_english.pdf) is required in order to use these load sensors.
 
