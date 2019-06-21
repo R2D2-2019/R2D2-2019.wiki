@@ -62,7 +62,7 @@ No research has been made for this module yet.
 
 # UML diagrams
 
-![Class diagram](https://cdn.discordapp.com/attachments/555768357773901834/590488314319077377/controller_interface_3.png)
+![Class diagram](https://i.imgur.com/w2rB6ZK.png)
 
 This diagram describes the interface for the led strip(s). [click here](https://drive.google.com/file/d/1XNmyURM5LOK3QksXthwERMBs9IhcgaiW/view?usp=sharing) for the diagram.
 #### Decisions:
