@@ -83,12 +83,13 @@ Functions to test:
 | 90 degrees turn right | Works|
 | Straight line forward | Not straight enough |
 | Straight line backward| Not straight enough | 
-| Move x centimeters forward | not yet implemented |
+| Move x centimeters forward | Works |
 | Move x centimeneters backward |  not yet implemented |
 
 [Document of testing: BEETLE](https://docs.google.com/document/d/1X6yY_nGSQVP-2y89PQnrDox13UDaZom6HZAaJ0LtK8o/edit?usp=sharing)
 
 [Beetle test video Turn 90 degrees forward and backward](https://drive.google.com/open?id=1twfhB8rRB8wNqgRQiF0WhM6V6hhMTR-7)
+[Beetle Test video drive 100 cm forward](https://drive.google.com/file/d/1--nDDsnJ3L7BSMgXCFEVBS_1bPwUGblN/view?usp=sharing)
 ## Rhino
 
 Functions to test:
