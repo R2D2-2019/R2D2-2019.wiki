@@ -93,9 +93,71 @@ A ```measurement_data_s``` struct has the following two variables:
 - ```distance_value```: The distance in millimeters.
 
 ## 5. Getting started
-The lidar can easily be connected to the Due directly by connecting the coloured wires in the following way: 
-[image](https://drive.google.com/file/d/1p8dHeSFTrzzO2L1gD4lvhTBrvB8Yh3gr/view) <br>
-The code for the lidar is avaiable at [this github repo](https://github.com/R2D2-2019/distance_sensor/tree/master). [This class diagram](https://drive.google.com/file/d/1dTIUdaE67EWEu5KUVIcLmHjUDIHP2TRj/view) matches the code.
+**requisites**
+
+The Distance sensor module uses a delta2b to measure distances. To get started using/testing this module you will need the following hardware:
+- A delta2b lidar module, two are available at the Turing lab.
+- Five male-male jumper wires, available at the Turing lab.
+- A breadboard, available at the Turing lab.
+- An Arduino Due, available at the Turing lab.
+- usb to micro usb cable, cheaply available in the Netherlands on sites like [allekabels.nl](https://www.allekabels.nl/)
+- A computer with at least one usb port.
+
+The following software needs to be installed on your computer:
+- R2D2 Build Environment, see [this](https://github.com/R2D2-2019/R2D2-2019/wiki/Build-environment) installation guide.
+- In the R2D2 build environment you will need to download [this](https://github.com/R2D2-2019/distance_sensor/tree/release) module to ```<path-to-your-repo>/R2D2-build/modules```.
+
+**Code**
+
+As discussed in the UML diagrams section, this module has a ```module_c``` class which controls the rest of the module and processes the input and sends the output of this module on the canbus. The ```module_c``` class required a ```comm_c``` and ```lidar_c``` to work. Therefore instances of these classes will have to be made as well. You can create a working lidar module main.cpp with the following code for the Arduino due:
+
+```c++
+#include "module.hpp"
+#include <comm.hpp>
+#include <hardware_usart.hpp>
+#include <lidar.hpp>
+
+int main(void) {
+
+    // kill the watchdog
+    WDT->WDT_MR = WDT_MR_WDDIS;
+    
+    // Wait for the program to start
+    hwlib::wait_ms(1000);
+    
+    // Create a comm_c for the distance module
+    r2d2::comm_c comm;
+
+    // We use baudrate of 224400 because the operating baudrate of the lidar
+    // module has to be 230400. But because the usart lib rounds wrong in the
+    // code because of unsigned int rounding (22.75 becomes 22), to get the best
+    // value (23) we have to put a wrong baudrate that rounds to the good
+    // register value 23. 5241600 / 230400 = (int)22.75 = 22 -> 0.75 away from
+    // actual lidar baudrate value 5241600 / 224400 = (int)23.36 = 23  ->  0.25
+    // away from actual lidar baudrate value This means that 224400 is the best
+    // value to put in the constructor.
+    auto usart = r2d2::usart::hardware_usart_c<r2d2::usart::usart0>(224400);
+    
+    // Create a lidar_c that will represent the delta2b
+    auto lidar = r2d2::distance::lidar_c(usart);
+    
+    // Create the module
+    r2d2::distance::module_c module(comm, lidar);
+
+    for (;;) {
+        // The process() function allows the module to process input and send its output over the canbus.
+        module.process();
+    }
+}
+```
+
+**Hardware setup**
+
+Connect all the hardware as shown in the wiring diagram below:
+
+*TODO: wiring diagram, for now one can use [this](https://drive.google.com/file/d/1p8dHeSFTrzzO2L1gD4lvhTBrvB8Yh3gr/view)*
+
+Note: the delta2b has a servo that it uses to turn its turret, the delta2b can be directly powered by the Arduino due as the detla2b uses 600mA starting current and 500mA working current.
 
 
 ## 6. Unit tests
