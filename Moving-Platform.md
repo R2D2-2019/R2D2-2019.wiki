@@ -72,8 +72,8 @@ Functions to test:
 
 |Testcase| Result |
 |--|--|
-| Both motors full speed forward.| This does not work correctly. The platform is spinning |
-| Both motors full speed backwards. | This does not work correctly. The platform is spinning backwards |
+| Both motors full speed forward.| Works  |
+| Both motors full speed backwards. | Works  |
 | M0 full speed forward | Works |
 | M0 full speed backward | Works |
 | M1 full speed forward | Works |
