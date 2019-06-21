@@ -31,7 +31,7 @@ Possible suppliers: [Antratek](https://www.antratek.nl/load-cell-100g-straight-b
 
 # Schematics
 ## Wiring diagram loadcell(tal221 + HX711)
-![](https://prnt.sc/o4xy8p.png)
+![](https://i.imgur.com/WoWcA86.png)
 
 You only really need 2 cables between the amplifier circuit and the arduino. The Data wire(yellow) and the clock wire (green). The red wire is to be connected to a voltage between 2.7V and 5.5V. The black wire goes to ground.
 
