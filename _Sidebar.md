@@ -59,6 +59,7 @@
 35. [DHCP](https://github.com/R2D2-2019/R2D2-2019/wiki/DHCP)
 36. [[Module Scheduler]]
 37. [[Module Quadcopter]]
+38. [[Submarine]]
 
 
 
