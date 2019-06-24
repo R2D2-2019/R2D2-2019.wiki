@@ -5,8 +5,9 @@
 | 3 |[Research](#3-Research)  |
 | 4 |[Getting Started](#4-Getting-Started)  |
 | 5 |[UML Diagrams](#5-UML-Diagrams)  |
-| 6 |[Notes](#6-Notes) |
-| 7 |[Development log](#7-Development-Log) |
+| 6 |[Getting started](#6-Getting-started) |
+| 7 |[Notes](#7-Notes) |
+| 8 |[Development log](#8-Development-Log) |
 
 # 1. Description
 
@@ -261,10 +262,57 @@ rhino_c:
 - added _c postfix to class.
 - move(const int8_t &, const int8_t&) has been removed.
 ```
+#6. Get started 
+Moving platform consists of several platforms: Turtle, Beetle and Rhino. 
+For now (6/24/2019) the master consist only the Beetle code. This will change in the future. 
 
-# 6. Notes
+## Beetle
+The Beetle is a moving platfrom from the company probotics BV. The beetle needs 2 analog pins for the encoders and a Useart connection for de Qik2s12v10 that is the motor controller. ![pic](https://i.ibb.co/RgY3Sj3/Whats-App-Image-2019-06-24-at-13-18-28.jpg)
+  ### Code for beetle:
+The basis code to create the beetle object .
+~~~
+//pins and usart 
+auto encode_m0 = hwlib::target::pin_adc(hwlib::target::ad_pins::a0);
+auto encode_m1 = hwlib::target::pin_adc(hwlib::target::ad_pins::a1);
+auto qik_2s12v10_reset_pin = hwlib::target::pin_out(2, 25); // digital pin 5
+auto usart = r2d2::usart::hardware_usart_c<r2d2::usart::usart0>(9600);
+//create the Qik2s12v10
+r2d2::moving_platform::qik_2s12v10_c qik =
+r2d2::moving_platform::qik_2s12v10_c(usart, qik_2s12v10_reset_pin);
+// Create internalcommunication
+r2d2::comm_c comm;
+// Create The moving platform the Beetle
+auto beetle =
+r2d2::moving_platform::beetle_c(qik, comm, encode_m0, encode_m1); 
+~~~
+The different functions to controll the beetle
+~~~
+// Speed in percentage. From -100 until 100 percentage.
+beetle.set_speed(x);
+// Move x centimers forward. From 0 until 32,767 cm.
+beetle.move(x);
+// Turn in degrees. From -90 until 90 degrees.
+beetle.turn(x);
+// The canbus proccess function.
+beetle.proccess();
+~~~
 
-# 7. Development log
+### How to connect 
+[diagram](https://camo.githubusercontent.com/da558a7f2bb5a8d06388adc107063ced1d16eea2/68747470733a2f2f692e6962622e636f2f4c7057353248362f36383734373437303733336132663266363336343665326536343639373336333666373236343631373037303265363336663664326636313734373436313633363836643635366537343733326633353335333533343336333933353332333833383334333333323338333833363332333632663335333833303334333833343334333733383330333333323334333133323336333833323266373536653662366536663737366532653730366536372e706e67)
+There needs to be some soldering for the Qik2s12v10 [picture](https://drive.google.com/open?id=1K4JWM0nq5DL-dpNaeAats2l_pDCsijds)
+These are the ground an 5 volt cabels for the encoders of the motors
+
+### Parts 
+- Rosbee platform available in the lab R2D2 closet.
+- Qik2s12v10  available in the lab R2D2 closet. [link]([https://www.pololu.com/product/1112](https://www.pololu.com/product/1112))
+- motor with enocers available in the lab R2D2 closet.[link](http://www.pololu.com/product/2824/resources)
+- Connection board available in the lab R2D2 closet.
+- Arduino Due
+
+
+# 7. Notes
+
+# 8. Development log
 ## Sprint 13
 ### Overall:
 UML class diagram is changed. This means we had to refactor the code. Master branch has the most updated code with the beetle class operational. Rhino code is still in the works of merging with Master(but has a working version on release).
