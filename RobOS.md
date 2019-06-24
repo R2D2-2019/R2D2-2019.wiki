@@ -32,7 +32,12 @@
 
 # 3. Diagrams
 ## 3.1 UML (Planned to make this. Not yet on github as code)
+**RobOS Class Diagram**
+
 ![RobOS Class Diagram](https://user-images.githubusercontent.com/22635990/59864202-936ff700-9386-11e9-96c9-dfc0ccdd98ca.png)
+
+**RobOS State Diagram**
+![Imgur](https://i.imgur.com/pP4nUqd.png)
 
 ## 3.2 Position in the system
 ![RobOS Idea (1)](https://user-images.githubusercontent.com/22635990/59864035-41c76c80-9386-11e9-8848-97be4a02b05a.png)
@@ -111,14 +116,21 @@ case temperature_frame_action_c::action_type:
 1. Congrats you made it to the end 🎉 you should now be able to upload RobOS to the Due and the frames should be getting processed.
 
 ## 5 Development Log
-Sprint 18 (19-6-19):
+**Sprint 19** 
+(20-6-19)
+With new information from Ext Com, RobOS has been redesigned as such that Ext Com will be integrated into it. With this new design choice, all data must now go through RobOS. This new change is however pending a decision of the leads and CEO. Additionally roles have been redefined and a class and state diagram has been drafted.
+
+(24-6-19)
+The latest design choices have been approved and will now be realized.
+
+**Sprint 18** (19-6-19):
 The position and role of RobOS is refined and diagrams are made. The main idea behind the role is to maintain control over the system but can be bypassed by sensors that require a high bandwidth such as audio and video. 
 
-Sprint x(May 15th ->):
+**Sprint x**(May 15th ->):
 First version RobOS including a mock test.
 Frame_types added for first demo.
 
-Sprint x:
+**Sprint x:**
 Reworked RobOS so that it will be easier in the future to add new fram_types.
 Code clean up.
 
