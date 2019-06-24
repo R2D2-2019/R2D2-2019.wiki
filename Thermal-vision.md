@@ -9,7 +9,7 @@
 | 5 |Unit tests |
 | 6 |Development log |
 
-[Installation of the MLX90640 and examples can be found here]()
+[Installation of the MLX90640 and examples can be found here](https://github.com/R2D2-2019/R2D2-2019/wiki/MLX90640-Thermal-Camera)
 
 ## 1. Description
 
