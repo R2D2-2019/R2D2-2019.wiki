@@ -110,6 +110,7 @@ It may be clear that every subsection in the datasheet has its own object.
 ## 6. Development  Log
 ### Sprint 19
 Created description for UML diagrams.
+MLX90640 fully functional except for a small bug.
 
 ### Sprint 18
 Refactoring of code + created UML diagrams.
