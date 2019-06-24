@@ -25,17 +25,20 @@
 ## 1. Description
 The external communication module is responsible for the following communication types:
 
--   Robot to robot
 -   Robot to base station
 -   Base station to robot
 
+The external communication module is not (yet) responsible for the following communication type:
+
+-   Robot to robot
+
 #### Robot to robot communication
 
-The module should facilitate intercommunication between robots and provide a generic and reliable addressing mode.
+*The module should facilitate intercommunication between robots and provide a generic and reliable addressing mode.* (This is not applicable any more.)
 
 #### Robot to base station communication
 
-The module should provide a reliable method of communication to the base station. The base station aggregrates data from multiple sources into one view. The module will be designed such that it has congestion handling to allow for the central collection (or relaying) of data.
+The module should provide a reliable method of communication to the base station. The base station aggregates data from multiple sources into one view. The module will be designed such that it has congestion handling to allow for the central collection (or relaying) of data.
 
 #### Base station to robot communication
 
@@ -48,26 +51,50 @@ Reasoning behind this use case is getting a good overview of the concept
 <img src="https://i.imgur.com/1ti99en.png" width="50%" height="50%">
 
 ## 2. Interface description
-#### Input
--   When receiving: A message from the ether.
--   When sending: A message to send.
-#### Output
--   When receiving: The received message is given to the internal communication system.
--   When sending: A message is send out to the ether.
+#### Input from the can-bus
+- An external frame to be send to over the esp. 
+#### Output to the can-bus
+- An external frame to the can-bus.
+
+### Input from the ether
+- An External frame to be send over the can-bus.
+### Output to the ether
+- An External frame send to the server
+
 
 #### In code
-The interface of the external communication module is integrated into the interface of the internal communicatino module. This combination provides a more powerful and natural interface. For sending frames to external destinations, please refer to the documentation of the internal communication module.
+The interface of the external communication module is integrated into the interface of the internal communication module. This combination provides a more powerful and natural interface. For sending frames to external destinations, please refer to the documentation of the internal communication module.
 
 #### Deploy
-##### ESP 8266
-For deploying the code for the ESP 8266 is the Arduino IDE used. You need to setup some things to get it working.
-1. Install the Arduino IDE [Download link](https://www.arduino.cc/en/Main/Software)
-2. Open the Arduino IDE
-3. Go to preferences (File>Preferences) and paste `https://arduino.esp8266.com/stable/package_esp8266com_index.json` into the field "Aditional Boards Manager URLs".
-4. Open "Boards Manager" (Tools>Board>Boards Manager...) and search for ESP
-5. Install "esp8266 by ESP8266 Community"
-6. Set your board type 
-7. Try to run the blink example from the Arduino IDE to test your configuration
+##### ESP 8266 (outdated)
+> For deploying the code for the ESP 8266 is the Arduino IDE used. You need to setup some things to get it working.
+> 1. Install the Arduino IDE [Download link](https://www.arduino.cc/en/Main/Software)
+> 2. Open the Arduino IDE
+> 3. Go to preferences (File>Preferences) and paste `https://arduino.esp8266.com/stable/package_esp8266com_index.json` into the field "Aditional Boards Manager URLs".
+> 4. Open "Boards Manager" (Tools>Board>Boards Manager...) and search for ESP
+> 5. Install "esp8266 by ESP8266 Community"
+> 6. Set your board type 
+> 7. Try to run the blink example from the Arduino IDE to test your configuration*
+
+#### ESP 32
+For deploying the code for the ESP 32 the official esp idf was used. You need to setup some things to get it working.
+
+1. Read the getting started page https://docs.espressif.com/projects/esp-idf/en/latest/get-started/ 
+2. Check if you have all required hardware on hand.
+3. Install the development environment. 
+    - Setup the Toolchain
+    - Get the ESP-IDF https://github.com/espressif/esp-idf 
+    - Set Eniviroment Variables
+    - Installl the required python packages
+4. To flash the esp
+    - Copy the tcp-example to next to the esp-idf directory 
+    - Replace tcp-client.c in the example with the tcp-client.c in this repository 
+    - Set target access point with password with `make menuconfig`.
+    - Set target host with port with `make menuconfig`.
+    - Connect the esp with an usb-cable to your pc.
+    - Set target usb-port with `make menuconfig`.
+    - Use `make flash` to flash your esp.
+    - It should work now, contact Patrick if things are not working.
 
 ## 3. Activity diagrams and class diagram
 
@@ -78,7 +105,7 @@ The External Communication class is the data controller. It makes communication 
 
 <img src="https://i.imgur.com/CM3k02J.png" width="50%" height="50%">
 
-Activity diagram of ESP_c:
+Activity diagram of esp_32_c:
 
 The diagram begins with starting up the Arduino Due. Then it will setup the Arduino Due so it can know what pin is for the ESP and set in the password and SSID of the ESP. It then checks if it connects. If it is not connecting it will retry it until it succeeds. It will then try to connect with the client and only continues if it succeeds. Then it will check again for the connection for the ESP and it will try to connect until it succeeds. If the client is gone it will try to connect again. If the due is available for reading it will read what the due wants to send and goes to check for the client, else it skips reading the due. It will do the same for the client.
 After checking for messages it will check if there is a message from the due and if the client is available. if it is available it will send the message to the client. Then it will check if the client has send a message and check if the due is available. If it is available it will send the message to the due. Afterwards it will check if the client is still connected and will make the same path again.
