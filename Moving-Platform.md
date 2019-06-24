@@ -267,7 +267,8 @@ Moving platform consists of several platforms: Turtle, Beetle and Rhino.
 For now (6/24/2019) the master consist only the Beetle code. This will change in the future. 
 
 ## Beetle
-The Beetle is a moving platfrom from the company probotics BV. The beetle needs 2 analog pins for the encoders and a Useart connection for de Qik2s12v10 that is the motor controller. ![pic](https://i.ibb.co/RgY3Sj3/Whats-App-Image-2019-06-24-at-13-18-28.jpg)
+The Beetle is a moving platfrom from the company probotics BV. The beetle needs 2 analog pins for the encoders and a Useart connection for de Qik2s12v10 that is the motor controller. ![pic](https://i.ibb.co/RgY3Sj3/Whats-App-Image-2019-06-24-at-13-18-28.jpg) It is relatively fast compared to the other platforms, It is manoeuvrable and can carry up to 5 kg. The disadvantage is that he can only drive on flat terrain. it weighs 6 kilos and is 40 cm by 40 cm and 20 cm high.
+
   ### Code for beetle:
 The basis code to create the beetle object .
 ~~~
