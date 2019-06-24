@@ -18,7 +18,10 @@ int main() {
     WDT->WDT_MR = WDT_MR_WDDIS;
     hwlib::wait_ms(1000);
     i2c_bus_c bus(i2c_bus_c::interface::interface_1, 400'000); // Max clock speed is 400kHz for EEPROM readout
-    mlx90640_c thermal_cam(bus);
+
+    float emissivity = 1.f;
+    int reresh_rate = 2;
+    mlx90640_c thermal_cam(bus, emissivity, refresh_rate);
 
     while (true) {
         thermal_cam.set_frame();
