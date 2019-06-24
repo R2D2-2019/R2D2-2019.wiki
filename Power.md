@@ -141,6 +141,19 @@ Hot-swappable batteries can be useful to charge the robots without powering off 
 
 -----
 ## Research
+### Current measurement - sprint 8
+#### Main question:
+Which current measurement method meets the system requirement and scores the highest on the set criteria?
+#### Abstract:
+<p>A clear view of power usage enables the power module to determine the uptime of the system so other methods can ensure the system doesn’t fail in the middle of nowhere through a lack of power. It also enables the system to secure itself in the event of a power failure. </p>
+<p>The current method for determining the charge level of a battery is lacking and should be upgraded via current measuring. By measuring the current, the system is able to calculate the average power use, and in succession the remaining battery duration. It also enables the system to detect a short circuit by comparing the measured current with the expected current.</p>
+<p>Through these methods the system is able to secure itself when batteries are running low, and to secure itself from damages by power failure.</p>
+<p>By measuring the voltage drop over a resistor the current can be calculated via Ohm’s law. There are two chips available within the R2D2 organisation which are capable of measuring and scaling this voltage drop. The Max471 and the INA219. The INA219 comes standard with a 0,1Ω resistor, but can be outfitted with a 0,01Ω resistor to increase its range.</p>
+<p>The INA219 0,01Ω meets the requirements of the R2D2 scope the best, and therefore is the favourite choice to be implemented.</p> 
+
+#### Drive link:
+https://docs.google.com/document/d/1qU4HVS8hf8rusauT_ZuPOccJsqsYR10LH-V2PTqpMXU/edit?usp=sharing
+
 ### Power -  sprint 2
 
 To select a fitting battery for our rescue robot we need a defined task for the robot, a defined operating time of the robot and all hardware components need to be defined. For now the recommendation is to use available batteries (DC 12680) at the Hogeschool Utrecht until there is more information of which electric consuming hardware components will be used in R2D2. 
