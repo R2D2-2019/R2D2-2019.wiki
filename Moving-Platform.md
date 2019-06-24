@@ -72,8 +72,8 @@ Functions to test:
 
 |Testcase| Result |
 |--|--|
-| Both motors full speed forward.| This does not work correctly. The platform is spinning backwards|
-| Both motors full speed backwards. | This does not work correctly. The platform is spinning backwards|
+| Both motors full speed forward.| Works |
+| Both motors full speed backwards. | Works |
 | M0 full speed forward | Works |
 | M0 full speed backward | Works |
 | M1 full speed forward | Works |
@@ -83,7 +83,7 @@ Functions to test:
 | 90 degrees turn right | Works|
 | Straight line forward | Not straight enough |
 | Straight line backward| Not straight enough | 
-| Move x centimeters forward | Works |
+| Move x centimeters forward | Works | [Test rapport](https://docs.google.com/document/d/1i7sX0xK7wS-0tNADxo5MOmpGk2NXvZ9m6-3hP09EZSA/edit?usp=sharing)
 | Move x centimeneters backward |  not yet implemented |
 
 [Document of testing: BEETLE](https://docs.google.com/document/d/1X6yY_nGSQVP-2y89PQnrDox13UDaZom6HZAaJ0LtK8o/edit?usp=sharing)
