@@ -3,7 +3,7 @@
 | 1 |[Description](#1-Description)  |
 | 2 |[Interface Description](#2-Interface-Description)  |
 | 3 |[Research](#3-Research)  |
-| 4 |[UML Diagrams](#5-UML-Diagrams)  |
+| 4 |[UML Diagrams](#4-UML-Diagrams)  |
 | 5 |[Getting started](#5-Getting-started) |
 | 6 |[Notes](#6-Notes) |
 | 7 |[Development log](#7-Development-Log) |
