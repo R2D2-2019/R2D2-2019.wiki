@@ -189,3 +189,10 @@ Considering the different protocols and test results, we recommend that the 802.
 - Started with research about difference between ESP8266 and ESP32
 - Started research on peer to peer and client-server
 
+### Sprint 13
+- Found while iterating on existing code that esp 8266 spi slave skips the first two bytes and can only receive 32 bytes. 
+- Started looking into the esp 32 
+- Installed the ESP-IDF
+- Created a working prototype with esp 32
+
+### Sprint 14
