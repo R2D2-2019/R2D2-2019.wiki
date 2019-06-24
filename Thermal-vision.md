@@ -9,6 +9,8 @@
 | 5 |Unit tests |
 | 6 |Development log |
 
+[Installation of the MLX90640 and examples can be found here]()
+
 ## 1. Description
 
 Thermal vison, also known as heat vision is the practice of detecting and processing IR camera data which reacts to heat as opposed
