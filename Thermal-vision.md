@@ -9,8 +9,6 @@
 | 5 |Unit tests |
 | 6 |Development log |
 
-[Installation of the MLX90640 and examples can be found here](https://github.com/R2D2-2019/R2D2-2019/wiki/MLX90640-Thermal-Camera)
-
 ## 1. Description
 
 Thermal vison, also known as heat vision is the practice of detecting and processing IR camera data which reacts to heat as opposed
@@ -31,7 +29,7 @@ Interfaces must be described via the black box principle. Only the operations on
 - Packets/Frames containing temperature data
 
 ### Connection Diagram
-- Will be added later
+[Installation of the MLX90640 and examples](https://github.com/R2D2-2019/R2D2-2019/wiki/MLX90640-Thermal-Camera)
 
 ## 3. Research
 - A quick synopsis on thermal camera research can be found[here](https://drive.google.com/file/d/1MAlISbYYtwITgBEm5j_toPmlRQ0LDm3T/view?usp=sharing).
