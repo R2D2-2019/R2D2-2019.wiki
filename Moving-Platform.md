@@ -177,7 +177,7 @@ And these disadvantages:
 full research:
 [Universal way to keep track of position and orientation](https://docs.google.com/document/d/1xfk4-lTBnbuziD8VGj2zYOtC2N1bZzzvF_q2NZpv1zs/edit?usp=sharing)
 
-# 5. UML-Diagrams
+# 4. UML-Diagrams
 
 ![Class Diagram](https://i.ibb.co/TqcnGkt/Copy-of-Classdiagram-Moving-platform.png)
 
@@ -257,7 +257,7 @@ rhino_c:
 - added _c postfix to class.
 - move(const int8_t &, const int8_t&) has been removed.
 ```
-#5. Get started 
+# 5. Get started 
 Moving platform consists of several platforms: Turtle, Beetle and Rhino. 
 For now (6/24/2019) the master consist only the Beetle code. This will change in the future. 
 
