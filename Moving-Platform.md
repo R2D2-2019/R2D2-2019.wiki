@@ -3,11 +3,10 @@
 | 1 |[Description](#1-Description)  |
 | 2 |[Interface Description](#2-Interface-Description)  |
 | 3 |[Research](#3-Research)  |
-| 4 |[Getting Started](#4-Getting-Started)  |
-| 5 |[UML Diagrams](#5-UML-Diagrams)  |
-| 6 |[Getting started](#6-Getting-started) |
-| 7 |[Notes](#7-Notes) |
-| 8 |[Development log](#8-Development-Log) |
+| 4 |[UML Diagrams](#5-UML-Diagrams)  |
+| 5 |[Getting started](#5-Getting-started) |
+| 6 |[Notes](#6-Notes) |
+| 7 |[Development log](#7-Development-Log) |
 
 # 1. Description
 
@@ -178,10 +177,6 @@ And these disadvantages:
 full research:
 [Universal way to keep track of position and orientation](https://docs.google.com/document/d/1xfk4-lTBnbuziD8VGj2zYOtC2N1bZzzvF_q2NZpv1zs/edit?usp=sharing)
 
-# 4 Getting started
-There is a click on design, so the qik2s12v10 does not need wiring. The prototype is not finished yet, it is in the TI-lab
-![wiring](https://cdn.discordapp.com/attachments/555469528843288626/583205127456817162/wiring.png)
-
 # 5. UML-Diagrams
 
 ![Class Diagram](https://i.ibb.co/TqcnGkt/Copy-of-Classdiagram-Moving-platform.png)
@@ -262,7 +257,7 @@ rhino_c:
 - added _c postfix to class.
 - move(const int8_t &, const int8_t&) has been removed.
 ```
-#6. Get started 
+#5. Get started 
 Moving platform consists of several platforms: Turtle, Beetle and Rhino. 
 For now (6/24/2019) the master consist only the Beetle code. This will change in the future. 
 
@@ -311,9 +306,9 @@ These are the ground an 5 volt cabels for the encoders of the motors
 - Arduino Due
 
 
-# 7. Notes
+# 6. Notes
 
-# 8. Development log
+# 7. Development log
 ## Sprint 13
 ### Overall:
 UML class diagram is changed. This means we had to refactor the code. Master branch has the most updated code with the beetle class operational. Rhino code is still in the works of merging with Master(but has a working version on release).
@@ -391,4 +386,10 @@ This second sprint the team explored the three categories of moving platform dee
 ## Sprint 1
 
 The first sprint we divided the different modules within the group. The module was a moving platform module that we broke down into three different categories, air, land and water drones/rovers. We split these three moving platform modules into groups of two within our own group.
+
+
+# Archive
+
+There is a click on design, so the qik2s12v10 does not need wiring. The prototype is not finished yet, it is in the TI-lab
+![wiring](https://cdn.discordapp.com/attachments/555469528843288626/583205127456817162/wiring.png)
 
