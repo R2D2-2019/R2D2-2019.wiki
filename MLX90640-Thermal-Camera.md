@@ -25,7 +25,7 @@ int main() {
 
     while (true) {
         thermal_cam.set_frame();
-        for (const auto &row : *thermal_cam.get_frame_ptr()) {
+        for (const auto row : *thermal_cam.get_frame_ptr()) {
             for (const auto pixel : row) {
                 hwlib::cout << hwlib::setw(5) << static_cast<int>(pixel) << ' ';
             }
