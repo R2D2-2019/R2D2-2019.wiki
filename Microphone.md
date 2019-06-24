@@ -67,6 +67,19 @@ You will see a list of connected usb devices, the one that contains “Class=Aud
 | 4.9  | 90   | 0.44    | lowest (when sleep)                     |
 
 ## Development Log
+### sprint 19
+Researched how the microphone has to be wired (hardware) to the arduino.
+Last team used an amplifier.
+
+Got the frame for sending the raw audio data approved and merged to master,
+it uses the R2D2 optimised array for speed and is calculated to have the best
+length for the internal buffer.
+
+Refactored the ```module_c``` class to use a reference to the ```microphone_controller_c``` class.
+
+[Refactored the ```microphone_controller_c``` class](https://github.com/R2D2-2019/microphone/commit/3dbf3d12abd7167590a7f9417078e0d4809e0b4a) to use checks whether to mute or not,
+Also really implemented the mute function so it blocks the reading of audio data.
+
 ### sprint 12
 Continued working on the [reseach] and added apa with a handy tool called paperpile.
 The research is updated on almost every aspect
