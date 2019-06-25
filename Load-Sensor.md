@@ -15,6 +15,9 @@ The current load in Newton meters, which can be used to calculate weight and str
 In order to monitor force that is being applied to various parts of the drone, being able to weigh what you are carrying which you can use for monitoring as well as calculating strain on the robot.
 
 # Research
+[load cell research](https://drive.google.com/file/d/1GI-sDuD7xY5AsdQMuTpzDiWwk7hGzCO_/view?usp=sharing)
+below are the load cells that the board decided to use.
+
 ## Load Cell – 3kg up to 10kg, Straight Bar (TAL220)
 ![](https://image.prntscr.com/image/waDDPedKTy_GYgkiIb9ynQ.png)
 
