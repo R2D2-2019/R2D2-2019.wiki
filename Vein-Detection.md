@@ -114,6 +114,61 @@ Near-infrared spectroscopy. (2019, 2 12). Opgehaald van Wiki: https://en.wikiped
 
 Zichtbaar spectrum. (2018, 11 6). Opgehaald van Wiki: https://nl.wikipedia.org/wiki/Zichtbaar_spectrum 
 
+----
+## Tests
+## software tests:
+All software tests currently available are testing functionality of the image processing functions. We have implemented unit tests for HSV, CLAHE, Canny Edge, Adaptive Thresholding and Image Denoising. 
+
+### HSV:
+Explain test here.
+
+<details> <summary>Code</summary>
+
+```Python
+# put test code here.
+```
+</details>
+
+### CLAHE:
+Explain test here.
+
+<details> <summary>Code</summary>
+
+```Python
+# put test code here.
+```
+</details>
+
+### Canny Edge:
+Explain test here.
+
+<details> <summary>Code</summary>
+
+```Python
+# put test code here.
+```
+</details>
+
+### Adaptive Thresholding:
+Explain test here.
+
+<details> <summary>Code</summary>
+
+```Python
+# put test code here.
+```
+</details>
+
+### Image Denoising:
+Explain test here.
+
+<details> <summary>Code</summary>
+
+```Python
+# put test code here.
+```
+</details>
+----
 # Development log:
 
 
