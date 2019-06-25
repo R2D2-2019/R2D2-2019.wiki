@@ -30,12 +30,12 @@ Technical output:
 > Empty for now.
 
 ## 4. Getting started
-> TODO: Put a code example with explanation here.
+> TODO: Put a code example with an explanation here.
 
 ## 5. UML diagrams
 
 ### Class Diagram
-The class diagram shows how the code works together. The vision class uses a VideoFeed, a QrReader and CameraProperties. The VideoFeedCV2 class is an "abstract" class as far as python knows those. From the VideoFeed it can get the frames it needs to decode. The vision class uses the QrReader to check whether the frame has Qr codes, which are saved in a QrCode object. The QrCode doesn't need CaperaProperties to work, but it does use the class to calculate the distance between the camera and the QR code.
+The class diagram shows how the code works together. The vision class uses a VideoFeed, a QrReader and CameraProperties. The VideoFeedCV2 class is an "abstract" class as far as python knows those. From the VideoFeed it can get the frames it needs to decode. The vision class uses the QrReader to check whether the frame has Qr codes, which are saved in a QrCode object. The QrCode doesn't need CameraProperties to work, but it does use the class to calculate the distance between the camera and the QR code.
 ![Class Diagram](https://imgur.com/kwZZGPx.jpg)
 
 ### Activity Diagram
@@ -77,7 +77,7 @@ def  test_camera_constructor():
 
 #### Getters
 
-The CameraProperties class has getters. First a CameraProperies object is constructed and then the getters are tested.  The class is constructed with the value 4 for focal_length, 6 for sensor_height, and True for is_pycam.
+The CameraProperties class has getters. First, a CameraProperies object is constructed and then the getters are tested.  The class is constructed with the value 4 for focal_length, 6 for sensor_height, and True for is_pycam.
 <details><summary>Code</summary>
 
 ```python
@@ -92,7 +92,7 @@ def  test_camera_getters():
 
 #### Setters
 
-The CameraProperties class also has setters. First a en empty CameraProperties object is consturcted and then the setters are called. The setters set the following values: 4 for focal_length, 6 for sensor_height, and True for is_pycam. Using the getters tested before we then check whether the values have been set correctly.
+The CameraProperties class also has setters. First, an empty CameraProperties object is constructed and then the setters are called. The setters set the following values: 4 for focal_length, 6 for sensor_height, and True for is_pycam. Using the getters tested before we then check whether the values have been set correctly.
 <details><summary>Code</summary>
 
 ```python
@@ -116,5 +116,5 @@ def  test_camera_setters():
 - Created a sequence diagram.
 
 ### Sprint 13
-- Claimed this wiki and cleaned up/organized trello board from the old owners.
-- Quickly mocked up a couple Python scripts for detecting QR codes.
+- Claimed this wiki and cleaned up/organized Trello board from the old owners.
+- Quickly mocked up a couple of Python scripts for detecting QR codes.
