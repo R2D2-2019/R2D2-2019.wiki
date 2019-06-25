@@ -54,6 +54,63 @@ These test if our VideoFeed class correctly connects to a USB webcam, correctly 
 
 > More to follow.
 
+<details><summary>CameraProperties Tests</summary>
+
+### Constructor
+The CameraProperties class has default values when constructing. This test tests if those default values are constructed properly. The test also checks if the properties are correct when values have been given.
+
+<details><summary>Code</summary>
+
+```python
+def  test_camera_constructor():
+	# First part of the test
+	camera1 = CameraProperties()
+	assert camera1.focal_length is  None
+	assert camera1.sensor_height is  None
+	assert camera1.is_pycam is  False
+  
+	# Second part of the test
+	camera2 = CameraProperties(4, 6, True)
+	assert camera2.focal_length is  4
+	assert camera2.sensor_height is  6
+	assert camera2.is_pycam is  True
+```
+</details>
+
+### Getters
+
+The CameraProperties class has getters. First a CameraProperies object is constructed and then the getters are tested.  The class is constructed with the value 4 for focal_length, 6 for sensor_height, and True for is_pycam.
+<details><summary>Code</summary>
+
+```python
+def  test_camera_getters():
+	camera = CameraProperties(4, 6, True)
+	assert camera.get_focal_length() is  4
+	assert camera.get_sensor_height() is  6
+	assert camera.get_is_pycam() is  True
+```
+</details>
+
+
+### Setters
+
+The CameraProperties class also has setters. First a en empty CameraProperties object is consturcted and then the setters are called. The setters set the following values: 4 for focal_length, 6 for sensor_height, and True for is_pycam. Using the getters tested before we then check whether the values have been set correctly.
+<details><summary>Code</summary>
+
+```python
+def  test_camera_setters():
+	camera = CameraProperties()
+	camera.set_focal_length(4)
+	camera.set_sensor_height(6)
+	camera.set_is_pycam(True)
+	assert camera.get_focal_length() is  4
+	assert camera.get_sensor_height() is  6
+	assert camera.get_is_pycam() is  True
+```
+</details>
+
+</details>
+
 ## 7. Development log
 ### Sprint 14
 - Had a conversation with Camera and SMM about our in- and output.
