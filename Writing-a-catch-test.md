@@ -6,6 +6,16 @@ This folder contains only a main.cpp and a Makefile. This Makefile knows where t
 As specified earlier only hardware independent functions etc. can be tested via this method.  
 **Note:** Before building or running the tests a `bmptk-make clean` needs to be performed.
 
+# Example testing with hwlib::pin_adc_test:
+adc test pins can be set to a maximum of 4096 since the due has a 12bit adc.
+example code: 
+``` c++
+TEST_CASE("adc_pin"){
+    auto test_adc = hwlib::pin_adc_test();
+    test_adc.set_pin_value(1000);
+    REQUIRE(test_adc.read()==1000);
+} 
+```
 # Example testing with hwlib::pin
 below are 2 classes one for a button and one for a led, both of which require hwlib::pin variants first we will display the class code after that the main.cpp used for testing.
 
