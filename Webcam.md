@@ -1,4 +1,5 @@
 
+
 # Webcam
 
 |index| subject |
@@ -95,9 +96,9 @@ In order to get started you will need the following:
 - A PiCamera (using the 1.3 revision).
 - A Raspberry Pi 3 (using the B+ variant)
 > It should be possible to use a Raspberry Pi Zero, However you will need a [smaller ribbon cable](https://www.kiwi-electronics.nl/image/cache/data/products/raspberry-pi/zero/KW-1794-1-684x456.jpg) and I don't know if the [python build](https://github.com/R2D2-2019/r2d2-python-build/) works on it. 
-- Power cable (basic Micro-USB cable used).
-> Depending on how you connect to your Raspberry Pi, you might need a Ethernet Cable.
+- Power cable (basic Micro-USB cable) to power the Raspberry Pi.
 - SD-card with Raspbian-like OS (the one supplied by the HU should suffice)
+> Depending on how you connect to your Raspberry Pi, you might need a Ethernet Cable.
 
 
 ### Hardware
@@ -108,18 +109,20 @@ In order to get started you will need the following:
 2. Insert the ribbon cable as shown on the images.
 > I've memorized the line 'grey to grey', meaning the side where you see the pins will be facing the grey HDMI port.
 
+
 [![Open Front](https://i.postimg.cc/j5zjJkwR/in-open.jpg)](https://postimg.cc/S2x4BdfP)
 [![Back](https://i.postimg.cc/s2znPM17/backjpg.jpg)](https://postimg.cc/tsrtpC34)
 3. Press the Camera release downwards until both of the black corners are aligned with the white center.
 [![Closed](https://i.postimg.cc/KzkJxBWX/in-closed.jpg)](https://postimg.cc/Kkbn5kFQ)
 
 ### Software
-> Boot op the Pi and go the desktop.
+> Before doing any of the tasks, boot op the Pi and go the desktop.
 1. On the home menu go to **Preferences** and select the option **Raspberry Pi Configuration**
 [![pi-menu.jpg](https://i.postimg.cc/BbSqyTN3/pi-menu.jpg)](https://postimg.cc/jw10nJG3)
 [![Screenshot-33.jpg](https://i.postimg.cc/0NG1s6zy/Screenshot-33.jpg)](https://postimg.cc/XZvzKYKR)
 2. You will now with a Pi configuration modal. On this modal, Find Camera and set it to **enabled**.
 > If it is already enabled, someone already did it so you can stop here.
+
 [![Screenshot-34,.jpg](https://i.postimg.cc/hP20N2Cy/Screenshot-34.jpg)](https://postimg.cc/cr8YnBGw)
 3. Reboot the Pi and you are done.
 
