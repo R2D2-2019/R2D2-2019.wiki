@@ -54,9 +54,9 @@ These test if our VideoFeed class correctly connects to a USB webcam, correctly 
 
 > More to follow.
 
-CameraProperties Tests
+### CameraProperties Tests
 
-### Constructor
+#### Constructor
 The CameraProperties class has default values when constructing. This test tests if those default values are constructed properly. The test also checks if the properties are correct when values have been given.
 
 <details><summary>Code</summary>
@@ -77,7 +77,7 @@ def  test_camera_constructor():
 ```
 </details>
 
-### Getters
+#### Getters
 
 The CameraProperties class has getters. First a CameraProperies object is constructed and then the getters are tested.  The class is constructed with the value 4 for focal_length, 6 for sensor_height, and True for is_pycam.
 <details><summary>Code</summary>
@@ -92,7 +92,7 @@ def  test_camera_getters():
 </details>
 
 
-### Setters
+#### Setters
 
 The CameraProperties class also has setters. First a en empty CameraProperties object is consturcted and then the setters are called. The setters set the following values: 4 for focal_length, 6 for sensor_height, and True for is_pycam. Using the getters tested before we then check whether the values have been set correctly.
 <details><summary>Code</summary>
