@@ -20,7 +20,7 @@
 19. [[Peer Review Personal Cards]]
 20. [[Communication guidelines]]
 21. [[Weekly checklist]]
-
+22. [R2D2-Server](https://github.com/R2D2-2019/R2D2-2019/wiki/R2D2-Server)
 ## Modules 
 1. [[(External) communication|Communication]]
 2. [[Display]]
