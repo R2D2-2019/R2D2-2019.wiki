@@ -56,6 +56,17 @@ Here is an overview of which gas ID corresponds to which type of gas.
 | SMOKE | 2 |
 | ALCOHOL | 3 | 
 
+![Flow chart process](https://drive.google.com/uc?export=view&id=1ClnwAb76qzy6lGzdinDtv8cNQd0ukJ6w)
+**comm =** communication layer 
+
+In the flowchart above is displayed how to process method works. The process method is used to communicate with other modules over the CAN-bus. The process method is so-called the core of the module. In our case, the method waits until there is data available on the CAN-bus. If there is data available then the data is read and processed.
+
+The module might contain multiple sensors we have to check every loop. This loop starts at the decision node: "Any sensor in sensors?" This grabs every sensor object one by one. and reads the data from it. A sensor might contain multiple types of gas. Every gas is set into its own container using a loop which gets every gas out of the sensor data.
+
+After every sensor is read we check if a frame is requested and no frame has been sent yet. If this is true the sensor data is fetched again and send using the communication layer. This is done for every gas and sensor.
+
+The implementation of this method can be found [here](https://github.com/R2D2-2019/gas_detection/blob/release/code/headers/gas_sensors_c.hpp)
+
 ## 5. Getting started
 This module consists of multiple chips/breakout boards which are used to detect gasses. The supported chips/breakout boards are:
 
