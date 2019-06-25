@@ -111,8 +111,8 @@ While the picamera revision 2.1 doesn’t contain that many unique features, the
 
 
 ### Important notice regarding the PiCam implementation classes
-I have not had the time to implement ~ALL~ of the features. The reason for this is:
-- There are simply way too many features, some which are too complicated for me to understand ()
+I have not had the time to implement _ALL_ of the features. The reason for this is:
+- There are simply way too many features, some which are too complicated for me to understand (for example: lens refraction corrections).
 - Time constraints, I simply did not have the time for it.
 
 Due to this approach I've implemented a way to call native functions of the picamera class, however and pay attention, **know what you're doing.** You can actually break the camera with improper use and they aren't cheap.
