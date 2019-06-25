@@ -54,7 +54,7 @@ These test if our VideoFeed class correctly connects to a USB webcam, correctly 
 
 > More to follow.
 
-<details><summary>CameraProperties Tests</summary>
+CameraProperties Tests
 
 ### Constructor
 The CameraProperties class has default values when constructing. This test tests if those default values are constructed properly. The test also checks if the properties are correct when values have been given.
@@ -109,7 +109,6 @@ def  test_camera_setters():
 ```
 </details>
 
-</details>
 
 ## 7. Development log
 ### Sprint 14
