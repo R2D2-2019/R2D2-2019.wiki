@@ -1,12 +1,12 @@
 |index| subject |
 |--|--|
-| 1 |Description  |
-| 2 |Interface description  |
-| 3 |Research  |
-| 4 |UML Diagrams  |
-| 5 |Getting Started  |
-| 6 |Unit tests |
-| 7 |Development log |
+| 1 |[Description](#Description)  |
+| 2 |[Interface Description](#Interface-Description)  |
+| 3 |[Research](#Research)  |
+| 4 |[Getting Started](#Getting-Started)  |
+| 5 |[UML Diagrams](#UML-Diagrams)  |
+| 6 |[Unit tests](#Unit-tests)|
+| 7 |[Development log](#Development-Log) |
 
 ## 1. Description
 The Vision module is responsible for detecting QR codes in video frames (probably from the Camera module) and extracting their data so that other modules can react to/use it.
