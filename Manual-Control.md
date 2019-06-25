@@ -288,8 +288,11 @@ Full document can be found [here](https://docs.google.com/document/d/1exo1rwNhQQ
 
 # Development log
 
+## Sprint 14
+The canbus implementation for the controller interface has been made this sprint. This is almost finished, the only thing left to do is to write the code that sends frames. This isn't been done yet because the frames still need to be merged to master. Also steering wheel code has been rewritten to fit in the interface, but this is not yet tested. Also the controller interface code from release is merged to master. 
+
 ## Sprint 13
-This week the UML diagram has been updated, and an explanation for the diagram is written. The interface is also implemented in code and tests for this code are written. Frames for manual control have also been made, so manual control is ready to be programmed for the canbus. 
+This sprint the UML diagram has been updated, and an explanation for the diagram is written. The interface is also implemented in code and tests for this code are written. Frames for manual control have also been made, so manual control is ready to be programmed for the canbus. 
 The steering wheel has been tested, testresults are on google drive. This wil be updated as soon as possible on the wiki.
 
 ## Sprint 12
