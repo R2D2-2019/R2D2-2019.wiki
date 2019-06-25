@@ -87,7 +87,31 @@ We researched the workings of the Pi Camera by studying the following source:
 
 
 ## 5. Getting Started
+Setting up the Raspberry Pi camera isn't that difficult. There's two parts, the hardware (easiest) and software (takes longer).
 
+In order to get started you will need the following:
+
+- A PiCamera (using the 1.3 revision).
+- A Raspberry Pi 3 (using the B+ variant)
+> It should be possible to use a Raspberry Pi Zero, However you will need a [smaller ribbon cable](https://www.kiwi-electronics.nl/image/cache/data/products/raspberry-pi/zero/KW-1794-1-684x456.jpg) and I don't know if the [python build](https://github.com/R2D2-2019/r2d2-python-build/) works on it. 
+- Power cable (basic Micro-USB cable used).
+> Depending on how you connect to your Raspberry Pi, you might need a Ethernet Cable.
+- SD-card with Raspbian-like OS (the one supplied by the HU should suffice)
+
+
+### Hardware
+1. Find the camera port, on the Pi 3 B+ it is between the 3.5mm Jack and the HDMI port.
+1. Open the camera release.
+2. Insert the ribbon cable as shown on the images.
+> I've memorized the line 'grey to grey', meaning the side where you see the pins will be facing the grey HDMI port.
+3. Press the Camera release downwards until both of the black corners are aligned with the white center.
+
+### Software
+> Boot op the Pi and go the desktop.
+1. On the home menu go to **Preferences** and select the option **Raspberry Pi Configuration**
+2. You will now with a Pi configuration modal. On this modal, Find Camera and set it to **enabled**.
+> If it is already enabled, someone already did it so you can stop here.
+3. Reboot the Pi and you are done.
 
 ## 6. Unit tests
 
