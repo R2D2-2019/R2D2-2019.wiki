@@ -56,20 +56,20 @@ What does this mean for the end user? It means that when you ask the camera for 
 For more information I recommend reading the [official documentation]( https://picamera.readthedocs.io) of the library
 
 
-
-
 ## 2. Interface description
 
 #### Input
 - Image sensor data
 #### Output
 What we have:
-  - h264 output file
-  - MP4 output file
+  - .h264 video output
+There have been attempts to use .mp4. While this is possible, .h264 is a codec while .mp4 is a file container. Keep in mind that .h264 is too heavy for processing on the Raspberry Pi so if you wish to play it back copying files to a PC is preferable. The codec .h264 has been chosen, because it is the default from the library, [avidly used for video recording](https://en.wikipedia.org/wiki/H.264/MPEG-4_AVC) and easily usable 
+  - .JPEG picture output
+JPEG is a lossy image file format that is often used by digital cameras and other image capture devices. Once again the library has native support for it. The use of JPEG as main image output also goes hand in hand with the streaming output mentioned underneath. 
 
-What we (still) want:
-  - python in memory stream object (BytesIO)
-  - RTSP server output
+  - .MJPEG streaming output
+Used in the streaming capability. MJPEG stands for Motion JPEG and is as you might expect a sequence of JPEG images. The reason this mode has been used is because MJPEG is easy to implement. The downside of MJPEG is the lack of audio, however we didn't have that at the time. 
+
 
 
 
@@ -89,7 +89,7 @@ We researched the workings of the Pi Camera by studying the following source:
 
 
 ## 6. Development Log
-###sprint 12
+### Sprint 12
 On this sprint we started to implement the canbus into the webcam class. A start was also made on the converter script to automatically convert h264 files to mp4 files. A few changes must be made in the webcam class to make it easier. Videos and pictures need to be saved separately. 
 ### Sprint 11
 * Continue testing camera
