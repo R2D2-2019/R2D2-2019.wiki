@@ -88,6 +88,51 @@ We researched the workings of the Pi Camera by studying the following source:
 
 [![Camera-Class-Diagram.jpg](https://i.postimg.cc/Y9S7rd1n/Camera-Class-Diagram.jpg)](https://postimg.cc/CZ9XJHrk)
 
+## Class diagram explanation
+### CameraHandler
+The CameraHandler has the duty of handling the camera communication with the can bus, which entails the following:
+-	Registering the present cameras.
+-	Redirecting commands to the corresponding camera.
+-	Managing the status of cameras.
+-	Communicating outbound messages.
+
+Currently we are only using the PiCam class for cameras, however keep in mind this has been designed to be usable without those cameras too.
+
+As is the standard with all the python build modules there will be a process function where the actual frame types will be delivered, an init function which will initialize all the local variables and a stop command to stop module. For now, all these functions are not implemented yet. Time constraints have limited progress in this.
+
+### PiCam
+The PiCam implementation takes care of the basic functionality of the picamera. The basic functionality is (as one might expect) everything that isn’t camera specific. This means setting the blocked modes that are not supported, initializing the possible camera resolutions and calling some initializer functions. The reason that this class doesn’t contain specific logic or calculations with settings is because these depend on the specific picamera revision and taken care of in the child classes.
+
+### PiCamV1_3
+Is the first implementation that features the camera specific modes that include ranges to limit settings based on the scope of the camera. For instance, the brightness and ISO need specific calculations to stay uniform and the contrast has its own condition too. The PiCamV1_3 has its own recording resolutions that are taken care of in the class. Essentially everything for the revision 1.3 that is required for the webcam that is specific to revision 1.3 is ported here.
+
+### PiCamV2_1
+While the picamera revision 2.1 doesn’t contain that many unique features, there are some. Mainly how the ISO values are calculated, and the available recording resolutions. Therefore, these are the only functions that implemented. Keep in mind that revision 2.1 is very similar to 1.3, however a different revision (for example 2.2) could contain a lot of different logic. PicamV2_1 inherits from V1_3 not from the PiCam. 
+
+
+### Important notice regarding the PiCam implementation classes
+I have not had the time to implement ~ALL~ of the features. The reason for this is:
+- There are simply way too many features, some which are too complicated for me to understand ()
+- Time constraints, I simply did not have the time for it.
+
+Due to this approach I've implemented a way to call native functions of the picamera class, however and pay attention, **know what you're doing.** You can actually break the camera with improper use and they aren't cheap.
+
+
+### VideoResolution
+The VideoResolution class is used to register a video resolution for a camera (for example 1920x1080). The class will be instantiated by a PiCam instance to validate if a resolution is a video resolution. Multiple of these will be instantiated for let’s say the PiCamV1.3 and the validate function call is set to check if the camera can record. More of a utility class than anything. 
+
+### BasePiCameraConfiguration
+The base implementation that stores a specific camera ‘profile’. The child classes are the implementations which means you have access to the following:
+-	Low light camera mode, the LowLightCameraConfiguration class.
+-	Default camera mode (that the PiCamera would ordinarily instantiate) , the DefaultConfiguration class.
+-	Custom camera mode, which can be set to whatever you wish to and is validated upon entry, the CustomPiCameraConfiguration class.
+
+### PiCameraConfigurator
+The PiCameraConfigurator is a manger for the different camera configurations and has the functionality of applications. A camera profile can be applied via the constructor using a value of an implementation index and a key of ‘configuration’.
+Keep in mind that a PiCameraConfiguration IS NOT a requirement. The reason it would be wise to implement one is because it is common not to switch camera modes and just desire basic imagery.
+
+
+
 ## 5. Getting Started
 Setting up the Raspberry Pi camera isn't that difficult. There's two parts, the hardware (easiest) and software (takes longer).
 
