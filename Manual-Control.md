@@ -291,6 +291,8 @@ Full document can be found [here](https://docs.google.com/document/d/1exo1rwNhQQ
 ## Sprint 14
 The canbus implementation for the controller interface has been made this sprint. This is almost finished, the only thing left to do is to write the code that sends frames. This isn't been done yet because the frames still need to be merged to master. Also steering wheel code has been rewritten to fit in the interface, but this is not yet tested. Also the controller interface code from release is merged to master. 
 
+Hardware test for steering wheel now can be find on the wiki. Looked into the PS2 controller, but documentation was lean. Could not test the code since wiring did not have documentation and no engineer from the previous team was at school at that time. 
+
 ## Sprint 13
 This sprint the UML diagram has been updated, and an explanation for the diagram is written. The interface is also implemented in code and tests for this code are written. Frames for manual control have also been made, so manual control is ready to be programmed for the canbus. 
 The steering wheel has been tested, testresults are on google drive. This wil be updated as soon as possible on the wiki.
