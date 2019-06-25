@@ -36,7 +36,13 @@ In this research, we will look at a select few dust sensors. The primary focus w
 ## 4. UML diagrams
 ![Class diagram gas detection](https://user-images.githubusercontent.com/31691920/60002333-bb9e7500-9668-11e9-945f-601863d423fd.png)
 
-The gas_container_c will contain all the gas values. In the process function from gas_sensors_c, the gas_container_c will constantly be updated. Then when the gas_sensors_c class(which has an array of sensors to use the corresponding get function) gets a request for a certain gas from the CAN bus, it will consult the gas_container_c the value of that gas and send that back on the CAN bus. gas_sensor_interface_c is a template'd interface class for all the gas sensors. This class inherits from gas_sensor_interface_base_c so that they can be grouped in an array.  
+The gas_container_c will contain all the gas values. In the process function from gas_sensors_c, the gas_container_c will constantly be updated. Then when the gas_sensors_c class(which has an array of sensors to use the corresponding get function) gets a request for a certain gas from the CAN bus, it will consult the gas_container_c the value of that gas and send that back on the CAN bus. 
+
+gas_sensor_interface_c is a template'd interface class for all the gas sensors. The mq_sensor_c can be used for all types of mq sensors, for example mq4, mq5, mq6 etc. Currently in the code, only mq2 and mq3 are implemented. The dust_sensor_c class does not exist in the code, but it will be created to make an interface class for the dust sensor dsm510A.
+
+mq_sensor_gas_curve_c is a class that acts like a database. When the mq sensors measure a value, this is not the ppm value. To calculate the ppm value, mq_sensor_gas_curve_c is needed. Explanation on how it exactly works and what the values of the curves are can be found in the datasheet. 
+[MQ2 Datasheet](https://www.pololu.com/file/0J309/MQ2.pdf)
+[MQ3 Datasheet](https://www.pololu.com/file/0J310/MQ3.pdf)
 
 The struct that is send over the CAN bus consists of a gas ID and the value in parts per million.
 The gas ID will always correspond to a specific type of a gas.
