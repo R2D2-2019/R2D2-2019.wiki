@@ -172,6 +172,9 @@ These five testcases check the core functionality of the lidar_c class, includin
 
 ## 7. Development log
 
+### Sprint 15
+This sprint we have been working on finishing the 'lidar', improving on the past results and implementing the HC-SR04 ultrasone distance sensor. Besides the technical implementations of these two modules, we have started researching sonar, and how sonar could be used next to 'lidar'. 
+
 ### Sprint 13
 This sprint the code has been updated to use the new usart library, the feature-interpret_data branch has been finished and merged with the feature-canbuspacket branch. Furthermore, the unit tests and the class diagram have been updated. 
 We also started working on an implementation of the HC-SR04 ultrasonic sensor, to provide an alternative to the lidar when placing a lidar module is not possible because of, for example, the power usage or size of the lidar module.
