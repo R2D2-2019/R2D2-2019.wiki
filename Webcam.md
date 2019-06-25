@@ -7,8 +7,8 @@
 | 2 |Good to know |
 | 3 |Interface description  |
 | 4 |Research  |
-| 5 |UML Diagrams  |
-| 6 |Getting Started |
+| 5 |Getting Started |
+| 6 |UML Diagrams |
 | 7 |Unit tests |
 | 8 |Development log |
 
@@ -86,7 +86,7 @@ We researched the workings of the Pi Camera by studying the following source:
 ![Webcam](http://oi68.tinypic.com/2zxoyo3.jpg)
 
 
-## 5. Unit tests
+## 5. Getting Started
 
 
 ## 6. Unit tests
