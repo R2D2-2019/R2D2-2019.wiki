@@ -160,6 +160,10 @@ Connect all the hardware as shown in the wiring diagram below:
 Note: the delta2b has a servo that it uses to turn its turret, the delta2b can be directly powered by the Arduino due as the detla2b uses 600mA starting current and 500mA working current.
 
 
+Wiring setup for the HC-SR04
+![wiring setup hc-sr04](https://cdn.discordapp.com/attachments/493792178951421965/593049822366531585/unknown.png)
+
+
 ## 6. Unit tests
 To test the software of the module, five testcases have been made:
 - ```Lidar - receive valid error packet```: This testcase sends a valid error frame to the ```lidar_c``` class using the ```test_usart_c``` usart connection. The testcase checks if the ```lidar_c``` accepts the frame and then checks the header to see if the error frame was parsed correctly.
@@ -173,7 +177,8 @@ These five testcases check the core functionality of the lidar_c class, includin
 ## 7. Development log
 
 ### Sprint 15
-This sprint we have been working on finishing the 'lidar', improving on the past results and implementing the HC-SR04 ultrasone distance sensor. Besides the technical implementations of these two modules, we have started researching sonar, and how sonar could be used next to 'lidar'. 
+This sprint we have been working on finishing the 'lidar', improving on the past results and implementing the HC-SR04 ultrasone distance sensor. Besides the technical implementations of these two modules, we have started researching sonar, and how sonar could be used next to 'lidar'.
+
 
 ### Sprint 13
 This sprint the code has been updated to use the new usart library, the feature-interpret_data branch has been finished and merged with the feature-canbuspacket branch. Furthermore, the unit tests and the class diagram have been updated. 
