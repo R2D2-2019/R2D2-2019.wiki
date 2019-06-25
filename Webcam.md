@@ -90,6 +90,7 @@ We researched the workings of the Pi Camera by studying the following source:
 Setting up the Raspberry Pi camera isn't that difficult. There's two parts, the hardware (easiest) and software (takes longer).
 
 In order to get started you will need the following:
+[![Requirements](https://i.postimg.cc/Qxr0ZBkP/required.jpg)](https://postimg.cc/LhNzz8WB)
 
 - A PiCamera (using the 1.3 revision).
 - A Raspberry Pi 3 (using the B+ variant)
@@ -101,10 +102,16 @@ In order to get started you will need the following:
 
 ### Hardware
 1. Find the camera port, on the Pi 3 B+ it is between the 3.5mm Jack and the HDMI port.
+[![photo-2019-06-25-12-12-41-LI.jpg](https://i.postimg.cc/qBQXSmqt/photo-2019-06-25-12-12-41-LI.jpg)](https://postimg.cc/YjGWmz1k)
 1. Open the camera release.
+[![opened](https://i.postimg.cc/5NhHRvBY/open.jpg)](https://postimg.cc/6yh5781t)
 2. Insert the ribbon cable as shown on the images.
 > I've memorized the line 'grey to grey', meaning the side where you see the pins will be facing the grey HDMI port.
+
+[![Open Front](https://i.postimg.cc/j5zjJkwR/in-open.jpg)](https://postimg.cc/S2x4BdfP)
+[![Back](https://i.postimg.cc/s2znPM17/backjpg.jpg)](https://postimg.cc/tsrtpC34)
 3. Press the Camera release downwards until both of the black corners are aligned with the white center.
+[![Closed](https://i.postimg.cc/KzkJxBWX/in-closed.jpg)](https://postimg.cc/Kkbn5kFQ)
 
 ### Software
 > Boot op the Pi and go the desktop.
