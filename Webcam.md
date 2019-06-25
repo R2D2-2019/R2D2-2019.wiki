@@ -84,8 +84,7 @@ We researched the workings of the Pi Camera by studying the following source:
 
 
 ## 4. UML diagrams
-![Webcam](http://oi68.tinypic.com/2zxoyo3.jpg)
-
+[![Camera-Class-Diagram.jpg](https://i.postimg.cc/Y9S7rd1n/Camera-Class-Diagram.jpg)](https://postimg.cc/CZ9XJHrk)
 
 ## 5. Getting Started
 Setting up the Raspberry Pi camera isn't that difficult. There's two parts, the hardware (easiest) and software (takes longer).
