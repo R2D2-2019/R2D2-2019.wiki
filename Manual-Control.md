@@ -294,6 +294,7 @@ The steering wheel has been tested, testresults are on google drive. This wil be
 
 ## Sprint 12
 Created a [diagram](https://drive.google.com/file/d/1vZuhMsqnRnA-Gt3jGXj3i7Q5JDefaiET/view) for the controller interface.
+With the PO has been discussed that we may look for a wireless implementation. This will be in combination with External Communication. 
 
 ## Sprint 11
 Updated information about the steering wheel formula. 
