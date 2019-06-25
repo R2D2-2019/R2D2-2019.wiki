@@ -30,14 +30,14 @@ It simply doesn’t. The 'problem' is in the [shutter](https://en.wikipedia.org/
 
 As a point of reference, see it as a pointer to an index of 2d Array. Here’s a simple code example:
 ```python
-sensor_data = [0,0,0,0], [0,0,0,0], [0,0,0,0]
+sensor_data = [[0,0,0,0], [0,0,0,0], [0,0,0,0]]
 shutter_row = sensor_data[0]
 ```
 Most readers might already see an issue happening when the sensor_data is mutated (i.e. it’s currently changing). Imagine I wish to loop through all values and getting the following situation:
 ```python
-sensor_data = [0,0,0,0], [0,0,0,0], [0,0,0,0]
+sensor_data = [[0,0,0,0], [0,0,0,0], [0,0,0,0]]
 shutter_row = sensor_data[0]
-sensor_data = [0,0,0,0], [1,0,0,0], [0,0,0,0]
+sensor_data = [[0,0,0,0], [1,0,0,0], [0,0,0,0]]
 shutter_row = sensor_data[1]
 ```
 
