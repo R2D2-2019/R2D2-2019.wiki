@@ -84,6 +84,8 @@ We researched the workings of the Pi Camera by studying the following source:
 
 
 ## 4. UML diagrams
+> Higher resolution image can be found on the Drive folder.
+
 [![Camera-Class-Diagram.jpg](https://i.postimg.cc/Y9S7rd1n/Camera-Class-Diagram.jpg)](https://postimg.cc/CZ9XJHrk)
 
 ## 5. Getting Started
