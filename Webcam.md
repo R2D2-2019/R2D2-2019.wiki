@@ -116,8 +116,11 @@ In order to get started you will need the following:
 ### Software
 > Boot op the Pi and go the desktop.
 1. On the home menu go to **Preferences** and select the option **Raspberry Pi Configuration**
+[![pi-menu.jpg](https://i.postimg.cc/BbSqyTN3/pi-menu.jpg)](https://postimg.cc/jw10nJG3)
+[![Screenshot-33.jpg](https://i.postimg.cc/0NG1s6zy/Screenshot-33.jpg)](https://postimg.cc/XZvzKYKR)
 2. You will now with a Pi configuration modal. On this modal, Find Camera and set it to **enabled**.
 > If it is already enabled, someone already did it so you can stop here.
+[![Screenshot-34,.jpg](https://i.postimg.cc/hP20N2Cy/Screenshot-34.jpg)](https://postimg.cc/cr8YnBGw)
 3. Reboot the Pi and you are done.
 
 ## 6. Unit tests
