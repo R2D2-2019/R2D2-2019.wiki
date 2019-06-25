@@ -3,8 +3,8 @@
 | 1 |[Description](#1-Description)  |
 | 2 |[Interface description](#2-Interface-description)  |
 | 3 |[Research](#3-Research)  |
-| 4 |[UML Diagrams](#4-UML-Diagrams)  |
-| 5 |[Getting Started](#5-Getting-Started)  |
+| 4 |[Getting Started](#4-Getting-Started)  |
+| 5 |[UML Diagrams](#5-UML-Diagrams)  |
 | 6 |[Unit tests](#6-Unit-tests)|
 | 7 |[Development log](#7-Development-Log) |
 
@@ -29,7 +29,10 @@ Technical output:
 ## 3. Research
 > Empty for now.
 
-## 4. UML diagrams
+## 4. Getting started
+> TODO: Put a code example with explanation here.
+
+## 5. UML diagrams
 
 ### Class Diagram
 The class diagram shows how the code works together. The vision class uses a VideoFeed, a QrReader and CameraProperties. The VideoFeedCV2 class is an "abstract" class as far as python knows those. From the VideoFeed it can get the frames it needs to decode. The vision class uses the QrReader to check whether the frame has Qr codes, which are saved in a QrCode object. The QrCode doesn't need CaperaProperties to work, but it does use the class to calculate the distance between the camera and the QR code.
@@ -41,11 +44,6 @@ This activity diagram describes how our class structure interacts with each othe
 It describes the process it goes through at setup and each update. The module class creates a video feed and QR reader objects. it then gets a video frame from the video feed and passes it to the QR reader, which finds all barcodes in the frame and generates an instance of the QrQcode using the barcode data. The vision module takes the QrReaders' list of QR codes, generates a CAN frame type using the QrCodes' data and puts it on the bus. When we have sent the entire list we are done. Class structure decisions can be found in the class diagram description. 
 
 ![Activity Class Diagram](https://i.imgur.com/hMn4A3B.png)
-
-
-
-## 5. Getting started
-> TODO: Put a code example with explanation here.
 
 ## 6. Unit tests
 
