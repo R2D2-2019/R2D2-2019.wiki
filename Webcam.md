@@ -4,11 +4,13 @@
 |index| subject |
 |--|--|
 | 1 |Description  |
-| 2 |Interface description  |
-| 3 |Research  |
-| 4 |UML Diagrams  |
-| 5 |Unit tests |
-| 6 |Development log |
+| 2 |Good to know |
+| 3 |Interface description  |
+| 4 |Research  |
+| 5 |UML Diagrams  |
+| 6 |Getting Started |
+| 7 |Unit tests |
+| 8 |Development log |
 
 ## 1. Description
 As a robot operator I want to be able to record video or images in order to assist my decision making.
@@ -22,7 +24,7 @@ Pretty straightforward, you want to be able to use the camera to capture light a
 A big part of the usage of the camera is to allow the operator to see what is happening around the robot and make decisions based on it.
 
 
-### Good to know 
+## 2. Good to know 
 When a new edge case has been introduced it's imperative one understands how the camera works. I won’t be getting into the detailed ins-n-outs of how it works however I do feel obligated to highlight two misconceptions:
 
 #### “The camera gets all the light on the sensor at a single moment”
@@ -87,8 +89,11 @@ We researched the workings of the Pi Camera by studying the following source:
 ## 5. Unit tests
 
 
+## 6. Unit tests
 
-## 6. Development Log
+
+
+## 7. Development Log
 ### Sprint 12
 On this sprint we started to implement the canbus into the webcam class. A start was also made on the converter script to automatically convert h264 files to mp4 files. A few changes must be made in the webcam class to make it easier. Videos and pictures need to be saved separately. 
 ### Sprint 11
