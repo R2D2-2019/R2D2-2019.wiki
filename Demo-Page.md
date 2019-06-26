@@ -21,9 +21,11 @@
 ### The Hunting game
 This demo is a game. In this game you need to collect as many QR codes. These codes give a exercize, if you do this, you get some points. You have a manual control remote. On your laptop you can see what is happening at moving platform via the webcam module. Via Vision the QR-code will be decrypted. The QR could say for example "turn 360 degrees with your platform". If you do that correctly, you will receive points by human referee.
 
+#### Activity Diagrams:
 Since no module depends on eachother, 5 activity diagrams are made.
-This has been done, since every person from the demo group has its own part. This way it is easy to focus on your own part
-Activity Diagrams: [![](https://cdn.discordapp.com/attachments/555469528843288626/593493408144687135/Untitled_Diagram.jpg)](https://cdn.discordapp.com/attachments/555469528843288626/593493408144687135/Untitled_Diagram.jpg)
+This has been done, since every person from the demo group has its own part. This way it is easy to focus on your own part.
+
+ [![](https://cdn.discordapp.com/attachments/555469528843288626/593493408144687135/Untitled_Diagram.jpg)](https://cdn.discordapp.com/attachments/555469528843288626/593493408144687135/Untitled_Diagram.jpg)
 
 
 # 2.2 Inspiration
