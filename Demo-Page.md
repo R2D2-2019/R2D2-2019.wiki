@@ -1,15 +1,32 @@
 |index| subject |
 |--|--|
 | 1 |[Responsible persons](#1-responsible-persons)  |
-| 2 |[Inspiration](#2-inspiration) | 
+| 2.1 | [Demo plans](#2.1-demo-plans)
+| 2.2 |[Inspiration](#2.2-inspiration) | 
 | 3 |[Progress modules](#3-progress-modules)  |
 | 4 |[Diagrams](#4-Diagrams)  |
 | 5 |[Getting started](#5-Getting-started) |
 | 6 |[Notes](#6-Notes) |
 
 # 1 Responsible Persons
-Vera Schoonderwoerd
-# 2 Inspiration
+> Vera Schoonderwoerd (Initiator / Manual Control)
+
+> Florian Humblot (Server)
+
+> Brandon Kroes (Webcam)
+
+> Patrick Dekker (External Communication)
+
+# 2.1 Demo plans
+### The Hunting game
+This demo is a game. In this game you need to collect as many QR codes. These codes give a exercize, if you do this, you get some points. You have a manual control remote. On your laptop you can see what is happening at moving platform via the webcam module. Via Vision the QR-code will be decrypted. The QR could say for example "turn 360 degrees with your platform". If you do that correctly, you will receive points by human referee.
+
+Since no module depends on eachother, 5 activity diagrams are made.
+This has been done, since every person from the demo group has its own part. This way it is easy to focus on your own part
+Activity Diagrams: [![](https://cdn.discordapp.com/attachments/555469528843288626/593493408144687135/Untitled_Diagram.jpg)](https://cdn.discordapp.com/attachments/555469528843288626/593493408144687135/Untitled_Diagram.jpg)
+
+
+# 2.2 Inspiration
 
 |index| subject |  explanation | list of necessary modules | 
 |--|--|--|--|
