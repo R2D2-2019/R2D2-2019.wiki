@@ -60,6 +60,7 @@
 36. [[Module Scheduler]]
 37. [[Module Quadcopter]]
 38. [[Submarine]]
+39. [[led-strip]]
 
 
 
