@@ -10,6 +10,15 @@
 # 1 Responsible Persons
 Vera Schoonderwoerd
 # 2 Inspiration
+
+|index| subject |  explanation | list of necessary modules | 
+|--|--|--|--|
+| 1. | "Soccer"    | Soccer with 2 moving platforms | Moving platform, Manual control, RobOS, External communication |
+| 2. | "The student" | Drives around, stops for obstacle, smells if it is beer | Moving platform, RobOS, Distance sensor, Gas sensor |
+| 2.2 | "The student2.0" | Drives around, stops for obstacle, smells if it is beer. Let light and make sound | Moving platform, RobOS, Distance sensor, Gas sensor, Display, Led-strip, Sound-playback |
+| 3. | "The pyromaniac" | Robot follows the fire | Moving platform, RobOS, Flame sensor | 
+| 4. | "The magic wand" | Robot arm is being controlled by gyroscope | RobotArm, Gyroscope, RobOS | 
+
 # 3 Progress modules
 To know which modules we can use for the demo, an overview has been made about the progress. This has been filled in by every scrummaster. With the modules that are done, we will design a cool demo.
 
