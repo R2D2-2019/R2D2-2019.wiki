@@ -67,7 +67,7 @@ You will see a list of connected usb devices, the one that contains “Class=Aud
 | 4.9  | 90   | 0.44    | lowest (when sleep)                     |
 
 ## Wiring schematic (fritzing)
-![wiring schematic for microphone](https://imgur.com/a/F8qiGRw)
+![wiring schematic for microphone](https://i.imgur.com/7ppSEdt.png)
 
 ## Development Log
 ### sprint 19
