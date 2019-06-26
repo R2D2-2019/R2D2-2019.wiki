@@ -8,6 +8,7 @@
 | 6 |[Notes](#6-Notes) |
 
 # 1 Responsible Persons
+Vera Schoonderwoerd
 # 2 Inspriration
 # 3 Progress modules
 # 4 Diagrams
