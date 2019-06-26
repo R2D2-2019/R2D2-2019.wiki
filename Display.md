@@ -129,6 +129,20 @@ On the [datasheet](https://drive.google.com/open?id=1glSM3ANWPg4TSE0tGYDeylv-LMI
 ##### Maximum writing speed
 The [Datasheet](https://drive.google.com/open?id=15CX9dVvp_CWnMEFkyJ9yooRxt77y5hI4) on page 25 tells us the minimum time for a TSCYCW(Serial clock cycle) is 66ns. When we calculate this back to mhz we get a theoretical speed of 15.15Mhz
 ##### Wiring of the ST7735:
+###### Pin Table:
+| arduino pin | Display pin |
+|-|-|
+| GND | GND |
+| 5V | Vcc |
+| 3.3V | LED | 
+| D8 | Reset |
+| D9 | A0/(D/C) |
+| D10 | CS |
+| SCK* | SCK | 
+| MOSI* | SDA |
+
+*These pins are located on the hardware spi header in the middle of the board
+###### Diagram
 ![ST7735 Wiring](https://i.imgur.com/avhDtdD.png)
 **Warning: We weren't able to get the correct part, so the display in the picture has 2 unconnected wires. On the actual ST7735 ONLY `BLK` should remain unconnected. The ST7735 has different naming for the mosi and sck. They are called sda for mosi and scl for sck. Also for the ST7735, the D/C pin is the same as the A0 pin, so if you don't have a D/C pin on your display chip, try the A0 pin instead.**
 
