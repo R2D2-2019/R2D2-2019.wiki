@@ -80,7 +80,7 @@ Functions to test:
 | M1 full speed backward | Works | |
 | Break | Works | |
 | 90 degrees turn left | Works | [Test rapport](https://docs.google.com/document/d/1UpoVP3HYALHIjF5nL_CeCBFrwSqYlnrknfJqRw0wO3A/edit?usp=sharing) |
-| 90 degrees turn right | Works|
+| 90 degrees turn right | Works|[Test rapport](https://docs.google.com/document/d/1UpoVP3HYALHIjF5nL_CeCBFrwSqYlnrknfJqRw0wO3A/edit?usp=sharing) |
 | Straight line forward | Not straight enough | |
 | Straight line backward| Not straight enough | |
 | Move x centimeters forward | Works | [Test rapport](https://docs.google.com/document/d/1i7sX0xK7wS-0tNADxo5MOmpGk2NXvZ9m6-3hP09EZSA/edit?usp=sharing) |
