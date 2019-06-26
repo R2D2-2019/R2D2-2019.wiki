@@ -37,6 +37,9 @@ https://docs.google.com/document/d/1rxoiyMBKo3GNFPLtWF2g9fUiaDnJI-fZ-crDEBiu7DQ/
 ## 4. UML diagrams
 
 
+<img src="https://imgur.com/hkk3qrn.png" width="50%" height="50%">
+
+
 ## 5. Development Log
 A quick summary of the work done to the specific module during the most recent sprint.
 Every summary has a header with the week/sprint, the most recent sprint needs to be above the older ones.
