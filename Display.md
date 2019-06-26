@@ -123,6 +123,15 @@ After a conversation with the product owner, he has decided we will proceed usin
 On the [datasheet](https://drive.google.com/open?id=1glSM3ANWPg4TSE0tGYDeylv-LMIhN6eE), page 52 the minimum clock cycle time is set at 100ns. When we calculate this back to mhz we get a theoretical speed of 10Mhz
 
 ##### Wiring of the SSD1306:
+###### Pin Table:
+| arduino pin | Display pin |
+|-|-|
+| GND | GND |
+| 5V | Vcc |
+| SCL1 | SCL | 
+| SDA1 | SDA |
+
+###### Diagram:
 ![SSD1306 Wiring](https://i.imgur.com/LsShQQd.png)
 
 #### ST7735 
