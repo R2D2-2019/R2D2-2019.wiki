@@ -118,10 +118,17 @@ Zichtbaar spectrum. (2018, 11 6). Opgehaald van Wiki: https://nl.wikipedia.org/w
 
 ----
 ## 7. Unit Tests
-## software tests:
+
+### How to run the tests
+In order to run the tests you need to have `pytest` you should have it already installed if you used `pip install -r requirements.txt`
+
+Inside the project root directory run `pytest`, this should initiate the test, the output should look like this:
+<img width="794" alt="Unit test output" src="https://user-images.githubusercontent.com/31623036/60177929-71f58c00-981a-11e9-98eb-0a69ee035aa0.png">
+
+### Explanation:
 All software tests currently available are testing functionality of the image processing functions. We have implemented unit tests for HSV, CLAHE, Canny Edge, Adaptive Thresholding and Image Denoising. 
 
-### HSV:
+#### HSV:
 The HSV tests include:
 - Testing height and width, to check if the operation doesn't change the image's aspect ratio
 - Testing the channels, tests if the color channels are still intact.
@@ -160,7 +167,7 @@ def test_histogram_values():
 ```
 </details>
 
-### CLAHE:
+#### CLAHE:
 When this test is called a default image (test_image.png)
 and an already processed image (test_image_clahe.png)
 gets loaded. The default image is processed by using clahe with default values.
@@ -197,7 +204,7 @@ Also the height, width and amount of channels are compared.
 ```
 </details>
 
-### Canny Edge:
+#### Canny Edge:
 Explain test here.
 
 <details> <summary>Code</summary>
@@ -207,7 +214,7 @@ Explain test here.
 ```
 </details>
 
-### Adaptive Thresholding:
+#### Adaptive Thresholding:
 Explain test here.
 
 <details> <summary>Code</summary>
@@ -217,7 +224,7 @@ Explain test here.
 ```
 </details>
 
-### Image Denoising:
+#### Image Denoising:
 Explain test here.
 
 <details> <summary>Code</summary>
