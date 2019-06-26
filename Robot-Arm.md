@@ -42,8 +42,9 @@ We thought that the inverse kinematics were complex. So we wanted to meet a prof
 
 #### Uarm:
 the Uarm had many setbacks in terms of hardware failure. So we made a hardware test for our current Uarm.
-Here are is the document and video as supporting document
-[document](https://docs.google.com/document/d/1GsrpK_QNDb8cWepVHByJcNTNtTgn175YunmEh_EdnGs/edit?usp=sharing)
+Here are is the document and video as supporting document:
+
+[document](https://docs.google.com/document/d/1GsrpK_QNDb8cWepVHByJcNTNtTgn175YunmEh_EdnGs/edit?usp=sharing) & 
 [video](https://cdn.discordapp.com/attachments/590072613968019511/593412974320812032/IMG_3942.MOV)
 ## 4. UML diagrams
 
