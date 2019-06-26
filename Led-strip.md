@@ -67,8 +67,10 @@ No research has been made for this module yet.
 This diagram describes the interface for the led strip(s). [click here](https://drive.google.com/file/d/1XNmyURM5LOK3QksXthwERMBs9IhcgaiW/view?usp=sharing) for the diagram.
 
 The led strip consists of different classes to create a proper overview. The led_strip_c class is an interface. The reason for this is so we can easily add in different sort of led strips to the module and they all can function the same way.
+
 The led_strip_c class has different functions to change the behaviour of a led strip. It can turn on all leds, turn them on, change the colour and brightness of all leds.
 the led_strip_c contains a diverse amount of led_c units. A led_c is a single led and has his own colour values. This class can change his own colour values based on RGB, HSV and brightness.
+
 The rgb_s and hsv_s are both a struct. The reason we chose for this is because we want to hold the values of these together. 
 #### Decisions:
 The decision has been made to start working on the WS2812B by the product owner. 
