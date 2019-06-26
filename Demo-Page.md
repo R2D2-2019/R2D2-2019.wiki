@@ -17,6 +17,8 @@
 
 > Patrick Dekker (External Communication)
 
+> Bryan Campagne (Moving Platform)
+
 # 2.1 Demo plans
 ### The Hunting game
 This demo is a game. In this game you need to collect as many QR codes. These codes give a exercize, if you do this, you get some points. You have a manual control remote. On your laptop you can see what is happening at moving platform via the webcam module. Via Vision the QR-code will be decrypted. The QR could say for example "turn 360 degrees with your platform". If you do that correctly, you will receive points from a human referee. The image below gives an overview about how the communication will be between the modules.
