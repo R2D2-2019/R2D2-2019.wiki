@@ -1,3 +1,4 @@
+
 # Vein Detection
 |index| subject |
 |--|--|
@@ -7,6 +8,7 @@
 | 4 |[Using the vein-detection module](#4-Using-the-vein-detection-module)  |
 | 5 |[UML activity diagram](#5-UML-activity-diagram)  |
 | 6 |[Research](#6-Research)  |
+| 7 |[Unit tests](7-Unit-Tests)  |
 
 ## 1. Description
 The vein detection module will highlight veins detected in an image.
@@ -115,17 +117,46 @@ Near-infrared spectroscopy. (2019, 2 12). Opgehaald van Wiki: https://en.wikiped
 Zichtbaar spectrum. (2018, 11 6). Opgehaald van Wiki: https://nl.wikipedia.org/wiki/Zichtbaar_spectrum 
 
 ----
-## Tests
+## 7. Unit Tests
 ## software tests:
 All software tests currently available are testing functionality of the image processing functions. We have implemented unit tests for HSV, CLAHE, Canny Edge, Adaptive Thresholding and Image Denoising. 
 
 ### HSV:
-Explain test here.
+The HSV tests include:
+- Testing height and width, to check if the operation doesn't change the image's aspect ratio
+- Testing the channels, tests if the color channels are still intact.
+- Histogram length, tests if the length of both histograms are equal eq. are the frequency's still the same.
+- Histogram values, tests if the pre-processed test image is the same as the newly created hsv image.
 
 <details> <summary>Code</summary>
 
 ```Python
-# put test code here.
+def test_height():
+	"""this test asserts that the height of both images are equal"""
+	test_shape = test_image_hsv.shape
+	shape = image_hsv.shape
+	assert test_shape[0] == shape[0]
+
+def test_width():
+	"""this test asserts that the width of both images are equal"""
+	test_shape = test_image_hsv.shape
+	shape = image_hsv.shape
+	assert test_shape[1] == shape[1]
+
+def test_channels():
+	"""this test asserts that the hsv channels of both images are equal"""
+	test_shape = test_image_hsv.shape
+	shape = image_hsv.shape
+	assert test_shape[2] == shape[2]
+
+def test_histogram_length():
+	"""this test asserts that the histogram sizes of both images are equal"""
+	assert len(histo_test_hsv) == len(histo_hsv)
+
+def test_histogram_values():
+	"""this test asserts that the histogram values of both images are equal"""
+	for gray_value in range(len(histo_hsv)):
+		assert histo_test_hsv[gray_value] == histo_hsv[gray_value]
 ```
 </details>
 
