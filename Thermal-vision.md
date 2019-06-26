@@ -105,7 +105,33 @@ It may be clear that every subsection in the datasheet has its own object.
 
 <img src= "https://i.imgur.com/YStPQ3j.png" border="0" alt="Class diagram"></a>
 ## 5. Unit Tests
-\-
+In order to test our Infrared Camera we need a:
+- [Lighter/Zippo](https://cdn.shopify.com/s/files/1/1295/7985/products/200_04_1024x1024.jpg?v=1553005252)
+- MLX90640 Infrared Camera
+- [This](https://github.com/R2D2-2019/thermal_camera) code
+
+This test was tested with a zippo with a distance of 10cm. In order to reproduce this test, install the MLX90640 according to the [installation page](https://github.com/R2D2-2019/R2D2-2019/wiki/MLX90640-Thermal-Camera). In our test, a zippo was used at a distance of approxemately 10 cm. The results in Celsius degrees were as follows:
+
+![](https://i.imgur.com/Nlrqoa6.png)
+![](https://i.imgur.com/oY1fe9l.png)
+![](https://i.imgur.com/LDDKgeu.png)
+
+In order to create a heatmap, I have used the programming language R. You can download R [here](https://cran.r-project.org/bin/windows/base/), and the IDE [here](https://www.rstudio.com/products/rstudio/download/). Copy all the values from the terminal, and replace the spaces with ';'. This can be done easily in Notepad++, just search for spaces and replace with ';'. To create the heatmap, use the following code:
+
+```R
+> temperatures <- read.csv(file="C:/path/to/file/heatmap.csv", header=FALSE, sep=";")
+> install.packages("plsgenomics")
+> library(plsgenomics)
+> matrix.heatmap(temperatures)
+```
+
+This will give us the following three results, respectively:
+
+![](https://i.imgur.com/alg4Rg5.png)
+![](https://i.imgur.com/zgJ20W7.png)
+![](https://i.imgur.com/vAapeUS.png)
+
+If you look closely, you can see that the image shows some weird diagonal artifacts. At the moment, this is a known issue/bug.
 
 ## 6. Development  Log
 ### Sprint 19
