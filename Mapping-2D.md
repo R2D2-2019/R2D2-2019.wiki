@@ -44,7 +44,7 @@ After the clear the module receives three frame types from three different modul
 At last mapping will receive data from the distance frame in order to see if there are obstacles nearby. If there are obstacles, we save them to be able to visually make a map, saving the coordinates from non-obstacles would be impractical.  
 
 
-<img src="https://imgur.com/hkk3qrn.png" width="50%" height="50%">
+<img src="https://imgur.com/FZctRXY.png" width="50%" height="50%">
 
 
 ## 5. Development Log
