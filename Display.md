@@ -872,6 +872,9 @@ Not available at this point in time, are in the making.
 - Before a cursor is about to go beyond the width of the screen, it will stop drawing characters. This means that it currently does not continue on the next line.
 
 ## Development Log
+- ### Sprint 14
+    - Updated some small wiki problems
+    - further work on viewing angle/light intensity research
 - ### Sprint 13
     - Added software test for cursor out of bounds check
     - Added descriptions for software tests to wiki
