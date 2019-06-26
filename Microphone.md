@@ -66,6 +66,9 @@ You will see a list of connected usb devices, the one that contains “Class=Aud
 | 4.9  | 110  | 0.54    | Normal / standby (no traffic requested) |
 | 4.9  | 90   | 0.44    | lowest (when sleep)                     |
 
+## Wiring schematic (fritzing)
+![wiring schematic for microphone](https://imgur.com/a/F8qiGRw)
+
 ## Development Log
 ### sprint 19
 Researched how the microphone has to be wired (hardware) to the arduino.
