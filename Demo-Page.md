@@ -18,6 +18,10 @@ Vera Schoonderwoerd
 | 2.2 | "The student2.0" | Drives around, stops for obstacle, smells if it is beer. Let light and make sound | Moving platform, RobOS, Distance sensor, Gas sensor, Display, Led-strip, Sound-playback |
 | 3. | "The pyromaniac" | Robot follows the fire | Moving platform, RobOS, Flame sensor | 
 | 4. | "The magic wand" | Robot arm is being controlled by gyroscope | RobotArm, Gyroscope, RobOS | 
+| 5. | "The shy stalker" | Moving platform wants to be on a certain distance to an object. If the object is too far, it will come closer. If the object is too close, the moving platform will move backwards. | Manual control, Sonar | 
+| 5.2 | "The shy stalker2.0" | Moving platform wants to be on a certain distance to an object. If the object is too far, it will come closer. If the object is too close, the moving platform will move backwards. The ledstrip will show if the object is too close or too far away| Manual control, Sonar, Led-Strip | 
+| 6. | "The hunting game" | This demo is a game. In this game you need to collect as many QR codes. These codes give a exercize, if you do this, you get some points. You have manual control remote. On your laptop you can see what is happening at moving platform via the webcam module. Via Vision the QR-code will be decrypted. The QR could say for example "turn 360 degrees with your platform". If you do that correctly, you will receive points by human referee. | Moving platform, Webcam, Vision, External Communication, Server, Manual Control, Power | 
+
 
 # 3 Progress modules
 To know which modules we can use for the demo, an overview has been made about the progress. This has been filled in by every scrummaster. With the modules that are done, we will design a cool demo.
