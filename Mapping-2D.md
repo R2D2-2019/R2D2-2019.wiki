@@ -36,6 +36,10 @@ https://docs.google.com/document/d/1rxoiyMBKo3GNFPLtWF2g9fUiaDnJI-fZ-crDEBiu7DQ/
 
 ## 4. UML diagrams
 
+### Activity Diagram
+First we start with a setup that clears the map, all variables are set to default. We do this because the robot can be started on a different location that is completely new.
+After the clear the module receives three frame types from three different modules; the gyroscope, location detection and distance sensor. The reasoning behind the chosen order is because we need to know at first which direction the robot faces himself. After that we need the location detection data to know the world coordinates from the robots' position. This way we can track the robot with his new positions and directions of facing. At last mapping will receive data from the distance frame in order to see if there are obstacles nearby. If there are obstacles, we save them to be able to visually make a map, saving the coordinates from non-obstacles would be impractical  
+
 
 <img src="https://imgur.com/hkk3qrn.png" width="50%" height="50%">
 
