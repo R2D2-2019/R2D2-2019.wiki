@@ -1,7 +1,7 @@
 |index| subject |
 |--|--|
 | 1 |[Responsible persons](#1-responsible-persons)  |
-| 2 |[Inspriration](#2-inspiration) | 
+| 2 |[Inspiration](#2-inspiration) | 
 | 3 |[Progress modules](#3-progress-modules)  |
 | 4 |[Diagrams](#4-Diagrams)  |
 | 5 |[Getting started](#5-Getting-started) |
@@ -9,7 +9,7 @@
 
 # 1 Responsible Persons
 Vera Schoonderwoerd
-# 2 Inspriration
+# 2 Inspiration
 # 3 Progress modules
 To know which modules we can use for the demo, an overview has been made about the progress. This has been filled in by every scrummaster. With the modules that are done, we will design a cool demo.
 
