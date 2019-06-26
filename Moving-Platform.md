@@ -70,8 +70,8 @@ The available code we are using is code from https://github.com/R2D2-2019/moving
 
 Functions to test:
 
-|Testcase| Result |
-|--|--|
+|Testcase| Result | Test results |
+|--|--|--|
 | Both motors full speed forward.| Works | |
 | Both motors full speed backwards. | Works | |
 | M0 full speed forward | Works | |
