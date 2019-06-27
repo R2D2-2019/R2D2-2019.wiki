@@ -30,11 +30,28 @@ This is the UML class diagram for the module scheduler:
 -
 
 ## 6. Development Log
+### Sprint 15
+- 
+
+### Sprint 14
+- started on intergration of modules, mainly Moving-platform for now
+- fixed some allignment bugs in the allocator, causing the processor to stall
+
+### Sprint 13
+- added a flag to the scheduler to make it possible to only call the process function when there are frames available on the can-bus
+- started with gathering information about the requirements for the modules, asked other teams to fill in the sheet
+
+### Sprint 12
+- Created Git repository
+- Filled backlog with items
+- added RTOS ot the build-enviroment
+- Created the base classes for the scheduler
+
 ### Sprint 11
 Asked leads what was already done for this module. The leads also gave us suggestions how to make this module.
 
 ### Sprint 10
-Created this module, as requets of the PO. <br>
-Created wiki page, trello board and google drive folder.
+- Created this module, as requets of the PO. <br>
+- Created wiki page, trello board and google drive folder.
 
 
