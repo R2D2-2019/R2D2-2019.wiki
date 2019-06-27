@@ -108,8 +108,91 @@ Working with a expected/fake pot_value and a real pot_value makes it possible to
 We decided to make a base end_effector class and let the different kinds of end effectors inherit from the base class. The reason behind this is so that we can give a generic end_effector object to the module class which makes the module class compatible with every kind of end effector. Every end effector has to override the process function because it is impossible to make a generic process function that works with every single end effector. The type of the end effector gets set in the constructor of the end effector and can be requested with get_type() to get the type of end effector that is connected. The set_listen_for_frames function has to be overwritten by the end effector to set the frames that the module will listen to. By default the module will listen to all end effector frames but with the set_listen_for_frames you can for example listen to only claw frames. The last function that any end effector class has to overwrite is the reset function. This function is used to reset the end effector to its default state, this is different for every end effector. In case of the claw the reset function would open the claw.
 
 # 5. Unit tests
-The tests are still being worked on. We already tested if the claw can pick up cubes with the sizes 3x3x3 cm and 5x5x5 cm. We have not printed the tips of the claw so separate tests with the tips attached still need to be done. A thing that also could be tested is the grip on different materials and the amount of weight that the claw can hold.
-https://docs.google.com/document/d/1yCiF1QL_twKMFI9juPhW5864F3rBgfmaKQWeQEXYTNY/edit
+### Description
+The goal of this document is to test the functionalities of the 3d printed claw. The features we are going to test are if the claw is able to open, close and stop closing if an object obstructs the claw while closing. The objects that will be used for the tests will be two paper cubes with the following dimensions. Cube 1: 3x3x3 cm, Cube 2: 5x5x5 cm.
+
+### Pre-requisites
+- The claw should be connected to an arduino, the connection diagram can be found [here](https://github.com/R2D2-2019/R2D2-2019/wiki/End-Effectors#connection-diagram)
+- The code for the tests can be found [here](https://github.com/R2D2-2019/end_effectors/tree/release)
+- Two cubes with the following dumensions. Cube 1: 3x3x3 cm, Cube 2: 5x5x5 cm.
+
+### Test cases
+
+| Test Case ID: EEC_01 | Test designed by: Deniz Lektemur |
+|--|--|
+| **Module name:** End effectors | **Test designed date:** 25-05-2019 |
+| **Test title:** Test claw open and close | **Test executed by:** Deniz Lektemur |
+| **Description:** Test if the claw will open and close properly | **Test executed date:** 25-05-2019 |
+<br>
+
+| Pre-conditions |
+|--|
+| The claw should be connected as described in the pre-requisites. There should be nothing obstructing the claw. |
+<br>
+
+| Step | Tesst steps | Expected result | Actual result | Status (Pass/Fail) | Notes |
+|--|--|--|--|--|--|
+| 1 | Run the code | The claw should open | The claw opens | Pass |  |
+| 2 |  | The claw should close in steps | The claw closes in steps | Pass | The second step starts 1 second after the first step and does not require the user to do anything |
+<br>
+
+| Post-conditions |
+| -- |
+| The claw is closed |
+
+<br><br>
+
+| Test Case ID: EEC_02 | Test designed by: Deniz Lektemur |
+|--|--|
+| **Module name:** End effectors | **Test designed date:** 26-05-2019 |
+| **Test title:** Pick up cube 3x3x3 | **Test executed by:** Deniz Lektemur |
+| **Description:** Test if the claw can pick up a 3x3x3 cube | **Test executed date:** 26-05-2019 |
+<br>
+
+| Pre-conditions |
+|--|
+| The claw should be connected as described in the pre-requisites. There should be nothing obstructing the claw. |
+<br>
+
+| Step | Tesst steps | Expected result | Actual result | Status (Pass/Fail) | Notes |
+|--|--|--|--|--|--|
+| 1 | Run the code | The claw should open | The claw opens | Pass |  |
+| 2 | Put the 3x3x3 cube between the claw | The cube should be between the claw | The cube is between the claw | Pass | This step should be done quickly before the claw closes too far |
+| 3 |  | The claw should close in steps | The claw closes in steps | Pass | The second step starts 1 second after the first step and does not require the user to do anything |
+| 4 |  | The claw should stop closing when the claw grabs the cube | The claw stops closing after grabbind the cube | Pass | This step does not require the user to do anything |
+| 5 | Lift up the claw | The cube should be stuck between the claw | The cube is still stuck between the claw | Pass | To remove the cube run the code again do not try to pull the cube out or pull the arms of the claw apart |
+<br>
+
+| Post-conditions |
+| -- |
+| The claw is closed with a cube stuck between the claw |
+
+<br><br>
+
+| Test Case ID: EEC_03 | Test designed by: Deniz Lektemur |
+|--|--|
+| **Module name:** End effectors | **Test designed date:** 26-05-2019 |
+| **Test title:** Pick up cube 5x5x5 | **Test executed by:** Deniz Lektemur |
+| **Description:** Test if the claw can pick up a 5x5x5 cube | **Test executed date:** 26-05-2019 |
+<br>
+
+| Pre-conditions |
+|--|
+| The claw should be connected as described in the pre-requisites. There should be nothing obstructing the claw. |
+<br>
+
+| Step | Tesst steps | Expected result | Actual result | Status (Pass/Fail) | Notes |
+|--|--|--|--|--|--|
+| 1 | Run the code | The claw should open | The claw opens | Pass |  |
+| 2 | Put the 5x5x5 cube between the claw | The cube should be between the claw | The cube is between the claw | Pass | This step should be done quickly before the claw closes too far |
+| 3 |  | The claw should close in steps | The claw closes in steps | Pass | The second step starts 1 second after the first step and does not require the user to do anything |
+| 4 |  | The claw should stop closing when the claw grabs the cube | The claw stops closing after grabbind the cube | Pass | This step does not require the user to do anything |
+| 5 | Lift up the claw | The cube should be stuck between the claw | The cube is still stuck between the claw | Pass | To remove the cube run the code again do not try to pull the cube out or pull the arms of the claw apart |
+<br>
+
+| Post-conditions |
+| -- |
+| The claw is closed with a cube stuck between the claw |
 
 # 6. Development log
 
