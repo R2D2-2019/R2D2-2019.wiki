@@ -56,3 +56,17 @@ This value is cleared when it is read. So you need to add this before all the tr
 ![Class diagram](https://i.imgur.com/qQVCP14.png)
 
 We have chosen for this structure so that no object needs to be created to get a random number.
+
+## Tests
+
+To make sure that the same random number is not generated after a startup, a test has been made.
+
+For this test of the "true random number generator" the "main.cpp" was used. 
+
+The current main.cpp prints a random number. For this test we can use the reset button to retrieve a value again. 
+
+After you have pressed the reset buttons a few times you should get something like this:
+
+![trng](https://i.imgur.com/HowFxvb.png)
+
+There should be a 1 in 4'294'967'295 chance that the same number will be generated (1 in 2^32 as the trng returns a 32 bit value).
