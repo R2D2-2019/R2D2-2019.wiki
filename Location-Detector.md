@@ -60,7 +60,7 @@ We found that there is little documentation on the input protocol of the BN-280 
 
 ![](https://imggmi.com/full/2019/4/18/98e500a6896f6bd92ceb2a6b1ebccd2c-full.png)
 ![Activity diagram](https://media.discordapp.net/attachments/493792178951421965/583275600123265027/ActivityDiagramGPSModule.PNG)
-![Class Diagram](https://media.discordapp.net/attachments/493792178951421965/583275955460505635/class_diagram.png?width=917&height=650)
+![Class Diagram](https://i.imgur.com/joBCQpJ.png)
 
 ## 5. Development Log 
 ### week 16
