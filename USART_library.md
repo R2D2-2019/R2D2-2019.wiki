@@ -36,6 +36,11 @@ The template parameter in the class is what usart port you want to use. **Warnin
 
 The first parameter is the baudrate, 9600 is used here as an example. Check which baudrate is applicable for you. If there are multiple objects using the same usart the object that was constructed as last will set the baud rate, as this is set every time the constructor is called.
 
+## Class diagram
+
+![class diagram](https://i.imgur.com/n2WhdFw.png)
+
+We chose this structure so that the hardware and software could be used with the same interface.
 
 ## Some examples
 
