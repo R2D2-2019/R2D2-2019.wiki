@@ -153,7 +153,7 @@ The [Datasheet](https://drive.google.com/open?id=15CX9dVvp_CWnMEFkyJ9yooRxt77y5h
 *These pins are located on the hardware spi header in the middle of the board
 ###### Diagram
 ![ST7735 Wiring](https://i.imgur.com/avhDtdD.png)
-**Warning: We weren't able to get the correct part, so the display in the picture has 2 unconnected wires. On the actual ST7735 ONLY `BLK` should remain unconnected. The ST7735 has different naming for the mosi and sck. They are called sda for mosi and scl for sck. Also for the ST7735, the D/C pin is the same as the A0 pin, so if you don't have a D/C pin on your display chip, try the A0 pin instead.**
+**Warning: We weren't able to get the correct part, so the display in the picture has 2 unconnected wires. On the actual ST7735 ONLY `BLK` should remain unconnected. The ST7735 has different naming for the mosi and sck. They are called sda for mosi and scl for sck. Also for the ST7735, the D/C pin is the same as the A0 pin, so if you don't have a D/C pin on your display chip, try the A0 pin instead.The Led pin/LCD or backlight pin has to be connected to 3.3V of the arduino**
 
 ## Getting started
 To get this module up and running you need to first wire up the according to display as shown above in the diagrams. Beware of the warning above to make sure you connect the display correctly. Once that is done, you need to git pull this module as you would with every module. **Ensure that you truly have the display that you think you do, we've come across multiple ST7735 screens considering the name is of the controller**.
