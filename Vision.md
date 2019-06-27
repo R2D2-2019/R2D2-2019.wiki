@@ -36,7 +36,7 @@ Technical output:
 
 ### Class Diagram
 The class diagram shows how the code works together. The vision class uses a VideoFeed, a QrReader and CameraProperties. The VideoFeedCV2 class is an "abstract" class as far as python knows those. From the VideoFeed it can get the frames it needs to decode. The vision class uses the QrReader to check whether the frame has Qr codes, which are saved in a QrCode object. The QrCode doesn't need CameraProperties to work, but it does use the class to calculate the distance between the camera and the QR code.
-![Class Diagram](https://imgur.com/kwZZGPx.jpg)
+![Class Diagram](https://imgur.com/MFGVCD8.jpg)
 
 ### Activity Diagram
 
