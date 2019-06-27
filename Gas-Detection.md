@@ -34,7 +34,7 @@ In this research, we will look at a select few gas sensors. The primary focus wi
 In this research, we will look at a select few dust sensors. The primary focus will be to look at how they need to be connected and how their result will need to be calculated to a usable unit of measurement. This will be done mostly by looking at the datasheets and connecting the sensors in the lab.
 
 ## 4. UML diagrams
-![Class diagram gas detection](https://user-images.githubusercontent.com/31691920/60002333-bb9e7500-9668-11e9-945f-601863d423fd.png)
+![Class diagram gas detection](https://user-images.githubusercontent.com/22635990/60258480-e3e2d980-98dd-11e9-8cfd-088b8a031377.png)
 
 The gas_container_c will contain all the gas values. In the process function from gas_sensors_c, the gas_container_c will constantly be updated. Then when the gas_sensors_c class(which has an array of sensors to use the corresponding get function) gets a request for a certain gas from the CAN bus, it will consult the gas_container_c the value of that gas and send that back on the CAN bus. 
 
@@ -46,8 +46,7 @@ mq_sensor_gas_curve_c is a class that acts like a database. When the mq sensors 
 
 The struct that is send over the CAN bus consists of a gas ID and the value in parts per million.
 The gas ID will always correspond to a specific type of a gas.
-Here is an overview of which gas ID corresponds to which type of gas.
-
+Here is an overview of which gas ID corresponds to which type of gas as implemented in the enumeration.
 
 | Gas Type | Gas ID |
 | --- | --- |
