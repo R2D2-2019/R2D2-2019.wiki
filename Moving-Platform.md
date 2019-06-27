@@ -3,10 +3,12 @@
 | 1 |[Description](#1-Description)  |
 | 2 |[Interface Description](#2-Interface-Description)  |
 | 3 |[Research](#3-Research)  |
-| 4 |[UML Diagrams](#4-UML-Diagrams)  |
-| 5 |[Getting started](#5-Getting-started) |
-| 6 |[Notes](#6-Notes) |
-| 7 |[Development log](#7-Development-Log) |
+| 4 |[Hardware](#4-Hardware)  |
+| 5 |[Software tests](#5-Software-tests)  |
+| 6 |[UML Diagrams](#4-UML-Diagrams)  |
+| 7 |[Getting started](#5-Getting-started) |
+| 8 |[Notes](#6-Notes) |
+| 9 |[Development log](#7-Development-Log) |
 
 # 1. Description
 
@@ -40,6 +42,8 @@ Not implemented yet:
 - The platform can send its current steering.
 
 # 3. Research
+
+# 4. Hardware
 ## Hardware
 
 ### Qik2s12v10
@@ -177,7 +181,443 @@ And these disadvantages:
 full research:
 [Universal way to keep track of position and orientation](https://docs.google.com/document/d/1xfk4-lTBnbuziD8VGj2zYOtC2N1bZzzvF_q2NZpv1zs/edit?usp=sharing)
 
-# 4. UML-Diagrams
+# 5. Software tests
+
+---
+
+# Unit tests Qik 2s12v10 functionality.
+
+## introduction
+
+The qik 2s12v10(also mentioned as **qik**) is a motor controller board. This board provides easy functionality to control 2 large brushed DC motors using a serial interface(USART in this case).
+In these tests, USART tests library is also used exstensively.
+
+---
+
+## USART test library
+
+The USART test library provides functionality for sending and receiving to a buffer.
+The qik constructor requires a USART connection. In this case, a test_usart_c object will be constructed and passed to the qik constructor.
+
+Instead of actually writing over USART with calling qik functions, all the bytes that would be sent, are written to a buffer of the test usart. 
+
+Any values that the qik needs to receive after a certain write, can be received from the receive buffer of the USART. This receive buffer can be filled manually with correct or incorrect values for testing purposes.
+
+Before and after each test, where command(s) will be written to the send buffer. There will be a check of the send buffer is actually empty. This is to make sure that there weren't any USART commands send besides the necessary and expected commands.
+
+---
+
+## Overview test cases of the Qik 2s12v10
+
+- Get error tests
+- Setting motor speed
+- - Setting speed motor_m0 with positive value
+- - Setting speed motor_m0 with negative value
+- - Setting speed motor_m1 with positive value
+- - Setting speed motor_m1 with negative value
+- Testing brake functions
+- - Testing general brake function with positive value
+- - Testing general brake function with negative value
+- - Testing brake on seperate motors with positive value
+- - Testing brake on seperate motors with negative value
+
+---
+
+## Get Error tests:
+
+This will test the following:
+Through USART, the get_error register will be requested for any errors. This will be received in the receive buffer.
+
+```cpp
+// Qik motorcontroller tests
+TEST_CASE("Get error tests", "[qik_2s12v10]") {
+    hwlib::pin_out_test reset_pin_test;
+    auto usart = r2d2::usart::test_usart_c();
+    auto motor_controller =
+        r2d2::moving_platform::qik_2s12v10_c(usart, reset_pin_test);
+
+    uint8_t test_error_code;
+    SECTION("No errors recieved") {
+        test_error_code = 0;
+    }
+
+    SECTION("Single error") {
+        test_error_code = 1;
+    }
+
+    // since the error is a byte and each bit identifies as a different error
+    // this should be 0b00000011 aka 2 for 2 errors.
+    SECTION("Multiple errors") {
+        test_error_code = 2;
+    }
+
+    usart.add_receive_byte(test_error_code);
+    REQUIRE(motor_controller.get_error_byte() == test_error_code);
+}
+
+```
+
+---
+
+# Setting Motor speed
+
+## Set up code
+
+This will set up the objects necessary for the specific sections.
+The first test inside this, is the init function called by the constructor of the qik_2s12v10_c object. This init function checks the baudrate of the qik board.
+
+Comment blocks inside code are for additional information.
+```cpp
+    hwlib::pin_out_test reset_pin_test;
+    auto usart = r2d2::usart::test_usart_c();
+    auto motor_controller =
+        r2d2::moving_platform::qik_2s12v10_c(usart, reset_pin_test);
+
+    std::vector<uint8_t> send_buffer = usart.get_send_bytes();
+
+    // The init function will be called inside the constructor. This will write
+    // the value of 0xAA in hex or 170 in decimal.
+    REQUIRE(usart.get_send_byte() == 170);
+
+    send_buffer = usart.get_send_bytes();
+    // Testing if send buffer is empty.
+    REQUIRE(send_buffer.size() == 0);
+
+```
+---
+
+## Testing motor_m0 with positive value
+
+A speed of 100 will be send towards specific registers.
+All these registers end up in the send buffer. The get function checks if those values matches and pops them from the buffer.
+After the test, the size of the buffer must be 0.
+
+Comment blocks inside code are for additional information.
+
+```cpp
+    SECTION("Testing motor_m0 with positive value") {
+        // set variable for motorspeed.
+        int speed = 100;
+
+        // Testing if send buffer is empty.
+        REQUIRE(send_buffer.size() == 0);
+
+        motor_controller.set_m0_speed(speed);
+        // The first byte that has to be send on the usart bus, is the register
+        // of the m0 motor forward. This corresponds to the value 0x88 in
+        // hexadecimal or value 136 as a uint8_t
+        REQUIRE(usart.get_send_byte() == 136);
+
+        // Check second byte is equal to the speed
+        REQUIRE(usart.get_send_byte() == speed);
+
+        // Testing if send buffer is empty. Which should be since these are the
+        // only USART commands that were sent.
+        REQUIRE(send_buffer.size() == 0);
+    }
+
+```
+---
+
+## Testing motor_m0 with negative value
+
+A speed of -100 will be send towards specific registers.
+All these registers end up in the send buffer. The get function checks if those values matches and pops them from the buffer.
+After the test, the size of the buffer must be 0.
+
+Comment blocks inside code are for additional information.
+
+```cpp
+
+    SECTION("Testing motor_m0 with negative value") {
+        // Set the speed as a negative number, it should respond as going in
+        // reverse.
+        int speed = -100;
+
+        send_buffer = usart.get_send_bytes();
+
+        // Testing if send buffer is empty.
+        REQUIRE(send_buffer.size() == 0);
+
+        motor_controller.set_m0_speed(speed);
+        // The first byte needs to correspond to the register address of
+        // m0_motor_reverse which is 0x8A(hex) or 138(decimal).
+        REQUIRE(usart.get_send_byte() == 138);
+
+        // Check if the correct speed byte is transmitted. The qik
+        // implementation writes 100 instead of -100, thats why the speed is
+        // inverted from negative to positive in this test.
+        REQUIRE(usart.get_send_byte() == speed * -1);
+
+        // Testing if send buffer is empty.
+        REQUIRE(send_buffer.size() == 0);
+    }
+
+```
+---
+
+## Testing motor_m1 with positive value
+
+A speed of 100 will be send towards specific registers.
+All these registers end up in the send buffer. The get function checks if those values matches and pops them from the buffer.
+After the test, the size of the buffer must be 0.
+
+Comment blocks inside code are for additional information.
+
+```cpp
+    SECTION("Testing motor_m1 with positive value") {
+        // set variable for motorspeed.
+        int speed = 100;
+        send_buffer = usart.get_send_bytes();
+
+        // Testing if send buffer is empty.
+        REQUIRE(send_buffer.size() == 0);
+
+        motor_controller.set_m1_speed(speed);
+        // The first byte that has to be send on the usart bus, is the register
+        // of the m1_motor_forward. This corresponds to the value 0x8C in
+        // hexadecimal or value 140 as a uint8_t
+        REQUIRE(usart.get_send_byte() == 140);
+
+        // Check second byte is equal to the speed
+        REQUIRE(usart.get_send_byte() == speed);
+    }
+
+```
+
+---
+
+## Testing motor_m1 with negative value
+
+A speed of 100 will be send towards specific registers.
+All these registers end up in the send buffer. The get function checks if those values matches and pops them from the buffer.
+After the test, the size of the buffer must be 0.
+
+Comment blocks inside code are for additional information.
+
+
+
+```cpp
+    SECTION("Testing motor_m1 with negative value") {
+        // Set the speed as a negative number, it should respond as going in
+        // reverse.
+        int speed = -100;
+        send_buffer = usart.get_send_bytes();
+
+        // Testing if send buffer is empty.
+        REQUIRE(send_buffer.size() == 0);
+
+        motor_controller.set_m1_speed(speed);
+        // The first byte needs to correspond to the register address of
+        // m1_motor_reverse which is 0x8E(hex) or 142(decimal).
+        REQUIRE(usart.get_send_byte() == 142);
+
+        // Check if the correct speed byte is transmitted. The qik
+        // implementation writes 100 instead of -100, thats why the speed was
+        // inverted from negative to positive in this test.
+        REQUIRE(usart.get_send_byte() == speed * -1);
+
+        // Testing if send buffer is empty. Which should be since these are the
+        // only USART commands that were sent.
+        REQUIRE(send_buffer.size() == 0);
+    }
+```
+
+---
+
+# Testing brake functions
+
+## setting up code
+
+This will set up the objects necessary for the specific sections.
+The first test inside this, is the init function called by the constructor of the qik_2s12v10_c object. This init function checks the baudrate of the qik board.
+
+Comment blocks inside code are for additional information.
+
+```cpp
+
+    hwlib::pin_out_test reset_pin_test;
+    auto usart = r2d2::usart::test_usart_c();
+    auto motor_controller =
+        r2d2::moving_platform::qik_2s12v10_c(usart, reset_pin_test);
+
+    // The init function will be called inside the constructor. This will write
+    // the value of 0xAA in hex or 170 in decimal.
+    REQUIRE(usart.get_send_byte() == 170);
+    std::vector<uint8_t> send_buffer = usart.get_send_bytes();
+
+    // Check if send buffer is empty, which should be after getting the init
+    // byte.
+    REQUIRE(send_buffer.size() == 0);
+
+    SECTION("Testing general brake function with positive value") {
+        int brake_amount = 50;
+        motor_controller.brake(brake_amount);
+
+        // This should send 4 bytes over the usart bus. First the register of
+        // motor_m0_brake(0x86 or 134), then the brake amount, then the register
+        // of motor_m1_brake(0x87 or 135) and again the brake amount.
+        REQUIRE(usart.get_send_byte() == 134);
+        REQUIRE(usart.get_send_byte() == brake_amount);
+        REQUIRE(usart.get_send_byte() == 135);
+        REQUIRE(usart.get_send_byte() == brake_amount);
+
+        send_buffer = usart.get_send_bytes();
+        // Check if send buffer is empty, which should be after these 4 bytes.
+        REQUIRE(send_buffer.size() == 0);
+    }
+
+```
+
+---
+
+## Testing general brake function with positive value.
+
+A brake value of 50 will be send towards specific registers.
+All these registers end up in the send buffer. The get function checks if those values matches and pops them from the buffer.
+After the test, the size of the buffer must be 0.
+
+Comment blocks inside code are for additional information.
+
+```cpp
+    SECTION("Testing general brake function with positive value") {
+        int brake_amount = 50;
+        motor_controller.brake(brake_amount);
+
+        // This should send 4 bytes over the usart bus. First the register of
+        // motor_m0_brake(0x86 or 134), then the brake amount, then the register
+        // of motor_m1_brake(0x87 or 135) and again the brake amount.
+        REQUIRE(usart.get_send_byte() == 134);
+        REQUIRE(usart.get_send_byte() == brake_amount);
+        REQUIRE(usart.get_send_byte() == 135);
+        REQUIRE(usart.get_send_byte() == brake_amount);
+
+        send_buffer = usart.get_send_bytes();
+        // Check if send buffer is empty, which should be after these 4 bytes.
+        REQUIRE(send_buffer.size() == 0);
+    }
+```
+
+---
+
+## Testing general brake function with negative value.
+
+A brake value of -50 will be send towards specific registers.
+All these registers end up in the send buffer. The get function checks if those values matches and pops them from the buffer.
+After the test, the size of the buffer must be 0.
+
+Comment blocks inside code are for additional information.
+
+```cpp
+    SECTION("Testing general brake function with negative value") {
+        int brake_amount = -50;
+        motor_controller.brake(brake_amount);
+
+        // This should send 4 bytes over the usart bus. First the register of
+        // motor_m0_brake, then the brake amount, then the register of
+        // motor_m1_brake and again the brake amount.
+        REQUIRE(usart.get_send_byte() == 134);
+        REQUIRE(static_cast<char>(usart.get_send_byte()) ==
+                static_cast<char>(brake_amount));
+        REQUIRE(usart.get_send_byte() == 135);
+        REQUIRE(static_cast<char>(usart.get_send_byte()) ==
+                static_cast<char>(brake_amount));
+
+        send_buffer = usart.get_send_bytes();
+        // Check if send buffer is empty, which should be after these 4 bytes.
+        REQUIRE(send_buffer.size() == 0);
+    }
+
+```
+
+---
+
+## Testing brake on seperate motors with positive value
+
+A brake value of 50 will be send towards specific registers.
+All these registers end up in the send buffer. The get function checks if those values matches and pops them from the buffer.
+After the test, the size of the buffer must be 0.
+
+```cpp
+        int speed = 0;
+        int brake_amount = 50;
+        motor_controller.brake_m0(brake_amount);
+
+        // This should send 4 bytes over the usart bus. First the register of
+        // motor_m0_brake(value of 134), then the brake amount. Then the
+        // motor_m0_forward register(0x88 or 136), then speed 0.
+        REQUIRE(usart.get_send_byte() == 134);
+        REQUIRE(usart.get_send_byte() == brake_amount);
+        REQUIRE(usart.get_send_byte() == static_cast<uint8_t>(136));
+        REQUIRE(usart.get_send_byte() == speed);
+
+        send_buffer = usart.get_send_bytes();
+        // Check if send buffer is empty, which should be after these 4 bytes.
+        REQUIRE(send_buffer.size() == 0);
+
+        motor_controller.brake_m1(brake_amount);
+
+        // This should send 4 bytes over the usart bus. First the register of
+        // motor_m1_brake(value of 135), then the brake amount. Then the
+        // motor_m1_forward register(0x8C or 0x8C), then speed 0.
+        REQUIRE(usart.get_send_byte() == 135);
+        REQUIRE(static_cast<char>(usart.get_send_byte()) == brake_amount);
+        REQUIRE(usart.get_send_byte() == static_cast<uint8_t>(140));
+        REQUIRE(usart.get_send_byte() == speed);
+
+        send_buffer = usart.get_send_bytes();
+        // Check if send buffer is empty, which should be after these 4 bytes.
+        REQUIRE(send_buffer.size() == 0);
+    }
+```
+
+---
+
+## Testing brake on seperate motors with negative value
+
+A brake value of -50 will be send towards specific registers.
+All these registers end up in the send buffer. The get function checks if those values matches and pops them from the buffer.
+After the test, the size of the buffer must be 0.
+
+```cpp
+    SECTION("Testing brake on seperate motors with negative value") {
+        int speed = 0;
+        int brake_amount = -50;
+        motor_controller.brake_m0(brake_amount);
+
+        // This should send 4 bytes over the usart bus. First the register of
+        // motor_m0_brake(0x86 or 134), then the brake amount. Then the
+        // motor_m0_forward register(0x88 or 136), then speed 0.
+        REQUIRE(usart.get_send_byte() == 134);
+        REQUIRE(static_cast<char>(usart.get_send_byte()) == brake_amount);
+        REQUIRE(usart.get_send_byte() == 136);
+        REQUIRE(usart.get_send_byte() == speed);
+
+        send_buffer = usart.get_send_bytes();
+        // Check if send buffer is empty, which should be after these 4 bytes.
+        REQUIRE(send_buffer.size() == 0);
+
+        motor_controller.brake_m1(brake_amount);
+
+        // This should send 4 bytes over the usart bus. First the register of
+        // motor_m1_brake(0x87 or 135), then the brake amount. Then the
+        // motor_m1_forward register(0x8C or 140), then speed 0.
+        REQUIRE(usart.get_send_byte() == 135);
+        REQUIRE(static_cast<char>(usart.get_send_byte()) == brake_amount);
+        REQUIRE(usart.get_send_byte() == static_cast<uint8_t>(140));
+        REQUIRE(usart.get_send_byte() == speed);
+
+        send_buffer = usart.get_send_bytes();
+        // Check if send buffer is empty, which should be after these 4 bytes.
+        REQUIRE(send_buffer.size() == 0);
+    }
+```
+
+---
+
+
+
+# 6. UML-Diagrams
 
 ![Class Diagram](https://i.ibb.co/TqcnGkt/Copy-of-Classdiagram-Moving-platform.png)
 
@@ -257,7 +697,7 @@ rhino_c:
 - added _c postfix to class.
 - move(const int8_t &, const int8_t&) has been removed.
 ```
-# 5. Get started 
+# 7. Get started 
 Moving platform consists of several platforms: Turtle, Beetle and Rhino. 
 For now (6/24/2019) the master consist only the Beetle code. This will change in the future. 
 
@@ -306,9 +746,9 @@ These are the ground an 5 volt cabels for the encoders of the motors
 - Arduino Due
 
 
-# 6. Notes
+# 8. Notes
 
-# 7. Development log
+# 9. Development log
 ## Sprint 13
 ### Overall:
 UML class diagram is changed. This means we had to refactor the code. Master branch has the most updated code with the beetle class operational. Rhino code is still in the works of merging with Master(but has a working version on release).
