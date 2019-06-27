@@ -8,7 +8,7 @@
 | 4 |[Using the vein-detection module](#4-Using-the-vein-detection-module)  |
 | 5 |[UML activity diagram](#5-UML-activity-diagram)  |
 | 6 |[Research](#6-Research)  |
-| 7 |[Unit tests](7-Unit-Tests)  |
+| 7 |[Unit tests](#7-Unit-Tests)  |
 
 ## 1. Description
 The vein detection module will highlight veins detected in an image.
