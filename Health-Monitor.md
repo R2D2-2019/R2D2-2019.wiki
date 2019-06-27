@@ -36,20 +36,11 @@ The output description contains all data or actions that the module outputs. Thi
 
 
 ## 3. Research
->to do
 
-### "Are there IP66 'watertight' Steppermotors suited for prolonged use in a floating boat?"
+### "What sensors are most suitable to detect human health in a disaster area?"
+This document compares a few sensors that are able to detect human health against each other, the goal is to find out what we should use.
 
-Put the Management summary for the research here.
-
-Link to drive document
-
-### "What type of microcontroller do we need for module X?" 
-
-Put the Management summary for the research here.
-
-Link to drive document
-
+[Document](https://docs.google.com/document/d/1S29HbObZx6Out0IT8lmsWC6UYmbND1ZmEUkEzCQIs6c/edit#)
 
 ## 4. UML diagrams
 
