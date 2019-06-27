@@ -17,14 +17,18 @@ The Vision module is responsible for detecting QR codes in video frames (probabl
 The module needs to receive a video feed frame-by-frame.
 
 Technical input:
-> TODO: Describe how we are receiving video frames.
+Our `VideoFeedCV2` class is a wrapper class around the opencv VideoCapture class that we use to setup an object
+that can get video content frame-by-frame from a capture device. Opencv supports all kinds of capture devices
+such as webcams, cameras but also URLs. To get the video contents from the robots' video livestream provided by
+the Camera module we simply do `video_feed = VideoFeedCV2("http://145.89.76.60:8000/stream.mjpg")` which passes
+the URL to the opencv object. We can then call `video_frame = video_feed.get_frame()` every update to get a frame.
 
 #### Output
-Our output will be a CAN bus frame type that describes the data we extracted from the QR code.
+Our output will be a CAN bus frame type that describes the data we extracted from the QR code. 
+We will also be building a small demo for the final day.
 
 Technical output:
 > TODO: describe the exact data our frame type holds.
-
 
 ## 3. Research
 > Empty for now.
@@ -50,7 +54,19 @@ It describes the process it goes through at setup and each update. The module cl
 ### Video Feed tests
 These test if our VideoFeed class correctly connects to a USB webcam, correctly disconnects and if we're able to set and get the resolution of the camera.
 
-> More to follow.
+<details><summary>Code Example</summary>
+
+```python
+    def test_resolution(self):
+        """ Tests if we are able to get and set the resolution correctly. """
+        w, h = 640, 480
+        vf = VideoFeedCV2(0)
+        vf.set_resolution(w, h)
+        res = vf.get_resolution()
+        assert(res[0] == w)
+        assert(res[1] == h)
+```
+</details>
 
 ### CameraProperties Tests
 
