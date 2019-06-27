@@ -130,10 +130,21 @@ All software tests currently available are testing functionality of the image pr
 
 #### HSV:
 The HSV tests include:
-- Testing height and width, to check if the operation doesn't change the image's aspect ratio
-- Testing the channels, tests if the color channels are still intact.
-- Histogram length, tests if the length of both histograms are equal eq. are the frequency's still the same.
-- Histogram values, tests if the pre-processed test image is the same as the newly created hsv image.
+- `def test_height()` and `def test_width()`
+	- **Description:** Tests if the width and height aren't changed after operation.
+	- **Why:** If those values are changed it would mean that pixels inside the image are discarded which is something we don't want. 
+- `def test_channels()` 
+	- **Description:** Tests if the color channels are still intact.
+	- **Why:** If those values are changed it would mean that the colours inside the image are changed, which in the case of HSV is not what is supposed to happen.
+- `def test_histogram_length()` 
+	- **Description:** Tests if the length of both histograms are equal eq. are the frequency's still the same.
+	- **Why:** If those values are changed it would mean that a histogram channel is missing.
+- `def test_histogram_values()`
+	- **Description:** Tests if the pre-processed test image is the same as the newly created hsv image.
+	- **Why:** If the frequency's inside the channels are changed it would mean that the output image isn't the same as the pre-processed image.
+
+Clicking on the **Code** button underneath will show the implemented functions.
+**Note:** There is some setup code missing in this "summary" you can locate the full implementation at `tests/test_hsv.py`.
 
 <details> <summary>Code</summary>
 
@@ -151,7 +162,7 @@ def test_width():
 	assert test_shape[1] == shape[1]
 
 def test_channels():
-	"""this test asserts that the hsv channels of both images are equal"""
+	"""this test asserts that the color channels of both images are equal"""
 	test_shape = test_image_hsv.shape
 	shape = image_hsv.shape
 	assert test_shape[2] == shape[2]
