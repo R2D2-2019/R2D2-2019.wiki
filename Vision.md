@@ -28,7 +28,9 @@ Our output will be a CAN bus frame type that describes the data we extracted fro
 We will also be building a small demo for the final day.
 
 **Technical output:**
+
 We have created a CAN bus frame (as of writing has not been converted to Python yet) that holds all our QRCode information, like how far away it is from the camera, the size, and its tag data. This tag will be received as a  `string` for python modules and is in json format so you can easily extract the data as a  `dict` .
+
 Our C++ frame looks like this:
 
 ```C++
