@@ -28,7 +28,23 @@ Our output will be a CAN bus frame type that describes the data we extracted fro
 We will also be building a small demo for the final day.
 
 Technical output:
-> TODO: describe the exact data our frame type holds.
+> We have created a CAN bus frame (as of writing has not been converted to Python yet) that holds all our QRCode information, like how far away it is from the camera, the size, and its tag data. This tag will be received as a `string` for python modules and is in json format so you can easily extract the data as a `dict` .
+
+<details><summary>The C++ Frame</summary>
+
+```C++
+R2D2_PYTHON_FRAME
+struct frame_qrcode_data_s {
+     char message;
+     uint16_t width;
+     uint16_t height;
+     uint16_t x_offset;
+     uint16_t y_offset;
+     uint16_t distance_in_mm;
+};
+```
+</details>
+
 
 ## 3. Research
 > Empty for now.
