@@ -615,6 +615,14 @@ After the test, the size of the buffer must be 0.
 
 ---
 
+## Outcome of tests and further actions done:
+
+- The tests found some errors in the code. Especially the brake functions. Fixes were applied accordingly. 
+- Fixes made:
+- -  Due to the tests, we fixed the casting inside the brake function. There was some conversion happening from uint8_t, to int8_t, to a character. This was written towards USART and the incorrect value was written. The brake was unreliably there. [Link to hotfix](https://github.com/R2D2-2019/moving_platform/pull/28)
+- -  Due to the tests, we found that the brake function was not limited to only write values from 0 to 127(which the register only accepts according to the datasheet). This was fixed in a patch. This was made a patch and not a hotfix due to the fact that the robot still brakes, and therefore not extremely vital that its implemented. [Link to patch](https://github.com/R2D2-2019/moving_platform/pull/32)
+
+
 
 
 # 6. UML-Diagrams
