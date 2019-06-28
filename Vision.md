@@ -17,6 +17,7 @@ The Vision module is responsible for detecting QR codes in video frames (probabl
 The module needs to receive a video feed frame-by-frame.
 
 **Technical input:**
+
 Our `VideoFeedCV2` class is a wrapper class around the opencv VideoCapture class that we use to setup an object
 that can get video content frame-by-frame from a capture device. Opencv supports all kinds of capture devices
 such as webcams, cameras but also URLs. To get the video contents from the robots' video livestream provided by
