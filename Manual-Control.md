@@ -272,7 +272,7 @@ This feature is almost done. Hardware is working. Most functions are giving the 
 Full document can be found [here](https://docs.google.com/document/d/1exo1rwNhQQ39gPYBJDMRylF4CuWlHIZfgZvROe_HAkM/edit?usp=sharing)
 
 ## Strust Formula 1 Hardware Test
-This test will focus on testing the quality of hardware of the Trust Formula 1 Steering Wheel. This brand is a cheap brand and known for its mediocre quality, therefore this test is important to make sure the data from the hardware is reliable. 
+This test will focus on testing the quality/accuracy of hardware of the Trust Formula 1 Steering Wheel. This brand is a cheap brand and known for its mediocre quality, therefore this test is important to make sure the data from the hardware is reliable. 
 
 The core code of the Trust Formula 1 steering wheel has been finished. However it could be slightly changed in the future based on the general/abstract interface of manual control that is yet to come. This hardware test is based on the code state up to following [commit](https://github.com/R2D2-2019/manual_control/commit/4249972d6a22c026957883914d8d4f608420d3a6).
 
@@ -324,31 +324,41 @@ The buttons datatypes are booleans, which means that they are either wrong or co
 
 As seen in the table, the result of each test is correct. So the buttons have a 100% accuracy both in idle and pressed state.
 
+From all the tests we did above, following are the results of each test:
+- Button accuracy 100%
+- Steering wheel accuracy 95%
+- Pedals accuracy 97%
+
+By totaling these results the Trust Formula 1 Steering Wheel hardware output by using the code mentioned before is 97.33%. 
 
 </p>
 </details>
 
-<details><summary><b>Conclusion</b></summary>
+<details><summary><b>Summary</b></summary>
 <p>
-Todo
-</p>
-</details>
 
-<details><summary><b>Recomendation</b></summary>
-<p>
-Todo
+There are some things that catch our attention. The steering wheel deviation to the right direction tend to get bigger than it should be, while in the left direction the deviation values tend to be less than it should be. These could be a software issue. We also think there is a similar issue in the code of the pedals. The right pedal to be specific, this pedal never reached its maximal value, which should be 100 when the pedal is 100% pressed.
+
+We would recommend checking the source code of right pedal and the steering wheel. 
+
 </p>
 </details>
 
 <details><summary><b>Evaluation</b></summary>
 <p>
-Todo
+
+While testing the steering wheel by hand, we measured the input we gave using a normal ruler and a triangle geometry ruler. It was quite hard measuring the exact rotation of the wheel and the exact depth the pedals were pressed, so some deviation could occur in the test results. The accuracy of this test method could be improved with stable measure equipmed due to human error. 
+
+The more data we sampled the higher the test result quality would be. However due to the limited time, we did not sample the data as much as we would like to.
+
 </p>
 </details>
 
+<br>
+
+More detail about this test can be found in the Steering Wheel Test document that can be found [here](https://docs.google.com/document/d/15ycRdl8y3MpueoPI0O52aFo5GHAjpxVm-L-kXFEuThk/edit).
 
 
-[Document of testing the steering wheel](https://docs.google.com/document/d/15ycRdl8y3MpueoPI0O52aFo5GHAjpxVm-L-kXFEuThk/edit)
 
 # Development log
 
