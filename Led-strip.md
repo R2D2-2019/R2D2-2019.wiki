@@ -53,6 +53,7 @@ T.B.A.
 
 ### Wiring
 ![wiringdiagram](https://i.imgur.com/nHgdRNi.jpg)
+
 The usage of the WS2812B is quite simple. Default the D8 pin is used to send data. The power supply voltage can use from 3.5 to 5.3volt and so the 5volt has been used from the Arduino itself. It is however recommended to use another power supply than the Arduino DUE once quite a bit of LEDS are used.
 
 Wiring | Usage
