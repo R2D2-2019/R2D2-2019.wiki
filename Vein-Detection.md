@@ -128,7 +128,7 @@ Any big changes in the algorithms will result in failed tests, you would have to
 In order to run the tests you need to have `pytest` you should have it already installed if you used `pip install -r requirements.txt`
 
 Inside the project root directory run `pytest`, this should initiate the test, the output should look like this:
-<img width="794" alt="Unit test output" src="https://user-images.githubusercontent.com/31623036/60177929-71f58c00-981a-11e9-98eb-0a69ee035aa0.png">
+<img width="569" alt="Unit test screenshot" src="https://user-images.githubusercontent.com/31623036/60342554-1100bc00-99b2-11e9-908b-8cb427920dbe.png">
 
 ### Explanation:
 All software tests currently available are testing functionality of the image processing functions. We have implemented unit tests for HSV, CLAHE, Canny Edge, Adaptive Thresholding and Image Denoising. 
