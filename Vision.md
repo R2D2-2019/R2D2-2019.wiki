@@ -16,7 +16,7 @@ The Vision module is responsible for detecting QR codes in video frames (probabl
 #### Input
 The module needs to receive a video feed frame-by-frame.
 
-Technical input:
+**Technical input:**
 Our `VideoFeedCV2` class is a wrapper class around the opencv VideoCapture class that we use to setup an object
 that can get video content frame-by-frame from a capture device. Opencv supports all kinds of capture devices
 such as webcams, cameras but also URLs. To get the video contents from the robots' video livestream provided by
@@ -27,8 +27,8 @@ the URL to the opencv object. We can then call `video_frame = video_feed.get_fra
 Our output will be a CAN bus frame type that describes the data we extracted from the QR code. 
 We will also be building a small demo for the final day.
 
-Technical output:
-> We have created a CAN bus frame (as of writing has not been converted to Python yet) that holds all our QRCode information, like how far away it is from the camera, the size, and its tag data. This tag will be received as a  `string` for python modules and is in json format so you can easily extract the data as a  `dict` .
+**Technical output:**
+We have created a CAN bus frame (as of writing has not been converted to Python yet) that holds all our QRCode information, like how far away it is from the camera, the size, and its tag data. This tag will be received as a  `string` for python modules and is in json format so you can easily extract the data as a  `dict` .
 Our C++ frame looks like this:
 
 ```C++
