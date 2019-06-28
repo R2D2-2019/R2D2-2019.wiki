@@ -70,6 +70,20 @@ You will see a list of connected usb devices, the one that contains “Class=Aud
 ![wiring schematic for microphone](https://i.imgur.com/7ppSEdt.png)
 
 ## Development Log
+### sprint 20
+Figured out that the module I received isn't the one that was in working order.
+So now I'm stuck with a suboptimal module (KY-038) that I have to get working somehow.
+
+Researched how audio sampling works with this module, since it isn't really designed
+for that. Came to conclusion that we have to implement FFT (Fast Fourier Transforms).
+
+Wiring the module in a variety of ways, data that I am getting back either always
+stays the same even with varying sound levels, or it are weird values that cannot
+be correlated with the input (sound) I am giving the module.
+
+The wiring I came up with after writing a test binary for the arduino has to be updated
+in the wiring diagram...
+
 ### sprint 19
 Researched how the microphone has to be wired (hardware) to the arduino.
 Last team used an amplifier.
