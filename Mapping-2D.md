@@ -46,6 +46,11 @@ At last mapping will receive data from the distance frame in order to see if the
 
 <img src="https://imgur.com/FZctRXY.png" width="50%" height="50%">
 
+### Class Diagram
+
+<img src="https://imgur.com/I8PSh2h.png" width="50%" height="50%">
+
+
 
 ## 5. Development Log
 A quick summary of the work done to the specific module during the most recent sprint.
