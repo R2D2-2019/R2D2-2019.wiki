@@ -121,6 +121,9 @@ Zichtbaar spectrum. (2018, 11 6). Opgehaald van Wiki: https://nl.wikipedia.org/w
 ----
 ## 7. Unit Tests
 
+## !WARNING! 
+Any big changes in the algorithms will result in failed tests, you would have to regenerate the pre-processed images. This makes one part of the test less flexible, but with image processing it is always very important the the visual result is always as it should be.
+
 ### How to run the tests
 In order to run the tests you need to have `pytest` you should have it already installed if you used `pip install -r requirements.txt`
 
