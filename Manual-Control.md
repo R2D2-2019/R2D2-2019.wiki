@@ -192,12 +192,12 @@ Currently the struct contains 3 attributes. If needed the struct could be extend
    + Is how fast the robot will move forward or backward. 
    + How fast a certain percentage is, will be decided by moving platform.
    + Negative values are for moving backwards and positive values for moving forward.
-   + The values should be between -90 & 90.
+   + The values should be between -100 & 100.
 + **rotation**
    + Should get data from a Axis/potmeter/slider.    
    + Turn radius of the robot.
    + Negative values are for turning left and positive values for turning right.
-   + The values should be between -100 & 100.
+   + The values should be between -90 & 90.
 + **brake**
    + Should get data from a button.
    + If pressed returns true.
@@ -225,20 +225,6 @@ When steering left or right the value will stay zero when it is between the rang
 When the pedals are slightly pressed, between -5 and 5 the value will stay zero.
 
 # Research
-
-## Strust Formula 1 test
-
-In these tests the steering wheel was tested on the following:
-
-+ Accuracy of the steering wheel output.
-    + buttons
-    + pedals (axis)
-    + wheel (axis)
-+ If the used formula works correctly.
-+ If the formula can be improved.
-
-[Document of testing the steering wheel](https://docs.google.com/document/d/15ycRdl8y3MpueoPI0O52aFo5GHAjpxVm-L-kXFEuThk/edit)
-
 ## Why do we need to make an own controller?
 The project owner told us to not make an controller, but to use an existing controller to connect with a
 pc. More research and time are required for designing, creating and testing a custom-made
@@ -285,6 +271,84 @@ This feature is almost done. Hardware is working. Most functions are giving the 
 
 Full document can be found [here](https://docs.google.com/document/d/1exo1rwNhQQ39gPYBJDMRylF4CuWlHIZfgZvROe_HAkM/edit?usp=sharing)
 
+## Strust Formula 1 Hardware Test
+This test will focus on testing the quality of hardware of the Trust Formula 1 Steering Wheel. This brand is a cheap brand and known for its mediocre quality, therefore this test is important to make sure the data from the hardware is reliable. 
+
+The core code of the Trust Formula 1 steering wheel has been finished. However it could be slightly changed in the future based on the general/abstract interface of manual control that is yet to come. This hardware test is based on the code state up to following [commit](https://github.com/R2D2-2019/manual_control/commit/4249972d6a22c026957883914d8d4f608420d3a6).
+
+<details><summary><b>What did we test</b></summary>
+<p>
+
+We observed the output data and checked if it is correct according to the input we gave, such as buttons pressed and how much degrees we rotated the steering wheel. We made an overview of the received data and its accuracy. This is important because the output of this steering wheel will be used to control the moving platform.
+</p>
+</details>
+
+<details><summary><b>How did we test it</b></summary>
+<p>
+By doing this test we want to know how reliable the steering wheel hardware is. To answer this we need to do some measurements, which is best done using a quantitative research. Therefore, we need to collect sample data.
+
+To collect these data we did some experiments with the steering wheel. We connected the steering wheel to an Arduino, and connected the Arduino to our computer. As we give input to the steering wheel by pressing a button, rotating the wheel and pushing the pedals, we sampled the output data that we received on our computer screen. How exactly we did the test for each part will be explained elow. We sampled the data multiple times to increase the quality of the data by avoiding noise.
+
+From the collected data that we wrote in tables, we made some graphs. This would help us to be able to observe the data more easily. We observed and analysed the data and were able to find notable results on specific parts of the steering wheel.
+
+</p>
+</details>
+
+<details><summary><b>Test Results</b></summary>
+<p>
+
+#### Wheel
+
+The steering wheel can be rotated 180 degree, 90 degree to left and 90 degree to right. We tested the steering at 4 positions, 0, 30, 60 and 90 degrees. For each position we sampled the output data 5 times. The data in table below is the average of those 5 samples.
+
+![wheel](https://user-images.githubusercontent.com/31691920/60339835-3093e680-99aa-11e9-9893-8c4ba893e083.png)
+
+From table above we can see that the steering wheel deviation of the right direction tend to get bigger than it should be, while in the left direction the deviation values tend to be less than it should be. We can also see that the further we pressed the less deviation occurs.
+
+#### Pedals
+
+The steering wheel has 2 pedals, right pedal and left pedal. The right pedal values are positive, because they were designed to be the accelerate pedals. The values of the left pedals are negative, because this is supposed to be the brake.
+
+We tested the pedals in by using 3 different usage speeds. With usage speed we mean how fast we pressed the pedals. For example, with the “fast usage” test, we went from not pressed to 100% pressed in an instant. For each usage speed test we tested 5 times. 
+
+
+![pedals](https://user-images.githubusercontent.com/31691920/60339812-1ce88000-99aa-11e9-8658-6a6a606070c8.png)
+
+As we can see from the data above, the right pedal 100% usage has the averaged the highest deviation. The average deviation is 3%, making the accuracy of the pedals of the steering wheel 97%. It appears the left pedal has some stronger input over the right pedal. When both pedals are pressed, the current value is lower than expected.
+
+#### Buttons
+
+The buttons datatypes are booleans, which means that they are either wrong or correct. We tested each button both in ilde and pressed state 20 times. The results are as shown in the following table.
+
+![button](https://user-images.githubusercontent.com/31691920/60339794-122deb00-99aa-11e9-8d52-e657ae333dcc.png)
+
+As seen in the table, the result of each test is correct. So the buttons have a 100% accuracy both in idle and pressed state.
+
+
+</p>
+</details>
+
+<details><summary><b>Conclusion</b></summary>
+<p>
+Todo
+</p>
+</details>
+
+<details><summary><b>Recomendation</b></summary>
+<p>
+Todo
+</p>
+</details>
+
+<details><summary><b>Evaluation</b></summary>
+<p>
+Todo
+</p>
+</details>
+
+
+
+[Document of testing the steering wheel](https://docs.google.com/document/d/15ycRdl8y3MpueoPI0O52aFo5GHAjpxVm-L-kXFEuThk/edit)
 
 # Development log
 
