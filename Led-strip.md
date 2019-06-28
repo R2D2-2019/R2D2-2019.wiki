@@ -41,7 +41,12 @@ As an operator I want to see which way the robot is going.
 
 ## WS2812
 ### Low level
-T.B.A
+The WS2812B receives bits and bytes. It cannot send any. It uses a non-return-to-zero communication protocol. Once the pixel power-on has been reset, the DIN port receives data from its controller. The WS2812B can be seen as a shift register. Each LED takes 24 bits of data and sends the next bits to the LED after it.
+![eletricalsignals](https://i.imgur.com/PxpofND.png)
+
+The data transmission method can be seen in the following diagram.
+
+![Datatransmissionmethod](https://i.imgur.com/OVZTAMH.jpg)
 
 ### High level
 T.B.A.
@@ -78,7 +83,7 @@ The decision has been made to start working on the WS2812B by the product owner.
 # Getting Started
 
 # (Unit) Tests
-No unit tests has been made yet.
+Since the WS2812B only takes RGB values the HSV values need to be transformed in to RGB Values. A formula has been written for this. For this reason unit tests has been made for the ==operator of the rgb_s struct and the hsv to rgb function.
 
 
 # Development log
