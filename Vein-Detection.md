@@ -183,37 +183,32 @@ def test_histogram_values():
 #### CLAHE:
 When this test is called a default image (test_image.png)
 and an already processed image (test_image_clahe.png)
-gets loaded. The default image is processed by using clahe with default values.
-The length and values of the histograms of both images get compared.
-Also the height, width and amount of channels are compared.
+get loaded. The default image is processed by using clahe function from vein detection class with default values.
+The length and values of the histograms of both images get compared. With this we try and see if the resulting images are in theory visually equal.
+Also the height and width of the images are compared. This makes sure that the image format is not changed after the clahe function is used and the image has been processed.
 
 <details> <summary>Code</summary>
 
 ```Python
-# Load pre-processed clahe test image
-        test_image_clahe = cv2.imread('../module/img/test_image_clahe.png')
+def test_height():
+    """this test asserts that the height of both images are equal"""
+    assert test_shape[0] == shape[0]
 
-        # Apply clahe to base image
-        image_clahe = self.vd_class.clahe(self.base_image)
 
-        # Check if height, width and channels of output and result are equal to each other
-        test_image_clahe_height, test_image_clahe_width, test_image_clahe_channels = test_image_clahe.shape
-        image_clahe_height, image_clahe_width, image_clahe_channels = image_clahe.shape
-        self.assertEqual(test_image_clahe_height, image_clahe_height)
-        self.assertEqual(test_image_clahe_width, image_clahe_width)
-        self.assertEqual(test_image_clahe_channels, image_clahe_channels)
+def test_width():
+    """this test asserts that the width of both images are equal"""
+    assert test_shape[1] == shape[1]
 
-        # Create histogram from clahe image
-        histo_clahe = cv2.calcHist([image_clahe], [0], None, [256], [0, 256])
-        # Create histogram from pre-processed clahe image
-        histo_test_clahe = cv2.calcHist([test_image_clahe], [0], None, [256], [0, 256])
 
-        # Check if the length of both histograms are the same
-        self.assertEqual(len(histo_clahe), len(histo_test_clahe))
+def test_histogram_length():
+    """this test asserts that the histogram sizes of both images are equal"""
+    assert len(histo_test_clahe) == len(histo_clahe)
 
-        # For each histogram value check if they are the same
-        for gray_value in range(len(histo_clahe)):
-            self.assertEqual(histo_clahe[gray_value], histo_test_clahe[gray_value])
+
+def test_histogram_values():
+    """this test asserts that the histogram values of both images are equal"""
+    for gray_value in range(len(histo_clahe)):
+        assert histo_test_clahe[gray_value] == histo_clahe[gray_value]
 ```
 </details>
 
