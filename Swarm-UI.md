@@ -47,7 +47,6 @@ After the user has entered a command, appropriate information according to the c
 - ["Discussing the future of swarm UI"](https://docs.google.com/document/d/1Os19hqnqh1QjiJVSL9kkHsbZJmAHYGIJk4a--wRPf0E/edit?usp=sharing)
 
 ## 4. UML Diagrams
-[Swarm CLI Class Diagram](https://drive.google.com/open?id=1izvkoBITuBp2w1Lz_5N2j3ymr9V-y2xI)
 
 ## 5. Getting started
 #### Setting up the python environment
@@ -60,10 +59,20 @@ After everything is downloaded, open up one terminal/command prompt and navigate
 Navigate to the directory you want the r2d2-build and swarm-cli to be installed in, or the directory above an already installed r2d2 build and run `git clone https://github.com/R2D2-2019/r2d2-python-build.git ; cd r2d2-python-build/ ; export PYTHONPATH="$PYTHONPATH:$PWD" ; cd modules/ ; git clone https://github.com/R2D2-2019/swarm_ui.git ; cd ..; python3 manager/manager.py & sleep 1 ;  python3 modules/swarm_ui/main.py ; pkill -9 -f manager/manager.py ; cd ..`
 
 ## 6. Unit tests
+### automated tests
+There are automated tests available only for the most important functions in the swarm cli. These automated tests test the core functions of swarm cli, if the output is correct with a given input. This way we can easily check if the core of swarm cli is still working after making changes to the program.
+### in person test
+We have asked multiple people ( 9 first year students, the CTO, the PO and Niels Risseeuw ) to test our application and leave feedback. This will be further analyzed in upcoming research. 
 
 ## 7. Development Log
+### Sprint 15
+Interviewed 9 first year students, the CTO, the PO and Niels Risseeuw about the user friendliness of the swarm CLI. We will be using the 9 interviewed student results in our research.
+
+### Sprint 14
+Talked with python-build to get everything running for the interviews, as there were still bugs with the communication between swarm CLI and python-build.
+
 #### Sprint 13
-Got our research ready version on master. And started with research about user friendliness.
+Got our research ready version on master, started with research about user friendliness, and developed a quick setup tool for linux users. 
 
 #### Sprint 12
 Added a lot of required documentation. And opened a pull request.
