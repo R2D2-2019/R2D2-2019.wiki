@@ -366,6 +366,10 @@ What we should test further:
 
 ## 7. Development Log
 
+### Sprint 14
+- Added Process UML flowchart.
+- Added process UML flowchart description.
+
 ### Sprint 13
 - Created test for MQ-3 sensor.
 - Performed test for MQ-3 sensor.
