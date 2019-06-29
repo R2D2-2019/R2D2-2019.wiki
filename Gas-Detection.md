@@ -34,7 +34,7 @@ In this research, we will look at a select few gas sensors. The primary focus wi
 In this research, we will look at a select few dust sensors. The primary focus will be to look at how they need to be connected and how their result will need to be calculated to a usable unit of measurement. This will be done mostly by looking at the datasheets and connecting the sensors in the lab.
 
 ## 4. UML diagrams
-
+### overview
 ![Class diagram gas detection](https://user-images.githubusercontent.com/22635990/60258480-e3e2d980-98dd-11e9-8cfd-088b8a031377.png)
 
 The gas_container_c will contain all the gas values. In the process function from gas_sensors_c, the gas_container_c will constantly be updated. Then when the gas_sensors_c class(which has an array of sensors to use the corresponding get function) gets a request for a certain gas from the CAN bus, it will consult the gas_container_c the value of that gas and send that back on the CAN bus. 
@@ -55,6 +55,82 @@ Here is an overview of which gas ID corresponds to which type of gas as implemen
 | CO | 1 |
 | SMOKE | 2 |
 | ALCOHOL | 3 | 
+
+The class diagram displays how the classes are designed and connected. The flow of how to use the classes is displayed in the flowchart below. <br>
+![Flow chart overview](https://drive.google.com/uc?export=view&id=1HkC_82gSjo3F5V2Tv0VVUnmpuMD9OCZY) <br>
+
+The module is set up in a modulair way. You can specify the amount of sensors you want to connect and the amount of gasses you want to connect. This way you can detect multiple gasses easily. After specifying the amount of gasses and sensors you have to create the objects for these sensors and gasses displayed in the class diagram above.
+
+The flow chart explained in code is displayed below. The code example is for 1 sensor and 1 gas. The gas is alcohol and the sensor used for detecting this gas is the MQ-2.
+Al the objects you need to create before creating the module are specified below:
+- Create adc pins for the sensors
+- Create mq_sensors_gas_curve_c
+- Create gas_s
+- Create gas_container_c<gasses_amount>
+- Create mq_sensor_c<gasses_amount>
+- Create array with all sensors using gas_sensor_interface_c
+- Create the gas module: module_c<sensors_amount, gasses_amount>
+
+```
+int main() {
+    WDT->WDT_MR = WDT_MR_WDDIS;
+    hwlib::wait_ms(1000);
+    auto mq_pin = hwlib::target::pin_adc(hwlib::target::ad_pins::a0);
+
+    r2d2::comm_c comm1;
+
+    // Define the amount of gasses and sensors here.
+    constexpr int sensors_amount = 1;
+    constexpr int gasses_amount = 1;
+
+    // Creating objects that contain the gas curve used by mq sensors.
+    r2d2::gas_detection::mq_sensors_gas_curve_c alcohol(
+        r2d2::gas_detection::gas_type::ALCOHOL);
+
+    // Creating structs that store the ID and value.
+    r2d2::gas_detection::gas_s gas_s_alcohol = {
+        r2d2::gas_detection::gas_type::ALCOHOL, 0};
+
+    // Create MQ-2 sensor object with corresponding gas curves.
+    std::array<r2d2::gas_detection::mq_sensors_gas_curve_c, gasses_amount>
+        mq_2_gas_curves = {alcohol};
+
+    // Create array with gas structs with variable amount.
+    std::array<r2d2::gas_detection::gas_s, gasses_amount> gasses_s = {
+        gas_s_alcohol};
+
+    // Create container with gas structs.
+    r2d2::gas_detection::gas_container_c<gasses_amount> container_gasses(
+        gasses_s);
+
+    // Create mq_sensor object with mq gas curves.
+    r2d2::gas_detection::mq_sensor_c<gasses_amount> mq_2(mq_pin,
+                                                         mq_2_gas_curves);
+
+    // Create an array with all gas sensor pointers.
+    std::array<r2d2::gas_detection::gas_sensor_interface_c<gasses_amount> *,
+               sensors_amount>
+        gas_sensors_ptrs = {&mq_2};
+
+    // Create an object which has the pointers of gas sensors, container of gas
+    // structs, and able to send all information over the CAN bus.
+    r2d2::gas_detection::module_c<sensors_amount, gasses_amount> gas_sensors(
+        comm1, gas_sensors_ptrs, container_gasses);
+
+    hwlib::wait_ms(20'000); // the module needs to heat up!
+
+    // Setting interval and sample time for calibration.
+    mq_2.set_sample_interval_time(10, 500);
+    mq_2.calibrate();
+
+    // Setting interval and sample time for getting results.
+    mq_2.set_sample_interval_time(1, 20);
+
+    for (;;) {
+        gas_sensors.process();
+}
+```
+
 
 ### Process
 ![Flow chart process](https://drive.google.com/uc?export=view&id=1ClnwAb76qzy6lGzdinDtv8cNQd0ukJ6w) <br>
