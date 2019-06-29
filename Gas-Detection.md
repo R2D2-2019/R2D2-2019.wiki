@@ -34,6 +34,7 @@ In this research, we will look at a select few gas sensors. The primary focus wi
 In this research, we will look at a select few dust sensors. The primary focus will be to look at how they need to be connected and how their result will need to be calculated to a usable unit of measurement. This will be done mostly by looking at the datasheets and connecting the sensors in the lab.
 
 ## 4. UML diagrams
+
 ![Class diagram gas detection](https://user-images.githubusercontent.com/22635990/60258480-e3e2d980-98dd-11e9-8cfd-088b8a031377.png)
 
 The gas_container_c will contain all the gas values. In the process function from gas_sensors_c, the gas_container_c will constantly be updated. Then when the gas_sensors_c class(which has an array of sensors to use the corresponding get function) gets a request for a certain gas from the CAN bus, it will consult the gas_container_c the value of that gas and send that back on the CAN bus. 
@@ -55,7 +56,8 @@ Here is an overview of which gas ID corresponds to which type of gas as implemen
 | SMOKE | 2 |
 | ALCOHOL | 3 | 
 
-![Flow chart process](https://drive.google.com/uc?export=view&id=1ClnwAb76qzy6lGzdinDtv8cNQd0ukJ6w)
+### Process
+![Flow chart process](https://drive.google.com/uc?export=view&id=1ClnwAb76qzy6lGzdinDtv8cNQd0ukJ6w) <br>
 **comm =** communication layer 
 
 In the flowchart above is displayed how to process method works. The process method is used to communicate with other modules over the CAN-bus. The process method is so-called the core of the module. In our case, the method waits until there is data available on the CAN-bus. If there is data available then the data is read and processed.
