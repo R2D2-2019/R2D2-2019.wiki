@@ -27,7 +27,7 @@ This is the UML class diagram for the module scheduler:
 [![Module-Scheduler.png](https://i.postimg.cc/ZnK7MkNV/Module-Scheduler.png)](https://postimg.cc/1n2r8jJq)
 
 ## 5. Unit Tests
-Because this module uses rtos, it isn't possible to write unit tests. Because of this a example is made to test the functionality of the scheduler. For this example only an arduino and a button are needed.
+Because this module uses rtos, it isn't possible to write unit tests. Because of this an example is made to test the functionality of the scheduler. For this example only an arduino and a button are needed.
 If this example runs, the built-in led of the arduino should turn on when the button is pressed and turn off when the button is released.
 
 The example can be found in the examples folder. It is very important the makefile is copied too, if the makefile isn't copied, the demo files from internal-communication cannot be found.
