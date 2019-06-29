@@ -26,8 +26,18 @@ The module facilitates; it doesn't directly have "input" or "output".
 This is the UML class diagram for the module scheduler:
 [![Module-Scheduler.png](https://i.postimg.cc/ZnK7MkNV/Module-Scheduler.png)](https://postimg.cc/1n2r8jJq)
 
-## 5. Unit Test
--
+## 5. Unit Tests
+Because this module uses rtos, it isn't possible to write unit tests. Because of this a example is made to test the functionality of the scheduler. For this example only an arduino and a button are needed.
+If this example runs, the built-in led of the arduino should turn on when the button is pressed and turn off when the button is released.
+
+The example can be found in the examples folder. It is very important the makefile is copied too, if the makefile isn't copied, the demo files from internal-communication cannot be found.
+The example exists of 3 modules and 4 tasks:
+- a task to monitor the communication bus and unlock the modules when there are frames available
+- a task for the led-module of the internal-communication demo
+- a task for the controller-module of the internal-communication demo
+- a task for the button-module of the internal-communication demo
+
+The task for the controller-module has an additional clock to request button frames every 100 milliseconds and the button-module uses I/O pin d53.
 
 ## 6. Development Log
 ### Sprint 15
