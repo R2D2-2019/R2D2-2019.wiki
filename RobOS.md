@@ -36,6 +36,45 @@
 
 ![RobOS Class Diagram](https://user-images.githubusercontent.com/22635990/59864202-936ff700-9386-11e9-96c9-dfc0ccdd98ca.png)
 
+**RobOS role Class**
+
+![Class_robOS_role](https://user-images.githubusercontent.com/31763631/60401524-f92c6200-9b82-11e9-8568-b565ab405c52.JPG) <br>
+The abstract class *robOS role* must be overriden by a role class, like the *robot_scout* class as seen in the robOS class diagram. The *robOS role class* contains 2 virtual and 3 pure virtual functions.
+
+**virtual functions:** <br>
++ get_required_modules()
++ get_required_packets()
+
+**pure virtual functions** <br>
++ get_role_name()
++ run(frames)
++ cleanup()
+
+The *robOS core* class can request the modules and packets that are required to run this role. The name can be requested to clarify the role (this information could be stored in swarm analytics). This is done with the *get* functions.
+
+**get_role_name()** <br>
+This function must be overriden and should return the name of the role.
+
+**get_required_modules()**<br>
+This function could be overriden. It returns a vector (of frame_types) with all modules required to run this role.
+
+**get_required_packets()**<br>
+This function could be overriden. It returns a vector (of frame_types) with all packets required to run this role.
+
+**run(frames)**<br>
+This function must be overriden. You should pass this function a vector with all frame_types required to run this role.
+This is like the process function of other modules, it handles all actions of the current role. <br>
++ **example role:** <br>
+Take for example a role named *manual_control_robot*, which contains the modules *manual_control*, *moving_platform*, 
+ *power* and *robOS*. The *run()* function request input form *manual_control*, this input will be send to *moving_platform* (*moving_platform* has requested this input from *robOS*). *RobOS* request the battery percentage form *power*. When the battery is below a percentage of 5%, it sends data to stop *moving_platform* and quits sending data until the battery is above 5%. <br>
+This function returns a integer. This number could indicated the execution was succesfully or not. Currently you can find more info about these numbers [here](https://docs.google.com/document/d/1oIa1gcwtj0-ktOW10jbnFN1fLoG2XvnID59GmdrG5u8/edit) (still work in progress).
+
+
+**cleanup()** <br>
+This function must be overriden. This function is called, when a role is finished or a new role is required.
+It resets the modules and unnecessary objects, so the robot is ready for a new role. This function also returns a integer, see info of *run()* function.
+
+
 **RobOS State Diagram**
 ![Imgur](https://i.imgur.com/pP4nUqd.png)
 
