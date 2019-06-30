@@ -73,7 +73,35 @@ A thing to note here, when trying to create the Python frame and pass the `set_d
 
 ## 4. Getting started
 > TODO: Put a code example with an explanation here.
+### Vision Module
+Using our interface is straight forward, in order to initialize the vision module class we'll need 3 things:
+- `VideoFeed` object
+- `QrReader` object
+- `CameraProperties` object
 
+You can initialize a `VideoFeed` by passing the constructor a value (follows the opencv `VideoCapture` parameter types) for identifying your device. You can use integers like 0, 1, 2 to connect to a USB webcam or a string to a URL for a livestream. `QrReader` does not take any parameters. `CameraProperties` takes a focal length and sensor height, these are the physical properties of the camera you are trying to use. Its third argument is a bool to let the class know you're using a PiCam or not. Finally you'll need a `Comm` object for dealing with the CAN bus, this can be instantiated simply by calling `Comm()`. You can then construct the Vision class passing all four objects to it.
+Call `.process()` when you want to update the internal state of the module.
+<details><summary> Code Example </summary>
+
+``` python
+SHOULD_STOP = False
+def main():
+    print("Starting application...\n")
+    
+    comm_object = Comm()
+    live_feed = VideoFeedCV2("https://www.website.com/stream.mp4")
+    reader = QrReader()
+    picam_properties = CameraProperties(4.3, 4.2)
+    vision = Vision(comm_object, live_feed, reader,
+                    picam_properties)
+    print("Module created...")
+
+    while not SHOULD_STOP:
+        vision.process()
+        sleep(0.05)
+    vision.stop()
+```
+</details>
 ## 5. UML diagrams
 
 ### Class Diagram
