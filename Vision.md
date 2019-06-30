@@ -32,7 +32,7 @@ We will also be building a small demo for the final day.
 
 We have created a CAN bus frame (as of writing has not been converted to Python yet) that holds all our QRCode information, like how far away it is from the camera, the size, and its tag data. This tag will be received as a  `string` for python modules and is formatted so you can easily extract the data as a  `dict` .
 
-Our C++ frame looks like this:
+<details><summary>C++ Frame code</summary>
 
 ```C++
 R2D2_PYTHON_FRAME
@@ -45,8 +45,9 @@ struct frame_qrcode_data_s {
      uint16_t distance_in_mm;
 };
 ```
+</details>
 
-The converted Python frame looks like this:
+<details><summary>Python Frame code</summary>
 
 ```Python
 R2D2_PYTHON_FRAME
@@ -63,6 +64,8 @@ class FrameQrcodeData(Frame):
     def set_data(self, message: str, width: int, height: int, x_offset: int, y_offset: int, distance_in_mm: int):
         self.data = struct.pack(self.format, message, width, height, x_offset, y_offset, distance_in_mm)
 ```
+
+</details>
 A thing to note here, when trying to create the Python frame and pass the `set_data` a Python `str` you have to convert the python `str` to a `bytes` object by calling `bytes_string = bytes(some_string, 'utf-8')` and giving that to the `set_data` method. When receiving a Python frame in python you extract the data as usual but again, you get the string back as a byte object. In order to use it as a Python `str` you have to call `.decode()` on it. As of writing the string is filled up with empty bytes to get to 200, this is a bug in the Python build and will be fixed in the future.
 
 ## 3. Research
