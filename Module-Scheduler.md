@@ -19,8 +19,95 @@ The robot consists of many, often small modules. Requiring each module to have t
 ## 2. Interface 
 The module facilitates; it doesn't directly have "input" or "output".
 
-## 3. Research
--
+## 3. How to add a module to the Module Scheduler
+
+### 3.1. adding the module to the build-environment
+
+In order to add a module to the scheduler, we first need to make sure we can access the code of the module from the scheduler:
+First clone the module into the modules folder, then add the following code to the Makefile and change the name of the module:
+```
+#add moving-platform
+MOVING	:= ../../moving_platform/code
+SEARCH  += $(MOVING)/headers $(MOVING)/src
+SOURCES += $(wildcard $(MOVING)/src/*.cpp)
+HEADERS += $(wildcard $(MOVING)/headers/*.hpp)
+```
+
+Now we have to tell travis we need this module, open the `.travis.yml` in the root folder of the scheduler and find the part following line of code and add the name of the module to it, this must be exactly the same as the latest part of the github link:
+```declare -a needed_modules=("test_module" "moving_platform");```
+
+Now that’s is all fixed, we can start writing the actual code
+
+### 3.2. integrating a module into the scheduler
+
+In order to add a module to the scheduler you first need to add a new class for this module.
+In this example we will be adding the button module from the can-bus demo
+
+1. Inside `code->headers` create a new header file, we will name it `button_module_task.hpp`
+2. The bare-metal module class looks like this and will be the same for all future modules:
+
+```c++
+#pragma  once
+#include <hwlib.hpp>
+#include <module_task.hpp>
+#include <rtos.hpp>
+
+#include <hwlib.hpp>
+#include <module_task.hpp>
+#include <rtos.hpp>
+namespace r2d2::module_scheduler {
+    class button_task_c : public module_task_c<r2d2::button::module_c> {
+    private:
+        /**
+         * Create a hwlib::target::pin_in, enable the pullup resistor and return the pin
+         */
+        static hwlib::target::pin_in & allocate_pin_with_pullup(alloc_c &alloc, hwlib::target::pins pin) {
+            auto &pin_in = alloc.alloc_object<hwlib::target::pin_in>(pin);
+            pin_in.pullup_enable();
+            return pin_in;
+        }
+
+    public:
+        // first initialize the input pin, then initialize the module-task with
+        // this pin
+        // the input pin must be initialized using the allocator, because the
+        // pin must be initialized before the module-task
+        button_task_c(alloc_c &alloc)
+            : module_task_c(
+                  allocate_pin_with_pullup(alloc, hwlib::target::pins::d53)) {
+        }
+    };
+} // namespace r2d2::robos
+```
+**Note:** We added a static function to this class to create the input pin. This is needed because we need to enable the pullup resistor for this input pin. In most cases this function is not needed.
+
+now change the template-parameter of `module_task_c` to the module you want to add to the scheduler and change the parameters of the constructor of `module_task_c` to the parameters that are needed by the module.
+The base_comm_c doesn't need to be created here, this is done automatically by the module-task.
+
+now you will need to start the task from the main:
+first include the file you created, then add the following code in the main, but be sure to add it after:
+```c++
+// initialize the controller task, that checks for frames on the
+// communication bus and set the flag for the modules that have to run
+auto can_task = r2d2::module_scheduler::can_bus_pending_task_c<32>();
+// this allocator is used to initialize hardware interfaces and I/O pins
+// this is needed because the interfaces need to be initialized before the
+// module-task
+r2d2::module_scheduler::arena_alloc_c<1024> interface_allocator;
+```
+add the following code:
+```c++
+// initialize the task for the button-module
+r2d2::module_scheduler::button_task_c task3(interface_allocator);
+can_task.add_task(&task3);
+```
+change the type of the task to the class you created and change the name of the task.
+extra waitables can be added to the task by adding the following code:
+```C++
+task2.create_waitable<rtos::clock>(100'000);
+```
+this created a clock that will release the task every 1/10 second.
+other waitables are also possible, just change the template parameter and the function parameters to match the constructor
 
 ## 4. UML Diagrams
 This is the UML class diagram for the module scheduler:
