@@ -5,10 +5,10 @@
 | 3 |[Research](#3-Research)  |
 | 4 |[Hardware](#4-Hardware)  |
 | 5 |[Software tests](#5-Software-tests)  |
-| 6 |[UML Diagrams](#4-UML-Diagrams)  |
-| 7 |[Getting started](#5-Getting-started) |
-| 8 |[Notes](#6-Notes) |
-| 9 |[Development log](#7-Development-Log) |
+| 6 |[UML Diagrams](#6-UML-Diagrams)  |
+| 7 |[Getting started](#7-Getting-started) |
+| 8 |[Notes](#8-Notes) |
+| 9 |[Development log](#9-Development-Log) |
 
 # 1. Description
 
@@ -617,10 +617,7 @@ After the test, the size of the buffer must be 0.
 
 ## Outcome of tests and further actions done:
 
-- The tests found some errors in the code. Especially the brake functions. Fixes were applied accordingly. 
-- Fixes made:
-- -  Due to the tests, we fixed the casting inside the brake function. There was some conversion happening from uint8_t, to int8_t, to a character. This was written towards USART and the incorrect value was written. The brake was unreliably there. [Link to hotfix](https://github.com/R2D2-2019/moving_platform/pull/28)
-- -  Due to the tests, we found that the brake function was not limited to only write values from 0 to 127(which the register only accepts according to the datasheet). This was fixed in a patch. This was made a patch and not a hotfix due to the fact that the robot still brakes, and therefore not extremely vital that its implemented. [Link to patch](https://github.com/R2D2-2019/moving_platform/pull/32)
+- The tests found some errors in the code. Especially the brake functions. Fixes were applied accordingly and everything works. The fixes that were applied are mentioned in the development log.
 
 
 
@@ -757,6 +754,12 @@ These are the ground an 5 volt cabels for the encoders of the motors
 # 8. Notes
 
 # 9. Development log
+## Sprint 14 
+### Fixes made after unit-tests
+- Fixes made:
+- -  Due to the tests, we fixed the casting inside the brake function. There was some conversion happening from uint8_t, to int8_t, to a character. This was written towards USART and the incorrect value was written. The brake was unreliably there. [Link to hotfix](https://github.com/R2D2-2019/moving_platform/pull/28)
+- -  Due to the tests, we found that the brake function was not limited to only write values from 0 to 127(which the register only accepts according to the datasheet). This was fixed in a patch. This was made a patch and not a hotfix due to the fact that the robot still brakes, and therefore not extremely vital that its implemented. [Link to patch](https://github.com/R2D2-2019/moving_platform/pull/32)
+
 ## Sprint 13
 ### Overall:
 UML class diagram is changed. This means we had to refactor the code. Master branch has the most updated code with the beetle class operational. Rhino code is still in the works of merging with Master(but has a working version on release).
