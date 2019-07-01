@@ -1,5 +1,5 @@
 # Description module
-A module that can output the load it receives in newton. 
+A module that can output the load it receives in newton/grams. 
 # User stories
 As a drone pilot I want to know how much tress a tire is experiencing.
 As a rescuer I need to know how much force my robot arm is outputting.
@@ -9,7 +9,7 @@ As a rescuer I want to know the weight of the things on the platform I am carryi
 Force.
 
 # Output
-The current load in Newton meters, which can be used to calculate weight and strain.
+The current load in grams.
 
 # Why is this module relevant?
 In order to monitor force that is being applied to various parts of the drone, being able to weigh what you are carrying which you can use for monitoring as well as calculating strain on the robot.
