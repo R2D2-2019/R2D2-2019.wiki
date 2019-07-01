@@ -893,7 +893,7 @@ After flashing the arduino the screen will perfome a test sequence which loops t
  
  In the video below the test code is perfomed. 
 
-[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/8tMBXQv6_VE/0.jpg)](http://www.youtube.com/watch?v=8tMBXQv6_VE
+[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/8tMBXQv6_VE/0.jpg)](http://www.youtube.com/watch?v=8tMBXQv6_VE)
 
  
 
