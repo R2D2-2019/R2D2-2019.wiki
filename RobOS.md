@@ -34,11 +34,11 @@
 ## 3.1 UML (Planned to make this. Not yet on github as code)
 **RobOS Class Diagram**
 
-![RobOS Class Diagram](https://user-images.githubusercontent.com/22635990/59864202-936ff700-9386-11e9-96c9-dfc0ccdd98ca.png)
-
+![RobOS Class Diagram](https://user-images.githubusercontent.com/31763631/60424870-8c9c7c00-9bf1-11e9-98d8-eb4f98dd8123.png) <br>
+Older version of the class diagram, can be found in the [drive folder](https://drive.google.com/drive/folders/1Jhq835coq7qFWH0Ol7yeGc08JKb9MG5O) of robOS. <br>
 **RobOS role Class**
 
-![Class_robOS_role](https://user-images.githubusercontent.com/31763631/60401524-f92c6200-9b82-11e9-8568-b565ab405c52.JPG) <br>
+![Class_robOS_role](https://user-images.githubusercontent.com/31763631/60425035-f9177b00-9bf1-11e9-96d0-fd4228f1de38.JPG) <br>
 The abstract class *robOS role* must be overriden by a role class, like the *robot_scout* class as seen in the robOS class diagram. The *robOS role class* contains 2 virtual and 3 pure virtual functions.
 
 **virtual functions:** <br>
