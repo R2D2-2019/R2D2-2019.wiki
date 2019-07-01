@@ -26,7 +26,7 @@ The PO gave team 9 the order to first look at gyroscope sensors in the lab. This
 
 
 ## 4. UML diagrams
-![Gyro class diagram](http://i68.tinypic.com/34e3mtw.png)
+![Gyro class diagram](http://i67.tinypic.com/1znphmr.png)
 
 ### Description
 The way this code is setup is fairly simple. Request data return data. This code does not need other design pattern to be clear and easily mutable.
