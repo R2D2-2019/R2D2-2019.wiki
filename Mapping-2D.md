@@ -12,7 +12,7 @@
 ## 1. Description
 This module generates a map based on data it receives. It does not generate the data by itself.
 
-It can create, update, expand and combine maps. It will not visualize the map. That is for another module.
+It can create, update, expand a map.
 
 ## 2. Interface description
 There is no interface yet
@@ -20,11 +20,11 @@ There is no interface yet
 #### Input
 datatypes for the input are yet to be determent but wil represent the following information.
 direction,
-distance,
+distance(lidar sensor in meters with degrees),
 location(GPS coordinates)
 
 #### Output
-The output is not yet determent but will most likely be a 2D grid.
+The output is a 2D grid that simulates a map.
 
 
 ## 3. Research
@@ -61,6 +61,8 @@ There has been a lot of research done on this module. We tested a lot of open so
 
 The PO made the decision to make our own library. We are now testing different kinds of implementations.
 
+### sprint 14
+PO gave team 6 this module to fullfill its own purpose our priority was to get it working as fast as possible before doing anything else around it
 ### sprint 7
 We are researching different kind of implementations.
 
