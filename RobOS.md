@@ -67,12 +67,30 @@ This is like the process function of other modules, it handles all actions of th
 + **example role:** <br>
 Take for example a role named *manual_control_robot*, which contains the modules *manual_control*, *moving_platform*, 
  *power* and *robOS*. The *run()* function request input form *manual_control*, this input will be send to *moving_platform* (*moving_platform* has requested this input from *robOS*). *RobOS* request the battery percentage form *power*. When the battery is below a percentage of 5%, it sends data to stop *moving_platform* and quits sending data until the battery is above 5%. <br>
-This function returns a integer. This number could indicated the execution was succesfully or not. Currently you can find more info about these numbers [here](https://docs.google.com/document/d/1oIa1gcwtj0-ktOW10jbnFN1fLoG2XvnID59GmdrG5u8/edit) (still work in progress).
+This function returns a integer. This number could indicated the execution was succesfully or not. Currently you can find more info about these numbers [here](https://github.com/R2D2-2019/R2D2-2019/wiki/RobOS/_edit#return-messages) (still work in progress).
 
 
 **cleanup()** <br>
 This function must be overriden. This function is called, when a role is finished or a new role is required.
-It resets the modules and unnecessary objects, so the robot is ready for a new role. This function also returns a integer, see info of *run()* function.
+It resets the modules and unnecessary objects, so the robot is ready for a new role. This function also returns a integer.
+
+#### Return messages 
+
+The *run()* and *cleanup()* function return a message. RobOS could handle different actions based on these messages. It could stop de *run()* process, when a module is missing. Numbers 0 to 9 are reserved for *robOS* and numbers above can be used for other modules.
+
+| **number** | **message** |
+| ---------- | ----------- |
+| 0 | Succes |
+| 1 | Succes but don’t run again && Notify smm task finished |
+| 2 | Unkown error |
+| 3 | Missing module|
+| 4 | Timeout on function |
+| 5 | Reserved |
+| 6 | Reserved |
+| 7 | Reserved |
+| 8 | Reserved |
+| 9 | Reserved |
+|>9 | Module defined |
 
 
 **RobOS State Diagram**
