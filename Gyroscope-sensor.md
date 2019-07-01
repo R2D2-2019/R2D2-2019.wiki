@@ -31,6 +31,10 @@ The PO gave team 9 the order to first look at gyroscope sensors in the lab. This
 ### Description
 The way this code is setup is fairly simple. Request data return data. This code does not need other design pattern to be clear and easily mutable.
 
+### gyroscope_c
+This is the superclass that also houses the process function for the canbus and frame. it also declares the virtual functions that the mpu9250 uses. 
+The process function gets the data from the mpu9250 and stores them in variables that in turn are received by the frame from internal communication.
+
 ### mpu9250_c
 This class is responsible for the communication with the mpu9250 chip. This class tells the i2c bus at what register the mpu9250 chip is requesting data. This is done for gyroscope and acceleration data. 
 
