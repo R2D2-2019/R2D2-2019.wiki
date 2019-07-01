@@ -41,7 +41,7 @@ You only really need 2 cables between the amplifier circuit and the arduino. The
 [Full explanation load cell](https://docs.google.com/document/d/e/2PACX-1vTIKGiZmj-QGNxib-hTr59N_7bES3lrMcQMEaDaQbixKI9NLYauD4S1ma6KImZgtD7w38BYLYaLna9N/pub)
 
 ## Class diagram hx711_c
-![](https://i.imgur.com/pCCiBpE.png)
+![](https://i.imgur.com/Wx4VjGG.png)
 
 [Link draw.io](https://www.draw.io/?state=%7B%22ids%22:%5B%221r-ADz4l--Lvw7VnrSKh3EK0Npn71RY6r%22%5D,%22action%22:%22open%22,%22userId%22:%22112896109913723944215%22%7D#G1r-ADz4l--Lvw7VnrSKh3EK0Npn71RY6r)
 
