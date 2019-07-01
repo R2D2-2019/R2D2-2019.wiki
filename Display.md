@@ -1,3 +1,4 @@
+
 ## Display
 |index| subject |
 |--|--|
@@ -873,8 +874,27 @@ SECTION("To white") {
 </details>
 
 ## hardware tests:
-Not available at this point in time, are in the making.
 
+#### Connection diagram
+The hardware is connected as shown above in chapter harware. 
+#### Link to a specific commit on which the test was run
+
+#### General instructions on how to perform the test.
+The test can be performed by everyone with in possession of the above mentioned screens. The hardware has to be connected like in the diagram in the chapter hardware. The hardware can be perfomed by flashing a arduino due with the code in the folder hardware_test >[type of screen] and running the main file of the folder. 
+
+#### Expected outcome
+
+##### ST7735 
+After flashing the arduino the screen will perfome a test sequence which loops througt test sequences. 
+
+ 1. At first the screen is filled with ascii characters and loops throught the characters. Starting with a '!' (ascii 33) and ending with '~' (ascii 126). The characters will be white. 
+ 2. The screen wil draw a line which gets bigger and grows till the end of the screen. First horizontal, then vertical. The lines will be white.
+ 3. A color test will be perfomed the whole screen will be red, green, blue and then white. 
+ 
+ In the video below the test code is perfomed. 
+ <iframe width="560" height="315" src="https://www.youtube.com/embed/8tMBXQv6_VE" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+ 
+ 
 
 ## Notes
 - When drawing multiple characters, the cursor automatically moves 8 pixels per character written in the x-axis.
