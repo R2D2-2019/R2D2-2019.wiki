@@ -48,7 +48,7 @@ At last mapping will receive data from the distance frame in order to see if the
 
 ### Class Diagram
 
-<img src="https://imgur.com/I8PSh2h.png" width="50%" height="50%">
+<img src="https://imgur.com/I8PSh2h.png" width="100%" height="100%">
 
 
 
