@@ -892,8 +892,9 @@ After flashing the arduino the screen will perfome a test sequence which loops t
  3. A color test will be perfomed the whole screen will be red, green, blue and then white. 
  
  In the video below the test code is perfomed. 
- <iframe width="560" height="315" src="https://www.youtube.com/embed/8tMBXQv6_VE" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
- 
+
+[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/8tMBXQv6_VE/0.jpg)](http://www.youtube.com/watch?v=8tMBXQv6_VE
+
  
 
 ## Notes
