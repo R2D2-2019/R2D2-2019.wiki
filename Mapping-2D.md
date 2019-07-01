@@ -47,6 +47,11 @@ At last mapping will receive data from the distance frame in order to see if the
 <img src="https://imgur.com/FZctRXY.png" width="50%" height="50%">
 
 ### Class Diagram
+This class diagram is based on the code that the previous teams made, added with the code from team 6. Almost all code is connected with each other through aggregration, the reasoning behind that is to make things simple. When you make lots of changes in the development stage you do not want to change other classes aswell because they inherit each other. 
+
+Every piece of a map is a class in this case. They are all in connection with the class MapInterface since it makes the 2d grid which is the frame that will be the output from this module. 
+
+The class Mapping is the base class that works with other modules. Once we receive data on the CAN-bus Mapping will process this data. With several algorithms in the Algorithm class, Mapping can put the data on the 2d grid from MapInterface to make a realistic map from the outside.
 
 <img src="https://imgur.com/I8PSh2h.png" width="100%" height="100%">
 
