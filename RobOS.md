@@ -67,7 +67,7 @@ This is like the process function of other modules, it handles all actions of th
 + **example role:** <br>
 Take for example a role named *manual_control_robot*, which contains the modules *manual_control*, *moving_platform*, 
  *power* and *robOS*. The *run()* function request input form *manual_control*, this input will be send to *moving_platform* (*moving_platform* has requested this input from *robOS*). *RobOS* request the battery percentage form *power*. When the battery is below a percentage of 5%, it sends data to stop *moving_platform* and quits sending data until the battery is above 5%. <br>
-This function returns a integer. This number could indicated the execution was succesfully or not. Currently you can find more info about these numbers [here](https://github.com/R2D2-2019/R2D2-2019/wiki/RobOS/_edit#return-messages) (still work in progress).
+This function returns a integer. This number could indicated the execution was succesfully or not. Currently you can find more info about these numbers [here](https://github.com/R2D2-2019/R2D2-2019/wiki/RobOS#return-messages) (still work in progress).
 
 
 **cleanup()** <br>
