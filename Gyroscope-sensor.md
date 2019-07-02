@@ -81,5 +81,11 @@ This enum class contains all the register values form the mpu9250. This is being
 
 
 ## 7. Development Log
+ - ### sprint 14
+    - finished canbus implementation for the accelerator meter and gyroscope.  
+ - ### sprint 13
+    - started working on the canbus implementation for the accelerator meter and gyroscope.
+ - ### sprint 12
+    - Worked on the flame sensor, started working on magnetometer code from the mpu9250.
  - ### Sprint 11
     - The gyroscope en acceleration data from the mpu9250 can be shown in code.
