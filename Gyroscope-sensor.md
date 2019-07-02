@@ -11,6 +11,8 @@
 ## 1. Description
 This module will determine the orientation of the robot using a gyroscope. Also the acceleration of the robot will be determined and also the orientation of the robot to the north. By combining acceleration, gyro, en compass data a accurate orientation can be calculated. 
 
+The sensor being used is the mpu-9250, this sensor is capable of measuring the following: gyroscope, acceleration, magnetic field(magnetometer). 
+
 ## 2. Interface description
 
 #### Output
