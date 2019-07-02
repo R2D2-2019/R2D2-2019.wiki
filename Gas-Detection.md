@@ -29,9 +29,13 @@ This module will return the PPM values of the requested gasses.
 
 In this research, we will look at a select few gas sensors. The primary focus will be to look at how they need to be connected and how their result will need to be calculated to a usable unit of measurement. This will be done mostly by looking at the datasheets and connecting the sensors in the lab.
 
+[Read full research](https://docs.google.com/document/d/1CCpYeM8EbTZYDxKbHTJYy6wwpQsACMy-VokmfE_NjCA/edit#heading=h.gjdgxs)
+
 ### 3.2 How can the available dust sensors be implemented?
 
 In this research, we will look at a select few dust sensors. The primary focus will be to look at how they need to be connected and how their result will need to be calculated to a usable unit of measurement. This will be done mostly by looking at the datasheets and connecting the sensors in the lab.
+
+[Read full research](https://docs.google.com/document/d/1qIrEIllegYpW44RGjY92QVykXsCcJU_mVQPOWN92TC0/edit#heading=h.gjdgxs)
 
 ## 4. UML diagrams
 ### overview
