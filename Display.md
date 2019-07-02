@@ -1,4 +1,5 @@
 
+
 ## Display
 |index| subject |
 |--|--|
@@ -873,14 +874,16 @@ SECTION("To white") {
 ```
 </details>
 
-## hardware tests:
+## Hardware tests:
 
 #### Connection diagram
 The hardware is connected as shown above in chapter harware. 
+The wiring diagram for the **SSD1306 display** can be found [here.](https://github.com/R2D2-2019/R2D2-2019/wiki/Display#ssd1306-oled)
+The wiring diagram for the **ST7735 display** can be found [here.](https://github.com/R2D2-2019/R2D2-2019/wiki/Display#st7735)
 #### Link to a specific commit on which the test was run
-
+The test code can be found in the [display module](https://github.com/R2D2-2019/display) on the [R2D2 github](https://github.com/R2D2-2019). 
 #### General instructions on how to perform the test.
-The test can be performed by everyone with in possession of the above mentioned screens. The hardware has to be connected like in the diagram in the chapter hardware. The hardware can be perfomed by flashing a arduino due with the code in the folder hardware_test >[type of screen] and running the main file of the folder. 
+The test can be performed by everyone with in possession of the above mentioned screens. The hardware has to be connected like in the diagram in the chapter hardware. The hardware can be perfomed by flashing a arduino due with the code in the folder hardware_test_[type of screen] and running the main file of the folder. 
 
 #### Expected outcome
 
@@ -890,8 +893,9 @@ After flashing the arduino the screen will perfome a test sequence which loops t
  1. At first the screen is filled with ascii characters and loops throught the characters. Starting with a '!' (ascii 33) and ending with '~' (ascii 126). The characters will be white. 
  2. The screen wil draw a line which gets bigger and grows till the end of the screen. First horizontal, then vertical. The lines will be white.
  3. A color test will be perfomed the whole screen will be red, green, blue and then white. 
- 
- In the video below the test code is perfomed. 
+
+With this test code we can determine if the screen shows characters, lines and colors correctly. 
+In the video below the test code is perfomed correctly. 
 
 [![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/8tMBXQv6_VE/0.jpg)](http://www.youtube.com/watch?v=8tMBXQv6_VE)
 
