@@ -97,7 +97,10 @@ The *run()* and *cleanup()* function return a message. RobOS could handle differ
 **RobOS State Diagram**
 ![Imgur](https://i.imgur.com/pP4nUqd.png)
 
-## 3.2 Position in the system
+## 3.2 Wiring with ESP
+![robos esp_bb](https://user-images.githubusercontent.com/22635990/60507819-4fa3b880-9cc9-11e9-8e16-af6437b9affc.png)
+
+## 3.3 Position in the system
 ![RobOS Idea (1)](https://user-images.githubusercontent.com/22635990/59864035-41c76c80-9386-11e9-8848-97be4a02b05a.png)
 
 
