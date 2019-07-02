@@ -67,7 +67,7 @@ There has been a lot of research done on this module. We tested a lot of open so
 The PO made the decision to make our own library. We are now testing different kinds of implementations.
 
 ### sprint 14
-PO gave team 6 this module to fullfill its own purpose our priority was to get it working as fast as possible before doing anything else around it
+PO gave team 6 this module to fullfill its own purpos. The priority was to get it working as fast as possible before doing anything else around it
 ### sprint 7
 We are researching different kind of implementations.
 
