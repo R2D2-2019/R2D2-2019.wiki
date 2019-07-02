@@ -174,7 +174,22 @@ case temperature_frame_action_c::action_type:
 1. Congrats you made it to the end 🎉 you should now be able to upload RobOS to the Due and the frames should be getting processed.
 
 ## 5. Development Log
-**Sprint 19** 
+
+
+
+**Sprint 19**
+(02-07-19)
+Demo roles Designed (role_manual_contoller role_controller_slave)
+
+(01-07-19)
+New DEMO designed that uses RobOS, manual controlled Beetles that stream vision data to a screen (QR-Readers).
+
+(28-06-19)
+RobOS Core state machine basic structure built, RobOS Role Abstract Class finished.
+ 
+(24-6-19)
+New RobOS design has been approved by leads and Jorn(PO), development has started.
+
 (20-6-19)
 With new information from Ext Com, RobOS has been redesigned as such that Ext Com will be integrated into it. With this new design choice, all data must now go through RobOS. This new change is however pending a decision of the leads and CEO. Additionally roles have been redefined and a class and state diagram has been drafted.
 
