@@ -70,6 +70,13 @@ You will see a list of connected usb devices, the one that contains “Class=Aud
 ![wiring schematic for microphone](https://i.imgur.com/7ppSEdt.png)
 
 ## Development Log
+### sprint 21
+Adding a buffer to take multiple sample's from the analog input. 
+This buffer is the same size as the buffer used internally for the
+internal communication module. This is done with optimalization
+of the array frame in mind
+
+
 ### sprint 20
 Figured out that the module I received isn't the one that was in working order.
 So now I'm stuck with a suboptimal module (KY-038) that I have to get working somehow.
