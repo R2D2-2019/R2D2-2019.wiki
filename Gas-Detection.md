@@ -1,4 +1,5 @@
 
+
 # Gas Detection
 |index| subject |
 |--|--|
@@ -37,8 +38,8 @@ In this research, we will look at a select few dust sensors. The primary focus w
 
 [Read full research](https://docs.google.com/document/d/1qIrEIllegYpW44RGjY92QVykXsCcJU_mVQPOWN92TC0/edit#heading=h.gjdgxs)
 
-## 4. UML diagrams
-### overview
+## 4. UML Diagrams
+### 4.1 Class Diagram
 ![Class diagram gas detection](https://user-images.githubusercontent.com/22635990/60258480-e3e2d980-98dd-11e9-8cfd-088b8a031377.png)
 
 The gas_container_c will contain all the gas values. In the process function from gas_sensors_c, the gas_container_c will constantly be updated. Then when the gas_sensors_c class(which has an array of sensors to use the corresponding get function) gets a request for a certain gas from the CAN bus, it will consult the gas_container_c the value of that gas and send that back on the CAN bus. 
@@ -60,6 +61,7 @@ Here is an overview of which gas ID corresponds to which type of gas as implemen
 | SMOKE | 2 |
 | ALCOHOL | 3 | 
 
+### 4.2 Flowchart
 The class diagram displays how the classes are designed and connected. The flow of how to use the classes is displayed in the flowchart below. <br>
 ![Flow chart overview](https://drive.google.com/uc?export=view&id=1HkC_82gSjo3F5V2Tv0VVUnmpuMD9OCZY) <br>
 
@@ -147,6 +149,26 @@ The module might contain multiple sensors we have to check every loop. This loop
 After every sensor is read we check if a frame is requested and no frame has been sent yet. If this is true the sensor data is fetched again and send using the communication layer. This is done for every gas and sensor.
 
 The implementation of this method can be found [here](https://github.com/R2D2-2019/gas_detection/blob/release/code/headers/gas_sensors_c.hpp)
+
+### 4.3 Sequence Diagram
+
+A sequence diagram is a diagram that shows example object and the messages between these objects. Since this sequence diagram is based on code, the objects are classes and the messages between them are methods and functions. A sequence diagram is one of the best diagrams to explain how things work, it is not complicated and self explanatory. 
+
+![UML Sequence Diagram GAS](https://user-images.githubusercontent.com/31691920/60545582-b356d180-9d1b-11e9-9191-f2cb10df8cf5.png)
+
+
+In this sequence diagram the *process* method is explained. This process method is the core of the module, therefore the diagram was only made for this method. It is used to communicate with other modules using the CAN-bus that is connected the same Arduino Due as Gas Detection module runs. This process method runs in the gas_sensor_c class.
+
+As you can see in the diagram above, this module starts when a frame_gas_s is requested from the CAN-bus. This could be any module and does not matter which.  Currently there is no specific module that is requesting data from the gas detection module yet. 
+
+When the request is received in the gas_sensor_c class, depending on the available sensors, gas_sensor_c class will call the get method of gas_sensor_interface to get the sensor data. After receiving the sensor data, gas_sensor_c will save the data in the gas_container_c using its set function. 
+
+If there is a frame request and no data is sent yet, gas_sensor_c class will call the get method again of gas_sensor_interface to get the sensor data. For each received sensor data (which is gas), the data will be saved/set in one frame_gas_s for each gas type. This contains the gas id and its value. 
+
+This whole sequence keeps running since it is inside a loop.
+
+The HD original png image can be found  [here]([https://drive.google.com/file/d/12JOT03BQDTzhQQy__qzYjF9FO2l8Z6jD/view](https://drive.google.com/file/d/12JOT03BQDTzhQQy__qzYjF9FO2l8Z6jD/view)).
+This diagram was made using draw.io and can be found [here]([https://drive.google.com/file/d/1mYZp3L96bwUEB1iJ2Au7m2KRuO56XGLw/view](https://drive.google.com/file/d/1mYZp3L96bwUEB1iJ2Au7m2KRuO56XGLw/view)).
 
 ## 5. Getting started
 This module consists of multiple chips/breakout boards which are used to detect gasses. The supported chips/breakout boards are:
@@ -448,7 +470,8 @@ What we should test further:
 
 ## 7. Development Log
 ### Sprint 16
-finished module
+- Added UML Sequence Diagram
+- Finished module
 
 ### Sprint 14
 - Added Process UML flowchart.
