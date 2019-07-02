@@ -1,20 +1,20 @@
 
 
 # Gas Detection
-|index| subject |
+|Index| Subject |
 |--|--|
 | 1 |[Description](#1-description)  |
-| 2 |[Interface Description](#2-interface-description) |
+| 2 |[Interface description](#2-interface-description) |
 | 3 |[Research](#3-research-abstract)  |
-|3.1|[How can the available gas sensors be implemented?](https://drive.google.com/open?id=1fJ5VdYwux1X5YncZ0iBUilYxPBqR8m6e)|
-| 3.2| [How can the selected dust sensors be implemented?](https://drive.google.com/open?id=1NHCJDZ2WEqQQxmEK63FHPDYCPHnYgVKG) | 
-| 3.5| [research measurement of gasses](https://github.com/R2D2-2019/R2D2-2019/wiki/Research-measurement-of-gasses)|
-| 4 | [UML Diagrams](#4-uml-diagrams)  |
+| 3.1|[How can the available gas sensors be implemented?](#31-How-can-the-available-gas-sensors-be-implemented)|
+| 3.2| [How can the available dust sensors be implemented?](#32-How-can-the-available-dust-sensors-be-implemented) | 
+| 3.3| [Research measurement of gasses](https://github.com/R2D2-2019/R2D2-2019/wiki/Research-measurement-of-gasses)|
+| 4 | [UML diagrams](#4-uml-diagrams)  |
 | 5 | [Getting started](#5-getting-started) |
 | 6 | [Unit tests](#6-unit-tests) |
 | 6.1 | [Hardware tests](#61-hardware-tests) |
 | 6.2 | [Software tests](#62-software-tests) |
-| 7 | [Development Log](#7-development-log) |
+| 7 | [Development log](#7-development-log) |
 
 ## 1. Description
 The gas detection module collects all the data from the connected gas sensors. This module will then calculate the PPM values of the relevant gasses with the collected data. Those PPM (particles per million) values give a clear indication about how much of a certain gas is present. 
@@ -176,8 +176,8 @@ This module consists of multiple chips/breakout boards which are used to detect 
 | | Research about sensor | Sensor in our possession| Test sensor if hardware is working|Implement sensor with hwlib| Testplan for sensors|Write testcode for sensor|Testing sensor in test environment|Process test results| 
 |--|--|--|--|--|--|--|--|--| 
 | [MQ-2](#51-MQ-2) | **✔** |**✔** | **✔** | **✔**| | | | | 
-| [MQ-3](#52-MQ-3) | **✔** |**✔** | **✔** |**✔** | | | | | 
-| [DSM501A](#53-DSM501A) | **✔**| **✔** | **✔**|**✔** |  | | | 
+| [MQ-3](#52-MQ-3) | **✔** |**✔** | **✔** | **✔** | **✔**| **✔** | **✔** | **✔** | 
+| [DSM501A](#53-DSM501A) | **✔** | **✔** | **✔** | **✔** |  | | | 
 
 ### 5.1 MQ-2
 
@@ -215,7 +215,7 @@ after that the sample_interval should be set and the process is called.
 ### 5.4 Multiple sensors
 
 ## 6. Unit tests
-### 6.1 hardware tests
+### 6.1 Hardware tests
 #### 6.1.1 MQ-2
 #### 6.1.2 MQ-3
 <details><summary><b>What are we going to test</b></summary>
@@ -466,9 +466,9 @@ What we should test further:
 
 #### 6.1.3 DSM501A
 
-### 6.2 software tests
+### 6.2 Software tests
 
-## 7. Development Log
+## 7. Development log
 ### Sprint 16
 - Added UML Sequence Diagram
 - Finished module
