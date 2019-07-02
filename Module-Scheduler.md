@@ -111,7 +111,7 @@ other waitables are also possible, just change the template parameter and the fu
 
 ## 4. UML Diagrams
 This is the UML class diagram for the module scheduler:
-[![Module-Scheduler.png](https://i.postimg.cc/vHNMKhsW/Module-Scheduler.png)](https://postimg.cc/bskKDQdJ)
+[![Module-Scheduler-V5.png](https://i.postimg.cc/9QPYY9Qy/Module-Scheduler-V5.png)](https://postimg.cc/G42DcHYp)
 
 ## 5. Unit Tests
 Because this module uses rtos, it isn't possible to write unit tests. Because of this an example is made to test the functionality of the scheduler. For this example only an arduino and a button are needed.
