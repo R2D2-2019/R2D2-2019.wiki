@@ -17,6 +17,7 @@
 | 2 |[RobOS current state](#2-robOS-current-state)  |
 | 3 |[Diagrams](#3-Diagrams)  |
 | 4 |[How to use RobOS](#4-How-to-use-RobOS)  |
+| 5 |[Development Log](#5-Development-Log) |
 # 1. Description
 
 <p>RobOS is the operating system that combines all modules by handling their internal communication. RobOS listens for frame_types processes frame_types and send beck out frame_types. These frame types are packets in the shape of structs with different data elements. RobOS can acces these elements to either copy, send or change the data that is stored in these elements.</p>
@@ -172,7 +173,7 @@ case temperature_frame_action_c::action_type:
 **Note:** The maximum amount of frames you can listen for the time is 8, this won't be enough in the near future, if more then 8 are going to be necessary you will need to talk to Lex or Koen.
 1. Congrats you made it to the end 🎉 you should now be able to upload RobOS to the Due and the frames should be getting processed.
 
-## 5 Development Log
+## 5. Development Log
 **Sprint 19** 
 (20-6-19)
 With new information from Ext Com, RobOS has been redesigned as such that Ext Com will be integrated into it. With this new design choice, all data must now go through RobOS. This new change is however pending a decision of the leads and CEO. Additionally roles have been redefined and a class and state diagram has been drafted.
