@@ -1,5 +1,4 @@
 
-
 # Webcam
 
 |index| subject |
@@ -59,7 +58,7 @@ What does this mean for the end user? It means that when you ask the camera for 
 For more information I recommend reading the [official documentation]( https://picamera.readthedocs.io) of the library
 
 
-## 2. Interface description
+## 3. Interface description
 
 #### Input
 - Image sensor data
@@ -74,16 +73,14 @@ JPEG is a lossy image file format that is often used by digital cameras and othe
 Used in the streaming capability. MJPEG stands for Motion JPEG and is as you might expect a sequence of JPEG images. The reason this mode has been used is because MJPEG is easy to implement. The downside of MJPEG is the lack of audio, however we didn't have that at the time. 
 
 
-
-
-## 3. Research
+## 4. Research
 We researched the workings of the Pi Camera by studying the following source:
   - [python library documentation](https://picamera.readthedocs.io/en/release-1.13/)
   - [Pi camera documentation](https://projects.raspberrypi.org/en/projects/getting-started-with-picamera)
   - [GPAC multimedia](https://gpac.wp.imt.fr/)
 
 
-## 4. UML diagrams
+## 5. UML diagrams
 > Higher resolution image can be found on the Drive folder.
 
 [![Camera-Class-Diagram.jpg](https://i.postimg.cc/Y9S7rd1n/Camera-Class-Diagram.jpg)](https://postimg.cc/CZ9XJHrk)
@@ -133,7 +130,7 @@ Keep in mind that a PiCameraConfiguration IS NOT a requirement. The reason it wo
 
 
 
-## 5. Getting Started
+## 6. Getting Started
 Setting up the Raspberry Pi camera isn't that difficult. There's two parts, the hardware (easiest) and software (takes longer).
 
 In order to get started you will need the following:
@@ -172,11 +169,76 @@ In order to get started you will need the following:
 [![Screenshot-34,.jpg](https://i.postimg.cc/hP20N2Cy/Screenshot-34.jpg)](https://postimg.cc/cr8YnBGw)
 3. Reboot the Pi and you are done.
 
-## 6. Unit tests
+## 7. Work-state Test
+This is a basic test to validate if everything is in order and working accordingly.
+I did not have the time to write a thorough test so use it as a basic indication if you have everything you need to start developing.
+
+```python
+from modules.rgb_camera.module.pi_cam import pi_camera_factory
+
+"""This is a small test to verify if operations work as expected
+
+- The initialisation of the camera class
+- The capturing of an image
+- Video recording for 20 seconds
+
+"""
+
+print("Welcome to the PiCamera rgb_camera test case")
+
+print("Step 1 of 3: First we'll instantiate the class")
+
+pi_cam_instance = pi_camera_factory(resolution=(640, 480),
+                                    contrast=80,
+                                    brightness=80,
+                                    iso=200)
+
+print("Step 2 of 3: Next we will capture a still image")
+
+file_name = pi_cam_instance.capture()
+
+print("The time stamp is: " + file_name + " validate if it looks okay")
+print("Step 3 of 3: Lastly we will record for 5 seconds")
+
+video_file_name = pi_cam_instance.timed_record(10)
+
+print("The time stamp is: " + video_file_name + " validate if it looks okay")
+
+print("This is the end of the basic picamera test.")
+```
+
+## 8. Development Log
 
 
+### Sprint 17
 
-## 7. Development Log
+- Wrote the default test
+- Streaming implementation for the demo
+
+### Sprint 16
+- Massive overhaul of the wiki
+  - Getting started guide, interface description and the good to know.
+- Created the UML diagrams
+
+### Sprint 15
+- Implemented the main features
+- Stored the resolutions for different picam versions
+- Writing a lot of docs
+- Implemented the base configurations
+
+
+### Sprint 14
+
+- Created the CameraHandler
+- Reformatted the present code to allow abstraction of different cameras
+- Reformatted the present code to use the imports of the r2d2 python build
+- Reading up on the camera configurations
+
+### Sprint 13
+
+We started expanding the concrete class to match the picamera docs and initialized the base configurations. A basic sense of architecture was created and discussions regarding the actual goals of the module. Only one person was assigned so not that much would be done before the end of R2D2. Lastly there was the transmission review.
+
+
 ### Sprint 12
 On this sprint we started to implement the canbus into the webcam class. A start was also made on the converter script to automatically convert h264 files to mp4 files. A few changes must be made in the webcam class to make it easier. Videos and pictures need to be saved separately. 
 ### Sprint 11
