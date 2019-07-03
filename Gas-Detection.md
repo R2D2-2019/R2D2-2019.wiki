@@ -472,6 +472,8 @@ What we should test further:
 ### Sprint 16
 - Added UML Sequence Diagram
 - Finished module
+- Added overview UML flowchart
+- Added overview UML flowchart description
 
 ### Sprint 14
 - Added Process UML flowchart.
