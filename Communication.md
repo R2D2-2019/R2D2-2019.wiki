@@ -56,9 +56,9 @@ Reasoning behind this use case is getting a good overview of the concept
 #### Output to the can-bus
 - An external frame to the can-bus.
 
-### Input from the ether
+#### Input from the ether
 - An External frame to be send over the can-bus.
-### Output to the ether
+#### Output to the ether
 - An External frame send to the server
 
 
@@ -96,30 +96,53 @@ For deploying the code for the ESP 32 the official esp idf was used. You need to
     - Use `make flash` to flash your esp.
     - It should work now, contact Patrick if things are not working.
 
-## 3. Activity diagrams and class diagram
+## 3. diagrams 
 
-Class diagram of external communication:
-
-Reasoning for only two classes is to keep it simple and clear for a complicated module. One class which is the ESP class is to control the hardware part of this module. The chip will be connected through SPI. The class also shows the connection between ESP's. Configuration is also handled in the class. 
-The External Communication class is the data controller. It makes communication between CAN bus and ESP possible. The class also controls data from USART to ESP. 
+### 3.1 Activity diagrams 
 
 <img src="https://i.imgur.com/CM3k02J.png" width="50%" height="50%">
 
-Activity diagram of esp_32_c:
+Activity diagram of esp_32_c: 
 
-The diagram begins with starting up the Arduino Due. Then it will setup the Arduino Due so it can know what pin is for the ESP and set in the password and SSID of the ESP. It then checks if it connects. If it is not connecting it will retry it until it succeeds. It will then try to connect with the client and only continues if it succeeds. Then it will check again for the connection for the ESP and it will try to connect until it succeeds. If the client is gone it will try to connect again. If the due is available for reading it will read what the due wants to send and goes to check for the client, else it skips reading the due. It will do the same for the client.
+#### outdated 
+
+>The diagram begins with starting up the Arduino Due. Then it will setup the Arduino Due so it can know what pin is for the ESP and set in the password and SSID of the ESP. It then checks if it connects. If it is not connecting it will retry it until it succeeds. It will then try to connect with the client and only continues if it succeeds. Then it will check again for the connection for the ESP and it will try to connect until it succeeds. If the client is gone it will try to connect again. If the due is available for reading it will read what the due wants to send and goes to check for the client, else it skips reading the due. It will do the same for the client.
 After checking for messages it will check if there is a message from the due and if the client is available. if it is available it will send the message to the client. Then it will check if the client has send a message and check if the due is available. If it is available it will send the message to the due. Afterwards it will check if the client is still connected and will make the same path again.
 We chose that we want to be sure that the connection is good before we try sending data for safety and/or sending data to nothing. If the due or client is not available we will skip them a loop. Otherwise we stand too long waiting to be available and are going to miss inputs
 
 <img src="https://i.imgur.com/fgLjFX8.png" width="50%" heigth="50%">
 
+Due to the changes within the architecture this is not applicable to the currents state of the code. 
+
+Activity diagram of esp_32_c.send():
+
+![](https://i.imgur.com/h3mlg1w.png)
+
+Activity diagram of esp_32_c.receive():
+
+![](https://i.imgur.com/XQ4AEXJ.png)
+
 Activity diagram of external_communication_c:
 
-The diagram starts with reading the CAN_bus. If there is data from the CAN-bus it will send it to the ESP and then it will read the ESP. If there is no new data on the CAN it will go straight to reading the ESP. Then it will check if there is new data on the ESP and will send it to the CAN-bus if there is new data and it will start over the diagram, Else it will immediately start the diagram over. We chose to do it in a serial manner. The reason is because we want to minimalize the chance that the ESP is too busy with reading or writing and then skips a read or write. 
+#### outdated 
+
+> The diagram starts with reading the CAN_bus. If there is data from the CAN-bus it will send it to the ESP and then it will read the ESP. If there is no new data on the CAN it will go straight to reading the ESP. Then it will check if there is new data on the ESP and will send it to the CAN-bus if there is new data and it will start over the diagram, Else it will immediately start the diagram over. We chose to do it in a serial manner. The reason is because we want to minimalize the chance that the ESP is too busy with reading or writing and then skips a read or write. 
 
 <img src="https://i.imgur.com/s3TXAuy.png" width="15%" heigth="15%">
 
+This feature was scrapped because it was determined that external connection should be incorporated within RobOs. So external communication will not read from the can-bus itself but will be included as a library by RobOs and will send frames over WiFi directly via SPI.  
 
+### 3.2 Class diagrams
+
+The esp_32_c extends from a pure virtual external_connection_c class. We also made a mock external class so a working esp can be simulated within a test for modules reliant on this feature. 
+
+![](https://i.imgur.com/LTFnagg.png )
+
+### 3.3 Connectivity diagram 
+
+This diagram's purpose is to show how to connect the esp 32 to the arduino due. To clarify we have used another esp in our test but the software used to create this diagram did not contain this board. Pin 15 on the esp is used as a spi handshake this is connected to pin 5 on arduino. Pin 23 on the esp functions as MOSI of SPI and is connected to the MOSI pin on the arduino due. Pin 19 on the eps functions as MISO of the SPI and is connected to MISO on arduino due. Pin 18 functions as SCLK and is connected to SCLK on arduino due. Chip select on the esp is pin 2 and we have consistently used pin 4 on arduino due as chip select though other pins can be used as well. We have used hardware SPI in our implementation but it is possible to use bit banged SPI on arduino as wel. 
+
+![](https://i.imgur.com/7yEgJdg.png)
 
 ## 4. Research
 
@@ -167,7 +190,7 @@ Considering the different protocols and test results, we recommend that the 802.
 
 #### Required Hardware
 - Arduino Due
-- ESP8266 (ESP-01)
+- ESP32 (Wifi kit 32)
 
 ### Sprint 6
 - Tried using the [SPISlave](https://github.com/esp8266/Arduino/tree/master/libraries/SPISlave) library for ESP8266. Has some issues with receiving the data. Used a logic analyzer to check if the data has been send correctly which it does.
