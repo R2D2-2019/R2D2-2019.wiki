@@ -1,4 +1,5 @@
 
+
 # Module Swarm UI
 The swarm needs to be able to communicate with the operator and vice versa, this is the role of Swarm UI. 
 
@@ -48,6 +49,7 @@ After the user has entered a command, appropriate information according to the c
 
 ## 4. UML Diagrams
 [Swarm CLI Class Diagram](https://drive.google.com/file/d/14Vb9c0VI8KvyWqwBqE8edVG6r12pNjEM/view?usp=sharing)
+`![image](https://drive.google.com/uc?export=view&id=1prFdGpORBMDYXmByAv8kw-7Otondrvxs "diagram")`
 
 ## 5. Getting started
 #### Setting up the python environment
