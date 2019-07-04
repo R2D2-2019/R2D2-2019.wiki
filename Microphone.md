@@ -67,7 +67,7 @@ You will see a list of connected usb devices, the one that contains “Class=Aud
 | 4.9  | 90   | 0.44    | lowest (when sleep)                     |
 
 ## Wiring schematic (fritzing)
-![wiring schematic for microphone](https://i.imgur.com/7ppSEdt.png)
+![revisited wiring schematic for microphone](https://i.imgur.com/oXPkLzB.png)
 
 ## Development Log
 ### sprint 21
@@ -76,6 +76,17 @@ This buffer is the same size as the buffer used internally for the
 internal communication module. This is done with optimalization
 of the array frame in mind
 
+Adapted the wiring schematic (and in real life) to use the PAM8403 amplifier
+circuit. See above for updated version.
+
+Wrote the ```process()``` function for the module, it now waits for microphone
+frame requests and sends a full buffer of samples to the CAN bus.
+
+Had a compile time bug about trng.h (the true RNG module) can't be found.
+This was a submodule issue so a recursive submodule include from the
+repository quickly solved this problem. Also use a constant value for
+the buffer length in module.hpp, this value should not be calculated at
+runtime since it always stays the same.
 
 ### sprint 20
 Figured out that the module I received isn't the one that was in working order.
