@@ -43,6 +43,9 @@ You only really need 2 cables between the amplifier circuit and the arduino. The
 ## Class diagram hx711_c
 ![](https://i.imgur.com/Wx4VjGG.png)
 
+### hx711_c
+hx711_c is the class that controls the amplifier and ADC combo circuit that is attached between the load cell and the arduino.
+
 [Link draw.io](https://www.draw.io/?state=%7B%22ids%22:%5B%221r-ADz4l--Lvw7VnrSKh3EK0Npn71RY6r%22%5D,%22action%22:%22open%22,%22userId%22:%22112896109913723944215%22%7D#G1r-ADz4l--Lvw7VnrSKh3EK0Npn71RY6r)
 
 # How to use
