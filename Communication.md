@@ -100,7 +100,11 @@ For deploying the code for the ESP 32 the official esp idf was used. You need to
 
 ### 3.1 Activity diagrams 
 
-<img src="https://i.imgur.com/CM3k02J.png" width="50%" height="50%">
+This is a diagram of the code running on the esp, roughly. As told once by a wise man, a model is only an abstract view of reality. 
+
+activity diagram of esp_code
+
+![](https://i.imgur.com/PM5EvEl.png)
 
 Activity diagram of esp_32_c: 
 
