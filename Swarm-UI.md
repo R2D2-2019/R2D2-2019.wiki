@@ -47,7 +47,7 @@ After the user has entered a command, appropriate information according to the c
 - ["Discussing the future of swarm UI"](https://docs.google.com/document/d/1Os19hqnqh1QjiJVSL9kkHsbZJmAHYGIJk4a--wRPf0E/edit?usp=sharing)
 
 ## 4. UML Diagrams
-![Swarm CLI Class Diagram](https://drive.google.com/file/d/14Vb9c0VI8KvyWqwBqE8edVG6r12pNjEM/view?usp=sharing)
+[Swarm CLI Class Diagram](https://drive.google.com/file/d/14Vb9c0VI8KvyWqwBqE8edVG6r12pNjEM/view?usp=sharing)
 
 ## 5. Getting started
 #### Setting up the python environment
