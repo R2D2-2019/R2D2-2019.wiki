@@ -49,11 +49,20 @@ After the user has entered a command, appropriate information according to the c
 - ["Discussing the future of swarm UI"](https://docs.google.com/document/d/1Os19hqnqh1QjiJVSL9kkHsbZJmAHYGIJk4a--wRPf0E/edit?usp=sharing)
 
 ## 4. UML Diagrams
+### Swarm CLI Class Diagram
 [Swarm CLI Class Diagram](https://drive.google.com/file/d/14Vb9c0VI8KvyWqwBqE8edVG6r12pNjEM/view?usp=sharing)
 ![image](https://drive.google.com/uc?export=view&id=1prFdGpORBMDYXmByAv8kw-7Otondrvxs "diagram")
 The classes are structured in way that allows us to easily add commands from different sources. As of the current state of the swarm CLI we use a json format, and the already created python frames (generated from the c++ frames by python build). These are saved as "Command" and the only thing they do after being called is send a command to swarm management with given parameters and target. The "GlobalCommand" is used for binding specific words directly to functions defined in "cli_controller" and "input_handler", such as exit, help and select. These functions don't send anything to swarm management, and are only used inside of swarm_cli.
 
 We also decided to keep the main loop in "cli_controller", and after receiving any input it gets passed to "input_handler". This keeps the "cli_controller" as clean as it can be without removing functionality.
+
+### Swarm CLI Activity Diagram
+[Swarm CLI Activity Diagram](https://drive.google.com/file/d/1Eth5QelyDV0S3prKd9qsAsYF7oBnIMJM/view)
+![image](https://drive.google.com/uc?export=view&id=1Eth5QelyDV0S3prKd9qsAsYF7oBnIMJM)
+
+As explained above we first load in all commands from certain files, after which the CLIController's process function will get called as long as the `quit` or `exit` Global Command is not called.
+
+We have dedicated another thread to the user input in order for it to not block us from receiving frames whilst waiting for user input. This way the user could start an operation, and while they are waiting for an answer which might take a long time, they could continue performing other operations.
 
 ## 5. Getting started
 #### Setting up the python environment
@@ -84,14 +93,11 @@ Got our research ready version on master, started with research about user frien
 #### Sprint 12
 Added a lot of required documentation. And opened a pull request.
 
-
 #### Sprint 11
 Changed commands to be more user friendly. And added targeting. Now you can set a target and this will be the destination of all following commands.
 
-
 #### Sprint 10
 We switched from a tree structure to a category structure, now there is a category for global commands, json commands and frame commands. This was a lot more user friendly as it cuts out all the paths that you needed to remember in the previous tree structure.
-
 
 #### Sprint 9
 We made a lot of internal changes to the code. Mostly how the commands are saved, and increased the performance a lot by using the python dictionary searching functionality. We also discussed how swarm UI and swarm server are going to communicate(can be found in [this](https://docs.google.com/document/d/1Os19hqnqh1QjiJVSL9kkHsbZJmAHYGIJk4a--wRPf0E/edit?usp=sharing) document).
