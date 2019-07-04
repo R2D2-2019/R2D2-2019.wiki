@@ -40,7 +40,7 @@ Research on _"Which sensors can effectively detect nearby fire?"_ can be found [
 ## 4. UML diagrams
 
 # Class diagram:
-![Class diagram for flame sensor](https://drive.google.com/file/d/14Azv_wSDkG2K9rMab3jmtCujI3-Zk1Yj/view?usp=sharing)
+Class diagram can be found [here](https://drive.google.com/file/d/14Azv_wSDkG2K9rMab3jmtCujI3-Zk1Yj/view?usp=sharing)
 
 
 ## 5. Unit tests
