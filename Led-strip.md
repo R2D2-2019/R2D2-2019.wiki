@@ -91,7 +91,7 @@ The decision has been made to start working on the WS2812B by the product owner.
 # Getting Started
 
 # (Unit) Tests
-Since the WS2812B only takes RGB values the HSV values need to be transformed in to RGB Values. A formula has been written for this. For this reason unit tests has been made for the ==operator of the rgb_s struct and the hsv to rgb function.
+Since the WS2812B only takes RGB values the HSV values need to be transformed in to RGB Values. A formula has been written for this. For this reason unit tests has been made for the following operators: ==, *, += and *=
 
 
 # Development log
