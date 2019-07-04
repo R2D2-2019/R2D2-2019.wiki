@@ -45,6 +45,48 @@ You only really need 2 cables between the amplifier circuit and the arduino. The
 
 [Link draw.io](https://www.draw.io/?state=%7B%22ids%22:%5B%221r-ADz4l--Lvw7VnrSKh3EK0Npn71RY6r%22%5D,%22action%22:%22open%22,%22userId%22:%22112896109913723944215%22%7D#G1r-ADz4l--Lvw7VnrSKh3EK0Npn71RY6r)
 
+# How to use
+First you have to make sure your apply the force onto the loadcell in the correct way.
+![](https://i.imgur.com/VWTeLKB.png)
+You do this my making a platform like shown above. The arrow represent the direction of the force applied.
+After this you will need an amplifier in order to read the micro volts the load cell returns.
+For r2d2 we have chosen the hx711, an amplifier and ADC combo.
+
+Connect the wires like shown in the wiring diagram.
+
+## Using the R2D2 hx711 library
+First you have to call the constructor with 2 digital pins.
+The first is your clock pin and the second your data pin.
+```
+r2d2::load_sensor::hx711_c scale = r2d2::load_sensor::hx711_c(clk , data);
+```
+After that you have to calibrate the scale in order to get grams out of it
+For the scale shown above, the calibration factor is about 208. This varies based on conditions surrounding the load cell.
+
+To calibrate the scale for the current conditions, you will need an object with a known weight.
+Call the calibrate function with the weight of the object in grams.
+```
+scale.calibrate(grams);
+```
+After that is done. You can either call:
+```
+scale.read();
+```
+or
+```
+read_average(amount_of_samples);
+```
+Using read() returns the current value.
+Using read_average(amount_of_samples) returns the average of the amount of samples you tell it to.
+
+I would recommend using read_average(20) or something close to that. I've found that this returns a really accurate results without taking too long to read all the data.
+
+You can call:
+```
+scale.tare();
+```
+anytime if you want to set the current weight as its zero point
+
 ## Requirements
 A [Load cell amplifier](https://cdn.sparkfun.com/datasheets/Sensors/ForceFlex/hx711_english.pdf) is required in order to use these load sensors.
 
