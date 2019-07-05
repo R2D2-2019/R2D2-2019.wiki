@@ -88,6 +88,12 @@ repository quickly solved this problem. Also use a constant value for
 the buffer length in module.hpp, this value should not be calculated at
 runtime since it always stays the same.
 
+The code as it is now compiles and works for arduino on my system, I know
+that is a known mantra ("It works for me!") but the weird thing is it seems to be
+about the namespaces. Now I'm not sure if my hwlib version is the new one that we
+should use for the R2D2 project because my compiler doesn't warn me about the issues
+locally. The toolchain should be the same however. Need to fix this fast.
+
 ### sprint 20
 Figured out that the module I received isn't the one that was in working order.
 So now I'm stuck with a suboptimal module (KY-038) that I have to get working somehow.
