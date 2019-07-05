@@ -14,7 +14,7 @@
 The vein detection module will highlight veins detected in an image.
 This is done by usingthe NIR spectrum. The NIR infrared spectrum is between 0.78-3 µm.
 This wavelengt band is the best to be absobed by the hemoglobin but not by the skin
-![light absorsion by the skin](https://drive.google.com/open?id=1TJKZSQnMPLvwuMsftMVcLuC1MlPWDm2g)
+![light absobe by the skin](https://drive.google.com/open?id=1TJKZSQnMPLvwuMsftMVcLuC1MlPWDm2g)
 
 
 ## 2. Interface description
