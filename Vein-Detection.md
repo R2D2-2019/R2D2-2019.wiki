@@ -261,12 +261,44 @@ def test_histogram_values():
 </details>
 
 #### Image Denoising:
-Explain test here.
+For the image denoising test we use a default image (test_image.png) and a preprocessed image (test_image_denoised.png). The default image gets processed with the image denoising function. After processing the width, height, color channels, histogram length and histogram values get compared. With this we try to see if both images are equal.
+
+Clicking on the **Code** button underneath will show the implemented functions.
+**Note:** There is some setup code missing in this "summary" you can locate the full implementation at `tests/test_image_denoising.py`.
 
 <details> <summary>Code</summary>
 
 ```Python
-# put test code here.
+def test_height():
+    """this test asserts that the height of both images are equal"""
+    test_shape = test_image_denoised.shape
+    shape = image_denoised.shape
+    assert test_shape[0] == shape[0]
+
+
+def test_width():
+    """this test asserts that the width of both images are equal"""
+    test_shape = test_image_denoised.shape
+    shape = image_denoised.shape
+    assert test_shape[1] == shape[1]
+
+
+def test_channels():
+    """this test asserts that the hsv channels of both images are equal"""
+    test_shape = test_image_denoised.shape
+    shape = image_denoised.shape
+    assert test_shape[2] == shape[2]
+
+
+def test_histogram_length():
+    """this test asserts that the histogram sizes of both images are equal"""
+    assert len(histo_test_denoised) == len(histo_denoised)
+
+
+def test_histogram_values():
+    """this test asserts that the histogram values of both images are equal"""
+    for gray_value in range(len(histo_denoised)):
+        assert histo_test_denoised[gray_value] == histo_denoised[gray_value]
 ```
 </details>
 
