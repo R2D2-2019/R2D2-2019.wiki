@@ -51,7 +51,7 @@ After the user has entered a command, appropriate information according to the c
 ## 4. UML Diagrams
 ### Swarm CLI Class Diagram
 [Swarm CLI Class Diagram](https://drive.google.com/file/d/1aujviGArt0VysRJHV9LWtHqv2dbUxbGq/view?usp=sharing)
-![image](https://drive.google.com/uc?export=view&id=1prFdGpORBMDYXmByAv8kw-7Otondrvxs "diagram")
+![image](https://drive.google.com/uc?export=view&id=1aujviGArt0VysRJHV9LWtHqv2dbUxbGq "diagram")
 The classes are structured in way that allows us to easily add commands from different sources. As of the current state of the swarm CLI we use a json format, and the already created python frames (generated from the c++ frames by python build). These are saved as "Command" and the only thing they do after being called is send a command to swarm management with given parameters and target. The "GlobalCommand" is used for binding specific words directly to functions defined in "cli_controller" and "input_handler", such as exit, help and select. These functions don't send anything to swarm management, and are only used inside of swarm_cli.
 
 We also decided to keep the main loop in "cli_controller", and after receiving any input it gets passed to "input_handler". This keeps the "cli_controller" as clean as it can be without removing functionality.
