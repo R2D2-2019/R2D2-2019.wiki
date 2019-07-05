@@ -226,12 +226,37 @@ Explain test here.
 </details>
 
 #### Adaptive Thresholding:
-Explain test here.
+For the adaptive thresholding test we use a default image (test_image.png) and a preprocessed image (test_image_adaptive_thresholding.png). The default image gets processed with the adaptive thresholding function. After processing the width, height, histogram length and histogram values get compared. With this we try to see if both images are equal.
+
+Clicking on the **Code** button underneath will show the implemented functions.
+**Note:** There is some setup code missing in this "summary" you can locate the full implementation at `tests/test_adaptive_thresholding.py`.
 
 <details> <summary>Code</summary>
 
 ```Python
-# put test code here.
+def test_height():
+    """this test asserts that the height of both images are equal"""
+    test_shape = test_image_adaptive_thresholding.shape
+    shape = image_adaptive_thresholding.shape
+    assert test_shape[0] == shape[0]
+
+
+def test_width():
+    """this test asserts that the width of both images are equal"""
+    test_shape = test_image_adaptive_thresholding.shape
+    shape = image_adaptive_thresholding.shape
+    assert test_shape[1] == shape[1]
+
+
+def test_histogram_length():
+    """this test asserts that the histogram sizes of both images are equal"""
+    assert len(histo_test_adaptive_thresholding) == len(histo_adaptive_thresholding)
+
+
+def test_histogram_values():
+    """this test asserts that the histogram values of both images are equal"""
+    for gray_value in range(len(histo_adaptive_thresholding)):
+        assert histo_test_adaptive_thresholding[gray_value] == histo_adaptive_thresholding[gray_value]
 ```
 </details>
 
