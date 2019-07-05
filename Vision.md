@@ -20,7 +20,7 @@ The module needs to receive a video feed frame-by-frame.
 
 Our `VideoFeedCV2` class is a wrapper class around the opencv VideoCapture class that we use to setup an object
 that can get video content frame-by-frame from a capture device. Opencv supports all kinds of capture devices
-such as webcams, cameras but also URLs. To get the video contents from the robots' video livestream provided by
+such as webcams, cameras and URLs. To get the video contents from the robots' video livestream provided by
 the Camera module we simply do `video_feed = VideoFeedCV2("http://145.89.76.60:8000/stream.mjpg")` which passes
 the URL to the opencv object. We can then call `video_frame = video_feed.get_frame()` every update to get a frame.
 
@@ -72,8 +72,7 @@ A thing to note here, when trying to create the Python frame and pass the `set_d
 > Empty for now.
 
 ## 4. Getting started
-> TODO: Put a code example with an explanation here.
-### Vision Module
+
 Using our interface is straight forward, in order to initialize the vision module class we'll need 3 things:
 - `VideoFeed` object
 - `QrReader` object
@@ -102,16 +101,16 @@ def main():
     vision.stop()
 ```
 </details>
-## 5. UML diagrams
 
+## 5. UML diagrams
 ### Class Diagram
-The class diagram shows how the code works together. The vision class uses a VideoFeed, a QrReader and CameraProperties. The VideoFeedCV2 class is an "abstract" class as far as python knows those. From the VideoFeed it can get the frames it needs to decode. The vision class uses the QrReader to check whether the frame has Qr codes, which are saved in a QrCode object. The QrCode doesn't need CameraProperties to work, but it does use the class to calculate the distance between the camera and the QR code.
+The class diagram shows how the code works together. The vision class uses a `VideoFeed`, a `QrReader` and `CameraProperties`. The `VideoFeed` class is an "abstract" class as far as python knows those. From the `VideoFeedCV2` it can get the frames it needs to decode. The `vision` class uses the `QrReader` to check whether the frame has Qr codes, which are saved in a `QrCode` object. The `QrCode` class doesn't need `CameraProperties` to work, but it does use the class to calculate the distance between the camera and the QR code.
 ![Class Diagram](https://imgur.com/MFGVCD8.jpg)
 
 ### Activity Diagram
 
 This activity diagram describes how our class structure interacts with each other and shows the 'flow' of our module.
-It describes the process it goes through at setup and each update. The module class creates a video feed and QR reader objects. it then gets a video frame from the video feed and passes it to the QR reader, which finds all barcodes in the frame and generates an instance of the QrQcode using the barcode data. The vision module takes the QrReaders' list of QR codes, generates a CAN frame type using the QrCodes' data and puts it on the bus. When we have sent the entire list we are done. Class structure decisions can be found in the class diagram description. 
+It describes the process it goes through at setup and each update. The module class creates a `VideoFeedCV2` and `QrReader` object. it then gets a video frame from the video feed and passes it to the QR reader, which finds all barcodes in the frame and generates an instance of the `QrQcode` using the barcode data. The vision module takes the QrReaders' list of QR codes, generates a CAN frame type using the QrCodes' data and puts it on the bus. When we have sent the entire list we are done. Class structure decisions can be found in the class diagram description. 
 
 ![Activity Class Diagram](https://i.imgur.com/hMn4A3B.png)
 
@@ -191,6 +190,10 @@ def  test_camera_setters():
 
 
 ## 7. Development log
+### Final Sprint
+- Improved the QR code, we can now draw the exact shape around a QR code.
+- Wrote a simple demo application for demo day.
+
 ### Sprint 14
 - Had a conversation with Camera and SMM about our in- and output.
 - Sliced our work into different classes (QRCode, QR_Reader).
