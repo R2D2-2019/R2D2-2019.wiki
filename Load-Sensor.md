@@ -93,6 +93,61 @@ anytime if you want to set the current weight as its zero point
 ## Requirements
 A [Load cell amplifier](https://cdn.sparkfun.com/datasheets/Sensors/ForceFlex/hx711_english.pdf) is required in order to use these load sensors.
 
+# Unit Tests
+## Description
+The goal of these test is to make sure the load cell works as it should.
+
+## Pre-requisites
+- The loadcell should be connected as shown [here](https://camo.githubusercontent.com/f69c9dee2a07f78d6b6479110cf2413002d05b53/68747470733a2f2f692e696d6775722e636f6d2f576f57634138362e706e67)
+- The code used for these tests can be found [here](https://github.com/R2D2-2019/load_sensor/commit/d70d0e443c5fda265d573b5724410b073f04992c)
+- The load cell should be built into a solid construction like shown [here](https://camo.githubusercontent.com/af62038b1ce1f5e4adc93b6c04825798f8b81f84/68747470733a2f2f692e696d6775722e636f6d2f565754654c4b422e706e67)
+
+## Tests
+|Test 1: |tare()| 
+|------------ | -------------|
+|Module name: | Load_sensor|
+|Test designed by: | Lars Versteeg|
+|Test performed by: | Lars Versteeg|
+|Test date: | 05-07-2019|
+|Description: | Tests the tare functionality|
+
+|Pre-conditions|
+|--|
+|The load cell should be placed on a sturdy and flat surface|
+|There should be nothing placed on the load cell|
+
+|Steps||
+|--|--|
+|1: | Run the tare function|
+|2: | Run the read function|
+
+|Expected result|Real result|
+|--|--|
+|The read function should return 0 | The read function returns 0|
+<br>
+<br>
+
+|Test 2: |calibrate()| 
+|------------ | -------------|
+|Module name: | Load_sensor|
+|Test designed by: | Lars Versteeg|
+|Test performed by: | Lars Versteeg|
+|Test date: | 05-07-2019|
+|Description: | Tests the calibrate functionality|
+
+|Pre-conditions|
+|--|
+|The load cell should be placed on a sturdy and flat surface|
+|There should be nothing placed on the load cell|
+
+|Steps||
+|--|--|
+|1: | Run the calibrate function with object with a known weight|
+|2: | Run the read function|
+
+|Expected result|Real result|
+|--|--|
+|The read function should return the weight of the object used to calibrate | The read function returns the weight of the object used to calibrate|
 ## Development log
 ### Sprint 8 / Week 12
 * To fill in
