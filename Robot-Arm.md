@@ -51,6 +51,17 @@ Here are is the document and video as supporting document:
 ### 'Full class diagram without the DIY robot arms'
 ![](https://cdn.discordapp.com/attachments/590072613968019511/591268666566377483/class_diagram.png)
 
+This diagram describes the robot arm interface. click here for the [diagram](https://www.draw.io/?state=%7B%22ids%22:%5B%221zwDxWyXE1x3QexdubeFUEDYi1OMLPTOs%22%5D,%22action%22:%22open%22,%22userId%22:%22105629879655330536740%22%7D#G1zwDxWyXE1x3QexdubeFUEDYi1OMLPTOs). This interface will be a standard robot arm and all the robot arms wil get the methods of the interface.
+![](https://cdn.discordapp.com/attachments/590072613968019511/596585259643043840/dd605f09f50836568bb23021caab8bf0_original.png)
+
+As shown in the image above. The robot arm will have to move in 3d (xyz) so the minimal joints are 3.
+
+**Decisions:**
+we have thought about creating only 1 function that can call multiple gcode commands. The idea was to set all the commands in an enum class and set a parameter in the function that uses the enum class. Unfortunately, that is impossible because every gcode command requires different parameters to enter the gcode as desired like (moving the head: g0 X"param" Y "param" Z"param") . So we chose to create a function for every gcode command.
+
+The only thing that can be added is an enum class for reading the commands per function and a better overview.
+
+
 ### `gcode_generator_c`
 The `gcode_generator_c` is an interface. The reason this is an interface is because every robot arm may have different gcode commands. The interface has a protected `char buffer[Size]`, because the size of every arm may differ aswell. The `uarm_gcode_generator_c` inherits from `gcode_generator_c` and is responsible for creating a gcode command for the uArm Swift Pro.
 <p align="center">
@@ -93,7 +104,7 @@ Currently, this is the overview of the class diagram. So far, only `uarm_swift_p
 - MeArm
 - SNAM arm
 ### sprint 14
-We have inserted and finished the uarm classes with all the gcode commandos that were necessary for the robot arm or the demo. Also we got some tests done with the accuracy and precision of the uarm. Our main focus this week for the uarm was to make a demo application.
+We have inserted and finished the uarm classes with all the gcode commandos that were necessary for the robot arm or the demo. Also we got some tests done with the accuracy and precision of the uarm. Our main focus this week for the uarm was to make a demo application so we added the canbus implementation.
 
 ### Sprint 13
 We have finished processing the comments from the code review of the pull request to the master branch.
