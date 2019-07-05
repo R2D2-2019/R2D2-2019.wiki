@@ -52,6 +52,16 @@ All diagrams can be found in a higher resolution (and editable) in the Google dr
 ## 5. Development Log
 A quick summary of the work done to the specific module during the most recent sprint.
 
+### Sprint 15
+Added a new function to Astar and made a demo.
+Astar is now capable of finding alternative routs. 
+There is a special demo branch. This branch can not be include in to the release branch.
+The code of the demo branch is not according to pep8 and not clean
+
+### Sprint 14
+Added a save function to map plotergame.py
+With this function you can save and load a map you created.
+
 ### Sprint 11
 This sprint we created two visualization tools. One created using matplotlib and another, more game like version using PyGame. We also created new CAN bus frames for interfacing with Swarm Activity and made progress integrating these frames into the module. We finalized the in_file implementation, we still lacked the implementation of the grid_in_file and created a singleton for all file managment. The last thing we did was create the UML diagrams for everything at that point. 
 
