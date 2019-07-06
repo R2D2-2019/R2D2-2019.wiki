@@ -20,16 +20,16 @@
 | 5 |[Development Log](#5-Development-Log) |
 # 1. Description
 
-<p>RobOS is the operating system that combines all modules by handling their internal communication. RobOS listens for frame_types processes frame_types and send beck out frame_types. These frame types are packets in the shape of structs with different data elements. RobOS can acces these elements to either copy, send or change the data that is stored in these elements.</p>
+<p>RobOS is an operating system that acts as the main controller of the system and combines all modules by handling their internal communication. RobOS has the task of executing assigned roles. These roles can be hardcoded, or given by a task giver (such as Swarm Management).</p>
 
 # 2. RobOS current state
-<p>17-6-2019: The robOS structure is redefined to be more modular to prevent the robOS being used as a proxy. The code is not yet adapted to this and the release branch has to be cleaned up. </p>
+06-07-2019: (This is the last version for r2d2 2019) <br>
+RobOS has two core components, robos core and robos role. RobOS can be assigned a role and listens for frames internally. These frame types are packets in the shape of structs with different data elements. RobOS can access these elements to either copy, send or change the data that is stored in these elements. Different roles can be assigned to this robot under the condition that each required module is available on the robot.
 
-<p>16-5-2019: RobOS is now setup for the first demo scheduled on 22th May. In short, for this demo RobOS will be handling 5 modules. "Manual control", "moving platform", "distance sensor", "power" and "display". RobOS can now listen to the frames send by "manual control", "distance sensor" and "power". RobOS can send frames to "display" and "moving platform."</p>
 
-<p align="center">
-  <img src="https://imgur.com/wc8vI08.png" width="60%" height="60%">
-</p>
+
+
+
 
 # 3. Diagrams
 ## 3.1 UML (Planned to make this. Not yet on github as code)
