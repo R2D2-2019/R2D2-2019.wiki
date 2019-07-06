@@ -46,6 +46,61 @@ Here are is the document and video as supporting document:
 
 [document](https://docs.google.com/document/d/1GsrpK_QNDb8cWepVHByJcNTNtTgn175YunmEh_EdnGs/edit?usp=sharing) & 
 [video](https://cdn.discordapp.com/attachments/590072613968019511/593412974320812032/IMG_3942.MOV)
+
+### Software comparison tests & precision and accuracy tests uArm swift pro
+
+#### Document contents
+The test document contains the following things:
+ - Hardware & software setup instructions
+ - Test overview explaining the tests
+ - Instructions on how to replicate these tests
+ - The test results
+ - A conclusion taken from said test results
+ - A retrospective on the tests and setup
+
+#### Introduction
+Since there were some hardware issues surrounding the uArm swift pro, we’ve decided to make standardized tests to check the basic functionalities of the uArm swift pro. We will also be looking at the accuracy and precision during these tests. All these tests will be executed using uArmStudio and self-written code. uArmStudio is software that sends gcode over the serial connection to the robot arm. This software was developed by the company that made the uArmSwift pro so we can assume that this software can control the uArm swift pro without any issue. The self-written code can be found on our GitHub linked in the test document.
+
+#### Results
+uArmStudio software precision
+
+|        | X-axis | Y-axis |
+|--------|--------|--------|
+| Spread | 4 mm   | 5 mm   |
+
+uArmStudio software accuracy
+
+|        | X      | Y     |
+|--------|--------|-------|
+| Target | 150 mm | 50 mm |
+| Result | 144 mm | 47 mm |
+| Offset | -6 mm  | -3 mm |
+
+uArmStudio software grid
+As seen on the pictures in the test document the further outward from the center the further the z-axis lifts.
+
+self-written code precision
+
+|        | X-axis | Y-axis |
+|--------|--------|--------|
+| Spread | 5 mm   | 4 mm   |
+
+self-written code accuracy
+
+|        | X      | Y     |
+|--------|--------|-------|
+| Target | 150 mm | 50 mm |
+| Result | 146 mm | 47 mm |
+| Offset | -4 mm  | -3 mm |
+
+uArmStudio Software grid
+As seen on the pictures in the test document the further outward from the center the further the z-axis lifts just like the uArmStudio software.
+
+#### Conclusion
+After taking the tests and reviewing the data retrieved from said tests, there is little difference between our self-written code and the uArmStudio code as far as we can see. This is a good thing since our code performs the same as uArmStudio and does not lose any quality. It is hard to say that our code is better this is because of the sample size. The grid tests showed us that the z-axis will be higher the further you are from the origin at the base of the uArm swift pro we can assume this is due to the construction or firmware rather than uArmStudio or our self-written code.
+
+For the full test raport see the document [here](https://drive.google.com/file/d/1CYEprQcUoGGB6Qq1fMkmKHXush5-kg5M/view?usp=sharing).
+
 ## 4. UML diagrams
 
 ### 'Full class diagram without the DIY robot arms'
