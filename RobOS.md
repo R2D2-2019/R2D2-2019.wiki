@@ -17,7 +17,8 @@
 | 2 |[RobOS current state](#2-robOS-current-state)  |
 | 3 |[Diagrams](#3-Diagrams)  |
 | 4 |[How to use RobOS](#4-How-to-use-RobOS)  |
-| 5 |[Development Log](#5-Development-Log) |
+| 5 |[Future Development](#4-Future-Development)  |
+| 6 |[Development Log](#6-Development-Log) |
 # 1. Description
 
 <p>RobOS is an operating system that acts as the main controller of the system and combines all modules by handling their internal communication. RobOS has the task of executing assigned roles. These roles can be hardcoded, or given by a task giver (such as Swarm Management).</p>
@@ -176,7 +177,16 @@ case temperature_frame_action_c::action_type:
 **Note:** The maximum amount of frames you can listen for the time is 8, this won't be enough in the near future, if more then 8 are going to be necessary you will need to talk to Lex or Koen.
 1. Congrats you made it to the end 🎉 you should now be able to upload RobOS to the Due and the frames should be getting processed.
 
-## 5. Development Log
+## 5. Future Development
+
+Ideally robOS would be divided as such: robos core would act like a kernel, handling internal error messages, mounting, repairing or dismounting roles, send data through to external for Swarm Management. Roles would act like a shell on top of that handling all module communication and executions thereby making the robot “work”. Role would listen to packets relevant for this purpose and core to packets for external and any other packets that would require logging. This latter could potentially also be handled by role and communicated to core if deemed more optimal.
+
+Roles could be made by any team even without access to relevant modules as the internal logic would be set up as such that all actions could be defined abstractly and then implemented when the modules were acquired, by them or other teams. This way development could be done continuously and independently. Additionally, whereas all actions are now done sequentially, an RTOS type of library could be implemented without too much need for tinkering with the core structure.
+
+External still needs to be fully implemented into robOS. Ideally it would be mounted on the SPI of the Arduino containing robOS and be implemented as a library.
+
+
+## 6. Development Log
 
 
 
