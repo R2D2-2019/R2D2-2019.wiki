@@ -96,10 +96,11 @@ Since the WS2812B only takes RGB values the HSV values need to be transformed in
 
 
 # Development log
-##sprint 16
+
+## Sprint 16
 Final touches on the ws2812B library which is finished and showed a demo together with the sonar distance sensor.
 
-##sprint 15
+## Sprint 15
 This sprint work was done on the library for the WS2812B
 
 ## Sprint 14
