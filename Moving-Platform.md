@@ -688,7 +688,7 @@ After the test, the size of the buffer must be 0.
 
 # 6. UML-Diagrams
 
-![Class Diagram](https://i.ibb.co/TqcnGkt/Copy-of-Classdiagram-Moving-platform.png)
+![Class Diagram](https://cdn.discordapp.com/attachments/547761100926746624/597444884395196435/Copy_of_Classdiagram_Moving_platform_1.png)
 
 
 ## Class diagram explanation
@@ -729,7 +729,7 @@ This enum class contains all possible configuration parameters that can be set b
 ### Update class Diagram
 Updated class diagram with the following items:
 
-These changes were made due to review of the current class diagram. We had an empty implementation of the move functions. These (implementations of) these functions will be added when the moving_platform can actually receive a coördinate and move there. This will not be ready until navigation, mapping and swarm activity are ready.
+These changes were made due to review of the current class diagram. We had an empty implementation of the move functions. These (implementations of) these functions will be added when the moving_platform can actually receive a coördinate and move there. This will not be ready until navigation, mapping and swarm activity are ready. Privates static variable also had to be added for the various functions to make the platform run straight.
 Furthermore, there were some style errors: typo’s and inconsistency according to style guide.
 
 Changes are listed below.
@@ -754,6 +754,7 @@ beetle_c:
 - Fixed typo's
 - added _c postfix to class.
 - move(const int8_t &, const int8_t&) has been removed.
+- added 9 static variable.
 
 turtle_encoder_c:
 - renamed class from encoder to turtle_encoder
@@ -765,6 +766,7 @@ rhino_c:
 - added 2 motor_encoder pins to the constructor.
 - added _c postfix to class.
 - move(const int8_t &, const int8_t&) has been removed.
+- added 3 static variable.
 ```
 # 7. Get started 
 Moving platform consists of several platforms: Turtle, Beetle and Rhino. 
