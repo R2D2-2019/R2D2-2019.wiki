@@ -70,6 +70,31 @@ You will see a list of connected usb devices, the one that contains “Class=Aud
 ![revisited wiring schematic for microphone](https://i.imgur.com/oXPkLzB.png)
 
 ## Development Log
+### sprint 22
+Fixed my namespace issues, since i had to use the abstract classes
+for the analog to digital converter in my class declarations and overload
+them whenever i got to instatiate my class with the implemented arduino 
+adc pin class.
+
+Made a Pull Request from the ```feature-due-adc``` branch to ```release```.
+Review by a collegue mentioned that I shouldn't have magic numbers in my 
+source files (the size of the internal communications buffer in 16 bits).
+I created a function ```get_buffer_size()``` to get the size from my microphone
+controller class. Now the size is only statically (and const) defined in
+the controllers private variables.
+
+Made a Pull Request to master from release. A technical lead, Lex, requested the following changes:
+ * make the buffer size constexpr instead of const (determine during compile time).
+ * the ```get_buffer_size()``` function should also be const.
+ * Run clang format on my source files
+ * change ```sample_buffer``` from C-style array to a C++ std::array
+
+These changes where implemented and Lex approved my changes and PR.
+
+Second technical lead, Nico, requested the use of < and >
+in my preprocessor include statements instead of quotes. This has been 
+done and I am awaiting approval to merge to master now.
+
 ### sprint 21
 Adding a buffer to take multiple sample's from the analog input. 
 This buffer is the same size as the buffer used internally for the
