@@ -113,7 +113,7 @@ The goal of this document is to test the functionalities of the 3d printed claw.
 
 ### Pre-requisites
 - The claw should be connected to an arduino, the connection diagram can be found [here](https://github.com/R2D2-2019/R2D2-2019/wiki/End-Effectors#connection-diagram)
-- The code for the tests can be found [here](https://github.com/R2D2-2019/end_effectors/tree/release)
+- The code for the tests can be found [here](https://github.com/R2D2-2019/end_effectors/blob/master/code/main.cpp)
 - Two cubes with the following dumensions. Cube 1: 3x3x3 cm, Cube 2: 5x5x5 cm.
 
 ### Test cases
