@@ -34,7 +34,7 @@ The CLAHE function in vein-detection enhances the contrast using a limited histo
 
 The image denoising function in vein-detection removes the salt and pepper noise created by using CLAHE. To remove the noise we have decided to use a median filter which works very well for removing this kind of noise.
 
-The adaptive thresholding function in vein-detection creates a black and white image from a gray image. It applies a given threshold value to determine which parts become black and which parts become white. To make this threshold adaptive we have decided to use Otsu's binarization. With this method the optimal threshold in the given image gets calculated. Using this optimal threshold we can apply the threshold function and get a black and white image.
+The adaptive thresholding function in vein-detection creates a black and white image from a gray image. It applies a given threshold value to determine which parts become black and which parts become white. To make this threshold adaptive we have decided to use Otsu's binarization. With this method the optimal threshold in the given image gets calculated. Using this optimal threshold we can apply the threshold function and get a black and white image. The reason we use Otsu's method is because this is the best method for our case. Otsu's binarization splits the picture into two parts, the foreground and the background. In our image we clearly have a foreground (the veins) and a background (the rest of the image). Using this method we get a good calculation of the threshold to use in the threshold function.
 
 ## 4. Using the vein-detection module
 
