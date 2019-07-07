@@ -69,6 +69,31 @@ You will see a list of connected usb devices, the one that contains “Class=Aud
 ## Wiring schematic (fritzing)
 ![revisited wiring schematic for microphone](https://i.imgur.com/oXPkLzB.png)
 
+## Class Diagram (UML)
+![class diagram for module and microphone_controller_c classes](https://i.imgur.com/fFYjOaG.png)
+
+## Internal workings
+The ```module_c``` class inherits from ```base_module_c``` as provided by the R2D2-build team.
+```module_c``` overrides the ```process()``` function so we can handle how we want to answer
+requests on the CAN bus. Inside of the ```process()``` function we make use of a 
+```microphone_controller_c``` object which ```module_c``` has a reference to.
+
+```microphone_controller_c``` uses the abstract ```hwlib::adc``` class so users can 
+decide to use which class can be used to implement it's functionality. We use ```hwlib::target::pin_adc```
+which can control an analog Arduino Due pin. This pin is used to take a measurement (sample) from
+the KY-038 module. Of course this happens with the hardware configuration as shown in the 
+wiring schematic above.
+
+The option to mute the microphone is implemented in the controller class, however it is a function
+that is not used in the application we are using it for.
+
+The sample function makes sure that the entire buffer is filled with samples read from the analog
+pin (```hwlib::adc or hwlib::target::pin_adc```) as fast as possible. This buffer is 63 16-bit 
+values long. Using 1 byte (8 bits) for our samples would reduce the quality of the input data too much
+and we are already losing resolution since the microcontroller adc collects at a 10-bit resolution at maximum.
+
+The internal data size for a CAN bus frame is 248 bytes. Internally however they are treated as 128 byte blocks so we have to divide that by our sample size; since we use a ```uint16_t``` type for our samples we have to divide it by 2 (it is 2 bytes), leaving us with 64 samples per buffer. Except we still have to substract 1 sample because we need that for the length of the buffer. This is why we use a static buffer size value of 63.
+
 ## Development Log
 ### sprint 22
 Fixed my namespace issues, since i had to use the abstract classes
