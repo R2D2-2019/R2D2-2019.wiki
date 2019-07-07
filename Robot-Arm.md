@@ -140,6 +140,18 @@ Currently, this is the overview of the class diagram. So far, only `uarm_swift_p
   <img src="https://i.imgur.com/AvY5YdP.png" width="80%" height="80%">
 </p>
 
+##3 axis robot arm
+
+![Imgur](https://i.imgur.com/UTlMM1q.png)
+
+we have chosen to make an own class for the inverse kinematics because there are difrent way to use inverse kinematics so it`s easy to switch to a diffrent method of inverse kinematics. 3_axis_robot_controller_c class can control the SNAM and MeArm but not the Uarm beacuse that works with diffrent protocols. Beacuse of the fact that the 3_axis_robot_controller_c is a inherantence of the  robot_interface_c it will be easy to control all the arms with the same frames via the can bus and easy to switch from robot arm type in a demo. 
+
+![](https://i.imgur.com/w7GR0um.png)
+
+The inverse kinematics class can calculate angle of theta and beta if there is a coordinate given for the end effector. In the image the first joint of the arm is line c. line a is the second joint of the robot arm and line b is the vector of the coordinate of the end effector. Angle theta is on the me arm at the right bottom and angle beta is at the left bottom.
+
+
+
 ## 5. Development Log
 
 #### Target functionality
