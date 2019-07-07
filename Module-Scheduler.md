@@ -122,29 +122,30 @@ If this example runs, the built-in led of the arduino should turn on when the bu
 
 The example can be found in the examples folder. It is very important the makefile is copied too, if the makefile isn't copied, the demo files from internal-communication cannot be found.
 The example exists of 3 modules and 4 tasks:
-- a task to monitor the communication bus and unlock the modules when there are frames available
-- a task for the led-module of the internal-communication demo
-- a task for the controller-module of the internal-communication demo
-- a task for the button-module of the internal-communication demo
+- A task to monitor the communication bus and unlock the modules when there are frames available
+- A task for the led-module of the internal-communication demo
+- A task for the controller-module of the internal-communication demo
+- A task for the button-module of the internal-communication demo
 
 The task for the controller-module has an additional clock to request button frames every 100 milliseconds and the button-module uses I/O pin d53.
 
 ## 6. Development Log
 ### Sprint 15
-- 
+- Created Pull request to master
+- Added some extra documentation for the module-task, the can-bus-pending-task and the allocator
 
 ### Sprint 14
-- started on intergration of modules, mainly Moving-platform for now
-- fixed some allignment bugs in the allocator, causing the processor to stall
+- Started on intergration of modules, mainly Moving-platform for now
+- Fixed some allignment bugs in the allocator, causing the processor to stall
 
 ### Sprint 13
-- added a flag to the scheduler to make it possible to only call the process function when there are frames available on the can-bus
-- started with gathering information about the requirements for the modules, asked other teams to fill in the sheet
+- Added a flag to the scheduler to make it possible to only call the process function when there are frames available on the can-bus
+- Started with gathering information about the requirements for the modules, asked other teams to fill in the sheet
 
 ### Sprint 12
 - Created Git repository
 - Filled backlog with items
-- added RTOS ot the build-enviroment
+- Added RTOS ot the build-enviroment
 - Created the base classes for the scheduler
 
 ### Sprint 11
