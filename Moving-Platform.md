@@ -770,7 +770,51 @@ rhino_c:
 ```
 # 7. Get started 
 Moving platform consists of several platforms: Turtle, Beetle and Rhino. 
-For now (6/24/2019) the master consist only the Beetle code. This will change in the future. 
+
+## Turtle
+The Turtle is a small moving platform. He is not very strong and still needs to be worked on to make it move in a straight line. It uses a l9110n motor contoller and RKI-3142 light encoder.
+![pic](https://trello-attachments.s3.amazonaws.com/5c7923040d2e22250f3ea138/5cd43200640738720848b0b5/f13ba7e4db32a809c68c9daf96fe066f/IMG_20190508_114621.jpg) It is relatively slow compared to the other platforms,  The carry weight is not tested yet. The advantage is that he can one more than a flat terrain. it weighs 300 grams and is 15 cm by 25 cm and 7 cm high.
+
+  ### Code for Rhino:
+The basis code to create the beetle object .
+~~~
+auto pin_d2 = hwlib::target::pin_in(hwlib::target::pins::d2);
+auto pin_d3 = hwlib::target::pin_in(hwlib::target::pins::d3);
+// Motor left forward channel
+auto pwm_channel_0 = pwm_c(0);
+// Motor left backward channel
+auto pwm_channel_1 = pwm_c(1);
+auto direction_pin_0 = hwlib::target::pin_out(hwlib::target::pins::d38);
+auto direction_pin_1 = hwlib::target::pin_out(hwlib::target::pins::d40);
+auto turtle_motor_left =
+r2d2::moving_platform::l9110(pwm_channel_0, direction_pin_0);
+auto turtle_motor_right =
+r2d2::moving_platform::l9110(pwm_channel_1, direction_pin_1);
+auto left_rotary_encoder = r2d2::moving_platform::rotary_encoder_turtle(pin_d2);
+auto right_rotary_encoder =
+r2d2::moving_platform::rotary_encoder_turtle(pin_d3);
+auto turtle = r2d2::moving_platform::turtle_controller(
+turtle_motor_left, turtle_motor_right, left_rotary_encoder,
+right_rotary_encoder); 
+~~~
+The different functions to controll the beetle
+~~~
+// Speed From -32,768 until 32,767.
+turtle.set_speed(x);
+// Turn in degrees. x in degrees to turn, y side -1 is right and 1 is left.
+turtle.turn(x, y);
+// The update the speed to the l9110.
+turtle.update();
+~~~
+
+### How to connect 
+[diagram](https://i.ibb.co/F7rf0Dt/Turtle.png)
+
+### Parts 
+- The moving platform: [Motor Smart Robot Car Chassis]([https://nl.aliexpress.com/item/32554236304.html?spm=a2g0o.detail.1000060.2.1bb75b97V7xBOZ&gps-id=pcDetailBottomMoreThisSeller&scm=1007.13339.99734.0&scm_id=1007.13339.99734.0&scm-url=1007.13339.99734.0&pvid=fac97265-0ba9-47ba-be56-9ff7211b150e](https://nl.aliexpress.com/item/32554236304.html?spm=a2g0o.detail.1000060.2.1bb75b97V7xBOZ&gps-id=pcDetailBottomMoreThisSeller&scm=1007.13339.99734.0&scm_id=1007.13339.99734.0&scm-url=1007.13339.99734.0&pvid=fac97265-0ba9-47ba-be56-9ff7211b150e)).
+- Qik2s12v10  available in the lab R2D2 closet. [link]([https://nl.aliexpress.com/item/32829839431.html?spm=a2g0o.productlist.0.0.644e5f90xEqi0p&algo_pvid=0e904eee-b21e-4bbf-bb40-9cab8b40fb38&algo_expid=0e904eee-b21e-4bbf-bb40-9cab8b40fb38-0&btsid=ddf3a716-8d62-49b4-a046-740dfb565b50&ws_ab_test=searchweb0_0%2Csearchweb201602_8%2Csearchweb201603_55](https://nl.aliexpress.com/item/32829839431.html?spm=a2g0o.productlist.0.0.644e5f90xEqi0p&algo_pvid=0e904eee-b21e-4bbf-bb40-9cab8b40fb38&algo_expid=0e904eee-b21e-4bbf-bb40-9cab8b40fb38-0&btsid=ddf3a716-8d62-49b4-a046-740dfb565b50&ws_ab_test=searchweb0_0%2Csearchweb201602_8%2Csearchweb201603_55))
+- motor with enocers available in the lab R2D2 closet.
+- Arduino Due
 
 ## Beetle
 The Beetle is a moving platfrom from the company probotics BV. The beetle needs 2 analog pins for the encoders and a Useart connection for de Qik2s12v10 that is the motor controller. ![pic](https://i.ibb.co/RgY3Sj3/Whats-App-Image-2019-06-24-at-13-18-28.jpg) It is relatively fast compared to the other platforms, It is manoeuvrable and can carry up to 5 kg. The disadvantage is that he can only drive on flat terrain. it weighs 6 kilos and is 40 cm by 40 cm and 20 cm high.
