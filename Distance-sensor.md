@@ -27,6 +27,7 @@
 This module will be used to read the distance to objects in a direction. This module will have multiple implementations to provide a distance sensor for most situations and applications. All of these implementations will use the same interface on the canbus so they can be easily switched.
 The following implementations will be available:
 - LIDAR (*Laser Imaging Detection And Ranging*): LIDAR offers 360 degrees distance detection. However, because of module limitations the LIDAR implementation will only send the smallest detected distance.
+- SONAR (*Sound Navigation and Ranging*): Sonar offers a wide variety of distance measuring, both single direction and in a 360° direction. 
 
 
 ## 2. Interface description
@@ -70,6 +71,7 @@ By reviewing all the measurements and the datasheets of the modules we came to t
 ## 4. UML diagrams
 ![Distance sensor class diagram](https://trello-attachments.s3.amazonaws.com/5c7a5941e45bf6154bce5cbc/5cc01ec30275be7d168a8b42/a10601f42e053236f9931719a7d7eae2/Class_diagram_Distance.png)
 
+
 The diagram above describes how the code of this module is structured. The ```module_c``` class is, as with all modules, the class that controls the rest of the module. It processes the input and sends the output of this module on the canbus.
 The module_c class has a ```lidar_c``` variable ```lidar``` that represents the lidar module. In the ```process()``` function module_c will check for a distance request on the canbus. If such a request has been received it will check for lidar input, detect what the smallest detected distance is and send this over the canbus.
 
@@ -91,6 +93,10 @@ The variable ```measurements``` is a ```measurement_data_s``` array with a lengt
 A ```measurement_data_s``` struct has the following two variables:
 - ```signal```: The strength of the signal when the measurement was made.
 - ```distance_value```: The distance in millimeters.
+
+![Interfaces for distance sensors](https://cdn.discordapp.com/attachments/597418713011978261/597503553346469888/unknown.png)
+![Sonar sensor class diagram](https://cdn.discordapp.com/attachments/597418713011978261/597502977909194759/unknown.png)
+The diagrams above show how the sonar sensor and the interfaces it uses are structured. 
 
 ## 5. Getting started
 **requisites**
