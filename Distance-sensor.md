@@ -166,6 +166,7 @@ Connect all the hardware as shown in the wiring diagram below:
 
 Note: the delta2b has a servo that it uses to turn its turret, the delta2b can be directly powered by the Arduino due as the detla2b uses 600mA starting current and 500mA working current.
 
+### Next part is for the HC-SR04
 
 **Requisites**
 
@@ -275,6 +276,9 @@ int16_t R2D2::Distance::HC_SR04_c::get_distance(){
     return tick_counter; //this is now the amount of centimeters calculated
 }
 ```
+For more detailed information on how LIDAR could benefit from sonar:
+ - [sonar research](https://docs.google.com/document/d/1KqM79PJk-lxbxQryC-F8l40blxVcPJU-6g6o-PpL7uA/edit?usp=sharing)
+
 
 ## 6. Unit tests
 To test the software of the module, five testcases have been made:
