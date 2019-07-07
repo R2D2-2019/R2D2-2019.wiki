@@ -36,7 +36,8 @@ The following implementations will be available:
 
 
 ### Output
-- distance in milimeters
+- distance in milimeters for LIDAR
+- distance in centimeters for SONAR //can be adjusted
 
 
 ## 3. Research
@@ -204,9 +205,10 @@ int main(){
     WDT->WDT_MR = WDT_MR_WDDIS;
     hwlib::wait_ms(1000);
     hwlib::cout << "this works via arduino" << hwlib::endl;
+    // creating the pins
     auto echo_pin = hwlib::target::pin_in(hwlib::target::pins::d7);
     auto trigger_pin = hwlib::target::pin_out(hwlib::target::pins::d8);
- 
+    // constructing the sonar class
     R2D2::Distance::HC_SR04_c sensor(echo_pin, trigger_pin);
 
     while(1){
@@ -287,11 +289,10 @@ These five testcases check the core functionality of the lidar_c class, includin
 ## 7. Development log
 
 
-###
 
 ### Sprint 17
 
-Prepared demo, continued sonar research. Merging branches on ```Distance Sensor``` and finishing Wiki
+Prepared demo, continued and finishing sonar research. Merging branches on ```Distance Sensor``` and finishing Wiki
 
 ### Sprint 16
 Continued sonar research and worked on sonar array features, made a new class diagram 
