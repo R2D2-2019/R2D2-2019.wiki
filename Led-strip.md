@@ -71,7 +71,8 @@ As of this moment no packet has been made yet.
 
 # Research
 
-No research has been made for this module yet.
+### [Engine to create swarm simulation](https://docs.google.com/document/d/1YLM6zHMxBDXnRaB_pIXh00FHF2C6juSn8Mb4kLyXGjQ/edit#)
+Two game engines were compared with their ease of use of several aspects to create a swarm simulation for R2D2. We found out that Unreal engine has the better ease of use. 
 
 # UML diagrams
 
