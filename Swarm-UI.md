@@ -47,6 +47,7 @@ After the user has entered a command, appropriate information according to the c
 - ["What would be the ideal command line interface for the Swarm Controller of R2D2?"](https://github.com/R2D2-2019/R2D2-2019/wiki/Swarm-UI:-CLI-Research)
 - ["Interview results"](https://drive.google.com/file/d/1thiJvehYyDQTEQDcDFmmW0Bbiw3keyVE/view?usp=sharing)
 - ["Discussing the future of swarm UI"](https://docs.google.com/document/d/1Os19hqnqh1QjiJVSL9kkHsbZJmAHYGIJk4a--wRPf0E/edit?usp=sharing)
+- ["User friendliness in Command Line Interfaces"](https://docs.google.com/document/d/1RPX5_tEE0KftP0EFA_TJxvsDmA1xiyXLL-pn31hbqyw/edit?usp=sharing)
 
 ## 4. UML Diagrams
 ### Swarm CLI Class Diagram
