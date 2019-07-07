@@ -14,7 +14,11 @@
 | 8 | Sources |
 | 9 | Attachments |
 
+# Important! when using Lipo batteries make sure they don't discharge below their recommended threshold as this would damage the battery beyond repair!
+The specifications of the Lipo batteries are normally printed on the batteries.
+
 ## Description
+
 
 This module is about providing the rescue robots with power.
 There are two sides to this module:
