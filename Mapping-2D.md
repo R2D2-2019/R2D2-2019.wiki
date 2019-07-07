@@ -55,9 +55,21 @@ The class Mapping is the base class that works with other modules. Once we recei
 
 <img src="https://imgur.com/I8PSh2h.png" width="100%" height="100%">
 
+## 5. Unit tests
 
+In the test folder we have made 5 tests. one for each algorithm.
 
-## 5. Development Log
+To test the function decimal_degrees_to_time degrees we check if we put in decimal degree 20.67694 in the function we get time degrees 20'40"37 out
+
+To test the function decimal_degrees_to_time degrees we check if we put in time degree 20'40"37 in the function we get decimal degrees 20.67694 with 5 decimal places out
+
+To test the function measure_distance we looked up the distance of Heidelberglaan 15 and the university Spar. The distance is around 300 meters. We then checked the longitude and latitude of those two places and placed it in the formula. If it is correct it shall pass the test
+
+To test the function calculate_new_coordinate we looked up the distance of Heidelberglaan 15 and the university Spar. The longitude and latitude difference is around 0 longitude and 1.3 latitude. 
+
+To test the function from_lidar_to_distance we check if the correct type of x and y changes if we give a distance and a angle.
+
+## 6. Development Log
 A quick summary of the work done to the specific module during the most recent sprint.
 Every summary has a header with the week/sprint, the most recent sprint needs to be above the older ones.
 Example:
@@ -66,14 +78,18 @@ There has been a lot of research done on this module. We tested a lot of open so
 
 The PO made the decision to make our own library. We are now testing different kinds of implementations.
 
+###sprint 15
+Made the last straws before the demo and made Unittests for the algorithms.
+
 ### sprint 14
 PO gave team 6 this module to fullfill its own purpos. The priority was to get it working as fast as possible before doing anything else around it
+
+### sprint 13
+We didn't worked on this module this week because of the importance of other modules.
+
 ### sprint 7
 We are researching different kind of implementations.
 
 ### sprint 6
 Researching different libraries.
 
-## 5. Unit tests
-
-None
