@@ -17,7 +17,14 @@ The submarine module is the module that has the most similarity with the moving 
 
 
 # 3. Research
+I recommend that we purchase the BlueROV2 for the realization of an underwater robot for this use case. Building an underwater robot brings many challenges, and the BlueROV2 removes many challenges because it has already been done for you, allowing the R2D2 team to focus on writing the software.
 
+The BlueROV2 has a standard certification of 100 meters depth, which is more than enough and ensures that the depth is not an obstacle during a rescue operation. The robot will be able to use a cable up to 300 meters long. Because the robot has an acrylic tube, where you can fit your components of your choice, it is ideal for this project. You could easily place both a Raspberry Pi and an arduino with enough space left for the sensors you would like to have.
+
+All in all, it is a complete package that meets our wishes and is flexible, so I conclude that this is the most suitable platform to further develop for the use case that we have.
+
+For a more in depth substantiation I would like to refer you to our research: 
+https://docs.google.com/document/d/1luYQGyF0wmvu53acULURV925Dx0OzMUGvr6vCa_9eNE/edit#
 
 
 # 4. UML-diagrams
