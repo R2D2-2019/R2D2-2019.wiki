@@ -75,10 +75,18 @@ After everything is downloaded, open up one terminal/command prompt and navigate
 Navigate to the directory you want the r2d2-build and swarm-cli to be installed in, or the directory above an already installed r2d2 build and run `git clone https://github.com/R2D2-2019/r2d2-python-build.git ; cd r2d2-python-build/ ; export PYTHONPATH="$PYTHONPATH:$PWD" ; cd modules/ ; git clone https://github.com/R2D2-2019/swarm_ui.git ; cd ..; python3 manager/manager.py & sleep 1 ;  python3 modules/swarm_ui/main.py ; pkill -9 -f manager/manager.py ; cd ..`
 
 ## 6. Unit tests
-### automated tests
-There are automated tests available only for the most important functions in the swarm cli. These automated tests test the core functions of swarm cli, if the output is correct with a given input. This way we can easily check if the core of swarm cli is still working after making changes to the program.
-### in person test
-We have asked multiple people ( 9 first year students, the CTO, the PO and Niels Risseeuw ) to test our application and leave feedback. This will be further analyzed in upcoming research. 
+### Automated tests
+Unit tests using pytest have been created in order to check whether the Swarm CLI still functions properly after changes.
+Most core functions are tested as these are essential for the CLI to run properly. Few printing functions have been tested as these often get changed based on feedback. Expanding these print tests will require the use of `capsys` in order to capture the printed output.
+
+The Unit tests can be found [here](https://github.com/R2D2-2019/swarm_ui/tree/master/module/tests).
+Running these tests require the user to be in the 'swarm_ui' root folder and running the following command: `python -m pytest module/tests/test_main.py`, where python should be a python 3 installation.
+
+### Interview tests
+We set up a test environment just outside of the TI Lab, and asked first year HBO-ICT students to participate in an interview. This interview consisted about asking the interviewee to perform certain actions and monitoring them as to what they would do. The recordings and transcripts can be found in [this](https://drive.google.com/drive/u/2/folders/1FgN2sFu7FmWaYKubrCL8t99iWBFKiHqx) folder.
+
+These transcripts have been processed in a research paper which can be found [here](https://docs.google.com/document/d/1EihJkls2IeXKZ4UvDOsb-HI4k2fjC4AIjTeedtLopyQ/edit#heading=h.w81nffgbwyah).
+
 
 ## 7. Development Log
 ### Sprint 15
