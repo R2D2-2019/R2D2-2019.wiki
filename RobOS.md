@@ -33,15 +33,15 @@ RobOS has two core components, robos core and robos role. RobOS can be assigned 
 
 
 # 3. Diagrams
-## 3.1 UML (Planned to make this. Not yet on github as code)
+## 3.1 UML
 **RobOS Class Diagram**
 
-![RobOS Class Diagram](https://user-images.githubusercontent.com/31763631/60424870-8c9c7c00-9bf1-11e9-98d8-eb4f98dd8123.png) <br>
+![RobOS Class Diagram](https://user-images.githubusercontent.com/31763631/60773416-ce538800-a105-11e9-8d21-d42e591f44fa.png) <br>
 Older version of the class diagram, can be found in the [drive folder](https://drive.google.com/drive/folders/1Jhq835coq7qFWH0Ol7yeGc08JKb9MG5O) of robOS. <br>
 **RobOS role Class**
 
-![Class_robOS_role](https://user-images.githubusercontent.com/31763631/60425035-f9177b00-9bf1-11e9-96d0-fd4228f1de38.JPG) <br>
-The abstract class *robOS role* must be overriden by a role class, like the *robot_scout* class as seen in the robOS class diagram. The *robOS role class* contains 2 virtual and 3 pure virtual functions.
+![Class_robOS_role](https://user-images.githubusercontent.com/31763631/60773432-0bb81580-a106-11e9-81dd-76f503fec95c.png) <br>
+The abstract class *robOS role* must be overriden by a role class, like the *robos_example_role* class as seen in the robOS class diagram. The *robOS role class* contains 2 virtual and 3 pure virtual functions.
 
 **virtual functions:** <br>
 + get_required_modules()
