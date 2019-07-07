@@ -906,6 +906,9 @@ In the video below the test code is perfomed correctly.
 - Before a cursor is about to go beyond the width of the screen, it will stop drawing characters. This means that it currently does not continue on the next line.
 
 ## Development Log
+- ### Sprint 15
+    - Worked on demo using color screen st7735
+    - Created hardware tests for st7735
 - ### Sprint 14
     - Updated some small wiki problems
     - further work on viewing angle/light intensity research
