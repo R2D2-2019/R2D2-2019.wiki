@@ -109,7 +109,7 @@ We decided to make a base end_effector class and let the different kinds of end 
 
 # 5. Unit tests
 ### Description
-The goal of this document is to test the functionalities of the 3d printed claw. The features we are going to test are if the claw is able to open, close and stop closing if an object obstructs the claw while closing. The objects that will be used for the tests will be two paper cubes with the following dimensions. Cube 1: 3x3x3 cm, Cube 2: 5x5x5 cm.
+The goal of this document is to test the functionalities of the 3d printed claw. The features we are going to test are if the claw is able to open, close and stop closing if an object obstructs the claw while closing. The objects that will be used for the tests will be two paper cubes with the following dimensions. Cube 1: 3x3x3 cm, Cube 2: 5x5x5 cm. The cubes are made from hard origami folding paper. The paper was folded into cubes without the use of tape.
 
 ### Pre-requisites
 - The claw should be connected to an arduino, the connection diagram can be found [here](https://github.com/R2D2-2019/R2D2-2019/wiki/End-Effectors#connection-diagram)
