@@ -96,7 +96,7 @@ A ```measurement_data_s``` struct has the following two variables:
 
 ![Interfaces for distance sensors](https://cdn.discordapp.com/attachments/597418713011978261/597503553346469888/unknown.png)
 ![Sonar sensor class diagram](https://cdn.discordapp.com/attachments/597418713011978261/597502977909194759/unknown.png)
-The diagrams above show how the sonar sensor and the interfaces it uses are structured. 
+The diagrams above show how the sonar sensor and the interfaces it uses are structured. It starts at ```base_module_c``` where the ```process()``` is inhereted from. Then ```module_c``` sends a struct filled frame over the can-bus after having received a com port request. ```IDistance_sensor_c``` is an interface to make struct building interchangeable between different types of distance sensors. ```single_direction_struct_building_c is the specific class that fills the struct with data from a ```HC_SR04_C```. Both ```HC_SR04_C``` & ```sonar_array_c`` implement the interface from ```IUnidirectional_distance_sensor_c```. ```sonar_array_c``` is a templated class consisting out of a dynamic number of ```HC_SR04_C```, the amount must be decided before compiling since it is a templated class. ```HC_SR04_c``` has a ``hwlib::pin_in``` for the ```echo_pin``` that is high while receiving the pulse, and ```trigger_pin``` is a ```hwlib::pin_out``` that sends out the pulse.
 
 ## 5. Getting started
 **requisites**
@@ -164,6 +164,7 @@ Connect all the hardware as shown in the wiring diagram below:
 *TODO: wiring diagram, for now one can use [this](https://drive.google.com/file/d/1p8dHeSFTrzzO2L1gD4lvhTBrvB8Yh3gr/view)*
 
 Note: the delta2b has a servo that it uses to turn its turret, the delta2b can be directly powered by the Arduino due as the detla2b uses 600mA starting current and 500mA working current.
+
 
 
 Wiring setup for the HC-SR04
