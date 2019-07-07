@@ -38,6 +38,30 @@ RobOS has two core components, robos core and robos role. RobOS can be assigned 
 
 ![RobOS Class Diagram](https://user-images.githubusercontent.com/31763631/60773416-ce538800-a105-11e9-8d21-d42e591f44fa.png) <br>
 Older version of the class diagram, can be found in the [drive folder](https://drive.google.com/drive/folders/1Jhq835coq7qFWH0Ol7yeGc08JKb9MG5O) of robOS. <br>
+
+**RobOS core class**
+
+The class robos_core_c is the main controller of the module and is made and run on start up. It contains a state machine which calls for different functions depending on the state. The state machine is located in the process function loop wherein robos_core_c listens for frames.
+
+**init(role_states init_state)**
+Function that sets the state and should be run first before process is called.
+
+**process()**
+The main function of robOS that should be called in the main after the init() has been called. It runs a loop with a state machine.
+
+**wait_command()**
+Function that does nothing but wait for command frames. Returns an int errorcode which should be a 0 if no errors occur.
+
+**init_role()**
+Function that is called to mount a role, initializing its variables and checking that all required modules are present. Returns an int errorcode which should be a 0 if init was successful.
+
+**run_role()**
+Function that calls the run function of the currently mounted role. Returns an errorcode that should be 0 if everything is running correctly.
+
+**update_modules()
+Function that acquires all modules present on the robot. It does this by requesting identity packets from the CAN-bus, waiting and filtering for identity frames before adding any found module to the module array.
+
+
 **RobOS role Class**
 
 ![Class_robOS_role](https://user-images.githubusercontent.com/31763631/60773432-0bb81580-a106-11e9-81dd-76f503fec95c.png) <br>
@@ -96,7 +120,7 @@ The *run()* and *cleanup()* function return a message. RobOS could handle differ
 
 
 **RobOS State Diagram**
-![Imgur](https://i.imgur.com/pP4nUqd.png)
+![Imgur](https://i.imgur.com/YPjvTGJ.png)
 
 ## 3.2 Wiring with ESP
 ![robos esp_bb](https://user-images.githubusercontent.com/22635990/60507819-4fa3b880-9cc9-11e9-8e16-af6437b9affc.png)
