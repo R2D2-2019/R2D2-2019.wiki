@@ -11,7 +11,7 @@ A module that handles the processes of multiple modules on a arduino.
 | 6 |[Development log](#6-Development-Log) |
 
 ## 1. Description
-The robot consists of many, often small modules. Requiring each module to have their own Arduino Due is quite wasteful of space, electricity and processing power. When it comes to processing power, many modules would nicely fit on a single Due without issue. The module scheduler allows for that. This module has two main tasks:
+The robot consists of many, often small modules. Requiring each module to have their own Arduino Due is quite wasteful of space, electricity and processing power. When it comes to processing power, many modules would nicely fit on a single Due without any issue. The module scheduler allows for that. This module has two main tasks:
  - Provide an RTOS environment that integrates with the generic module interface to facilitate modules.
  - Examine all Arduino modules and make a schematic of what modules can go together on an Arduino, such that the least amount of Arduino's is used while providing enough processing power.
 
@@ -33,7 +33,7 @@ SOURCES += $(wildcard $(MOVING)/src/*.cpp)
 HEADERS += $(wildcard $(MOVING)/headers/*.hpp)
 ```
 
-Now we have to tell travis we need this module, open the `.travis.yml` in the root folder of the scheduler and find the part following line of code and add the name of the module to it, this must be exactly the same as the latest part of the github link:
+Now we have to tell travis we need this module, open the `.travis.yml` in the root folder of the scheduler, find the following line of code and add the name of the module to it, this must be **exactly** the same as the latest part of the github link:
 ```declare -a needed_modules=("test_module" "moving_platform");```
 
 Now that’s is all fixed, we can start writing the actual code
@@ -81,11 +81,11 @@ namespace r2d2::module_scheduler {
 ```
 **Note:** We added a static function to this class to create the input pin. This is needed because we need to enable the pullup resistor for this input pin. In most cases this function is not needed.
 
-now change the template-parameter of `module_task_c` to the module you want to add to the scheduler and change the parameters of the constructor of `module_task_c` to the parameters that are needed by the module.
+Now change the template-parameter of `module_task_c` to the module you want to add to the scheduler and change the parameters of the constructor of `module_task_c` to the parameters that are needed by the module.
 The base_comm_c doesn't need to be created here, this is done automatically by the module-task.
 
-now you will need to start the task from the main:
-first include the file you created, then add the following code in the main, but be sure to add it after:
+Now you will need to start the task from the main:
+First include the file you created, then add the following code in the main, but be sure to add it after:
 ```c++
 // initialize the controller task, that checks for frames on the
 // communication bus and set the flag for the modules that have to run
@@ -95,19 +95,20 @@ auto can_task = r2d2::module_scheduler::can_bus_pending_task_c<32>();
 // module-task
 r2d2::module_scheduler::arena_alloc_c<1024> interface_allocator;
 ```
-add the following code:
+Add the following code:
 ```c++
 // initialize the task for the button-module
-r2d2::module_scheduler::button_task_c task3(interface_allocator);
-can_task.add_task(&task3);
+r2d2::module_scheduler::button_task_c task(interface_allocator);
+can_task.add_task(&task);
 ```
-change the type of the task to the class you created and change the name of the task.
-extra waitables can be added to the task by adding the following code:
+Change the type of the task to the class you created and change the name of the task.
+Extra waitables can be added to the task by adding the following code:
 ```C++
-task2.create_waitable<rtos::clock>(100'000);
+task.create_waitable<rtos::clock>(100'000);
 ```
-this created a clock that will release the task every 1/10 second.
-other waitables are also possible, just change the template parameter and the function parameters to match the constructor
+This created a clock that will release the task every 1/10 second.
+Other waitables are also possible, just change the template parameter and the function parameters to match the constructor, the first argument of the waitable doesn't need to be supplied, this is automatically done.
+
 
 ## 4. UML Diagrams
 This is the UML class diagram for the module scheduler:
