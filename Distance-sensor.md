@@ -167,6 +167,8 @@ Note: the delta2b has a servo that it uses to turn its turret, the delta2b can b
 
 
 **Requisites**
+
+
 The HC-SR04 uses a pulse and a high signal to give the user the ability to calculate distances from the sensor. To get started using/testing the HC-SR04 the user needs:
 
 - An Arduino, it is likely that all Arduino's are powerfull enough, though the due is recommended.
@@ -181,6 +183,8 @@ The following software needs to be installed on your computer:
 
 **Wiring setup for the HC-SR04**
 ![wiring setup hc-sr04](https://cdn.discordapp.com/attachments/493792178951421965/593049822366531585/unknown.png)
+
+**Hardware setup**
 
 - Red cable is 5v power
 - Yellow cable is trigger_pint  --> output.
