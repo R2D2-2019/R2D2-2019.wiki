@@ -286,6 +286,16 @@ These five testcases check the core functionality of the lidar_c class, includin
 
 ## 7. Development log
 
+
+###
+
+### Sprint 17
+
+Prepared demo, continued sonar research. Merging branches on ```Distance Sensor``` and finishing Wiki
+
+### Sprint 16
+Continued sonar research and worked on sonar array features, made a new class diagram 
+
 ### Sprint 15
 This sprint we have been working on finishing the 'lidar', improving on the past results and implementing the HC-SR04 ultrasone distance sensor. Besides the technical implementations of these two modules, we have started researching sonar, and how sonar could be used next to 'lidar'.
 
