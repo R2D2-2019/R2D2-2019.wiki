@@ -113,6 +113,9 @@ other waitables are also possible, just change the template parameter and the fu
 This is the UML class diagram for the module scheduler:
 [![Module-Scheduler-V5.png](https://i.postimg.cc/9QPYY9Qy/Module-Scheduler-V5.png)](https://postimg.cc/G42DcHYp)
 
+This diagram represents the core of the scheduler. This is the part that does the stuff every module needs. 
+Every module gets its own task, an instance of module-task. This class inherits from module-task-base, this is needed because the can-bus-pending-task has an array of all running module-tasks to check for pending frames on the can-bus and unlock the tasks that need to process frames. The module-task cannot be supplied to this array itself, because this class has some template-parameters that are different for every module. Because of this a superclass is made to access the communication-bus to check for frames and to access the waitables (flags, clocks, timers, etc) of a task to unlock it, this is the function of module-task-base. To easily add waitables to a task, a function is made that is supplied with the type of waitable to be created and the needed arguments and then creates the waitable using the alloc class and adds the pointer to this waitable to the array of waitables.
+
 ## 5. Unit Tests
 Because this module uses rtos, it isn't possible to write unit tests. Because of this an example is made to test the functionality of the scheduler. For this example only an arduino and a button are needed.
 If this example runs, the built-in led of the arduino should turn on when the button is pressed and turn off when the button is released.
