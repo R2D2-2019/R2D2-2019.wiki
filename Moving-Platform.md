@@ -54,7 +54,7 @@ For 2 engines, the other is on the other side on the board, with also the red ca
 The encoders were not properly connected to the board Probotis BV supplied. We soldered the ground and the 5 volts ourselves at the back of the board as you can see in the following [picture](https://drive.google.com/open?id=1K4JWM0nq5DL-dpNaeAats2l_pDCsijds).
 
 ### Turtle
-![Wire scheme](https://imgur.com/baBQexp.png)
+![Wire scheme](https://i.ibb.co/F7rf0Dt/Turtle.png)
 The wire scheme for the turtle.
 
 ### H-Bridge
