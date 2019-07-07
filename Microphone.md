@@ -6,8 +6,11 @@
 1. [Why is this module relevant?](#why-is-this-module-relevant)
 1. [Definition of Ready](#definition-of-ready)
 1. [Definition of Done](#definition-of-done)
-1. [Installing Pyaudio]
-1. [Power usage]
+1. [Installing Pyaudio](#installing-pyaudio)
+1. [Power usage](#power-usage)
+1. [Wiring Schematic](#wiring-schematic)
+1. [Class diagram](#class-diagram)
+1. [Internal workings](#internal-workings)
 1. [Development Log](#development-log) 
 
 ## Description module
@@ -66,10 +69,10 @@ You will see a list of connected usb devices, the one that contains “Class=Aud
 | 4.9  | 110  | 0.54    | Normal / standby (no traffic requested) |
 | 4.9  | 90   | 0.44    | lowest (when sleep)                     |
 
-## Wiring schematic (fritzing)
+## Wiring schematic
 ![revisited wiring schematic for microphone](https://i.imgur.com/oXPkLzB.png)
 
-## Class Diagram (UML)
+## Class Diagram
 ![class diagram for module and microphone_controller_c classes](https://i.imgur.com/fFYjOaG.png)
 
 ## Internal workings
