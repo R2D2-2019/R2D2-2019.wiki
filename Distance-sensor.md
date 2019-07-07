@@ -70,11 +70,13 @@ By reviewing all the measurements and the datasheets of the modules we came to t
 
 
 ## 4. UML diagrams
-![Distance sensor class diagram](https://trello-attachments.s3.amazonaws.com/5c7a5941e45bf6154bce5cbc/5cc01ec30275be7d168a8b42/a10601f42e053236f9931719a7d7eae2/Class_diagram_Distance.png)
+![Distance sensor class diagram](https://trello-attachments.s3.amazonaws.com/5c7a5941e45bf6154bce5cbc/5cc01ec30275be7d168a8b42/0b85070cecdf00904196331ea87d428a/Class_diagram_Distance_new.png)
 
 
 The diagram above describes how the code of this module is structured. The ```module_c``` class is, as with all modules, the class that controls the rest of the module. It processes the input and sends the output of this module on the canbus.
-The module_c class has a ```lidar_c``` variable ```lidar``` that represents the lidar module. In the ```process()``` function module_c will check for a distance request on the canbus. If such a request has been received it will check for lidar input, detect what the smallest detected distance is and send this over the canbus.
+The module_c class has a ```IDistance_sensor_c``` that represents the distance sensor that the module uses. In the ```process()``` function this module checks if a request of type DISTANCE is received, if such a request is received the module will use its distance sensor to measure the distance in as many directions and send it over the canbus in a ```frame_distance_s``` frame. The distance sensor this module uses can be easily replaced with another distance sensor, as this class has a reference to an IDistance_sensor_c for its distance sensor, which is an interface.
+
+The ```lidar_distance_sensor_c``` is a class that implements the ```IDistance_sensor_c``` interface and therefore has a ```fill_distance_frame(frame_distance_s frame)``` function. In this function the class will instruct the lidar to measure the distance in 360 degrees, the class will use the data from the lidar to fill a ```frame_distance_s``` frame.
 
 The ```lidar_c``` class represents a delta2b lidar module. It is responsible for parsing the delta2b output and make it accessible for other classes. Because waiting for and parsing lidar input takes rather long, it has been decided that the ```lidar_c``` class only updates its data on request. This is done by calling the ```receive_packet()``` function.
 The ```lidar_c``` class has five private const static variables: ```frame_type_value```, ```error_protocol_version_value```, ```data_protocol_version_value```, ```error_command_word_value``` and ```data_command_word_value```. These are message values specific to the delta2b and are used to check input messages.
@@ -95,9 +97,7 @@ A ```measurement_data_s``` struct has the following two variables:
 - ```signal```: The strength of the signal when the measurement was made.
 - ```distance_value```: The distance in millimeters.
 
-![Interfaces for distance sensors](https://cdn.discordapp.com/attachments/597418713011978261/597503553346469888/unknown.png)
-![Sonar sensor class diagram](https://cdn.discordapp.com/attachments/597418713011978261/597502977909194759/unknown.png)
-The diagrams above show how the sonar sensor and the interfaces it uses are structured. It starts at ```base_module_c``` where the ```process()``` is inhereted from. Then ```module_c``` sends a struct filled frame over the can-bus after having received a com port request. ```IDistance_sensor_c``` is an interface to make struct building interchangeable between different types of distance sensors. ```single_direction_struct_building_c``` is the specific class that fills the struct with data from a ```HC_SR04_C```. Both ```HC_SR04_C``` & ```sonar_array_c``` implement the interface from ```IUnidirectional_distance_sensor_c```. ```sonar_array_c``` is a templated class consisting out of a dynamic number of ```HC_SR04_C```, the amount must be decided before compiling since it is a templated class. ```HC_SR04_c``` has a ```hwlib::pin_in``` for the ```echo_pin``` that is high while receiving the pulse, and ```trigger_pin``` is a ```hwlib::pin_out``` that sends out the pulse.
+The diagrams also shows how the sonar sensor and the interfaces it uses are structured. ```single_direction_struct_building_c``` is the specific class that fills the frame with data from a ```HC_SR04_C```. Both ```HC_SR04_C``` & ```sonar_array_c``` implement the interface from ```IUnidirectional_distance_sensor_c```. ```sonar_array_c``` is a templated class consisting out of a dynamic number of ```HC_SR04_C```, the amount must be decided before compiling since it is a templated class. ```HC_SR04_c``` has a ```hwlib::pin_in``` for the ```echo_pin``` that is high while receiving the pulse, and ```trigger_pin``` is a ```hwlib::pin_out``` that sends out the pulse.
 
 ## 5. Getting started
 **requisites**
