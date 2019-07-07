@@ -162,6 +162,23 @@ Fritzing bestand: https://drive.google.com/file/d/1xDFCwHwfHwnv5H3i32u6ML6j-KRMs
 
 <img src="https://drive.google.com/uc?export=view&id=1KZ5Px8nDHRbHnWduMcPK6sxSMA5RnQTi" width="400" height="300" />
 
+## Serial controller
+Because of the lack of controllers for the demo a new controller was created. The serial controller. This controller has 2 parts. [The Python part](https://github.com/R2D2-2019/manual_control/tree/feature-serial/python_code) and the [Arduino part](https://github.com/R2D2-2019/manual_control/tree/feature-serial_controller/code). These communicate over the serial bus. 
+
+The Python part takes the input from the users input and parses it into 8 bits that will be send to the Arduino part. The Arduino part reads these 8 bits and sets the button values according to these bits.
+
+The order of the bits is the following. from most significant to least significant.
+- Button_Y 
+- Button_X
+- Button_B
+- Button_A
+- Slider_R
+- Slider_L
+- Joystick_L (Left)
+- Joystick_L (Right)
+
+
+
 ## **Output**
 
 ## Can bus packet
