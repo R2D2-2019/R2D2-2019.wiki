@@ -276,8 +276,10 @@ int16_t R2D2::Distance::HC_SR04_c::get_distance(){
     return tick_counter; //this is now the amount of centimeters calculated
 }
 ```
-For more detailed information on how LIDAR could benefit from sonar:
+For more detailed information on how LIDAR could benefit from SONAR:
  - [sonar research](https://docs.google.com/document/d/1KqM79PJk-lxbxQryC-F8l40blxVcPJU-6g6o-PpL7uA/edit?usp=sharing)
+For the HC-SR04 DATASHEET:
+ - [HC-SR04 datasheet](https://www.mpja.com/download/hc-sr04_ultrasonic_module_user_guidejohn.pdf)
 
 
 ## 6. Unit tests
