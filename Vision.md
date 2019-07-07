@@ -116,6 +116,27 @@ It describes the process it goes through at setup and each update. The module cl
 
 ## 6. Unit tests
 
+### Module tests
+These tests check if we are able to correctly send a `QRCODE_DATA` frame on the bus and retrieve it again. Since a module can not receive frames it has sent, we opted to run a seperate python script that puts the frames on the bus. The Python bus looks at the unique id of the process running, so calling a seperate Python script bypasses this.
+
+now we can setup the our Vision class like this:
+``` Python
+module = Vision(Comm(), VideoFeedCV2(0), QrReader(), CameraProperties(0, 0))
+module.comm.listen_for([FrameType.QRCODE_DATA])
+``` 
+We then call the file that puts a frame on the bus using:
+``` Python
+subprocess.call(['python', 'test/frame_helper.py'])
+```
+And finally, we while loop until there's data on the bus of type `QRCODE_DATA`, extract that data and assert it against the frame we sent:
+``` Python
+data = None
+while data is None:
+    data = catch(module.comm)
+module.comm.stop()
+assert data[1:] == FRAME_TUPLE[1:]
+```
+
 ### Video Feed tests
 These test if our VideoFeed class correctly connects to a USB webcam, correctly disconnects and if we're able to set and get the resolution of the camera.
 
