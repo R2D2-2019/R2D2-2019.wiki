@@ -58,13 +58,13 @@ The *robOS core* class can request the modules and packets that are required to 
 This function must be overriden and should return the name of the role.
 
 **get_required_modules()**<br>
-This function could be overriden. It returns a vector (of frame_types) with all modules required to run this role.
+This function could be overriden. It returns an array (of frame_id) with all modules required to run this role.
 
 **get_required_packets()**<br>
-This function could be overriden. It returns a vector (of frame_types) with all packets required to run this role.
+This function could be overriden. It returns an array (of frame_types) with all packets required to run this role.
 
-**run(frames)**<br>
-This function must be overriden. You should pass this function a vector with all frame_types required to run this role.
+**run(ringbuffer,comm)**<br>
+This function must be overriden. You should pass this function a ringbuffer_c and comm_c.
 This is like the process function of other modules, it handles all actions of the current role. <br>
 + **example role:** <br>
 Take for example a role named *manual_control_robot*, which contains the modules *manual_control*, *moving_platform*, 
