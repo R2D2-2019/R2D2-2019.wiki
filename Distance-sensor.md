@@ -191,6 +191,88 @@ The following software needs to be installed on your computer:
 - Green cable is echo_pin --> input.
 - Black cable is ground.
 
+**Code**
+
+To start of with the HC-SR04 one needs to set up his/her main folder correctly:
+
+```c++
+#include <hwlib.hpp>
+#include <HC_SR04_c.hpp>
+
+int main(){
+    // kill the watchdog
+    WDT->WDT_MR = WDT_MR_WDDIS;
+    hwlib::wait_ms(1000);
+    hwlib::cout << "this works via arduino" << hwlib::endl;
+    auto echo_pin = hwlib::target::pin_in(hwlib::target::pins::d7);
+    auto trigger_pin = hwlib::target::pin_out(hwlib::target::pins::d8);
+ 
+    R2D2::Distance::HC_SR04_c sensor(echo_pin, trigger_pin);
+
+    while(1){
+        hwlib::wait_ms(100);
+        hwlib::cout << sensor.get_distance()  <<"\n";
+    }
+}
+////////////////////////////////////////////////////////////////////
+#pragma once
+#include <hwlib.hpp>
+
+namespace R2D2::Distance
+{
+        /**
+     *  \brief
+     *  This class is for reading the data from the HC-SR04 ultrasone sensor
+     * 
+     *  \details
+     *   This class return the distance measured with the HC-SR04 ultrasone sensor, accurate up to 400 centimeters.
+     *   After 400 centimeters measurements are unuseable and should be disgarded.
+     */
+    class HC_SR04_c
+    {
+    private:
+        hwlib::pin_in & echo_pin;       //Listens to a high value from returning ultrasone sounds
+        hwlib::pin_out & trigger_pin;   //Triggers the sensor to send out a ultrasone frequency
+    public:
+        HC_SR04_c(hwlib::pin_in & echo_pin, hwlib::pin_out & trigger_pin)
+        :   echo_pin(echo_pin), trigger_pin(trigger_pin)
+            {}
+        /**
+        * return measured distance in centimeters.
+        */
+        int16_t get_distance();
+    };
+}
+
+////////////////////////////////////////////////////////////////////
+
+#include <HC_SR04_c.hpp>
+
+int16_t R2D2::Distance::HC_SR04_c::get_distance(){
+    trigger_pin.write(0);
+    hwlib::wait_us(2);
+    trigger_pin.write(1);
+    hwlib::wait_us(10);
+    trigger_pin.write(0);
+
+    while(!echo_pin.read()){
+        hwlib::wait_us(5);
+    }
+
+    uint32_t ticks_start = hwlib::now_ticks();
+
+    while(echo_pin.read()){
+        hwlib::wait_us(5);
+    }
+
+    uint32_t tick_counter = hwlib::now_ticks() - ticks_start;
+    tick_counter = tick_counter / (hwlib::ticks_per_us() * 2) * 0.035 * 10; // formula to change ticks into centimeters.
+    // if(tick_counter > 399) {
+    //     return -1;
+    // }
+    return tick_counter;
+}
+
 ## 6. Unit tests
 To test the software of the module, five testcases have been made:
 - ```Lidar - receive valid error packet```: This testcase sends a valid error frame to the ```lidar_c``` class using the ```test_usart_c``` usart connection. The testcase checks if the ```lidar_c``` accepts the frame and then checks the header to see if the error frame was parsed correctly.
