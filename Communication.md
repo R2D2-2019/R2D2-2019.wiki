@@ -222,4 +222,13 @@ Considering the different protocols and test results, we recommend that the 802.
 - Installed the ESP-IDF
 - Created a working prototype with esp 32
 
-### Sprint 14
+### Sprint 14 
+- Created a working version 
+- got code on master 
+- Almost finished with the research document 
+
+### Sprint 15 
+- New fixes for the demo
+- This is all on the master branch by now
+- created a conectivity diagram
+- updated existing diagrams
