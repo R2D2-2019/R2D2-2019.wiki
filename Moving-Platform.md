@@ -816,6 +816,48 @@ These are the ground an 5 volt cabels for the encoders of the motors
 - Connection board available in the lab R2D2 closet.
 - Arduino Due
 
+## Rhino
+The Rhino is a moving platform with high torque but a it is very slow. This way it can move heavy objects. The Rhino needs 2 analog pins for the encoders and a Useart connection for de Qik2s12v10 that is the motor controller. ![pic](https://trello-attachments.s3.amazonaws.com/5c7923040d2e22250f3ea138/5cd4320c456f5d6ed10d2687/b3e93092e0c8ea43f9896ca64e6bb85f/IMG_20190508_115010.jpg) It is relatively slow compared to the other platforms,  The carry weight is not tested yet. The advantage is that he can one more than a flat terrain. it weighs 6 kilos and is 40 cm by 60 cm and 10 cm high.
+
+  ### Code for Rhino:
+The basis code to create the beetle object .
+~~~
+//pins and usart 
+auto encode_m0 = hwlib::target::pin_adc(hwlib::target::ad_pins::a0);
+auto encode_m1 = hwlib::target::pin_adc(hwlib::target::ad_pins::a1);
+auto qik_2s12v10_reset_pin = hwlib::target::pin_out(2, 25); // digital pin 5
+auto usart = r2d2::usart::hardware_usart_c<r2d2::usart::usart0>(9600);
+//create the Qik2s12v10
+r2d2::moving_platform::qik_2s12v10_c qik =
+r2d2::moving_platform::qik_2s12v10_c(usart, qik_2s12v10_reset_pin);
+// Create internalcommunication
+r2d2::comm_c comm;
+// Create The moving platform the Rhino
+auto rhino =
+r2d2::moving_platform::rhino_c(qik, comm, encode_m0, encode_m1); 
+~~~
+The different functions to controll the beetle
+~~~
+// Speed in percentage. From -127 until 127percentage.
+rhino.set_speed(x);
+// Turn in degrees. From -127 until 127 degrees.
+rhino.turn(x);
+// The canbus proccess function.
+rhino.proccess();
+~~~
+
+### How to connect 
+[diagram](https://camo.githubusercontent.com/da558a7f2bb5a8d06388adc107063ced1d16eea2/68747470733a2f2f692e6962622e636f2f4c7057353248362f36383734373437303733336132663266363336343665326536343639373336333666373236343631373037303265363336663664326636313734373436313633363836643635366537343733326633353335333533343336333933353332333833383334333333323338333833363332333632663335333833303334333833343334333733383330333333323334333133323336333833323266373536653662366536663737366532653730366536372e706e67)
+There needs to be some soldering for the Qik2s12v10 [picture](https://drive.google.com/open?id=1K4JWM0nq5DL-dpNaeAats2l_pDCsijds)
+These are the ground an 5 volt cabels for the encoders of the motors
+
+### Parts 
+- The moving platform (can't find link).
+- Qik2s12v10  available in the lab R2D2 closet. [link]([https://www.pololu.com/product/1112](https://www.pololu.com/product/1112))
+- motor with enocers available in the lab R2D2 closet.[link](http://www.pololu.com/product/2824/resources)
+- Connection board available in the lab R2D2 closet.
+- Arduino Due
+
 
 # 8. Notes
 
