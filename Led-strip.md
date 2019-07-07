@@ -76,7 +76,7 @@ Two game engines were compared with their ease of use of several aspects to crea
 
 # UML diagrams
 
-![Class diagram](https://i.imgur.com/MPfkisX.png)
+![Class diagram](https://cdn.discordapp.com/attachments/597418713011978261/597509773260488728/class_diagram.png)
 
 This diagram describes the interface for the led strip(s). [click here](https://drive.google.com/file/d/1XNmyURM5LOK3QksXthwERMBs9IhcgaiW/view?usp=sharing) for the diagram.
 
