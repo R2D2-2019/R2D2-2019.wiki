@@ -272,6 +272,7 @@ int16_t R2D2::Distance::HC_SR04_c::get_distance(){
     // }
     return tick_counter;
 }
+```
 
 ## 6. Unit tests
 To test the software of the module, five testcases have been made:
