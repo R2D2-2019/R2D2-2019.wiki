@@ -210,7 +210,7 @@ int main(){
     R2D2::Distance::HC_SR04_c sensor(echo_pin, trigger_pin);
 
     while(1){
-        hwlib::wait_ms(100);
+        hwlib::wait_ms(100); //arbitrary wait
         hwlib::cout << sensor.get_distance()  <<"\n";
     }
 }
@@ -249,28 +249,28 @@ namespace R2D2::Distance
 #include <HC_SR04_c.hpp>
 
 int16_t R2D2::Distance::HC_SR04_c::get_distance(){
-    trigger_pin.write(0);
-    hwlib::wait_us(2);
-    trigger_pin.write(1);
-    hwlib::wait_us(10);
-    trigger_pin.write(0);
+    trigger_pin.write(0); // Forcing the pin down
+    hwlib::wait_us(2); //wait is not needed, 2 microseconds nonetheless.
+    trigger_pin.write(1); //sending out a high frequency pulse.
+    hwlib::wait_us(10); //pulse has to be 10 microseconds long
+    trigger_pin.write(0); //forcing pin down
 
     while(!echo_pin.read()){
-        hwlib::wait_us(5);
+        hwlib::wait_us(5); //waiting for the echo to return
     }
 
-    uint32_t ticks_start = hwlib::now_ticks();
+    uint32_t ticks_start = hwlib::now_ticks(); //timing the return of the pulse
 
     while(echo_pin.read()){
-        hwlib::wait_us(5);
+        hwlib::wait_us(5); // listening to the length of the pulse
     }
 
-    uint32_t tick_counter = hwlib::now_ticks() - ticks_start;
+    uint32_t tick_counter = hwlib::now_ticks() - ticks_start; // removing the start pulse timer from total
     tick_counter = tick_counter / (hwlib::ticks_per_us() * 2) * 0.035 * 10; // formula to change ticks into centimeters.
     // if(tick_counter > 399) {
     //     return -1;
     // }
-    return tick_counter;
+    return tick_counter; //this is now the amount of centimeters calculated
 }
 ```
 
