@@ -150,6 +150,32 @@ we have chosen to make an own class for the inverse kinematics because there are
 
 The inverse kinematics class can calculate angle of theta and beta if there is a coordinate given for the end effector. In the image the first joint of the arm is line c. line a is the second joint of the robot arm and line b is the vector of the coordinate of the end effector. Angle theta is on the me arm at the right bottom and angle beta is at the left bottom.
 
+below some code for the main to move SNAM only on the x as, when i tested it it was also only moving on the x-as with a little precision error on the y as.
+
+`
+int main() { 
+//kill the watchdog WDT->WDT_MR = WDT_MR_WDDIS;
+hwlib::wait_ms(1000);
+auto test_channel = r2d2::pwm_lib::pwm_c(4); 
+auto freq = r2d2::pwm_lib::frequencies::f_320hz;
+test_channel.select_frequency(freq);
+auto test_channel2 = r2d2::pwm_lib::pwm_c(5);
+test_channel2.select_frequency(freq); 
+auto clockA = r2d2::pwm_lib::clocks::CLOCKA;
+test_channel.set_global_pwm_clock(50, clockA);
+auto clockB = r2d2::pwm_lib::clocks::CLOCKB;
+test_channel2.set_global_pwm_clock(50, clockB);
+auto calculator = calculate_inverse_kinematics_c(100, 190);
+auto servo1 = servo_c(test_channel);
+auto servo2 = servo_c(test_channel2);
+auto meArm = axis_robot_arm_c(servo1, servo2, calculator);
+auto coordinate = vector3i_c(120, 20, 0);
+while (1) { for (int16_t i = 10; i < 200;
+i += 5) { hwlib::cout << i << '\n';
+auto coordinate = vector3i_c(i, 25, 0);
+meArm.move_head_to_coordinate(coordinate);
+hwlib::wait_ms(76); 
+} hwlib::wait_ms(1500); } `
 
 
 ## 5. Development Log
