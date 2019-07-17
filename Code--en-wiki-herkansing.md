@@ -16,6 +16,7 @@ In sommige gevallen is er hardware beschikbaar. In dat geval kun je deze bij Wou
 Schrijf een interface om [deze](www.thingiverse.com/thing:3009713) laser-turret aan te sturen via een PCA9685. De turret moet overweg kunnen met een X/Y coordinaat, gegeven de afstand waarop het vlak zich bevindt. Eventueel kun je gebruik maken van een ultrasone-sensor om deze afstand vanaf de turret zelf te achterhalen. In je code wordt eerst de hoek uitgerekend waarop gericht moet worden, en vervolgens wordt deze hoek gebruikt om de servo's aan te sturen. In het Turing-Lab is een aantal geprinte examplaren met servo's beschikbaar.
 
 ### Dansmat -Lars Versteeg
+Review: Stefan van der Ham
 In het Turing-lab is een [dans-mat](https://www.amazon.com/PlayStation-2-Dance-Mat/dp/B00005V4NS) aanwezig die als alternatieve hardware voor de Manual Control Module moet dienen. Hiervoor dient de bestaande code uitgebreid te worden. De dansmat is voor deze opdracht beschikbaar.
 
 ### Plant Rescue System
@@ -25,6 +26,7 @@ Onze rescue-robots moeten niet alleen mensenlevens kunnen redden, maar ook plant
 Integreer de een NRF24L01+–module als mogelijk medium voor de externe communicatie-module. Maak een proof of concept waar twee systemen via de module informatie kunnen uitwisslen.
 
 ### [W] Servo Interface - Stefan van der Ham
+Review: Lars Versteeg
 Maak een abstracte interface voor een servo die via een PCA9685 aangestuurd wordt. Maak hierbij meerdere concrete implementaties (via de PCA, direct, via RTOS) en gebruik decorators voor bijvoorbeeld logging, testing en het spiegelen van een draaiing (minstens drie verschillende).
 
 ### [W] Robotarmen
