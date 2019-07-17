@@ -15,7 +15,7 @@ In sommige gevallen is er hardware beschikbaar. In dat geval kun je deze bij Wou
 ### Laser Servo Turret
 Schrijf een interface om [deze](www.thingiverse.com/thing:3009713) laser-turret aan te sturen via een PCA9685. De turret moet overweg kunnen met een X/Y coordinaat, gegeven de afstand waarop het vlak zich bevindt. Eventueel kun je gebruik maken van een ultrasone-sensor om deze afstand vanaf de turret zelf te achterhalen. In je code wordt eerst de hoek uitgerekend waarop gericht moet worden, en vervolgens wordt deze hoek gebruikt om de servo's aan te sturen. In het Turing-Lab is een aantal geprinte examplaren met servo's beschikbaar.
 
-### Dansmat
+### Dansmat -Lars Versteeg
 In het Turing-lab is een [dans-mat](https://www.amazon.com/PlayStation-2-Dance-Mat/dp/B00005V4NS) aanwezig die als alternatieve hardware voor de Manual Control Module moet dienen. Hiervoor dient de bestaande code uitgebreid te worden. De dansmat is voor deze opdracht beschikbaar.
 
 ### Plant Rescue System
