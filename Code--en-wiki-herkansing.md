@@ -33,5 +33,5 @@ Maak een abstracte interface om meerdere typen robot-arm op hoog niveau aan te k
 ### [W] LiPo Tester
 Maak een tester voor de LiPo batterijen zoals die bij het Group Project gebruikt worden. De tester moet de status van een batterij kunnen bepalen, zowel in hoeverre deze geladen is alsook een laad/ontlaad cyclus uitvoern om te zien of de batterij nog bruikbaar is. Voor deze opdracht zijn LiPo's beschikbaar.
 
-### [W] Post-rescue Victim Comforting
+### [W] Post-rescue Victim Comforting - Gregory Rochat
 Maak een systeem dat op basis van een gegeven temperatuur en trek-tijd thee of koffie kan zetten voor een gered slachtoffer. Het systeem moet, afhankelijk van de gekozen drank, water naar de juiste temperatuur brengen en ervoor zorgen dat de thee of koffiebonen in de juiste dosis en voor de juiste tijd in het water zitten. Eventueel kan door middel van een kleursensor bepaald worden of de drank gereed is voor consumptie. Voor dit project kan een waterkoker (zelf aanschaffen) gedeclareerd worden bij het Turing-Lab. Implementatie van RFC 2324 is optioneel.
