@@ -12,7 +12,7 @@ De opdrachten worden verdeeld volgens het "wie het eerst komt, die het eerst maa
 In sommige gevallen is er hardware beschikbaar. In dat geval kun je deze bij Wouter (tot de 26e) of Brian (tot de 18e) in het Turing-Lab ophalen.
 
 
-### Laser Servo Turret
+### Laser Servo Turret - Rik Honcoop
 Schrijf een interface om [deze](www.thingiverse.com/thing:3009713) laser-turret aan te sturen via een PCA9685. De turret moet overweg kunnen met een X/Y coordinaat, gegeven de afstand waarop het vlak zich bevindt. Eventueel kun je gebruik maken van een ultrasone-sensor om deze afstand vanaf de turret zelf te achterhalen. In je code wordt eerst de hoek uitgerekend waarop gericht moet worden, en vervolgens wordt deze hoek gebruikt om de servo's aan te sturen. In het Turing-Lab is een aantal geprinte examplaren met servo's beschikbaar.
 
 ### Dansmat -Lars Versteeg
