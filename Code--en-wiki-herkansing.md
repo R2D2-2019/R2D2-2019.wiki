@@ -19,7 +19,7 @@ Schrijf een interface om [deze](www.thingiverse.com/thing:3009713) laser-turret 
 Review: Stefan van der Ham
 In het Turing-lab is een [dans-mat](https://www.amazon.com/PlayStation-2-Dance-Mat/dp/B00005V4NS) aanwezig die als alternatieve hardware voor de Manual Control Module moet dienen. Hiervoor dient de bestaande code uitgebreid te worden. De dansmat is voor deze opdracht beschikbaar.
 
-### Plant Rescue System
+### Plant Rescue System Bryan Campagne
 Onze rescue-robots moeten niet alleen mensenlevens kunnen redden, maar ook planten in leven kunnen houden. Maak een systeem dan op basis van vochtsensoren de toestand van een plant kan bepalen. Gegeven een gewenste vochtigheid moet het systeem communiceren dat de plant water nodig heeft, goed is, of teveel water heeft gekregen. Deze informatie moet op een display af te lezen zijn, en via CAN-bus kunnen worden gecommuniceerd.
 
 ### [W] NRF24L01+ Radio Communicatie
