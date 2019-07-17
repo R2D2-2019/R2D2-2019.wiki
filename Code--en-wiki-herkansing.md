@@ -24,7 +24,7 @@ Onze rescue-robots moeten niet alleen mensenlevens kunnen redden, maar ook plant
 ### [W] NRF24L01+ Radio Communicatie
 Integreer de een NRF24L01+–module als mogelijk medium voor de externe communicatie-module. Maak een proof of concept waar twee systemen via de module informatie kunnen uitwisslen.
 
-### [W] Servo Interface
+### [W] Servo Interface - Stefan van der Ham
 Maak een abstracte interface voor een servo die via een PCA9685 aangestuurd wordt. Maak hierbij meerdere concrete implementaties (via de PCA, direct, via RTOS) en gebruik decorators voor bijvoorbeeld logging, testing en het spiegelen van een draaiing (minstens drie verschillende).
 
 ### [W] Robotarmen
