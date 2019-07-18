@@ -29,7 +29,7 @@ Integreer de een NRF24L01+–module als mogelijk medium voor de externe communic
 Review: Lars Versteeg
 Maak een abstracte interface voor een servo die via een PCA9685 aangestuurd wordt. Maak hierbij meerdere concrete implementaties (via de PCA, direct, via RTOS) en gebruik decorators voor bijvoorbeeld logging, testing en het spiegelen van een draaiing (minstens drie verschillende).
 
-### [W] Robotarmen
+### [W] Robotarmen - Bart van Netburg
 Maak een abstracte interface om meerdere typen robot-arm op hoog niveau aan te kunnen sturen. Het moet via de interface mogelijk zijn een coordinaat en richting op te geven, die daarna in de concrete implementaties (minstens 2) vertaald wordt voor de specifieke robot-arm. De robot-armen die voor R2D2 zijn gebruikt (plus enkele anderen) zijn in het Turing-Lab beschikbaar.
 
 ### [W] LiPo Tester
