@@ -193,7 +193,7 @@ The class has six private variables:
 - servo2: Is the servo object of the servo controlling the second joint.
 - servo3: Is the servo object of the servo controlling the rotation of the base.
 - servo4: Is the servo object of the servo controlling the rotation of the head.
-- Calculator: Is the inverse kinematics object that calculates the angles for servo1 and servo2.
+- Calculator: Is the calculate_inverse_kinematics_c object that calculates the angles for servo1 and servo2.
 
 The class has three public methods besides the constructor:
 - move_head_to_coordinate(const vector3i_c coordinate): Moves the head to the given coordinate. x and y are the coordinate for the vertical axes(servo1 and servo2). z is the direction for the arm(servo3) in degrees. Be aware this method moves the arm at max speed.
