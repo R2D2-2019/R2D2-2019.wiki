@@ -12,12 +12,22 @@ The robot arm is a way to move an [end effector](https://github.com/R2D2-2019/R2
 
 ## 2. Interface description
 
-#### Input
-The input of the robot arm will be the location the robot arm has to move to.
-Also the speed at with the robot arm moves must be specified.
+After creating a robot arm that is based upon this interface you can use the following methods.
 
-#### Output
-T.B.D. Maybe the current position of the robot arm.
+### move_head_to_coordinate
+Move the Head of the arm to a specific point.
+#### Parameters
+const vector3i_c &coordinate - X and Y are for the vertical movement of the arm. Z is the rirection of the arm in degrees.
+Overload uint16_t speed - The speed at which the arm has to move.
+
+### rotate_head
+Rotate the the head of the robot arm. If the arm supports it.
+##### Parameters
+int16_t rotation - The direction it has to rotate to.
+
+
+### Interface file
+https://github.com/R2D2-2019/robot_arm/blob/master/code/headers/robot_arm_interface.hpp
 
 ## 3. Research
 
