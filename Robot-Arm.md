@@ -150,43 +150,59 @@ Currently, this is the overview of the class diagram. So far, only `uarm_swift_p
   <img src="https://i.imgur.com/AvY5YdP.png" width="80%" height="80%">
 </p>
 
-##3 axis robot arm
+## Three axes, two joints servo arms.
+This are robot arms that are controlled by three servo's. An extra servo for the head rotation is optional.
 
-![Imgur](https://i.imgur.com/UTlMM1q.png)
+### Servo
+These arms use servo's that's why there is a servo class. The servo class works as follows, when you make a servo_c object you give it a <a href="https://github.com/R2D2-2019/R2D2-2019/wiki/PWM_library#pin-layout">pwm pin number</a> that corresponds to the pwm pin on the arduino the servo is connected to. Then you can call the servo_rotate(uint8_t, r2d2::robot_arm::angle) method with a new angle in degrees and an angle enum that tels the servo which way to turn.
 
-we have chosen to make an own class for the inverse kinematics because there are difrent way to use inverse kinematics so it`s easy to switch to a diffrent method of inverse kinematics. 3_axis_robot_controller_c class can control the SNAM and MeArm but not the Uarm beacuse that works with diffrent protocols. Beacuse of the fact that the 3_axis_robot_controller_c is a inherantence of the  robot_interface_c it will be easy to control all the arms with the same frames via the can bus and easy to switch from robot arm type in a demo. 
+You can get the last used angle and degree with the get_last_angle() and get_last_degree() methods.
 
+The servo uses r2d2::pwm_lib::clocks::CLOCKA by default. There are two pwm clocks available. If CLOCKA is already used by something else you can set the servo's at r2d2::pwm_lib::clocks::CLOCKB when you create the servo_c objects.
+
+<img src="https://drive.google.com/uc?id=1Nqk3mWCYqStHKZNON0Iu1rFVFNxP0VmB"/>
+
+### Inverse kinematics
 ![](https://i.imgur.com/w7GR0um.png)
 
 The inverse kinematics class can calculate angle of theta and beta if there is a coordinate given for the end effector. In the image the first joint of the arm is line c. line a is the second joint of the robot arm and line b is the vector of the coordinate of the end effector. Angle theta is on the me arm at the right bottom and angle beta is at the left bottom.
 
-below some code for the main to move SNAM only on the x as, when i tested it it was also only moving on the x-as with a little precision error on the y as.
+We have chosen to make our own class for the inverse kinematics because there are different ways to use inverse kinematics so it's easy to switch to a different method of inverse kinematics. 
 
-`
-int main() { 
-//kill the watchdog WDT->WDT_MR = WDT_MR_WDDIS;
-hwlib::wait_ms(1000);
-auto test_channel = r2d2::pwm_lib::pwm_c(4); 
-auto freq = r2d2::pwm_lib::frequencies::f_320hz;
-test_channel.select_frequency(freq);
-auto test_channel2 = r2d2::pwm_lib::pwm_c(5);
-test_channel2.select_frequency(freq); 
-auto clockA = r2d2::pwm_lib::clocks::CLOCKA;
-test_channel.set_global_pwm_clock(50, clockA);
-auto clockB = r2d2::pwm_lib::clocks::CLOCKB;
-test_channel2.set_global_pwm_clock(50, clockB);
-auto calculator = calculate_inverse_kinematics_c(100, 190);
-auto servo1 = servo_c(test_channel);
-auto servo2 = servo_c(test_channel2);
-auto meArm = axis_robot_arm_c(servo1, servo2, calculator);
-auto coordinate = vector3i_c(120, 20, 0);
-while (1) { for (int16_t i = 10; i < 200;
-i += 5) { hwlib::cout << i << '\n';
-auto coordinate = vector3i_c(i, 25, 0);
-meArm.move_head_to_coordinate(coordinate);
-hwlib::wait_ms(76); 
-} hwlib::wait_ms(1500); } `
+### Snam Arm
 
+<img src="https://drive.google.com/uc?id=1M2-Fheto4icSOdFhAJCPNZPDJAfQCOwU" height = 200/>
+
+The snam arm is a robot arm with two joints controlled by servo's. It has a total of 6 servo's in its default configuration. One to rotate the base, one to control the first joint on the bottom, one to control the second joint in the middle, one to rotate the head and two controlling the end effector. 
+
+
+#### Wiring
+When wiring this arm you have to keep in mind that the arduino due can barely handle three of the big servo's that this arm has. To prevent weird unexpected behavior make sure to use a separate power supply for the servo's.
+
+The wiring is very simple. Every servo has a ground(brown), 5v(red) and a data(orange) wire. You can plug the data wire of any servo in any pwm port <a href="https://github.com/R2D2-2019/R2D2-2019/wiki/PWM_library#pin-layout">supported by the pwm library</a>. Just make sure you assign the right pwm port to the right servo. You can find more on which servo is which below.
+
+### Code
+Below is the class diagram of the snam arm class and it's relations. 
+
+<img src="https://drive.google.com/uc?id=1qJPv4n8kQ7t2sf9WLA153amsXDUzOkwQ"/>
+Draw.io file: <a href="https://drive.google.com/file/d/1ZOqstGFQ5oyn3h7WJEFllVXKbUWDeRMf/view?usp=sharing">https://drive.google.com/file/d/1ZOqstGFQ5oyn3h7WJEFllVXKbUWDeRMf/view?usp=sharing</a>
+
+The class has six private variables:
+- locations_end_effector: Holds the location of the end effector.
+- Servo1: Is the servo object of the servo controlling the first joint.
+- servo2: Is the servo object of the servo controlling the second joint.
+- servo3: Is the servo object of the servo controlling the rotation of the base.
+- servo4: Is the servo object of the servo controlling the rotation of the head.
+- Calculator: Is the inverse kinematics object that calculates the angles for servo1 and servo2.
+
+The class has three public methods besides the constructor:
+- move_head_to_coordinate(const vector3i_c coordinate): Moves the head to the given coordinate. x and y are the coordinate for the vertical axes(servo1 and servo2). z is the direction for the arm(servo3) in degrees. Be aware this method moves the arm at max speed.
+- move_head_to_coordinate(const vector3i_c coordinate, uint16_t speed): This is almost the same as the method above only this overloaded method has a speed parameter to make the arm not move at max speed. Speed can be anything between 0 and 1000.
+- rotate_head(uint16_t rotation): This function rotates the head. The rotation is given in degrees. 
+
+Servo locations:
+
+<img src="https://drive.google.com/uc?id=15I2BqgnnICyfObJaVWBoSkbILkc-w6l8" height=400/>
 
 ## 5. Development Log
 
