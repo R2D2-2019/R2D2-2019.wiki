@@ -188,7 +188,7 @@ Below is the class diagram of the snam arm class and it's relations.
 Draw.io file: <a href="https://drive.google.com/file/d/1ZOqstGFQ5oyn3h7WJEFllVXKbUWDeRMf/view?usp=sharing">https://drive.google.com/file/d/1ZOqstGFQ5oyn3h7WJEFllVXKbUWDeRMf/view?usp=sharing</a>
 
 The class has six private variables:
-- locations_end_effector: Holds the location of the end effector.
+- location_end_effector: Holds the location of the end effector.
 - Servo1: Is the servo object of the servo controlling the first joint.
 - servo2: Is the servo object of the servo controlling the second joint.
 - servo3: Is the servo object of the servo controlling the rotation of the base.
