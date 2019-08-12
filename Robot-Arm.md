@@ -296,7 +296,7 @@ Servo locations:
 ### resit sprint
 Made an implementation for the Me Arm and the SNAM Arm. 
 
-Both implementations use the robot universal interface. This interface does not have eny functionality for the end effector. I think it is better to give an end effector a robot arm than giving a robot arm an end effector. This way the end_effector has control over the robot arm and can tell the arm how it has to position the end effector.
+Both implementations use the robot universal interface. This interface does not have any functionality for the end effector. I think it is better to give an end effector a robot arm than giving a robot arm an end effector. This way the end_effector has control over the robot arm and can tell the arm how it has to position the end effector.
 
 I had to repair both the snam arm and the me arm. I also had to change how the me arm servo's where configured. You can read all about that <a href="https://github.com/R2D2-2019/R2D2-2019/wiki/Robot-Arm#building-the-me-arm">here</a>.
 
