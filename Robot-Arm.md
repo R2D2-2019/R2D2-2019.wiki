@@ -181,6 +181,18 @@ When wiring this arm you have to keep in mind that the arduino due can barely ha
 
 The wiring is very simple. Every servo has a ground(brown), 5v(red) and a data(orange) wire. You can plug the data wire of any servo in any pwm port <a href="https://github.com/R2D2-2019/R2D2-2019/wiki/PWM_library#pin-layout">supported by the pwm library</a>. Just make sure you assign the right pwm port to the right servo. You can find more on which servo is which below.
 
+I made an example of how you could wire it up:
+
+<img src="https://drive.google.com/uc?id=1g-kyk9ijx9aSSZLitqXJsPs53CXKq2ZW" height=400/>
+
+In this image the servo's use the following pwm channels:
+servo1 = 0,
+servo2 = 1,
+servo3 = 2,
+servo4 = 3
+
+Frizing file can be found here: https://drive.google.com/file/d/13F71AoMx528ts8QuaFfGHS5R8R3f6jOF/view?usp=sharing
+
 ### Code
 Below is the class diagram of the snam arm class and it's relations. 
 
