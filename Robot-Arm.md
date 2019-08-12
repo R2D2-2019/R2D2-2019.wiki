@@ -179,7 +179,7 @@ The snam arm is a robot arm with two joints controlled by servo's. It has a tota
 #### Wiring
 When wiring this arm you have to keep in mind that the arduino due can barely handle three of the big servo's that this arm has. To prevent weird unexpected behavior make sure to use a separate power supply for the servo's.
 
-The wiring is very simple. Every servo has a ground(brown), 5v(red) and a data(orange) wire. You can plug the data wire of any servo in any pwm port <a href="https://github.com/R2D2-2019/R2D2-2019/wiki/PWM_library#pin-layout">supported by the pwm library</a>. Just make sure you assign the right pwm port to the right servo. You can find more on which servo is which below.
+The wiring is very simple. Every servo has a ground(brown), 5-6v(red) and a data(orange) wire. You can plug the data wire of any servo in any pwm port <a href="https://github.com/R2D2-2019/R2D2-2019/wiki/PWM_library#pin-layout">supported by the pwm library</a>. Just make sure you assign the right pwm port to the right servo. You can find more on which servo is which below in the code section.
 
 I made an example of how you could wire it up:
 
@@ -193,7 +193,7 @@ servo4 = 3
 
 Frizing file can be found here: https://drive.google.com/file/d/13F71AoMx528ts8QuaFfGHS5R8R3f6jOF/view?usp=sharing
 
-### Code
+#### Code
 Below is the class diagram of the snam arm class and it's relations. 
 
 <img src="https://drive.google.com/uc?id=1qJPv4n8kQ7t2sf9WLA153amsXDUzOkwQ"/>
@@ -215,6 +215,62 @@ The class has three public methods besides the constructor:
 Servo locations:
 
 <img src="https://drive.google.com/uc?id=15I2BqgnnICyfObJaVWBoSkbILkc-w6l8" height=400/>
+
+### Me Arm
+<img src="https://drive.google.com/uc?id=1ucuMic90YGAX94F6ZQpTh23t_ffu7BOs" height=200/>
+
+The me arm is the smaller brother of the snam arm. It has a total of 4 servo's of which one is used for the end effector. The other three servo's control the two joints and the rotation of the arm. This arm can not rotate its head.
+
+#### Building the me arm
+I did not build the me arm. I did however Had to make some changes on how i received it. It is important that the servo for the middle joint has a 90 degree offset to the back in correspondence to the servo of the bottom joint. Otherwise the movement of the top part of the arm gets limited.
+
+I made a drawing if this:
+
+<img src="https://drive.google.com/uc?id=1a6GVqMvrSZ7IZOINCUzAsyaFjytpZkfM" height=200/>
+
+On the right you see how the servo's are positioned in the me arm relative to each other. On the left you see how the arms have to stand. This is when both servo's are set at 90º.
+
+#### Wiring
+
+This arm uses smaller servo's than the snam arm thus it can be completely powered by an arduino due.
+
+Every servo has a ground(brown), 5v(red) and a data(orange) wire. You can plug the data wire of any servo in any pwm port <a href="https://github.com/R2D2-2019/R2D2-2019/wiki/PWM_library#pin-layout">supported by the pwm library</a>. Just make sure you assign the right pwm port to the right servo. You can find more on which servo is which below in the code section.
+
+
+I made an example of how you could wire it up:
+
+<img src="https://drive.google.com/uc?id=1GiJz9kKH_AgbdbnlzMOCBg28PZhHsF2Q" height=400/>
+
+In this image the servo's use the following pwm channels:
+servo1 = 0,
+servo2 = 1,
+servo3 = 2
+
+Frizing file can be found here: https://drive.google.com/file/d/17RD8tdwVDkdcxQliaa2xNBthk_nKaRIw/view?usp=sharing
+
+##### Code
+
+Below is the class diagram of the me arm class and it's relations. 
+
+<img src="https://drive.google.com/uc?id=1OQri-DSsLcOc3wtPvzgWpZsmooSWuBWa"/>
+Draw.io file: <a href="https://drive.google.com/file/d/1HVlG8e6yTNlVyeWDUbDE04P5M5PkhzRQ/view?usp=sharing">https://drive.google.com/file/d/1HVlG8e6yTNlVyeWDUbDE04P5M5PkhzRQ/view?usp=sharing</a>
+
+The class has five private variables:
+- location_end_effector: Holds the location of the end effector.
+- Servo1: Is the servo object of the servo controlling the first joint.
+- servo2: Is the servo object of the servo controlling the second joint.
+- servo3: Is the servo object of the servo controlling the rotation of the base.
+- Calculator: Is the calculate_inverse_kinematics_c object that calculates the angles for servo1 and servo2.
+
+The class has three public methods besides the constructor:
+- move_head_to_coordinate(const vector3i_c coordinate): Moves the head to the given coordinate. x and y are the coordinate for the vertical axes(servo1 and servo2). z is the direction for the arm(servo3) in degrees. Be aware this method moves the arm at max speed.
+- move_head_to_coordinate(const vector3i_c coordinate, uint16_t speed): This is almost the same as the method above only this overloaded method has a speed parameter to make the arm not move at max speed. Speed can be anything between 0 and 1000.
+- rotate_head(uint16_t rotation): This function does not work with the me arm because the me arm can not rotate its head. This function is only here because the interface has it. It will hwlib::cout a message about not supporting this method.
+
+Servo locations:
+
+<img src="https://drive.google.com/uc?id=1drDLZpsTTwB14H9P5wx9nqbfoYAbXDM8" height=400/>
+
 
 ## 5. Development Log
 
