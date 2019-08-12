@@ -154,7 +154,7 @@ Currently, this is the overview of the class diagram. So far, only `uarm_swift_p
 This are robot arms that are controlled by three servo's. An extra servo for the head rotation is optional.
 
 ### Servo
-These arms use servo's that's why there is a servo class. The servo class works as follows, when you make a servo_c object you give it a <a href="https://github.com/R2D2-2019/R2D2-2019/wiki/PWM_library#pin-layout">pwm pin number</a> that corresponds to the pwm pin on the arduino the servo is connected to. Then you can call the servo_rotate(uint8_t, r2d2::robot_arm::angle) method with a new angle in degrees and an angle enum that tels the servo which way to turn.
+These arms use servo's that's why there is a servo class. The servo class works as follows, when you make a servo_c object you give it a <a href="https://github.com/R2D2-2019/R2D2-2019/wiki/PWM_library#pin-layout">pwm pin channel</a> that corresponds to a pwm pin on the arduino the servo is connected to. Then you can call the servo_rotate(uint8_t, r2d2::robot_arm::angle) method with a new angle in degrees and an angle enum that tels the servo which way to turn.
 
 You can get the last used angle and degree with the get_last_angle() and get_last_degree() methods.
 
