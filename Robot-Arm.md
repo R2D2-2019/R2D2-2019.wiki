@@ -222,7 +222,7 @@ Servo locations:
 The me arm is the smaller brother of the snam arm. It has a total of 4 servo's of which one is used for the end effector. The other three servo's control the two joints and the rotation of the arm. This arm can not rotate its head.
 
 #### Building the me arm
-I did not build the me arm. I did however Had to make some changes on how i received it. It is important that the servo for the middle joint has a 90 degree offset to the back in correspondence to the servo of the bottom joint. Otherwise the movement of the top part of the arm gets limited.
+I did not build the me arm. I did however Had to make some changes on how I received it. It is important that the servo for the middle joint has a 90 degree offset to the back in correspondence to the servo of the bottom joint. Otherwise the movement of the top part of the arm gets limited.
 
 I made a drawing if this:
 
@@ -284,12 +284,25 @@ Servo locations:
 #### Current functionality
 - Universal interface for all implemented robot arms.
 - Basic implementaiton uarm swift pro
+- Me Arm
+- SNAM Arm
 
 #### Required Hardware
 - uArm swift pro
 - arduino due
-- MeArm
-- SNAM arm
+- Me Arm
+- SNAM Arm
+
+### resit sprint
+Made an implementation for the Me Arm and the SNAM Arm. 
+
+Both implementations use the robot universal interface. This interface does not have eny functionality for the end effector. I think it is better to give an end effector a robot arm than giving a robot arm an end effector. This way the end_effector has control over the robot arm and can tell the arm how it has to position the end effector.
+
+I had to repair both the snam arm and the me arm. I also had to change how the me arm servo's where configured. You can read all about that <a href="https://github.com/R2D2-2019/R2D2-2019/wiki/Robot-Arm#building-the-me-arm">here</a>.
+
+I also created an experimental calculator which I think might be more accurate than the calculator we use now. This is worth looking at for further development.
+
+
 ### sprint 14
 We have inserted and finished the uarm classes with all the gcode commandos that were necessary for the robot arm or the demo. Also we got some tests done with the accuracy and precision of the uarm. Our main focus this week for the uarm was to make a demo application so we added the canbus implementation.
 
