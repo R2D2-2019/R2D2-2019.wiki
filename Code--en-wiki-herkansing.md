@@ -22,7 +22,7 @@ In het Turing-lab is een [dans-mat](https://www.amazon.com/PlayStation-2-Dance-M
 ### Plant Rescue System Bryan Campagne
 Onze rescue-robots moeten niet alleen mensenlevens kunnen redden, maar ook planten in leven kunnen houden. Maak een systeem dan op basis van vochtsensoren de toestand van een plant kan bepalen. Gegeven een gewenste vochtigheid moet het systeem communiceren dat de plant water nodig heeft, goed is, of teveel water heeft gekregen. Deze informatie moet op een display af te lezen zijn, en via CAN-bus kunnen worden gecommuniceerd.
 
-### [W] NRF24L01+ Radio Communicatie
+### [W] NRF24L01+ Radio Communicatie - Sjoerd de Zaaijer
 Integreer de een NRF24L01+–module als mogelijk medium voor de externe communicatie-module. Maak een proof of concept waar twee systemen via de module informatie kunnen uitwisslen.
 
 ### [W] Servo Interface - Stefan van der Ham
