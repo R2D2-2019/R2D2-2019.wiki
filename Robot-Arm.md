@@ -300,7 +300,7 @@ Both implementations use the robot universal interface. This interface does not 
 
 I had to repair both the snam arm and the me arm. I also had to change how the me arm servo's where configured. You can read all about that <a href="https://github.com/R2D2-2019/R2D2-2019/wiki/Robot-Arm#building-the-me-arm">here</a>.
 
-I also created an experimental calculator which I think might be more accurate than the calculator we use now. This is worth looking at for further development.
+I also created an experimental calculator which I think might be more accurate than the calculator we use now. This is worth looking at for further development. Right now it sometimes returns negative values and the 0 point for the y is to high. Code can be found here: https://github.com/R2D2-2019/robot_arm/tree/feature_new_angle_calculator
 
 
 ### sprint 14
