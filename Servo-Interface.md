@@ -41,7 +41,7 @@ the frequency is being a saved for ease of use in the pwm call from the [R2D2 PW
 the percentage that the signal needs to be on. Saved in a value between 0 - 255 for ease of use with the [R2D2 PWM library](https://github.com/R2D2-2019/PWM_library)
 
 * **time_on_us:**
-the time the signal is high in the frequency (kind of like the duty_cycle). This is done for the pca9685 where the chip uses a time on and off for controlling pwm signals. more on this here !!!DO NOT FORGET!!!
+the time the signal is high in the frequency (kind of like the duty_cycle). This is done for the pca9685 where the chip uses a time on and off for controlling pwm signals. more on this in **pca9685_c class**
 
 
 ### servo_c interface
@@ -61,9 +61,15 @@ The led_cmd is a command that is build up of these three components [LEDn_OFF_L 
 
 The class has a function to add servos using parameter packing, This means that you can add as many servos in one function call as you like. the unpack_add_servo overloaded functions are responsible for unpacking and adding the servos. The reason for choosing parameter packing is that you can easily add as many servos in your program where you like.
 
+### sg90_rtos_c class
+This class implements the sg90_c class for rtos purposes. the set and add angle have been made into interfaces.
 
-
-
+### servo_decorator_c class 
+The servo decorator class uses [the decorator pattern](https://en.wikipedia.org/wiki/Decorator_pattern) for decorating the functionalities.
+The following decorators where added (many more can easily be added):
+* **servo_mirror_c:** mirrors the input given to the set and add function
+* **servo_logger_c:** sends the current angle of the servo to the console when set or add function is called
+* **servo_led_c:** blinks a led right before activating the servo
 
 ## 4. Getting started
 There needs to be a small introduction of how people can start using your module for development. The following criteria under advisement when setting up your page:
