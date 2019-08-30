@@ -9,7 +9,7 @@ A module that can control all kinds of servo's using a simple interface
 | 4 |Getting Started  |
 
 ## 1. Description
-This module is an abstract interface for servo's which can easily be expanded to use any servo of your needs.<br>
+This module is an abstract interface for servos, which can easily be expanded to use any servo of your needs.<br>
 It will be able to:
 * set the angle
 * get the angle
@@ -19,12 +19,12 @@ It will be able to:
 
 ## 2. Interface description
 #### Input
-value in degrees to the desired angle or the amount to rotate in degrees.
+The desired angle in degrees or the amount the servo needs to rotate in degrees.
 
 #### Output
 The angle can be get which will return a value in degrees.
 When the angle is set the servo while rotate to the given angle.
-When a angle is added/subtracted the servo will move to the new position.
+When an angle is added/subtracted the servo will rotate to the new position.
 
 ## 3. UML diagrams
 https://www.draw.io/?lightbox=1&highlight=0000ff&layers=1&nav=1&title=Servo%20Interface#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1ucqkBKKDfr35G6V1_cl8lkXxkJKtPIQK%26export%3Ddownload
@@ -45,7 +45,7 @@ the time the signal is high in the frequency (kind of like the duty_cycle). This
 
 
 ### servo_c interface
-The interface that all servos implement. Inside an angle is saved along a pwm which holds the current angle of the servo.
+The interface that all servos need to implement. A PWM is saved along with an angle which holds the current angle of the servo.
 During design there where thoughts about using maximum and minimum range for the servo to be saved here, however some servos are continuous servos which have no maximum range and can turn unlimited.<br><br>
 
 The functions get_angle and get_pwm are implemented but made virtual, so the decorator class can make adjustments to any of these calls.
@@ -59,7 +59,7 @@ I will be referring to a lot of things from the datasheet, so for more/extra inf
 
 The led_cmd is a command that is build up of these three components [LEDn_OFF_L register, LEDn_OFF_L value, LEDn_OFF_H value]. the first one is the register of the selected LED (since the PCA9685 is originally used as a led controller all the registers are called LED) called the LED OFF register for the least significant bits. then the value of this register and then the value of the next register (this can be done because on startup of the program the chip is being put in a state called AI (auto increment) which automatically make the chip move a register up after writing). the rest of the variables are some register addresses and standard commands.<br><br>
 
-The class has a function to add servos using parameter packing, This means that you can add as many servos in one function call as you like. the unpack_add_servo overloaded functions are responsible for unpacking and adding the servos. The reason for choosing parameter packing is that you can easily add as many servos in your program where you like.
+The class has a function to add servos using parameter packing, This means that you can add as many servos in one function call as you like. the unpack_add_servo overloaded functions are responsible for unpacking and adding the servos. The reason for choosing parameter packing is that you can easily add as many servos as you want in your program wherever you like.
 
 ### sg90_rtos_c class
 This class implements the sg90_c class for rtos purposes. the set and add angle have been made into interfaces.
@@ -68,7 +68,7 @@ This class implements the sg90_c class for rtos purposes. the set and add angle 
 The servo decorator class uses [the decorator pattern](https://en.wikipedia.org/wiki/Decorator_pattern) for decorating the functionalities.
 The following decorators where added (many more can easily be added):
 * **servo_mirror_c:** mirrors the input given to the set and add function
-* **servo_logger_c:** sends the current angle of the servo to the console when set or add function is called
+* **servo_logger_c:** sends the current angle of the servo to the console when the set or add function is called
 * **servo_led_c:** blinks a led right before activating the servo
 
 ## 4. Getting started
@@ -124,7 +124,7 @@ The module has the following three concrete implementations:
 
 #### Direct
 To use the servo directly you need to include the [R2D2 PWM library](https://github.com/R2D2-2019/PWM_library).
-next you to create the servo object and your done. You can now simply call the set/add servo command and send out the pwm signal.
+next you need to create the servo object and your done. You can now simply call the set/add servo command and send out the PWM signal.
 ##### example
 ```C++
 int main(void) {
@@ -194,7 +194,7 @@ int main(void) {
 }
 ```
 #### Via RTOS
-For the RTOS Simply create the sg90_rtos_c object with a pin_out and run rtos.
+For the RTOS Simply create the sg90_rtos_c object with a pin_out and run RTOS.
 ##### example
 ```C++
 int main(void) {
