@@ -14,7 +14,7 @@ A module that can check and charge lipo batteries.
 
 ## 1. Description
 
-"A tester for LiPo batteries used in the R2D2 project. The tester can idealy determine the health of a battery, and safely chare it.
+"A tester for LiPo batteries used in the R2D2 project. The tester can idealy determine the health of a battery, and safely charge/discharge it.
 
 ## 2. Interface description
 As this Module is not a module per-se but a standalone unit, this subject remains empty for now
@@ -23,7 +23,7 @@ As this Module is not a module per-se but a standalone unit, this subject remain
 https://docs.google.com/document/d/1kXpKOXzdpt4gzGpafdUFs_Jej0gLYDaISAJFJH3Jqd0/edit?usp=sharing
 
 ### "What are the 'safe' voltages to charge a lipo to?"
-between 2.7 and 4.2 volts.
+charging up to 4.2 volts, and discharge til 2.7 volts.
 
 ### "How to measure the health of a battery"
 
